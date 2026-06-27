@@ -1,0 +1,108 @@
+2026-04-07 20:59:14,572 | main           | INFO     |   MODE: DASHBOARD SERVER  (port 8080)
+2026-04-07 20:59:14,615 | main           | ERROR    | Fatal error in mode=dashboard: No module named 'flask'
+Traceback (most recent call last):
+  File "D:\software\ALGO_SETUP\main.py", line 228, in main
+    dispatch[args.mode](args, log)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^
+  File "D:\software\ALGO_SETUP\main.py", line 151, in run_dashboard
+    import dashboard_server
+  File "D:\software\ALGO_SETUP\dashboard_server.py", line 32, in <module>
+    from flask import Flask, jsonify, request as freq
+ModuleNotFoundError: No module named 'flask'
+2026-04-07 21:00:05,260 | main           | INFO     |   MODE: DASHBOARD SERVER  (port 8080)
+2026-04-07 21:00:05,309 | main           | ERROR    | Fatal error in mode=dashboard: No module named 'flask'
+Traceback (most recent call last):
+  File "D:\software\ALGO_SETUP\main.py", line 228, in main
+    dispatch[args.mode](args, log)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^
+  File "D:\software\ALGO_SETUP\main.py", line 151, in run_dashboard
+    import dashboard_server
+  File "D:\software\ALGO_SETUP\dashboard_server.py", line 32, in <module>
+    from flask import Flask, jsonify, request as freq
+ModuleNotFoundError: No module named 'flask'
+2026-04-07 21:04:59,411 | main           | INFO     |   MODE: DASHBOARD SERVER  (port 8080)
+2026-04-07 21:05:00,227 | main           | ERROR    | Fatal error in mode=dashboard: near "transaction": syntax error
+Traceback (most recent call last):
+  File "D:\software\ALGO_SETUP\main.py", line 228, in main
+    dispatch[args.mode](args, log)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^
+  File "D:\software\ALGO_SETUP\main.py", line 151, in run_dashboard
+    import dashboard_server
+  File "D:\software\ALGO_SETUP\dashboard_server.py", line 142, in <module>
+    init_db()
+    ~~~~~~~^^
+  File "D:\software\ALGO_SETUP\order_book.py", line 89, in init_db
+    con.executescript(SCHEMA)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^
+sqlite3.OperationalError: near "transaction": syntax error
+2026-04-07 21:14:03,608 | main           | INFO     |   MODE: DASHBOARD SERVER  (port 8080)
+2026-04-07 21:14:04,359 | orderbook      | INFO     | Order book DB initialised at D:\software\ALGO_SETUP\data\trades.db
+2026-04-07 21:58:48,598 | main           | INFO     |   MODE: DASHBOARD SERVER  (port 8080)
+2026-04-07 21:58:49,388 | orderbook      | INFO     | Order book DB initialised at D:\software\ALGO_SETUP\data\trades.db
+2026-04-07 22:00:36,123 | main           | INFO     |   MODE: DASHBOARD SERVER  (port 8080)
+2026-04-07 22:00:36,904 | orderbook      | INFO     | Order book DB initialised at D:\software\ALGO_SETUP\data\trades.db
+2026-04-07 22:07:53,378 | main           | INFO     | ==============================================================
+2026-04-07 22:07:53,378 | main           | INFO     |          NIFTY EMA ALGO — Upstox  v2.0                        
+2026-04-07 22:07:53,379 | main           | INFO     | ==============================================================
+2026-04-07 22:07:53,398 | main           | INFO     |   MODE: DASHBOARD SERVER  (port 8080)
+2026-04-07 22:07:54,169 | orderbook      | INFO     | Order book DB initialised at D:\software\ALGO_SETUP\data\trades.db
+2026-04-07 22:20:41,680 | main           | INFO     | ==============================================================
+2026-04-07 22:20:41,681 | main           | INFO     |          NIFTY EMA ALGO — Upstox  v2.0                        
+2026-04-07 22:20:41,681 | main           | INFO     | ==============================================================
+2026-04-07 22:20:41,714 | main           | INFO     |   MODE: DASHBOARD SERVER  (port 8080)
+2026-04-07 22:20:42,546 | orderbook      | INFO     | Order book DB initialised at D:\software\ALGO_SETUP\data\trades.db
+2026-04-07 22:21:05,115 | numexpr.utils  | INFO     | NumExpr defaulting to 12 threads.
+2026-04-07 22:21:05,771 | paper          | INFO     | [PAPER] DB initialised at D:\software\ALGO_SETUP\data\paper_trades.db
+2026-04-07 22:21:05,778 | paper          | INFO     | [PAPER] Starting paper trading loop
+2026-04-07 22:21:05,778 | auth           | INFO     | Token expired or missing — launching browser login
+2026-04-07 22:21:44,298 | dashboard      | ERROR    | Engine crashed: 'data'
+2026-04-07 22:49:21,051 | main           | INFO     | ==============================================================
+2026-04-07 22:49:21,052 | main           | INFO     |          NIFTY EMA ALGO — Upstox  v2.0                        
+2026-04-07 22:49:21,053 | main           | INFO     | ==============================================================
+2026-04-07 22:49:21,084 | main           | INFO     |   MODE: DASHBOARD SERVER  (port 8080)
+2026-04-07 22:49:21,861 | orderbook      | INFO     | Order book DB initialised at D:\software\ALGO_SETUP\data\trades.db
+2026-04-07 22:49:24,099 | auth           | INFO     | Token expired or missing — launching browser login
+2026-04-07 22:49:47,227 | auth           | INFO     | Token expired or missing — launching browser login
+2026-04-07 22:49:50,221 | auth           | INFO     | Token expired or missing — launching browser login
+2026-04-07 22:49:53,230 | auth           | INFO     | Token expired or missing — launching browser login
+2026-04-07 22:49:56,228 | auth           | INFO     | Token expired or missing — launching browser login
+2026-04-07 22:49:59,205 | auth           | INFO     | Token expired or missing — launching browser login
+2026-04-07 22:50:18,840 | auth           | INFO     | Token expired or missing — launching browser login
+2026-04-07 22:50:18,847 | auth           | INFO     | Token expired or missing — launching browser login
+2026-04-07 22:50:18,848 | auth           | INFO     | Token expired or missing — launching browser login
+2026-04-07 22:50:18,848 | auth           | INFO     | Token expired or missing — launching browser login
+2026-04-07 22:50:18,875 | auth           | INFO     | Token expired or missing — launching browser login
+2026-04-07 22:50:18,875 | auth           | INFO     | Token expired or missing — launching browser login
+2026-04-07 22:50:49,103 | auth           | INFO     | Token expired or missing — launching browser login
+2026-04-07 22:50:49,104 | auth           | INFO     | Token expired or missing — launching browser login
+2026-04-07 22:50:49,108 | auth           | INFO     | Token expired or missing — launching browser login
+2026-04-07 22:50:49,108 | auth           | INFO     | Token expired or missing — launching browser login
+2026-04-07 22:50:49,112 | auth           | INFO     | Token expired or missing — launching browser login
+2026-04-07 22:50:49,137 | auth           | INFO     | Token expired or missing — launching browser login
+2026-04-07 22:52:49,797 | auth           | INFO     | Token expired or missing — launching browser login
+2026-04-07 22:52:49,797 | auth           | INFO     | Token expired or missing — launching browser login
+2026-04-07 22:52:49,797 | auth           | INFO     | Token expired or missing — launching browser login
+2026-04-07 22:52:49,797 | auth           | INFO     | Token expired or missing — launching browser login
+2026-04-07 22:52:49,813 | auth           | INFO     | Token expired or missing — launching browser login
+2026-04-07 22:52:49,829 | auth           | INFO     | Token expired or missing — launching browser login
+2026-04-07 22:54:50,459 | auth           | INFO     | Token expired or missing — launching browser login
+2026-04-07 22:54:50,475 | auth           | INFO     | Token expired or missing — launching browser login
+2026-04-07 22:54:50,475 | auth           | INFO     | Token expired or missing — launching browser login
+2026-04-07 22:54:50,476 | auth           | INFO     | Token expired or missing — launching browser login
+2026-04-07 22:54:50,491 | auth           | INFO     | Token expired or missing — launching browser login
+2026-04-07 22:54:50,540 | auth           | INFO     | Token expired or missing — launching browser login
+2026-04-07 23:00:23,202 | main           | INFO     | ==============================================================
+2026-04-07 23:00:23,203 | main           | INFO     |          NIFTY EMA ALGO — Upstox  v2.0                        
+2026-04-07 23:00:23,203 | main           | INFO     | ==============================================================
+2026-04-07 23:00:23,221 | main           | INFO     |   MODE: DASHBOARD SERVER  (port 8080)
+2026-04-07 23:00:23,665 | orderbook      | INFO     | Order book DB initialised at D:\software\ALGO_SETUP\data\trades.db
+2026-04-07 23:00:29,731 | auth           | INFO     | Token expired or missing — launching browser login
+2026-04-07 23:01:04,236 | auth           | INFO     | Token expired or missing — launching browser login
+2026-04-07 23:01:43,962 | auth           | INFO     | Token expired or missing — launching browser login
+2026-04-07 23:03:44,599 | auth           | INFO     | Token expired or missing — launching browser login
+2026-04-07 23:19:48,671 | main           | INFO     | ==============================================================
+2026-04-07 23:19:48,672 | main           | INFO     |          NIFTY EMA ALGO — Upstox  v2.0                        
+2026-04-07 23:19:48,672 | main           | INFO     | ==============================================================
+2026-04-07 23:19:48,690 | main           | INFO     |   MODE: DASHBOARD SERVER  (port 8080)
+2026-04-07 23:19:49,119 | orderbook      | INFO     | Order book DB initialised at D:\software\ALGO_SETUP\data\trades.db
+2026-04-07 23:20:02,158 | auth           | INFO     | Token expired or missing — launching browser login

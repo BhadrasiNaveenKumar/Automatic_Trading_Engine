@@ -1,0 +1,1134 @@
+2026-06-05 09:29:58,140 | main           | INFO     | ==============================================================
+2026-06-05 09:29:58,141 | main           | INFO     |          NIFTY EMA ALGO � Upstox  v3.0                        
+2026-06-05 09:29:58,141 | main           | INFO     | ==============================================================
+2026-06-05 09:29:58,142 | main           | INFO     | -----------------------------------------------------------------
+2026-06-05 09:29:58,142 | main           | INFO     |   MODE: DASHBOARD SERVER  (port 8080)
+2026-06-05 09:29:58,143 | main           | INFO     | -----------------------------------------------------------------
+2026-06-05 09:29:58,448 | orderbook      | INFO     | Order book DB initialised at D:\software\ALGO_SETUP\data\trades.db
+2026-06-05 09:29:58,843 | main           | INFO     | [Dashboard] No valid token — running automated login ...
+2026-06-05 09:29:58,849 | main           | INFO     | [Dashboard] Flask starting on port 8080 ...
+2026-06-05 09:29:59,645 | auth           | INFO     | [Auth] Secondary callback server listening on port 5001
+2026-06-05 09:29:59,646 | auth           | INFO     | [AutoLogin] Starting headless Selenium login
+2026-06-05 09:29:59,646 | auth           | INFO     | [AutoLogin] Auth URL: https://api.upstox.com/v2/login/authorization/dialog?response_type=code&client_id=df32cd53-b7bb-4537-96e5-bda6ac322aba&redirect_uri=http://localhost:8080/callback
+2026-06-05 09:29:59,647 | auth           | INFO     | [AutoLogin] Expecting redirect to: http://localhost:8080/callback
+2026-06-05 09:30:00,059 | WDM            | INFO     | ====== WebDriver manager ======
+2026-06-05 09:30:02,082 | auth           | CRITICAL | [TokenManager] [ALERT] AUTH FAILURE: [TokenManager] No valid token — cannot build auth headers
+2026-06-05 09:30:02,089 | auth           | CRITICAL | [FailSafe] TRIGGERED: [TokenManager] No valid token — cannot build auth headers
+2026-06-05 09:30:03,764 | risk           | WARNING  | [Funds] Fetch error from /v3/user/get-funds-and-margin: [TokenManager] No valid token — cannot build auth headers
+2026-06-05 09:30:03,765 | auth           | CRITICAL | [TokenManager] [ALERT] AUTH FAILURE: [TokenManager] No valid token — cannot build auth headers
+2026-06-05 09:30:03,765 | risk           | WARNING  | [Funds] Fetch error from /user/get-funds-and-margin: [TokenManager] No valid token — cannot build auth headers
+2026-06-05 09:30:07,847 | WDM            | INFO     | Get LATEST chromedriver version for google-chrome
+2026-06-05 09:30:08,915 | WDM            | INFO     | Get LATEST chromedriver version for google-chrome
+2026-06-05 09:30:10,033 | WDM            | INFO     | There is no [win64] chromedriver "149.0.7827.54" for browser google-chrome "149.0.7827" in cache
+2026-06-05 09:30:10,033 | WDM            | INFO     | Get LATEST chromedriver version for google-chrome
+2026-06-05 09:30:20,190 | WDM            | INFO     | WebDriver version 149.0.7827.54 selected
+2026-06-05 09:30:20,209 | WDM            | INFO     | Modern chrome version https://storage.googleapis.com/chrome-for-testing-public/149.0.7827.54/win32/chromedriver-win32.zip
+2026-06-05 09:30:20,210 | WDM            | INFO     | About to download new driver from https://storage.googleapis.com/chrome-for-testing-public/149.0.7827.54/win32/chromedriver-win32.zip
+2026-06-05 09:30:21,229 | WDM            | INFO     | Driver downloading response is 200
+2026-06-05 09:30:24,468 | WDM            | INFO     | Get LATEST chromedriver version for google-chrome
+2026-06-05 09:30:25,568 | WDM            | INFO     | Driver has been saved in cache [C:\Users\bhadr\.wdm\drivers\chromedriver\win64\149.0.7827.54]
+2026-06-05 09:30:28,883 | auth           | INFO     | [AutoLogin] Browser opened — navigating to Upstox login…
+2026-06-05 09:30:33,426 | auth           | INFO     | [AutoLogin] Step 1 — entering mobile number
+2026-06-05 09:30:33,980 | auth           | INFO     | [AutoLogin] Mobile entered
+2026-06-05 09:30:34,350 | auth           | INFO     | [AutoLogin] Clicked Get OTP button
+2026-06-05 09:30:35,851 | auth           | INFO     | [AutoLogin] Step 2 — waiting for TOTP field
+2026-06-05 09:30:35,875 | auth           | INFO     | [AutoLogin] TOTP generated (25s remaining in window)
+2026-06-05 09:30:36,321 | auth           | INFO     | [AutoLogin] TOTP entered: 054096
+2026-06-05 09:30:37,017 | auth           | INFO     | [AutoLogin] TOTP submitted
+2026-06-05 09:30:38,518 | auth           | INFO     | [AutoLogin] Step 3 — entering PIN
+2026-06-05 09:30:38,986 | auth           | INFO     | [AutoLogin] PIN entered
+2026-06-05 09:31:14,751 | auth           | INFO     | [TokenManager] OK Token stored. Expires 23:45:00
+2026-06-05 09:31:14,751 | auth           | INFO     | [FailSafe] Reset OK
+2026-06-05 09:31:14,752 | auth           | INFO     | [Auth] RISK.halted cleared after successful re-login
+2026-06-05 09:31:14,752 | auth           | INFO     | Upstox OAuth2 login OK. Token expires ~23:45
+2026-06-05 09:31:29,411 | numexpr.utils  | INFO     | NumExpr defaulting to 12 threads.
+2026-06-05 09:31:31,265 | paper          | INFO     | [PAPER] DB ready: D:\software\ALGO_SETUP\data\paper_trades.db
+2026-06-05 09:31:31,269 | paper          | INFO     | [PAPER] Starting paper trading engine v4.0
+2026-06-05 09:31:31,269 | paper          | INFO     | [PAPER] Auth/margin services already running — skipping re-init
+2026-06-05 09:31:32,647 | paper          | INFO     | [PAPER] Auto-detected expiry: 2026-06-30
+2026-06-05 09:31:32,652 | paper          | INFO     | [PAPER] Expiry=2026-06-30 | Capital=Rs5000000
+2026-06-05 09:31:32,802 | candle_engine  | INFO     | [CandleEngine] [Warmup] Historical seed: 375 prior-day 5-min bars
+2026-06-05 09:31:32,906 | candle_engine  | INFO     | [CandleEngine] [Warmup] Fetched 16 intraday 1-min bars (up to 09:30)
+2026-06-05 09:31:32,955 | candle_engine  | INFO     | [CandleEngine] [Warmup] Today completed 5-min bars: 3 | current window starts: 09:30
+2026-06-05 09:31:32,956 | candle_engine  | INFO     | [CandleEngine] [Warmup] Partial 5-min window: 1 1-min bars collected
+2026-06-05 09:31:32,957 | candle_engine  | INFO     | [CandleEngine] [Warmup] EMA buffer loaded: 200 5-min closes total
+2026-06-05 09:31:32,957 | candle_engine  | INFO     | [CandleEngine] [Warmup] 5-min agg rebuilt: window=09:30 | bars=1 | O=23462.20 H=23475.90 L=23460.75 C=23474.15 | next_close=09:35:00
+2026-06-05 09:31:32,958 | candle_engine  | INFO     | [CandleEngine] [Warmup] 1-min candle seeded: bar=09:30 | C=23474.15 | closes_at=09:31:00
+2026-06-05 09:31:32,958 | candle_engine  | INFO     | [CandleEngine] [Warmup] Complete: 200 5-min closes | market=True | partial_bars=1
+2026-06-05 09:31:32,960 | candle_engine  | INFO     | [CandleEngine] Boundary thread started
+2026-06-05 09:31:32,960 | candle_engine  | INFO     | [CandleEngine] Started (boundary thread running)
+2026-06-05 09:31:32,962 | paper          | INFO     | [PAPER] Running (event-driven). Waiting for 5-min candle closes…
+2026-06-05 09:31:45,020 | auth           | INFO     | [AutoLogin] PIN submitted — waiting for OAuth2 redirect…
+2026-06-05 09:31:45,021 | auth           | INFO     | [AutoLogin] Token already stored by dashboard /callback — login complete
+2026-06-05 09:31:48,296 | auth           | INFO     | [AutoLogin] OK Token was stored by /callback route — skipping exchange_code()
+2026-06-05 09:31:48,296 | auth           | INFO     | [AutoLogin] OK Automated login complete. Token expires ~23:45
+2026-06-05 09:31:49,981 | main           | INFO     | [Dashboard] Automated login OK
+2026-06-05 09:31:49,982 | auth           | INFO     | [Scheduler] Automated re-login in 83891s (08:50)
+2026-06-05 09:31:49,983 | auth           | INFO     | [Scheduler] Daily automated re-login scheduled at 08:50
+2026-06-05 09:31:49,984 | auth           | INFO     | [ProactiveRefresh] Started — refreshes at -15min before expiry
+2026-06-05 09:31:49,984 | auth           | INFO     | [ProactiveRefresh] Thread started
+2026-06-05 09:31:50,200 | risk           | INFO     | [Funds] Initial fetch: available_margin=Rs-708
+2026-06-05 09:31:50,202 | risk           | INFO     | [Funds] Background refresh thread started (every 30s)
+2026-06-05 09:31:50,202 | risk           | INFO     | [Funds] Background margin refresh thread started
+2026-06-05 09:31:50,318 | candle_engine  | INFO     | [CandleEngine] [Warmup] Historical seed: 375 prior-day 5-min bars
+2026-06-05 09:31:50,590 | candle_engine  | INFO     | [CandleEngine] [Warmup] Fetched 16 intraday 1-min bars (up to 09:30)
+2026-06-05 09:31:50,603 | candle_engine  | INFO     | [CandleEngine] [Warmup] Today completed 5-min bars: 3 | current window starts: 09:30
+2026-06-05 09:31:50,604 | candle_engine  | INFO     | [CandleEngine] [Warmup] Partial 5-min window: 1 1-min bars collected
+2026-06-05 09:31:50,604 | candle_engine  | INFO     | [CandleEngine] [Warmup] EMA buffer loaded: 200 5-min closes total
+2026-06-05 09:31:50,604 | candle_engine  | INFO     | [CandleEngine] [Warmup] 5-min agg rebuilt: window=09:30 | bars=1 | O=23462.20 H=23475.90 L=23460.75 C=23474.15 | next_close=09:35:00
+2026-06-05 09:31:50,605 | candle_engine  | INFO     | [CandleEngine] [Warmup] 1-min candle seeded: bar=09:30 | C=23474.15 | closes_at=09:31:00
+2026-06-05 09:31:50,605 | candle_engine  | INFO     | [CandleEngine] [Warmup] Complete: 200 5-min closes | market=True | partial_bars=1
+2026-06-05 09:31:50,606 | main           | INFO     | CandleEngine warmup complete: 200 5-min closes loaded
+2026-06-05 09:31:50,608 | candle_engine  | INFO     | [CandleEngine] Boundary thread started
+2026-06-05 09:31:50,608 | candle_engine  | INFO     | [CandleEngine] Started (boundary thread running)
+2026-06-05 09:31:50,623 | live           | INFO     | [WS-Tick] Thread started (SDK mode)
+2026-06-05 09:31:50,623 | main           | INFO     | [Dashboard] WS tick thread started (SDK - MarketDataStreamerV3)
+2026-06-05 09:31:50,625 | main           | INFO     | [Dashboard] Full initialisation complete — algo is live
+2026-06-05 09:31:52,570 | websocket      | INFO     | Websocket connected
+2026-06-05 09:31:52,570 | websocket      | ERROR    | error from callback <bound method MarketDataStreamerV3.handle_open of <upstox_client.feeder.market_data_streamer_v3.MarketDataStreamerV3 object at 0x000001CEAE8F9A90>>: WebSocket is not open.
+2026-06-05 09:31:52,571 | websocket      | ERROR    | 'NoneType' object has no attribute 'sock' - goodbye
+2026-06-05 09:31:52,571 | live           | WARNING  | [WS-Tick] SDK connection closed (code=None)
+2026-06-05 09:31:56,454 | all_charts     | INFO     | [charts] intraday: 16 raw 1-min candles
+2026-06-05 09:31:57,004 | websocket      | INFO     | Websocket connected
+2026-06-05 09:31:57,005 | websocket      | ERROR    | error from callback <bound method MarketDataStreamerV3.handle_open of <upstox_client.feeder.market_data_streamer_v3.MarketDataStreamerV3 object at 0x000001CEAE8EAFD0>>: WebSocket is not open.
+2026-06-05 09:31:57,005 | websocket      | ERROR    | 'NoneType' object has no attribute 'sock' - goodbye
+2026-06-05 09:31:57,006 | live           | WARNING  | [WS-Tick] SDK connection closed (code=None)
+2026-06-05 09:32:02,724 | websocket      | INFO     | Websocket connected
+2026-06-05 09:32:02,724 | websocket      | ERROR    | error from callback <bound method MarketDataStreamerV3.handle_open of <upstox_client.feeder.market_data_streamer_v3.MarketDataStreamerV3 object at 0x000001CEAEA14050>>: WebSocket is not open.
+2026-06-05 09:32:02,725 | websocket      | ERROR    | 'NoneType' object has no attribute 'sock' - goodbye
+2026-06-05 09:32:02,725 | live           | WARNING  | [WS-Tick] SDK connection closed (code=None)
+2026-06-05 09:32:06,281 | all_charts     | INFO     | [charts] intraday: 16 raw 1-min candles
+2026-06-05 09:32:06,959 | dashboard      | INFO     | NIFTY expiries — this-month weeklies: ['2026-06-09', '2026-06-16', '2026-06-23'] | nearest monthly: 2026-06-30
+2026-06-05 09:32:06,959 | dashboard      | INFO     | NIFTY expiries fetched from API: ['2026-06-09', '2026-06-16', '2026-06-23', '2026-06-30']
+2026-06-05 09:32:07,581 | websocket      | INFO     | Websocket connected
+2026-06-05 09:32:07,582 | websocket      | ERROR    | error from callback <bound method MarketDataStreamerV3.handle_open of <upstox_client.feeder.market_data_streamer_v3.MarketDataStreamerV3 object at 0x000001CEAE89B820>>: WebSocket is not open.
+2026-06-05 09:32:07,583 | websocket      | ERROR    | 'NoneType' object has no attribute 'sock' - goodbye
+2026-06-05 09:32:07,583 | live           | WARNING  | [WS-Tick] SDK connection closed (code=None)
+2026-06-05 09:32:07,771 | dashboard      | INFO     | [WS-OC] WebSocket option chain thread started (SDK mode)
+2026-06-05 09:32:07,771 | dashboard      | INFO     | [WS-OC] Thread started for expiry=2026-06-09
+2026-06-05 09:32:12,098 | websocket      | INFO     | Websocket connected
+2026-06-05 09:32:12,099 | websocket      | ERROR    | error from callback <bound method MarketDataStreamerV3.handle_open of <upstox_client.feeder.market_data_streamer_v3.MarketDataStreamerV3 object at 0x000001CEAEA35220>>: WebSocket is not open.
+2026-06-05 09:32:12,099 | websocket      | ERROR    | 'NoneType' object has no attribute 'sock' - goodbye
+2026-06-05 09:32:12,099 | live           | WARNING  | [WS-Tick] SDK connection closed (code=None)
+2026-06-05 09:32:17,968 | websocket      | INFO     | Websocket connected
+2026-06-05 09:32:17,968 | websocket      | ERROR    | error from callback <bound method MarketDataStreamerV3.handle_open of <upstox_client.feeder.market_data_streamer_v3.MarketDataStreamerV3 object at 0x000001CEAE931010>>: WebSocket is not open.
+2026-06-05 09:32:17,968 | websocket      | ERROR    | 'NoneType' object has no attribute 'sock' - goodbye
+2026-06-05 09:32:17,969 | live           | WARNING  | [WS-Tick] SDK connection closed (code=None)
+2026-06-05 09:32:22,525 | websocket      | INFO     | Websocket connected
+2026-06-05 09:32:22,525 | websocket      | ERROR    | error from callback <bound method MarketDataStreamerV3.handle_open of <upstox_client.feeder.market_data_streamer_v3.MarketDataStreamerV3 object at 0x000001CEAE91CE20>>: WebSocket is not open.
+2026-06-05 09:32:22,526 | websocket      | ERROR    | 'NoneType' object has no attribute 'sock' - goodbye
+2026-06-05 09:32:22,526 | live           | WARNING  | [WS-Tick] SDK connection closed (code=None)
+2026-06-05 09:32:27,457 | websocket      | INFO     | Websocket connected
+2026-06-05 09:32:27,457 | websocket      | ERROR    | error from callback <bound method MarketDataStreamerV3.handle_open of <upstox_client.feeder.market_data_streamer_v3.MarketDataStreamerV3 object at 0x000001CEAE91D480>>: WebSocket is not open.
+2026-06-05 09:32:27,458 | websocket      | ERROR    | 'NoneType' object has no attribute 'sock' - goodbye
+2026-06-05 09:32:27,458 | live           | WARNING  | [WS-Tick] SDK connection closed (code=None)
+2026-06-05 09:32:32,064 | websocket      | INFO     | Websocket connected
+2026-06-05 09:32:32,065 | websocket      | ERROR    | error from callback <bound method MarketDataStreamerV3.handle_open of <upstox_client.feeder.market_data_streamer_v3.MarketDataStreamerV3 object at 0x000001CEAE8CE550>>: WebSocket is not open.
+2026-06-05 09:32:32,065 | websocket      | ERROR    | 'NoneType' object has no attribute 'sock' - goodbye
+2026-06-05 09:32:32,065 | live           | WARNING  | [WS-Tick] SDK connection closed (code=None)
+2026-06-05 09:32:36,355 | all_charts     | INFO     | [charts] intraday: 17 raw 1-min candles
+2026-06-05 09:32:37,418 | websocket      | INFO     | Websocket connected
+2026-06-05 09:32:37,418 | websocket      | ERROR    | error from callback <bound method MarketDataStreamerV3.handle_open of <upstox_client.feeder.market_data_streamer_v3.MarketDataStreamerV3 object at 0x000001CEAE8CF350>>: WebSocket is not open.
+2026-06-05 09:32:37,419 | websocket      | ERROR    | 'NoneType' object has no attribute 'sock' - goodbye
+2026-06-05 09:32:37,419 | live           | WARNING  | [WS-Tick] SDK connection closed (code=None)
+2026-06-05 09:32:41,981 | websocket      | INFO     | Websocket connected
+2026-06-05 09:32:41,982 | websocket      | ERROR    | error from callback <bound method MarketDataStreamerV3.handle_open of <upstox_client.feeder.market_data_streamer_v3.MarketDataStreamerV3 object at 0x000001CEAEA2CAA0>>: WebSocket is not open.
+2026-06-05 09:32:41,982 | websocket      | ERROR    | 'NoneType' object has no attribute 'sock' - goodbye
+2026-06-05 09:32:41,983 | live           | WARNING  | [WS-Tick] SDK connection closed (code=None)
+2026-06-05 09:32:47,015 | websocket      | INFO     | Websocket connected
+2026-06-05 09:32:47,016 | websocket      | ERROR    | error from callback <bound method MarketDataStreamerV3.handle_open of <upstox_client.feeder.market_data_streamer_v3.MarketDataStreamerV3 object at 0x000001CEAE90F2F0>>: WebSocket is not open.
+2026-06-05 09:32:47,016 | websocket      | ERROR    | 'NoneType' object has no attribute 'sock' - goodbye
+2026-06-05 09:32:47,016 | live           | WARNING  | [WS-Tick] SDK connection closed (code=None)
+2026-06-05 09:32:52,524 | websocket      | INFO     | Websocket connected
+2026-06-05 09:32:52,524 | websocket      | ERROR    | error from callback <bound method MarketDataStreamerV3.handle_open of <upstox_client.feeder.market_data_streamer_v3.MarketDataStreamerV3 object at 0x000001CEAEA39FD0>>: WebSocket is not open.
+2026-06-05 09:32:52,525 | websocket      | ERROR    | 'NoneType' object has no attribute 'sock' - goodbye
+2026-06-05 09:32:52,525 | live           | WARNING  | [WS-Tick] SDK connection closed (code=None)
+2026-06-05 09:32:57,102 | websocket      | INFO     | Websocket connected
+2026-06-05 09:32:57,103 | websocket      | ERROR    | error from callback <bound method MarketDataStreamerV3.handle_open of <upstox_client.feeder.market_data_streamer_v3.MarketDataStreamerV3 object at 0x000001CEAEA026D0>>: WebSocket is not open.
+2026-06-05 09:32:57,103 | websocket      | ERROR    | 'NoneType' object has no attribute 'sock' - goodbye
+2026-06-05 09:32:57,103 | live           | WARNING  | [WS-Tick] SDK connection closed (code=None)
+2026-06-05 09:33:02,362 | live           | WARNING  | [WS-Tick] SDK error: Handshake status 403 Forbidden -+-+- {'date': 'Fri, 05 Jun 2026 04:03:00 GMT', 'transfer-encoding': 'chunked', 'connecti
+2026-06-05 09:33:02,362 | websocket      | ERROR    | Handshake status 403 Forbidden -+-+- {'date': 'Fri, 05 Jun 2026 04:03:00 GMT', 'transfer-encoding': 'chunked', 'connection': 'keep-alive'} -+-+- None - goodbye
+2026-06-05 09:33:02,362 | live           | WARNING  | [WS-Tick] SDK connection closed (code=None)
+2026-06-05 09:33:06,492 | live           | WARNING  | [WS-Tick] 403 received (1 time(s)) — switching to REST LTP poll. Register a static IP in Upstox My Apps to restore WebSocket.
+2026-06-05 09:33:06,493 | live           | INFO     | [WS-Tick] Switching to REST LTP poll (1s interval) — WS blocked by 403. Register static IP in Upstox My Apps to enable WebSocket for live trading.
+2026-06-05 09:33:06,672 | all_charts     | INFO     | [charts] intraday: 17 raw 1-min candles
+2026-06-05 09:33:07,106 | websocket      | INFO     | Websocket connected
+2026-06-05 09:33:07,106 | websocket      | ERROR    | error from callback <bound method MarketDataStreamerV3.handle_open of <upstox_client.feeder.market_data_streamer_v3.MarketDataStreamerV3 object at 0x000001CEAE895790>>: WebSocket is not open.
+2026-06-05 09:33:07,106 | websocket      | ERROR    | 'NoneType' object has no attribute 'sock' - goodbye
+2026-06-05 09:33:07,107 | live           | WARNING  | [WS-Tick] SDK connection closed (code=None)
+2026-06-05 09:33:36,723 | all_charts     | INFO     | [charts] intraday: 18 raw 1-min candles
+2026-06-05 09:36:05,650 | main           | INFO     | ==============================================================
+2026-06-05 09:36:05,650 | main           | INFO     |          NIFTY EMA ALGO � Upstox  v3.0                        
+2026-06-05 09:36:05,650 | main           | INFO     | ==============================================================
+2026-06-05 09:36:05,650 | main           | INFO     | -----------------------------------------------------------------
+2026-06-05 09:36:05,650 | main           | INFO     |   MODE: DASHBOARD SERVER  (port 8080)
+2026-06-05 09:36:05,650 | main           | INFO     | -----------------------------------------------------------------
+2026-06-05 09:36:05,676 | auth           | INFO     | [TokenManager] Loaded valid token from disk (expires 23:45:00)
+2026-06-05 09:36:05,747 | orderbook      | INFO     | Order book DB initialised at D:\software\ALGO_SETUP\data\trades.db
+2026-06-05 09:36:05,854 | auth           | INFO     | [Scheduler] Automated re-login in 83635s (08:50)
+2026-06-05 09:36:05,855 | auth           | INFO     | [Scheduler] Daily automated re-login scheduled at 08:50
+2026-06-05 09:36:05,856 | auth           | INFO     | [ProactiveRefresh] Started — refreshes at -15min before expiry
+2026-06-05 09:36:05,856 | auth           | INFO     | [ProactiveRefresh] Thread started
+2026-06-05 09:36:05,860 | main           | INFO     | [Dashboard] Flask starting on port 8080 ...
+2026-06-05 09:36:06,414 | risk           | INFO     | [Funds] Initial fetch: available_margin=Rs-708
+2026-06-05 09:36:06,415 | risk           | INFO     | [Funds] Background refresh thread started (every 30s)
+2026-06-05 09:36:06,415 | risk           | INFO     | [Funds] Background margin refresh thread started
+2026-06-05 09:36:09,150 | numexpr.utils  | INFO     | NumExpr defaulting to 12 threads.
+2026-06-05 09:36:09,995 | candle_engine  | INFO     | [CandleEngine] [Warmup] Historical seed: 375 prior-day 5-min bars
+2026-06-05 09:36:10,165 | candle_engine  | INFO     | [CandleEngine] [Warmup] Fetched 20 intraday 1-min bars (up to 09:34)
+2026-06-05 09:36:10,175 | candle_engine  | INFO     | [CandleEngine] [Warmup] Today completed 5-min bars: 4 | current window starts: N/A
+2026-06-05 09:36:10,176 | candle_engine  | INFO     | [CandleEngine] [Warmup] EMA buffer loaded: 200 5-min closes total
+2026-06-05 09:36:10,176 | candle_engine  | INFO     | [CandleEngine] [Warmup] On 5-min boundary — partial state cleared, ready for first tick
+2026-06-05 09:36:10,176 | candle_engine  | INFO     | [CandleEngine] [Warmup] Complete: 200 5-min closes | market=True | partial_bars=0
+2026-06-05 09:36:10,177 | main           | INFO     | CandleEngine warmup complete: 200 5-min closes loaded
+2026-06-05 09:36:10,177 | candle_engine  | INFO     | [CandleEngine] Boundary thread started
+2026-06-05 09:36:10,177 | candle_engine  | INFO     | [CandleEngine] Started (boundary thread running)
+2026-06-05 09:36:10,216 | live           | INFO     | [WS-Tick] Thread started (SDK mode)
+2026-06-05 09:36:10,216 | main           | INFO     | [Dashboard] WS tick thread started (SDK - MarketDataStreamerV3)
+2026-06-05 09:36:10,217 | main           | INFO     | [Dashboard] Full initialisation complete — algo is live
+2026-06-05 09:36:11,284 | websocket      | INFO     | Websocket connected
+2026-06-05 09:36:11,284 | websocket      | ERROR    | error from callback <bound method MarketDataStreamerV3.handle_open of <upstox_client.feeder.market_data_streamer_v3.MarketDataStreamerV3 object at 0x000001688CF0FCB0>>: WebSocket is not open.
+2026-06-05 09:36:11,284 | websocket      | ERROR    | 'NoneType' object has no attribute 'sock' - goodbye
+2026-06-05 09:36:11,285 | live           | WARNING  | [WS-Tick] SDK connection closed (code=None)
+2026-06-05 09:36:12,722 | paper          | INFO     | [PAPER] DB ready: D:\software\ALGO_SETUP\data\paper_trades.db
+2026-06-05 09:36:12,725 | paper          | INFO     | [PAPER] Starting paper trading engine v4.0
+2026-06-05 09:36:12,726 | paper          | INFO     | [PAPER] Auth/margin services already running — skipping re-init
+2026-06-05 09:36:13,794 | paper          | INFO     | [PAPER] Auto-detected expiry: 2026-06-30
+2026-06-05 09:36:13,799 | paper          | INFO     | [PAPER] Expiry=2026-06-30 | Capital=Rs5000000
+2026-06-05 09:36:13,799 | paper          | INFO     | [PAPER] CandleEngine already running — skipping re-start
+2026-06-05 09:36:13,800 | paper          | INFO     | [PAPER] Running (event-driven). Waiting for 5-min candle closes…
+2026-06-05 09:36:16,114 | websocket      | INFO     | Websocket connected
+2026-06-05 09:36:16,114 | websocket      | ERROR    | error from callback <bound method MarketDataStreamerV3.handle_open of <upstox_client.feeder.market_data_streamer_v3.MarketDataStreamerV3 object at 0x000001688CF5E210>>: WebSocket is not open.
+2026-06-05 09:36:16,115 | websocket      | ERROR    | 'NoneType' object has no attribute 'sock' - goodbye
+2026-06-05 09:36:16,115 | live           | WARNING  | [WS-Tick] SDK connection closed (code=None)
+2026-06-05 09:36:21,610 | websocket      | INFO     | Websocket connected
+2026-06-05 09:36:21,611 | websocket      | ERROR    | error from callback <bound method MarketDataStreamerV3.handle_open of <upstox_client.feeder.market_data_streamer_v3.MarketDataStreamerV3 object at 0x000001688CF5F390>>: WebSocket is not open.
+2026-06-05 09:36:21,611 | websocket      | ERROR    | 'NoneType' object has no attribute 'sock' - goodbye
+2026-06-05 09:36:21,611 | live           | WARNING  | [WS-Tick] SDK connection closed (code=None)
+2026-06-05 09:36:26,393 | websocket      | INFO     | Websocket connected
+2026-06-05 09:36:26,393 | websocket      | ERROR    | error from callback <bound method MarketDataStreamerV3.handle_open of <upstox_client.feeder.market_data_streamer_v3.MarketDataStreamerV3 object at 0x000001688CF3ED70>>: WebSocket is not open.
+2026-06-05 09:36:26,393 | websocket      | ERROR    | 'NoneType' object has no attribute 'sock' - goodbye
+2026-06-05 09:36:26,393 | live           | WARNING  | [WS-Tick] SDK connection closed (code=None)
+2026-06-05 09:36:31,169 | live           | WARNING  | [WS-Tick] SDK error: Handshake status 403 Forbidden -+-+- {'date': 'Fri, 05 Jun 2026 04:06:29 GMT', 'transfer-encoding': 'chunked', 'connecti
+2026-06-05 09:36:31,169 | websocket      | ERROR    | Handshake status 403 Forbidden -+-+- {'date': 'Fri, 05 Jun 2026 04:06:29 GMT', 'transfer-encoding': 'chunked', 'connection': 'keep-alive'} -+-+- None - goodbye
+2026-06-05 09:36:31,170 | live           | WARNING  | [WS-Tick] SDK connection closed (code=None)
+2026-06-05 09:36:35,628 | live           | WARNING  | [WS-Tick] 403 received (1 time(s)) — switching to REST LTP poll. Register a static IP in Upstox My Apps to restore WebSocket.
+2026-06-05 09:36:35,629 | live           | INFO     | [WS-Tick] Switching to REST LTP poll (1s interval) — WS blocked by 403. Register static IP in Upstox My Apps to enable WebSocket for live trading.
+2026-06-05 09:36:36,272 | websocket      | INFO     | Websocket connected
+2026-06-05 09:36:36,273 | websocket      | ERROR    | error from callback <bound method MarketDataStreamerV3.handle_open of <upstox_client.feeder.market_data_streamer_v3.MarketDataStreamerV3 object at 0x000001688DF4D010>>: WebSocket is not open.
+2026-06-05 09:36:36,273 | websocket      | ERROR    | 'NoneType' object has no attribute 'sock' - goodbye
+2026-06-05 09:36:36,273 | live           | WARNING  | [WS-Tick] SDK connection closed (code=None)
+2026-06-05 09:37:09,457 | auth           | INFO     | [TokenManager] Token cleared
+2026-06-05 09:37:16,967 | auth           | INFO     | [TokenManager] OK Token stored. Expires 23:45:00
+2026-06-05 09:37:16,967 | auth           | INFO     | Upstox OAuth2 login OK. Token expires ~23:45
+2026-06-05 09:38:03,539 | dashboard      | INFO     | NIFTY expiries — this-month weeklies: ['2026-06-09', '2026-06-16', '2026-06-23'] | nearest monthly: 2026-06-30
+2026-06-05 09:38:03,540 | dashboard      | INFO     | NIFTY expiries fetched from API: ['2026-06-09', '2026-06-16', '2026-06-23', '2026-06-30']
+2026-06-05 09:38:04,115 | dashboard      | INFO     | [WS-OC] WebSocket option chain thread started (SDK mode)
+2026-06-05 09:38:04,115 | dashboard      | INFO     | [WS-OC] Thread started for expiry=2026-06-09
+2026-06-05 09:38:12,156 | all_charts     | INFO     | [charts] intraday: 22 raw 1-min candles
+2026-06-05 09:38:21,412 | all_charts     | INFO     | [charts] intraday: 22 raw 1-min candles
+2026-06-05 09:38:52,618 | all_charts     | INFO     | [charts] intraday: 23 raw 1-min candles
+2026-06-05 09:39:22,713 | all_charts     | INFO     | [charts] intraday: 23 raw 1-min candles
+2026-06-05 09:39:52,656 | all_charts     | INFO     | [charts] intraday: 24 raw 1-min candles
+2026-06-05 09:39:59,954 | candle_engine  | INFO     | [5min] CLOSE 09:35 | O=23473.85 H=23473.85 L=23446.55 C=23461.70 | buf=200
+2026-06-05 09:39:59,955 | paper          | INFO     | [PAPER] [09:35] Price=23461.70 | EMA25=23427.99 EMA33=23422.88 | EMA21=23431.35 EMA39=23419.86
+2026-06-05 09:39:59,955 | paper          | INFO     | [PAPER] [09:35] No crossover — no signal
+2026-06-05 09:40:56,665 | all_charts     | INFO     | [charts] intraday: 25 raw 1-min candles
+2026-06-05 09:41:56,979 | all_charts     | INFO     | [charts] intraday: 26 raw 1-min candles
+2026-06-05 09:42:56,716 | all_charts     | INFO     | [charts] intraday: 27 raw 1-min candles
+2026-06-05 09:43:56,876 | all_charts     | INFO     | [charts] intraday: 28 raw 1-min candles
+2026-06-05 09:44:57,098 | all_charts     | INFO     | [charts] intraday: 29 raw 1-min candles
+2026-06-05 09:44:59,961 | candle_engine  | INFO     | [5min] CLOSE 09:40 | O=23450.50 H=23480.55 L=23447.75 C=23476.05 | buf=200
+2026-06-05 09:44:59,961 | paper          | INFO     | [PAPER] [09:40] Price=23476.05 | EMA25=23431.69 EMA33=23426.01 | EMA21=23435.41 EMA39=23422.67
+2026-06-05 09:44:59,962 | paper          | INFO     | [PAPER] [09:40] No crossover — no signal
+2026-06-05 09:45:57,092 | all_charts     | INFO     | [charts] intraday: 30 raw 1-min candles
+2026-06-05 09:46:56,764 | all_charts     | INFO     | [charts] intraday: 31 raw 1-min candles
+2026-06-05 09:47:56,920 | all_charts     | INFO     | [charts] intraday: 32 raw 1-min candles
+2026-06-05 09:48:56,788 | all_charts     | INFO     | [charts] intraday: 33 raw 1-min candles
+2026-06-05 09:49:57,010 | all_charts     | INFO     | [charts] intraday: 34 raw 1-min candles
+2026-06-05 09:49:59,987 | candle_engine  | INFO     | [5min] CLOSE 09:45 | O=23468.90 H=23480.55 L=23446.55 C=23446.75 | buf=200
+2026-06-05 09:49:59,988 | paper          | INFO     | [PAPER] [09:45] Price=23446.75 | EMA25=23432.85 EMA33=23427.23 | EMA21=23436.44 EMA39=23423.88
+2026-06-05 09:49:59,988 | paper          | INFO     | [PAPER] [09:45] No crossover — no signal
+2026-06-05 09:50:57,112 | all_charts     | INFO     | [charts] intraday: 35 raw 1-min candles
+2026-06-05 09:51:56,713 | all_charts     | INFO     | [charts] intraday: 36 raw 1-min candles
+2026-06-05 09:52:56,790 | all_charts     | INFO     | [charts] intraday: 37 raw 1-min candles
+2026-06-05 09:53:56,764 | all_charts     | INFO     | [charts] intraday: 38 raw 1-min candles
+2026-06-05 09:54:56,680 | all_charts     | INFO     | [charts] intraday: 39 raw 1-min candles
+2026-06-05 09:54:59,988 | candle_engine  | INFO     | [5min] CLOSE 09:50 | O=23447.95 H=23466.00 L=23439.25 C=23456.20 | buf=200
+2026-06-05 09:54:59,989 | paper          | INFO     | [PAPER] [09:50] Price=23456.20 | EMA25=23434.64 EMA33=23428.94 | EMA21=23438.24 EMA39=23425.49
+2026-06-05 09:54:59,989 | paper          | INFO     | [PAPER] [09:50] No crossover — no signal
+2026-06-05 09:55:56,756 | all_charts     | INFO     | [charts] intraday: 40 raw 1-min candles
+2026-06-05 09:56:43,072 | all_charts     | INFO     | [charts] intraday: 41 raw 1-min candles
+2026-06-05 09:56:51,439 | all_charts     | INFO     | [charts] intraday: 41 raw 1-min candles
+2026-06-05 09:57:21,677 | all_charts     | INFO     | [charts] intraday: 41 raw 1-min candles
+2026-06-05 09:57:51,770 | all_charts     | INFO     | [charts] intraday: 42 raw 1-min candles
+2026-06-05 09:58:22,256 | all_charts     | INFO     | [charts] intraday: 42 raw 1-min candles
+2026-06-05 09:58:51,712 | all_charts     | INFO     | [charts] intraday: 43 raw 1-min candles
+2026-06-05 09:59:21,998 | all_charts     | INFO     | [charts] intraday: 43 raw 1-min candles
+2026-06-05 09:59:51,894 | all_charts     | INFO     | [charts] intraday: 44 raw 1-min candles
+2026-06-05 09:59:59,971 | candle_engine  | INFO     | [5min] CLOSE 09:55 | O=23463.30 H=23464.05 L=23443.15 C=23443.70 | buf=200
+2026-06-05 09:59:59,971 | paper          | INFO     | [PAPER] [09:55] Price=23443.70 | EMA25=23435.34 EMA33=23429.80 | EMA21=23438.73 EMA39=23426.41
+2026-06-05 09:59:59,971 | paper          | INFO     | [PAPER] [09:55] No crossover — no signal
+2026-06-05 10:00:21,911 | all_charts     | INFO     | [charts] intraday: 44 raw 1-min candles
+2026-06-05 10:00:52,061 | all_charts     | INFO     | [charts] intraday: 45 raw 1-min candles
+2026-06-05 10:01:21,747 | all_charts     | INFO     | [charts] intraday: 45 raw 1-min candles
+2026-06-05 10:01:52,109 | all_charts     | INFO     | [charts] intraday: 46 raw 1-min candles
+2026-06-05 10:02:22,881 | all_charts     | INFO     | [charts] intraday: 46 raw 1-min candles
+2026-06-05 10:02:51,629 | all_charts     | INFO     | [charts] intraday: 47 raw 1-min candles
+2026-06-05 10:03:21,957 | all_charts     | INFO     | [charts] intraday: 47 raw 1-min candles
+2026-06-05 10:03:51,607 | all_charts     | INFO     | [charts] intraday: 48 raw 1-min candles
+2026-06-05 10:04:21,528 | all_charts     | INFO     | [charts] intraday: 48 raw 1-min candles
+2026-06-05 10:04:51,866 | all_charts     | INFO     | [charts] intraday: 49 raw 1-min candles
+2026-06-05 10:04:59,969 | candle_engine  | INFO     | [5min] CLOSE 10:00 | O=23446.30 H=23483.80 L=23424.75 C=23469.50 | buf=200
+2026-06-05 10:04:59,969 | paper          | INFO     | [PAPER] [10:00] Price=23469.50 | EMA25=23437.97 EMA33=23432.14 | EMA21=23441.53 EMA39=23428.56
+2026-06-05 10:04:59,970 | paper          | INFO     | [PAPER] [10:00] No crossover — no signal
+2026-06-05 10:05:21,505 | all_charts     | INFO     | [charts] intraday: 49 raw 1-min candles
+2026-06-05 10:05:51,756 | all_charts     | INFO     | [charts] intraday: 50 raw 1-min candles
+2026-06-05 10:06:21,788 | all_charts     | INFO     | [charts] intraday: 50 raw 1-min candles
+2026-06-05 10:06:51,479 | all_charts     | INFO     | [charts] intraday: 51 raw 1-min candles
+2026-06-05 10:07:21,899 | all_charts     | INFO     | [charts] intraday: 51 raw 1-min candles
+2026-06-05 10:07:51,576 | all_charts     | INFO     | [charts] intraday: 52 raw 1-min candles
+2026-06-05 10:08:21,713 | all_charts     | INFO     | [charts] intraday: 52 raw 1-min candles
+2026-06-05 10:08:51,816 | all_charts     | INFO     | [charts] intraday: 53 raw 1-min candles
+2026-06-05 10:09:21,636 | all_charts     | INFO     | [charts] intraday: 54 raw 1-min candles
+2026-06-05 10:09:51,528 | all_charts     | INFO     | [charts] intraday: 54 raw 1-min candles
+2026-06-05 10:09:59,991 | candle_engine  | INFO     | [5min] CLOSE 10:05 | O=23472.35 H=23496.65 L=23438.00 C=23493.65 | buf=200
+2026-06-05 10:09:59,992 | paper          | INFO     | [PAPER] [10:05] Price=23493.65 | EMA25=23442.25 EMA33=23435.76 | EMA21=23446.27 EMA39=23431.82
+2026-06-05 10:09:59,992 | paper          | INFO     | [PAPER] [10:05] No crossover — no signal
+2026-06-05 10:10:22,196 | all_charts     | INFO     | [charts] intraday: 55 raw 1-min candles
+2026-06-05 10:10:51,974 | all_charts     | INFO     | [charts] intraday: 55 raw 1-min candles
+2026-06-05 10:11:21,908 | all_charts     | INFO     | [charts] intraday: 56 raw 1-min candles
+2026-06-05 10:11:51,468 | all_charts     | INFO     | [charts] intraday: 56 raw 1-min candles
+2026-06-05 10:12:21,983 | all_charts     | INFO     | [charts] intraday: 57 raw 1-min candles
+2026-06-05 10:12:51,800 | all_charts     | INFO     | [charts] intraday: 57 raw 1-min candles
+2026-06-05 10:13:21,758 | all_charts     | INFO     | [charts] intraday: 58 raw 1-min candles
+2026-06-05 10:13:51,664 | all_charts     | INFO     | [charts] intraday: 58 raw 1-min candles
+2026-06-05 10:14:21,334 | all_charts     | INFO     | [charts] intraday: 59 raw 1-min candles
+2026-06-05 10:14:51,345 | all_charts     | INFO     | [charts] intraday: 59 raw 1-min candles
+2026-06-05 10:14:59,997 | candle_engine  | INFO     | [5min] CLOSE 10:10 | O=23488.55 H=23511.90 L=23468.70 C=23469.25 | buf=200
+2026-06-05 10:14:59,997 | paper          | INFO     | [PAPER] [10:10] Price=23469.25 | EMA25=23444.33 EMA33=23437.73 | EMA21=23448.36 EMA39=23433.69
+2026-06-05 10:14:59,998 | paper          | INFO     | [PAPER] [10:10] No crossover — no signal
+2026-06-05 10:15:21,358 | all_charts     | INFO     | [charts] intraday: 60 raw 1-min candles
+2026-06-05 10:15:51,312 | all_charts     | INFO     | [charts] intraday: 60 raw 1-min candles
+2026-06-05 10:16:21,416 | all_charts     | INFO     | [charts] intraday: 61 raw 1-min candles
+2026-06-05 10:16:51,389 | all_charts     | INFO     | [charts] intraday: 61 raw 1-min candles
+2026-06-05 10:17:21,743 | all_charts     | INFO     | [charts] intraday: 62 raw 1-min candles
+2026-06-05 10:17:51,986 | all_charts     | INFO     | [charts] intraday: 62 raw 1-min candles
+2026-06-05 10:18:21,384 | all_charts     | INFO     | [charts] intraday: 63 raw 1-min candles
+2026-06-05 10:18:51,459 | all_charts     | INFO     | [charts] intraday: 63 raw 1-min candles
+2026-06-05 10:19:21,474 | all_charts     | INFO     | [charts] intraday: 64 raw 1-min candles
+2026-06-05 10:19:51,335 | all_charts     | INFO     | [charts] intraday: 64 raw 1-min candles
+2026-06-05 10:19:59,960 | candle_engine  | INFO     | [5min] CLOSE 10:15 | O=23477.65 H=23485.90 L=23454.05 C=23478.95 | buf=200
+2026-06-05 10:19:59,961 | paper          | INFO     | [PAPER] [10:15] Price=23478.95 | EMA25=23446.99 EMA33=23440.15 | EMA21=23451.14 EMA39=23435.96
+2026-06-05 10:19:59,961 | paper          | INFO     | [PAPER] [10:15] No crossover — no signal
+2026-06-05 10:20:21,326 | all_charts     | INFO     | [charts] intraday: 65 raw 1-min candles
+2026-06-05 10:20:51,333 | all_charts     | INFO     | [charts] intraday: 65 raw 1-min candles
+2026-06-05 10:21:21,723 | all_charts     | INFO     | [charts] intraday: 66 raw 1-min candles
+2026-06-05 10:21:52,821 | all_charts     | INFO     | [charts] intraday: 66 raw 1-min candles
+2026-06-05 10:22:21,661 | all_charts     | INFO     | [charts] intraday: 67 raw 1-min candles
+2026-06-05 10:22:51,632 | all_charts     | INFO     | [charts] intraday: 67 raw 1-min candles
+2026-06-05 10:23:21,593 | all_charts     | INFO     | [charts] intraday: 68 raw 1-min candles
+2026-06-05 10:23:52,137 | all_charts     | INFO     | [charts] intraday: 68 raw 1-min candles
+2026-06-05 10:24:21,668 | all_charts     | INFO     | [charts] intraday: 69 raw 1-min candles
+2026-06-05 10:24:51,410 | all_charts     | INFO     | [charts] intraday: 69 raw 1-min candles
+2026-06-05 10:24:59,992 | candle_engine  | INFO     | [5min] CLOSE 10:20 | O=23480.85 H=23492.55 L=23466.15 C=23492.55 | buf=200
+2026-06-05 10:24:59,993 | paper          | INFO     | [PAPER] [10:20] Price=23492.55 | EMA25=23450.50 EMA33=23443.24 | EMA21=23454.90 EMA39=23438.79
+2026-06-05 10:24:59,993 | paper          | INFO     | [PAPER] [10:20] No crossover — no signal
+2026-06-05 10:25:21,340 | all_charts     | INFO     | [charts] intraday: 70 raw 1-min candles
+2026-06-05 10:25:51,383 | all_charts     | INFO     | [charts] intraday: 70 raw 1-min candles
+2026-06-05 10:26:21,378 | all_charts     | INFO     | [charts] intraday: 71 raw 1-min candles
+2026-06-05 10:26:51,713 | all_charts     | INFO     | [charts] intraday: 71 raw 1-min candles
+2026-06-05 10:27:22,781 | all_charts     | INFO     | [charts] intraday: 72 raw 1-min candles
+2026-06-05 10:27:51,560 | all_charts     | INFO     | [charts] intraday: 72 raw 1-min candles
+2026-06-05 10:28:22,895 | all_charts     | INFO     | [charts] intraday: 73 raw 1-min candles
+2026-06-05 10:28:51,366 | all_charts     | INFO     | [charts] intraday: 73 raw 1-min candles
+2026-06-05 10:29:22,136 | all_charts     | INFO     | [charts] intraday: 74 raw 1-min candles
+2026-06-05 10:29:51,579 | all_charts     | INFO     | [charts] intraday: 74 raw 1-min candles
+2026-06-05 10:29:59,976 | candle_engine  | INFO     | [5min] CLOSE 10:25 | O=23479.75 H=23497.50 L=23462.30 C=23468.70 | buf=200
+2026-06-05 10:29:59,976 | paper          | INFO     | [PAPER] [10:25] Price=23468.70 | EMA25=23451.90 EMA33=23444.73 | EMA21=23456.16 EMA39=23440.29
+2026-06-05 10:29:59,976 | paper          | INFO     | [PAPER] [10:25] No crossover — no signal
+2026-06-05 10:30:21,422 | all_charts     | INFO     | [charts] intraday: 75 raw 1-min candles
+2026-06-05 10:30:51,659 | all_charts     | INFO     | [charts] intraday: 75 raw 1-min candles
+2026-06-05 10:31:21,911 | all_charts     | INFO     | [charts] intraday: 76 raw 1-min candles
+2026-06-05 10:31:51,451 | all_charts     | INFO     | [charts] intraday: 76 raw 1-min candles
+2026-06-05 10:32:21,752 | all_charts     | INFO     | [charts] intraday: 77 raw 1-min candles
+2026-06-05 10:32:51,682 | all_charts     | INFO     | [charts] intraday: 77 raw 1-min candles
+2026-06-05 10:33:21,357 | all_charts     | INFO     | [charts] intraday: 78 raw 1-min candles
+2026-06-05 10:33:51,340 | all_charts     | INFO     | [charts] intraday: 78 raw 1-min candles
+2026-06-05 10:34:21,354 | all_charts     | INFO     | [charts] intraday: 79 raw 1-min candles
+2026-06-05 10:34:51,358 | all_charts     | INFO     | [charts] intraday: 79 raw 1-min candles
+2026-06-05 10:34:59,975 | candle_engine  | INFO     | [5min] CLOSE 10:30 | O=23475.20 H=23481.90 L=23436.10 C=23436.10 | buf=200
+2026-06-05 10:34:59,976 | paper          | INFO     | [PAPER] [10:30] Price=23436.10 | EMA25=23450.68 EMA33=23444.23 | EMA21=23454.33 EMA39=23440.08
+2026-06-05 10:34:59,976 | paper          | INFO     | [PAPER] [10:30] No crossover — no signal
+2026-06-05 10:35:21,388 | all_charts     | INFO     | [charts] intraday: 80 raw 1-min candles
+2026-06-05 10:35:51,697 | all_charts     | INFO     | [charts] intraday: 80 raw 1-min candles
+2026-06-05 10:36:21,344 | all_charts     | INFO     | [charts] intraday: 81 raw 1-min candles
+2026-06-05 10:36:51,492 | all_charts     | INFO     | [charts] intraday: 81 raw 1-min candles
+2026-06-05 10:37:21,746 | all_charts     | INFO     | [charts] intraday: 82 raw 1-min candles
+2026-06-05 10:37:51,790 | all_charts     | INFO     | [charts] intraday: 82 raw 1-min candles
+2026-06-05 10:38:21,466 | all_charts     | INFO     | [charts] intraday: 83 raw 1-min candles
+2026-06-05 10:38:51,361 | all_charts     | INFO     | [charts] intraday: 83 raw 1-min candles
+2026-06-05 10:39:21,661 | all_charts     | INFO     | [charts] intraday: 84 raw 1-min candles
+2026-06-05 10:39:52,433 | all_charts     | INFO     | [charts] intraday: 84 raw 1-min candles
+2026-06-05 10:39:59,997 | candle_engine  | INFO     | [5min] CLOSE 10:35 | O=23459.30 H=23463.55 L=23361.90 C=23362.55 | buf=200
+2026-06-05 10:39:59,998 | paper          | INFO     | [PAPER] [10:35] Price=23362.55 | EMA25=23443.90 EMA33=23439.42 | EMA21=23445.99 EMA39=23436.20
+2026-06-05 10:39:59,998 | paper          | INFO     | [PAPER] [10:35] No crossover — no signal
+2026-06-05 10:40:21,808 | all_charts     | INFO     | [charts] intraday: 85 raw 1-min candles
+2026-06-05 10:40:51,843 | all_charts     | INFO     | [charts] intraday: 85 raw 1-min candles
+2026-06-05 10:41:21,931 | all_charts     | INFO     | [charts] intraday: 86 raw 1-min candles
+2026-06-05 10:41:51,680 | all_charts     | INFO     | [charts] intraday: 86 raw 1-min candles
+2026-06-05 10:42:21,746 | all_charts     | INFO     | [charts] intraday: 87 raw 1-min candles
+2026-06-05 10:42:51,406 | all_charts     | INFO     | [charts] intraday: 87 raw 1-min candles
+2026-06-05 10:43:21,459 | all_charts     | INFO     | [charts] intraday: 88 raw 1-min candles
+2026-06-05 10:43:51,397 | all_charts     | INFO     | [charts] intraday: 88 raw 1-min candles
+2026-06-05 10:44:21,639 | all_charts     | INFO     | [charts] intraday: 89 raw 1-min candles
+2026-06-05 10:44:51,387 | all_charts     | INFO     | [charts] intraday: 89 raw 1-min candles
+2026-06-05 10:44:59,985 | candle_engine  | INFO     | [5min] CLOSE 10:40 | O=23378.95 H=23379.55 L=23342.25 C=23361.30 | buf=200
+2026-06-05 10:44:59,986 | paper          | INFO     | [PAPER] [10:40] Price=23361.30 | EMA25=23437.55 EMA33=23434.83 | EMA21=23438.29 EMA39=23432.46
+2026-06-05 10:44:59,986 | paper          | INFO     | [PAPER] [10:40] No crossover — no signal
+2026-06-05 10:45:21,377 | all_charts     | INFO     | [charts] intraday: 90 raw 1-min candles
+2026-06-05 10:45:51,409 | all_charts     | INFO     | [charts] intraday: 90 raw 1-min candles
+2026-06-05 10:46:21,666 | all_charts     | INFO     | [charts] intraday: 91 raw 1-min candles
+2026-06-05 10:46:51,411 | all_charts     | INFO     | [charts] intraday: 91 raw 1-min candles
+2026-06-05 10:47:21,909 | all_charts     | INFO     | [charts] intraday: 92 raw 1-min candles
+2026-06-05 10:47:52,044 | all_charts     | INFO     | [charts] intraday: 92 raw 1-min candles
+2026-06-05 10:48:21,941 | all_charts     | INFO     | [charts] intraday: 93 raw 1-min candles
+2026-06-05 10:48:51,426 | all_charts     | INFO     | [charts] intraday: 93 raw 1-min candles
+2026-06-05 10:49:21,542 | all_charts     | INFO     | [charts] intraday: 94 raw 1-min candles
+2026-06-05 10:49:51,906 | all_charts     | INFO     | [charts] intraday: 94 raw 1-min candles
+2026-06-05 10:49:59,958 | candle_engine  | INFO     | [5min] CLOSE 10:45 | O=23353.75 H=23374.20 L=23332.60 C=23372.00 | buf=200
+2026-06-05 10:49:59,959 | paper          | INFO     | [PAPER] [10:45] Price=23372.00 | EMA25=23432.51 EMA33=23431.13 | EMA21=23432.26 EMA39=23429.44
+2026-06-05 10:49:59,959 | paper          | INFO     | [PAPER] [10:45] No crossover — no signal
+2026-06-05 10:50:21,849 | all_charts     | INFO     | [charts] intraday: 95 raw 1-min candles
+2026-06-05 10:50:51,373 | all_charts     | INFO     | [charts] intraday: 95 raw 1-min candles
+2026-06-05 10:51:21,493 | all_charts     | INFO     | [charts] intraday: 96 raw 1-min candles
+2026-06-05 10:51:51,447 | all_charts     | INFO     | [charts] intraday: 96 raw 1-min candles
+2026-06-05 10:52:21,790 | all_charts     | INFO     | [charts] intraday: 97 raw 1-min candles
+2026-06-05 10:52:51,324 | all_charts     | INFO     | [charts] intraday: 97 raw 1-min candles
+2026-06-05 10:53:21,827 | all_charts     | INFO     | [charts] intraday: 98 raw 1-min candles
+2026-06-05 10:53:51,512 | all_charts     | INFO     | [charts] intraday: 98 raw 1-min candles
+2026-06-05 10:54:21,504 | all_charts     | INFO     | [charts] intraday: 99 raw 1-min candles
+2026-06-05 10:54:51,439 | all_charts     | INFO     | [charts] intraday: 99 raw 1-min candles
+2026-06-05 10:54:59,961 | candle_engine  | INFO     | [5min] CLOSE 10:50 | O=23360.10 H=23392.50 L=23356.35 C=23387.00 | buf=200
+2026-06-05 10:54:59,962 | paper          | INFO     | [PAPER] [10:50] Price=23387.00 | EMA25=23429.00 EMA33=23428.54 | EMA21=23428.15 EMA39=23427.32
+2026-06-05 10:54:59,962 | paper          | INFO     | [PAPER] [10:50] No crossover — no signal
+2026-06-05 10:55:21,362 | all_charts     | INFO     | [charts] intraday: 100 raw 1-min candles
+2026-06-05 10:55:51,376 | all_charts     | INFO     | [charts] intraday: 100 raw 1-min candles
+2026-06-05 10:56:21,664 | all_charts     | INFO     | [charts] intraday: 101 raw 1-min candles
+2026-06-05 10:56:51,328 | all_charts     | INFO     | [charts] intraday: 101 raw 1-min candles
+2026-06-05 10:57:21,681 | all_charts     | INFO     | [charts] intraday: 102 raw 1-min candles
+2026-06-05 10:57:51,972 | all_charts     | INFO     | [charts] intraday: 102 raw 1-min candles
+2026-06-05 10:58:21,325 | all_charts     | INFO     | [charts] intraday: 103 raw 1-min candles
+2026-06-05 10:58:51,373 | all_charts     | INFO     | [charts] intraday: 103 raw 1-min candles
+2026-06-05 10:59:22,077 | all_charts     | INFO     | [charts] intraday: 104 raw 1-min candles
+2026-06-05 10:59:51,873 | all_charts     | INFO     | [charts] intraday: 104 raw 1-min candles
+2026-06-05 10:59:59,962 | candle_engine  | INFO     | [5min] CLOSE 10:55 | O=23378.80 H=23400.95 L=23378.55 C=23400.80 | buf=200
+2026-06-05 10:59:59,963 | paper          | INFO     | [PAPER] [10:55] Price=23400.80 | EMA25=23426.84 EMA33=23426.90 | EMA21=23425.66 EMA39=23425.99
+2026-06-05 10:59:59,963 | paper          | INFO     | [PAPER] [10:55] SELL ENTRY signal | Price=23400.80
+2026-06-05 11:00:01,463 | risk           | INFO     | [Margin] Real SPAN: Rs203023.21 for SELL 23300 2026-06-30
+2026-06-05 11:00:01,485 | paper          | INFO     | [PAPER] ENTRY SELL | Strike=23300 CE=Rs465.53 PE=Rs292.54 Lots=24 Margin=₹4872557 CE_SL=1646.45 PE_SL=0.05
+2026-06-05 11:00:02,527 | paper          | INFO     | [PAPER] SL triggered at 23403.60 (ce_sl=1646.45 pe_sl=0.05)
+2026-06-05 11:00:03,296 | paper          | INFO     | [PAPER] EXIT SELL | SL-M TRIGGERED | Lots=24 | Gross=Rs-2365.74 Charges=Rs2351.67 Net=Rs-4717.41 (-0.20%) | Equity=₹4995283
+2026-06-05 11:00:21,455 | all_charts     | INFO     | [charts] intraday: 105 raw 1-min candles
+2026-06-05 11:00:51,362 | all_charts     | INFO     | [charts] intraday: 105 raw 1-min candles
+2026-06-05 11:01:21,427 | all_charts     | INFO     | [charts] intraday: 106 raw 1-min candles
+2026-06-05 11:01:51,350 | all_charts     | INFO     | [charts] intraday: 106 raw 1-min candles
+2026-06-05 11:02:21,786 | all_charts     | INFO     | [charts] intraday: 107 raw 1-min candles
+2026-06-05 11:02:51,457 | all_charts     | INFO     | [charts] intraday: 107 raw 1-min candles
+2026-06-05 11:03:21,811 | all_charts     | INFO     | [charts] intraday: 108 raw 1-min candles
+2026-06-05 11:03:51,394 | all_charts     | INFO     | [charts] intraday: 108 raw 1-min candles
+2026-06-05 11:04:21,353 | all_charts     | INFO     | [charts] intraday: 109 raw 1-min candles
+2026-06-05 11:04:51,360 | all_charts     | INFO     | [charts] intraday: 109 raw 1-min candles
+2026-06-05 11:04:59,957 | candle_engine  | INFO     | [5min] CLOSE 11:00 | O=23399.45 H=23452.60 L=23393.50 C=23452.60 | buf=200
+2026-06-05 11:04:59,958 | paper          | INFO     | [PAPER] [11:00] Price=23452.60 | EMA25=23428.82 EMA33=23428.42 | EMA21=23428.11 EMA39=23427.32
+2026-06-05 11:04:59,958 | paper          | INFO     | [PAPER] [11:00] BUY ENTRY signal | Price=23452.60
+2026-06-05 11:05:00,800 | risk           | INFO     | [Margin] Real SPAN: Rs194569.76 for BUY 23550 2026-06-30
+2026-06-05 11:05:00,808 | paper          | INFO     | [PAPER] ENTRY BUY | Strike=23550 CE=Rs354.70 PE=Rs369.98 Lots=25 Margin=₹4864244 CE_SL=0.05 PE_SL=1350.85
+2026-06-05 11:05:01,544 | paper          | INFO     | [PAPER] SL triggered at 23453.75 (ce_sl=0.05 pe_sl=1350.85)
+2026-06-05 11:05:02,316 | paper          | INFO     | [PAPER] EXIT BUY | SL-M TRIGGERED | Lots=25 | Gross=Rs-2355.27 Charges=Rs2341.54 Net=Rs-4696.81 (-0.20%) | Equity=₹4990586
+2026-06-05 11:05:21,382 | all_charts     | INFO     | [charts] intraday: 110 raw 1-min candles
+2026-06-05 11:05:52,371 | all_charts     | INFO     | [charts] intraday: 110 raw 1-min candles
+2026-06-05 11:06:21,380 | all_charts     | INFO     | [charts] intraday: 111 raw 1-min candles
+2026-06-05 11:06:51,331 | all_charts     | INFO     | [charts] intraday: 111 raw 1-min candles
+2026-06-05 11:07:21,813 | all_charts     | INFO     | [charts] intraday: 112 raw 1-min candles
+2026-06-05 11:07:51,530 | all_charts     | INFO     | [charts] intraday: 112 raw 1-min candles
+2026-06-05 11:08:21,716 | all_charts     | INFO     | [charts] intraday: 113 raw 1-min candles
+2026-06-05 11:08:51,591 | all_charts     | INFO     | [charts] intraday: 113 raw 1-min candles
+2026-06-05 11:09:21,451 | all_charts     | INFO     | [charts] intraday: 114 raw 1-min candles
+2026-06-05 11:09:51,500 | all_charts     | INFO     | [charts] intraday: 114 raw 1-min candles
+2026-06-05 11:09:59,953 | candle_engine  | INFO     | [5min] CLOSE 11:05 | O=23437.30 H=23493.45 L=23437.30 C=23469.65 | buf=200
+2026-06-05 11:09:59,954 | paper          | INFO     | [PAPER] [11:05] Price=23469.65 | EMA25=23431.96 EMA33=23430.84 | EMA21=23431.89 EMA39=23429.44
+2026-06-05 11:09:59,954 | paper          | INFO     | [PAPER] [11:05] No crossover — no signal
+2026-06-05 11:10:21,344 | all_charts     | INFO     | [charts] intraday: 115 raw 1-min candles
+2026-06-05 11:10:51,341 | all_charts     | INFO     | [charts] intraday: 115 raw 1-min candles
+2026-06-05 11:11:21,669 | all_charts     | INFO     | [charts] intraday: 116 raw 1-min candles
+2026-06-05 11:11:51,672 | all_charts     | INFO     | [charts] intraday: 116 raw 1-min candles
+2026-06-05 11:12:21,889 | all_charts     | INFO     | [charts] intraday: 117 raw 1-min candles
+2026-06-05 11:12:51,718 | all_charts     | INFO     | [charts] intraday: 117 raw 1-min candles
+2026-06-05 11:13:21,359 | all_charts     | INFO     | [charts] intraday: 118 raw 1-min candles
+2026-06-05 11:13:51,613 | all_charts     | INFO     | [charts] intraday: 118 raw 1-min candles
+2026-06-05 11:14:21,324 | all_charts     | INFO     | [charts] intraday: 119 raw 1-min candles
+2026-06-05 11:14:51,411 | all_charts     | INFO     | [charts] intraday: 119 raw 1-min candles
+2026-06-05 11:14:59,970 | candle_engine  | INFO     | [5min] CLOSE 11:10 | O=23485.60 H=23487.05 L=23444.45 C=23446.20 | buf=200
+2026-06-05 11:14:59,971 | paper          | INFO     | [PAPER] [11:10] Price=23446.20 | EMA25=23433.05 EMA33=23431.75 | EMA21=23433.19 EMA39=23430.28
+2026-06-05 11:14:59,971 | paper          | INFO     | [PAPER] [11:10] No crossover — no signal
+2026-06-05 11:15:22,053 | all_charts     | INFO     | [charts] intraday: 120 raw 1-min candles
+2026-06-05 11:15:51,453 | all_charts     | INFO     | [charts] intraday: 120 raw 1-min candles
+2026-06-05 11:16:21,414 | all_charts     | INFO     | [charts] intraday: 121 raw 1-min candles
+2026-06-05 11:16:51,732 | all_charts     | INFO     | [charts] intraday: 121 raw 1-min candles
+2026-06-05 11:17:21,726 | all_charts     | INFO     | [charts] intraday: 122 raw 1-min candles
+2026-06-05 11:17:51,958 | all_charts     | INFO     | [charts] intraday: 122 raw 1-min candles
+2026-06-05 11:18:22,418 | all_charts     | INFO     | [charts] intraday: 123 raw 1-min candles
+2026-06-05 11:18:51,904 | all_charts     | INFO     | [charts] intraday: 123 raw 1-min candles
+2026-06-05 11:19:21,535 | all_charts     | INFO     | [charts] intraday: 124 raw 1-min candles
+2026-06-05 11:19:52,645 | all_charts     | INFO     | [charts] intraday: 124 raw 1-min candles
+2026-06-05 11:19:59,976 | candle_engine  | INFO     | [5min] CLOSE 11:15 | O=23458.20 H=23458.20 L=23420.30 C=23430.95 | buf=200
+2026-06-05 11:19:59,977 | paper          | INFO     | [PAPER] [11:15] Price=23430.95 | EMA25=23432.89 EMA33=23431.70 | EMA21=23432.99 EMA39=23430.31
+2026-06-05 11:19:59,977 | paper          | INFO     | [PAPER] [11:15] No crossover — no signal
+2026-06-05 11:20:21,361 | all_charts     | INFO     | [charts] intraday: 125 raw 1-min candles
+2026-06-05 11:20:51,409 | all_charts     | INFO     | [charts] intraday: 125 raw 1-min candles
+2026-06-05 11:21:21,659 | all_charts     | INFO     | [charts] intraday: 126 raw 1-min candles
+2026-06-05 11:21:51,381 | all_charts     | INFO     | [charts] intraday: 126 raw 1-min candles
+2026-06-05 11:22:21,761 | all_charts     | INFO     | [charts] intraday: 127 raw 1-min candles
+2026-06-05 11:22:51,379 | all_charts     | INFO     | [charts] intraday: 127 raw 1-min candles
+2026-06-05 11:23:21,749 | all_charts     | INFO     | [charts] intraday: 128 raw 1-min candles
+2026-06-05 11:23:51,665 | all_charts     | INFO     | [charts] intraday: 128 raw 1-min candles
+2026-06-05 11:24:21,861 | all_charts     | INFO     | [charts] intraday: 129 raw 1-min candles
+2026-06-05 11:24:51,475 | all_charts     | INFO     | [charts] intraday: 129 raw 1-min candles
+2026-06-05 11:24:59,960 | candle_engine  | INFO     | [5min] CLOSE 11:20 | O=23421.20 H=23431.35 L=23393.10 C=23411.70 | buf=200
+2026-06-05 11:24:59,961 | paper          | INFO     | [PAPER] [11:20] Price=23411.70 | EMA25=23431.26 EMA33=23430.52 | EMA21=23431.05 EMA39=23429.38
+2026-06-05 11:24:59,961 | paper          | INFO     | [PAPER] [11:20] No crossover — no signal
+2026-06-05 11:25:21,330 | all_charts     | INFO     | [charts] intraday: 130 raw 1-min candles
+2026-06-05 11:25:51,666 | all_charts     | INFO     | [charts] intraday: 130 raw 1-min candles
+2026-06-05 11:26:21,679 | all_charts     | INFO     | [charts] intraday: 131 raw 1-min candles
+2026-06-05 11:26:51,721 | all_charts     | INFO     | [charts] intraday: 131 raw 1-min candles
+2026-06-05 11:27:21,868 | all_charts     | INFO     | [charts] intraday: 132 raw 1-min candles
+2026-06-05 11:27:51,745 | all_charts     | INFO     | [charts] intraday: 132 raw 1-min candles
+2026-06-05 11:28:21,582 | all_charts     | INFO     | [charts] intraday: 133 raw 1-min candles
+2026-06-05 11:28:51,886 | all_charts     | INFO     | [charts] intraday: 133 raw 1-min candles
+2026-06-05 11:29:21,994 | all_charts     | INFO     | [charts] intraday: 134 raw 1-min candles
+2026-06-05 11:29:51,476 | all_charts     | INFO     | [charts] intraday: 134 raw 1-min candles
+2026-06-05 11:29:59,958 | candle_engine  | INFO     | [5min] CLOSE 11:25 | O=23408.95 H=23420.55 L=23404.15 C=23418.90 | buf=200
+2026-06-05 11:29:59,959 | paper          | INFO     | [PAPER] [11:25] Price=23418.90 | EMA25=23430.31 EMA33=23429.84 | EMA21=23429.95 EMA39=23428.86
+2026-06-05 11:29:59,959 | paper          | INFO     | [PAPER] [11:25] No crossover — no signal
+2026-06-05 11:30:21,388 | all_charts     | INFO     | [charts] intraday: 135 raw 1-min candles
+2026-06-05 11:30:52,023 | all_charts     | INFO     | [charts] intraday: 135 raw 1-min candles
+2026-06-05 11:31:21,467 | all_charts     | INFO     | [charts] intraday: 136 raw 1-min candles
+2026-06-05 11:31:51,386 | all_charts     | INFO     | [charts] intraday: 136 raw 1-min candles
+2026-06-05 11:32:21,811 | all_charts     | INFO     | [charts] intraday: 137 raw 1-min candles
+2026-06-05 11:32:51,795 | all_charts     | INFO     | [charts] intraday: 137 raw 1-min candles
+2026-06-05 11:33:21,332 | all_charts     | INFO     | [charts] intraday: 137 raw 1-min candles
+2026-06-05 11:33:51,433 | all_charts     | INFO     | [charts] intraday: 138 raw 1-min candles
+2026-06-05 11:34:21,345 | all_charts     | INFO     | [charts] intraday: 138 raw 1-min candles
+2026-06-05 11:34:51,713 | all_charts     | INFO     | [charts] intraday: 139 raw 1-min candles
+2026-06-05 11:34:59,953 | candle_engine  | INFO     | [5min] CLOSE 11:30 | O=23409.30 H=23436.65 L=23408.75 C=23424.75 | buf=200
+2026-06-05 11:34:59,954 | paper          | INFO     | [PAPER] [11:30] Price=23424.75 | EMA25=23429.88 EMA33=23429.54 | EMA21=23429.47 EMA39=23428.66
+2026-06-05 11:34:59,954 | paper          | INFO     | [PAPER] [11:30] No crossover — no signal
+2026-06-05 11:35:21,401 | all_charts     | INFO     | [charts] intraday: 139 raw 1-min candles
+2026-06-05 11:35:51,402 | all_charts     | INFO     | [charts] intraday: 140 raw 1-min candles
+2026-06-05 11:36:21,637 | all_charts     | INFO     | [charts] intraday: 140 raw 1-min candles
+2026-06-05 11:36:51,559 | all_charts     | INFO     | [charts] intraday: 141 raw 1-min candles
+2026-06-05 11:37:21,866 | all_charts     | INFO     | [charts] intraday: 141 raw 1-min candles
+2026-06-05 11:37:51,544 | all_charts     | INFO     | [charts] intraday: 142 raw 1-min candles
+2026-06-05 11:38:21,854 | all_charts     | INFO     | [charts] intraday: 142 raw 1-min candles
+2026-06-05 11:38:52,495 | all_charts     | INFO     | [charts] intraday: 143 raw 1-min candles
+2026-06-05 11:39:21,465 | all_charts     | INFO     | [charts] intraday: 143 raw 1-min candles
+2026-06-05 11:39:52,012 | all_charts     | INFO     | [charts] intraday: 144 raw 1-min candles
+2026-06-05 11:39:59,985 | candle_engine  | INFO     | [5min] CLOSE 11:35 | O=23428.10 H=23431.95 L=23403.90 C=23416.40 | buf=200
+2026-06-05 11:39:59,986 | paper          | INFO     | [PAPER] [11:35] Price=23416.40 | EMA25=23428.85 EMA33=23428.77 | EMA21=23428.29 EMA39=23428.04
+2026-06-05 11:39:59,986 | paper          | INFO     | [PAPER] [11:35] No crossover — no signal
+2026-06-05 11:40:21,376 | all_charts     | INFO     | [charts] intraday: 144 raw 1-min candles
+2026-06-05 11:40:51,424 | all_charts     | INFO     | [charts] intraday: 145 raw 1-min candles
+2026-06-05 11:41:21,640 | all_charts     | INFO     | [charts] intraday: 145 raw 1-min candles
+2026-06-05 11:41:51,455 | all_charts     | INFO     | [charts] intraday: 146 raw 1-min candles
+2026-06-05 11:42:21,631 | all_charts     | INFO     | [charts] intraday: 146 raw 1-min candles
+2026-06-05 11:42:51,396 | all_charts     | INFO     | [charts] intraday: 147 raw 1-min candles
+2026-06-05 11:43:21,353 | all_charts     | INFO     | [charts] intraday: 147 raw 1-min candles
+2026-06-05 11:43:51,371 | all_charts     | INFO     | [charts] intraday: 148 raw 1-min candles
+2026-06-05 11:44:21,506 | all_charts     | INFO     | [charts] intraday: 148 raw 1-min candles
+2026-06-05 11:44:51,383 | all_charts     | INFO     | [charts] intraday: 149 raw 1-min candles
+2026-06-05 11:44:59,975 | candle_engine  | INFO     | [5min] CLOSE 11:40 | O=23405.85 H=23441.80 L=23403.90 C=23424.80 | buf=200
+2026-06-05 11:44:59,976 | paper          | INFO     | [PAPER] [11:40] Price=23424.80 | EMA25=23428.53 EMA33=23428.53 | EMA21=23427.97 EMA39=23427.88
+2026-06-05 11:44:59,976 | paper          | INFO     | [PAPER] [11:40] No crossover — no signal
+2026-06-05 11:45:21,429 | all_charts     | INFO     | [charts] intraday: 149 raw 1-min candles
+2026-06-05 11:45:51,496 | all_charts     | INFO     | [charts] intraday: 150 raw 1-min candles
+2026-06-05 11:46:21,621 | all_charts     | INFO     | [charts] intraday: 150 raw 1-min candles
+2026-06-05 11:46:51,478 | all_charts     | INFO     | [charts] intraday: 151 raw 1-min candles
+2026-06-05 11:47:22,000 | all_charts     | INFO     | [charts] intraday: 151 raw 1-min candles
+2026-06-05 11:47:52,058 | all_charts     | INFO     | [charts] intraday: 152 raw 1-min candles
+2026-06-05 11:48:21,484 | all_charts     | INFO     | [charts] intraday: 152 raw 1-min candles
+2026-06-05 11:48:51,824 | all_charts     | INFO     | [charts] intraday: 153 raw 1-min candles
+2026-06-05 11:49:21,917 | all_charts     | INFO     | [charts] intraday: 153 raw 1-min candles
+2026-06-05 11:49:51,370 | all_charts     | INFO     | [charts] intraday: 154 raw 1-min candles
+2026-06-05 11:49:59,993 | candle_engine  | INFO     | [5min] CLOSE 11:45 | O=23441.55 H=23441.55 L=23421.65 C=23434.45 | buf=200
+2026-06-05 11:49:59,993 | paper          | INFO     | [PAPER] [11:45] Price=23434.45 | EMA25=23428.99 EMA33=23428.88 | EMA21=23428.56 EMA39=23428.21
+2026-06-05 11:49:59,993 | paper          | INFO     | [PAPER] [11:45] No crossover — no signal
+2026-06-05 11:50:21,735 | all_charts     | INFO     | [charts] intraday: 154 raw 1-min candles
+2026-06-05 11:50:51,326 | all_charts     | INFO     | [charts] intraday: 155 raw 1-min candles
+2026-06-05 11:51:21,536 | all_charts     | INFO     | [charts] intraday: 155 raw 1-min candles
+2026-06-05 11:51:51,634 | all_charts     | INFO     | [charts] intraday: 156 raw 1-min candles
+2026-06-05 11:52:21,797 | all_charts     | INFO     | [charts] intraday: 156 raw 1-min candles
+2026-06-05 11:52:51,518 | all_charts     | INFO     | [charts] intraday: 157 raw 1-min candles
+2026-06-05 11:53:21,315 | all_charts     | INFO     | [charts] intraday: 157 raw 1-min candles
+2026-06-05 11:53:51,349 | all_charts     | INFO     | [charts] intraday: 158 raw 1-min candles
+2026-06-05 11:54:21,839 | all_charts     | INFO     | [charts] intraday: 158 raw 1-min candles
+2026-06-05 11:54:51,669 | all_charts     | INFO     | [charts] intraday: 159 raw 1-min candles
+2026-06-05 11:54:59,962 | candle_engine  | INFO     | [5min] CLOSE 11:50 | O=23436.45 H=23439.15 L=23413.70 C=23414.70 | buf=200
+2026-06-05 11:54:59,962 | paper          | INFO     | [PAPER] [11:50] Price=23414.70 | EMA25=23427.89 EMA33=23428.05 | EMA21=23427.30 EMA39=23427.53
+2026-06-05 11:54:59,963 | paper          | INFO     | [PAPER] [11:50] SELL ENTRY signal | Price=23414.70
+2026-06-05 11:55:00,774 | risk           | INFO     | [Margin] Real SPAN: Rs202624.06 for SELL 23300 2026-06-30
+2026-06-05 11:55:00,792 | paper          | INFO     | [PAPER] ENTRY SELL | Strike=23300 CE=Rs469.83 PE=Rs285.94 Lots=24 Margin=₹4862977 CE_SL=1663.05 PE_SL=0.05
+2026-06-05 11:55:01,758 | paper          | INFO     | [PAPER] SL triggered at 23414.95 (ce_sl=1663.05 pe_sl=0.05)
+2026-06-05 11:55:02,622 | paper          | INFO     | [PAPER] EXIT SELL | SL-M TRIGGERED | Lots=24 | Gross=Rs-2358.56 Charges=Rs2344.83 Net=Rs-4703.39 (-0.20%) | Equity=₹4985882
+2026-06-05 11:55:21,486 | all_charts     | INFO     | [charts] intraday: 159 raw 1-min candles
+2026-06-05 11:55:51,476 | all_charts     | INFO     | [charts] intraday: 160 raw 1-min candles
+2026-06-05 11:56:21,411 | all_charts     | INFO     | [charts] intraday: 160 raw 1-min candles
+2026-06-05 11:56:51,687 | all_charts     | INFO     | [charts] intraday: 161 raw 1-min candles
+2026-06-05 11:57:21,666 | all_charts     | INFO     | [charts] intraday: 161 raw 1-min candles
+2026-06-05 11:57:51,418 | all_charts     | INFO     | [charts] intraday: 162 raw 1-min candles
+2026-06-05 11:58:21,551 | all_charts     | INFO     | [charts] intraday: 162 raw 1-min candles
+2026-06-05 11:58:51,589 | all_charts     | INFO     | [charts] intraday: 163 raw 1-min candles
+2026-06-05 11:59:21,571 | all_charts     | INFO     | [charts] intraday: 163 raw 1-min candles
+2026-06-05 11:59:51,986 | all_charts     | INFO     | [charts] intraday: 164 raw 1-min candles
+2026-06-05 11:59:59,984 | candle_engine  | INFO     | [5min] CLOSE 11:55 | O=23420.10 H=23420.10 L=23397.65 C=23399.20 | buf=200
+2026-06-05 11:59:59,985 | paper          | INFO     | [PAPER] [11:55] Price=23399.20 | EMA25=23425.68 EMA33=23426.35 | EMA21=23424.74 EMA39=23426.12
+2026-06-05 11:59:59,986 | paper          | INFO     | [PAPER] [11:55] No crossover — no signal
+2026-06-05 12:00:21,558 | all_charts     | INFO     | [charts] intraday: 164 raw 1-min candles
+2026-06-05 12:00:51,696 | all_charts     | INFO     | [charts] intraday: 165 raw 1-min candles
+2026-06-05 12:01:21,588 | all_charts     | INFO     | [charts] intraday: 165 raw 1-min candles
+2026-06-05 12:01:51,486 | all_charts     | INFO     | [charts] intraday: 166 raw 1-min candles
+2026-06-05 12:02:21,650 | all_charts     | INFO     | [charts] intraday: 166 raw 1-min candles
+2026-06-05 12:02:51,488 | all_charts     | INFO     | [charts] intraday: 167 raw 1-min candles
+2026-06-05 12:03:21,345 | all_charts     | INFO     | [charts] intraday: 167 raw 1-min candles
+2026-06-05 12:03:51,397 | all_charts     | INFO     | [charts] intraday: 168 raw 1-min candles
+2026-06-05 12:04:21,373 | all_charts     | INFO     | [charts] intraday: 168 raw 1-min candles
+2026-06-05 12:04:51,647 | all_charts     | INFO     | [charts] intraday: 169 raw 1-min candles
+2026-06-05 12:04:59,958 | candle_engine  | INFO     | [5min] CLOSE 12:00 | O=23401.60 H=23429.55 L=23397.65 C=23429.55 | buf=200
+2026-06-05 12:04:59,959 | paper          | INFO     | [PAPER] [12:00] Price=23429.55 | EMA25=23425.98 EMA33=23426.54 | EMA21=23425.18 EMA39=23426.29
+2026-06-05 12:04:59,959 | paper          | INFO     | [PAPER] [12:00] No crossover — no signal
+2026-06-05 12:05:21,452 | all_charts     | INFO     | [charts] intraday: 169 raw 1-min candles
+2026-06-05 12:05:51,831 | all_charts     | INFO     | [charts] intraday: 170 raw 1-min candles
+2026-06-05 12:06:21,723 | all_charts     | INFO     | [charts] intraday: 170 raw 1-min candles
+2026-06-05 12:06:51,421 | all_charts     | INFO     | [charts] intraday: 171 raw 1-min candles
+2026-06-05 12:07:21,914 | all_charts     | INFO     | [charts] intraday: 171 raw 1-min candles
+2026-06-05 12:07:51,488 | all_charts     | INFO     | [charts] intraday: 172 raw 1-min candles
+2026-06-05 12:08:22,375 | all_charts     | INFO     | [charts] intraday: 172 raw 1-min candles
+2026-06-05 12:08:51,748 | all_charts     | INFO     | [charts] intraday: 173 raw 1-min candles
+2026-06-05 12:09:22,264 | all_charts     | INFO     | [charts] intraday: 173 raw 1-min candles
+2026-06-05 12:09:51,778 | all_charts     | INFO     | [charts] intraday: 174 raw 1-min candles
+2026-06-05 12:09:59,957 | candle_engine  | INFO     | [5min] CLOSE 12:05 | O=23426.30 H=23438.20 L=23425.25 C=23427.55 | buf=200
+2026-06-05 12:09:59,957 | paper          | INFO     | [PAPER] [12:05] Price=23427.55 | EMA25=23426.10 EMA33=23426.60 | EMA21=23425.40 EMA39=23426.35
+2026-06-05 12:09:59,958 | paper          | INFO     | [PAPER] [12:05] No crossover — no signal
+2026-06-05 12:10:21,307 | all_charts     | INFO     | [charts] intraday: 174 raw 1-min candles
+2026-06-05 12:10:51,672 | all_charts     | INFO     | [charts] intraday: 175 raw 1-min candles
+2026-06-05 12:11:23,021 | all_charts     | INFO     | [charts] intraday: 175 raw 1-min candles
+2026-06-05 12:11:51,324 | all_charts     | INFO     | [charts] intraday: 176 raw 1-min candles
+2026-06-05 12:12:21,726 | all_charts     | INFO     | [charts] intraday: 176 raw 1-min candles
+2026-06-05 12:12:52,820 | all_charts     | INFO     | [charts] intraday: 177 raw 1-min candles
+2026-06-05 12:13:21,351 | all_charts     | INFO     | [charts] intraday: 177 raw 1-min candles
+2026-06-05 12:13:51,474 | all_charts     | INFO     | [charts] intraday: 178 raw 1-min candles
+2026-06-05 12:14:21,351 | all_charts     | INFO     | [charts] intraday: 178 raw 1-min candles
+2026-06-05 12:14:51,506 | all_charts     | INFO     | [charts] intraday: 179 raw 1-min candles
+2026-06-05 12:14:59,989 | candle_engine  | INFO     | [5min] CLOSE 12:10 | O=23429.80 H=23440.65 L=23410.40 C=23440.65 | buf=200
+2026-06-05 12:14:59,990 | paper          | INFO     | [PAPER] [12:10] Price=23440.65 | EMA25=23427.22 EMA33=23427.42 | EMA21=23426.78 EMA39=23427.07
+2026-06-05 12:14:59,990 | paper          | INFO     | [PAPER] [12:10] No crossover — no signal
+2026-06-05 12:15:21,388 | all_charts     | INFO     | [charts] intraday: 179 raw 1-min candles
+2026-06-05 12:15:51,377 | all_charts     | INFO     | [charts] intraday: 180 raw 1-min candles
+2026-06-05 12:16:21,412 | all_charts     | INFO     | [charts] intraday: 180 raw 1-min candles
+2026-06-05 12:16:51,690 | all_charts     | INFO     | [charts] intraday: 181 raw 1-min candles
+2026-06-05 12:17:22,048 | all_charts     | INFO     | [charts] intraday: 181 raw 1-min candles
+2026-06-05 12:17:51,556 | all_charts     | INFO     | [charts] intraday: 182 raw 1-min candles
+2026-06-05 12:18:21,737 | all_charts     | INFO     | [charts] intraday: 182 raw 1-min candles
+2026-06-05 12:18:51,468 | all_charts     | INFO     | [charts] intraday: 183 raw 1-min candles
+2026-06-05 12:19:21,792 | all_charts     | INFO     | [charts] intraday: 183 raw 1-min candles
+2026-06-05 12:19:52,041 | all_charts     | INFO     | [charts] intraday: 184 raw 1-min candles
+2026-06-05 12:19:59,967 | candle_engine  | INFO     | [5min] CLOSE 12:15 | O=23428.20 H=23447.40 L=23427.25 C=23436.25 | buf=200
+2026-06-05 12:19:59,968 | paper          | INFO     | [PAPER] [12:15] Price=23436.25 | EMA25=23427.92 EMA33=23427.94 | EMA21=23427.64 EMA39=23427.52
+2026-06-05 12:19:59,968 | paper          | INFO     | [PAPER] [12:15] No crossover — no signal
+2026-06-05 12:20:21,616 | all_charts     | INFO     | [charts] intraday: 184 raw 1-min candles
+2026-06-05 12:20:51,322 | all_charts     | INFO     | [charts] intraday: 185 raw 1-min candles
+2026-06-05 12:21:21,344 | all_charts     | INFO     | [charts] intraday: 185 raw 1-min candles
+2026-06-05 12:21:51,493 | all_charts     | INFO     | [charts] intraday: 186 raw 1-min candles
+2026-06-05 12:22:21,745 | all_charts     | INFO     | [charts] intraday: 186 raw 1-min candles
+2026-06-05 12:22:51,368 | all_charts     | INFO     | [charts] intraday: 187 raw 1-min candles
+2026-06-05 12:23:21,333 | all_charts     | INFO     | [charts] intraday: 187 raw 1-min candles
+2026-06-05 12:23:51,416 | all_charts     | INFO     | [charts] intraday: 188 raw 1-min candles
+2026-06-05 12:24:21,560 | all_charts     | INFO     | [charts] intraday: 188 raw 1-min candles
+2026-06-05 12:24:51,503 | all_charts     | INFO     | [charts] intraday: 189 raw 1-min candles
+2026-06-05 12:24:59,978 | candle_engine  | INFO     | [5min] CLOSE 12:20 | O=23443.95 H=23447.40 L=23433.95 C=23444.45 | buf=200
+2026-06-05 12:24:59,979 | paper          | INFO     | [PAPER] [12:20] Price=23444.45 | EMA25=23429.19 EMA33=23428.91 | EMA21=23429.17 EMA39=23428.37
+2026-06-05 12:24:59,979 | paper          | INFO     | [PAPER] [12:20] BUY ENTRY signal | Price=23444.45
+2026-06-05 12:25:00,729 | risk           | INFO     | [Margin] Real SPAN: Rs194271.11 for BUY 23550 2026-06-30
+2026-06-05 12:25:00,735 | paper          | INFO     | [PAPER] ENTRY BUY | Strike=23550 CE=Rs350.15 PE=Rs376.72 Lots=25 Margin=₹4856778 CE_SL=0.05 PE_SL=1370.55
+2026-06-05 12:25:01,760 | paper          | INFO     | [PAPER] SL triggered at 23445.35 (ce_sl=0.05 pe_sl=1370.55)
+2026-06-05 12:25:02,730 | paper          | INFO     | [PAPER] EXIT BUY | SL-M TRIGGERED | Lots=25 | Gross=Rs-2362.43 Charges=Rs2348.37 Net=Rs-4710.80 (-0.20%) | Equity=₹4981172
+2026-06-05 12:25:21,404 | all_charts     | INFO     | [charts] intraday: 189 raw 1-min candles
+2026-06-05 12:25:51,505 | all_charts     | INFO     | [charts] intraday: 190 raw 1-min candles
+2026-06-05 12:26:21,327 | all_charts     | INFO     | [charts] intraday: 190 raw 1-min candles
+2026-06-05 12:26:51,599 | all_charts     | INFO     | [charts] intraday: 191 raw 1-min candles
+2026-06-05 12:27:21,801 | all_charts     | INFO     | [charts] intraday: 191 raw 1-min candles
+2026-06-05 12:27:51,401 | all_charts     | INFO     | [charts] intraday: 192 raw 1-min candles
+2026-06-05 12:28:21,520 | all_charts     | INFO     | [charts] intraday: 192 raw 1-min candles
+2026-06-05 12:28:51,689 | all_charts     | INFO     | [charts] intraday: 193 raw 1-min candles
+2026-06-05 12:29:22,109 | all_charts     | INFO     | [charts] intraday: 193 raw 1-min candles
+2026-06-05 12:29:51,370 | all_charts     | INFO     | [charts] intraday: 194 raw 1-min candles
+2026-06-05 12:29:59,981 | candle_engine  | INFO     | [5min] CLOSE 12:25 | O=23441.90 H=23454.95 L=23436.60 C=23437.65 | buf=200
+2026-06-05 12:29:59,982 | paper          | INFO     | [PAPER] [12:25] Price=23437.65 | EMA25=23429.84 EMA33=23429.43 | EMA21=23429.94 EMA39=23428.83
+2026-06-05 12:29:59,982 | paper          | INFO     | [PAPER] [12:25] No crossover — no signal
+2026-06-05 12:30:21,396 | all_charts     | INFO     | [charts] intraday: 194 raw 1-min candles
+2026-06-05 12:30:51,628 | all_charts     | INFO     | [charts] intraday: 195 raw 1-min candles
+2026-06-05 12:31:21,359 | all_charts     | INFO     | [charts] intraday: 195 raw 1-min candles
+2026-06-05 12:31:51,350 | all_charts     | INFO     | [charts] intraday: 196 raw 1-min candles
+2026-06-05 12:32:21,680 | all_charts     | INFO     | [charts] intraday: 197 raw 1-min candles
+2026-06-05 12:32:51,479 | all_charts     | INFO     | [charts] intraday: 197 raw 1-min candles
+2026-06-05 12:33:21,394 | all_charts     | INFO     | [charts] intraday: 198 raw 1-min candles
+2026-06-05 12:33:51,330 | all_charts     | INFO     | [charts] intraday: 198 raw 1-min candles
+2026-06-05 12:34:21,404 | all_charts     | INFO     | [charts] intraday: 199 raw 1-min candles
+2026-06-05 12:34:51,337 | all_charts     | INFO     | [charts] intraday: 199 raw 1-min candles
+2026-06-05 12:34:59,977 | candle_engine  | INFO     | [5min] CLOSE 12:30 | O=23451.00 H=23451.60 L=23406.15 C=23414.45 | buf=200
+2026-06-05 12:34:59,977 | paper          | INFO     | [PAPER] [12:30] Price=23414.45 | EMA25=23428.65 EMA33=23428.55 | EMA21=23428.53 EMA39=23428.11
+2026-06-05 12:34:59,977 | paper          | INFO     | [PAPER] [12:30] No crossover — no signal
+2026-06-05 12:35:21,433 | all_charts     | INFO     | [charts] intraday: 200 raw 1-min candles
+2026-06-05 12:35:51,523 | all_charts     | INFO     | [charts] intraday: 200 raw 1-min candles
+2026-06-05 12:36:21,697 | all_charts     | INFO     | [charts] intraday: 201 raw 1-min candles
+2026-06-05 12:36:51,476 | all_charts     | INFO     | [charts] intraday: 201 raw 1-min candles
+2026-06-05 12:37:21,769 | all_charts     | INFO     | [charts] intraday: 202 raw 1-min candles
+2026-06-05 12:37:51,840 | all_charts     | INFO     | [charts] intraday: 202 raw 1-min candles
+2026-06-05 12:38:21,737 | all_charts     | INFO     | [charts] intraday: 203 raw 1-min candles
+2026-06-05 12:38:51,796 | all_charts     | INFO     | [charts] intraday: 203 raw 1-min candles
+2026-06-05 12:39:22,142 | all_charts     | INFO     | [charts] intraday: 204 raw 1-min candles
+2026-06-05 12:39:51,900 | all_charts     | INFO     | [charts] intraday: 204 raw 1-min candles
+2026-06-05 12:39:59,993 | candle_engine  | INFO     | [5min] CLOSE 12:35 | O=23413.40 H=23417.60 L=23381.70 C=23401.20 | buf=200
+2026-06-05 12:39:59,994 | paper          | INFO     | [PAPER] [12:35] Price=23401.20 | EMA25=23426.54 EMA33=23426.94 | EMA21=23426.05 EMA39=23426.77
+2026-06-05 12:39:59,994 | paper          | INFO     | [PAPER] [12:35] SELL ENTRY signal | Price=23401.20
+2026-06-05 12:40:01,447 | risk           | INFO     | [Margin] Real SPAN: Rs202708.99 for SELL 23300 2026-06-30
+2026-06-05 12:40:01,497 | paper          | INFO     | [PAPER] ENTRY SELL | Strike=23300 CE=Rs465.53 PE=Rs287.49 Lots=24 Margin=₹4865016 CE_SL=1649.90 PE_SL=0.05
+2026-06-05 12:40:03,346 | paper          | INFO     | [PAPER] SL triggered at 23402.60 (ce_sl=1649.90 pe_sl=0.05)
+2026-06-05 12:40:04,412 | paper          | INFO     | [PAPER] EXIT SELL | SL-M TRIGGERED | Lots=24 | Gross=Rs-2349.98 Charges=Rs2336.64 Net=Rs-4686.62 (-0.20%) | Equity=₹4976485
+2026-06-05 12:40:22,436 | all_charts     | INFO     | [charts] intraday: 205 raw 1-min candles
+2026-06-05 12:40:51,707 | all_charts     | INFO     | [charts] intraday: 205 raw 1-min candles
+2026-06-05 12:41:21,725 | all_charts     | INFO     | [charts] intraday: 206 raw 1-min candles
+2026-06-05 12:41:51,638 | all_charts     | INFO     | [charts] intraday: 206 raw 1-min candles
+2026-06-05 12:42:21,964 | all_charts     | INFO     | [charts] intraday: 207 raw 1-min candles
+2026-06-05 12:42:51,583 | all_charts     | INFO     | [charts] intraday: 207 raw 1-min candles
+2026-06-05 12:43:21,723 | all_charts     | INFO     | [charts] intraday: 208 raw 1-min candles
+2026-06-05 12:43:51,935 | all_charts     | INFO     | [charts] intraday: 208 raw 1-min candles
+2026-06-05 12:44:21,634 | all_charts     | INFO     | [charts] intraday: 209 raw 1-min candles
+2026-06-05 12:44:51,985 | all_charts     | INFO     | [charts] intraday: 209 raw 1-min candles
+2026-06-05 12:44:59,974 | candle_engine  | INFO     | [5min] CLOSE 12:40 | O=23395.00 H=23407.80 L=23368.10 C=23375.45 | buf=200
+2026-06-05 12:44:59,975 | paper          | INFO     | [PAPER] [12:40] Price=23375.45 | EMA25=23422.61 EMA33=23423.91 | EMA21=23421.45 EMA39=23424.20
+2026-06-05 12:44:59,975 | paper          | INFO     | [PAPER] [12:40] No crossover — no signal
+2026-06-05 12:45:21,593 | all_charts     | INFO     | [charts] intraday: 210 raw 1-min candles
+2026-06-05 12:45:52,247 | all_charts     | INFO     | [charts] intraday: 210 raw 1-min candles
+2026-06-05 12:46:21,971 | all_charts     | INFO     | [charts] intraday: 211 raw 1-min candles
+2026-06-05 12:46:52,875 | all_charts     | INFO     | [charts] intraday: 211 raw 1-min candles
+2026-06-05 12:47:22,216 | all_charts     | INFO     | [charts] intraday: 212 raw 1-min candles
+2026-06-05 12:47:51,582 | all_charts     | INFO     | [charts] intraday: 212 raw 1-min candles
+2026-06-05 12:48:22,224 | all_charts     | INFO     | [charts] intraday: 213 raw 1-min candles
+2026-06-05 12:48:52,206 | all_charts     | INFO     | [charts] intraday: 213 raw 1-min candles
+2026-06-05 12:49:21,828 | all_charts     | INFO     | [charts] intraday: 214 raw 1-min candles
+2026-06-05 12:49:52,313 | all_charts     | INFO     | [charts] intraday: 214 raw 1-min candles
+2026-06-05 12:49:59,950 | candle_engine  | INFO     | [5min] CLOSE 12:45 | O=23377.20 H=23388.25 L=23368.10 C=23373.50 | buf=200
+2026-06-05 12:49:59,951 | paper          | INFO     | [PAPER] [12:45] Price=23373.50 | EMA25=23418.83 EMA33=23420.94 | EMA21=23417.09 EMA39=23421.67
+2026-06-05 12:49:59,951 | paper          | INFO     | [PAPER] [12:45] No crossover — no signal
+2026-06-05 12:50:21,651 | all_charts     | INFO     | [charts] intraday: 215 raw 1-min candles
+2026-06-05 12:50:52,217 | all_charts     | INFO     | [charts] intraday: 215 raw 1-min candles
+2026-06-05 12:51:21,638 | all_charts     | INFO     | [charts] intraday: 216 raw 1-min candles
+2026-06-05 12:51:51,677 | all_charts     | INFO     | [charts] intraday: 216 raw 1-min candles
+2026-06-05 12:52:22,135 | all_charts     | INFO     | [charts] intraday: 217 raw 1-min candles
+2026-06-05 12:52:52,327 | all_charts     | INFO     | [charts] intraday: 217 raw 1-min candles
+2026-06-05 12:53:21,993 | all_charts     | INFO     | [charts] intraday: 218 raw 1-min candles
+2026-06-05 12:53:51,644 | all_charts     | INFO     | [charts] intraday: 218 raw 1-min candles
+2026-06-05 12:54:21,654 | all_charts     | INFO     | [charts] intraday: 219 raw 1-min candles
+2026-06-05 12:54:52,058 | all_charts     | INFO     | [charts] intraday: 219 raw 1-min candles
+2026-06-05 12:54:59,997 | candle_engine  | INFO     | [5min] CLOSE 12:50 | O=23377.80 H=23377.80 L=23351.80 C=23367.05 | buf=200
+2026-06-05 12:54:59,998 | paper          | INFO     | [PAPER] [12:50] Price=23367.05 | EMA25=23414.85 EMA33=23417.77 | EMA21=23412.54 EMA39=23418.93
+2026-06-05 12:54:59,998 | paper          | INFO     | [PAPER] [12:50] No crossover — no signal
+2026-06-05 12:55:21,751 | all_charts     | INFO     | [charts] intraday: 220 raw 1-min candles
+2026-06-05 12:55:51,718 | all_charts     | INFO     | [charts] intraday: 220 raw 1-min candles
+2026-06-05 12:56:21,848 | all_charts     | INFO     | [charts] intraday: 221 raw 1-min candles
+2026-06-05 12:56:52,467 | all_charts     | INFO     | [charts] intraday: 221 raw 1-min candles
+2026-06-05 12:57:22,067 | all_charts     | INFO     | [charts] intraday: 222 raw 1-min candles
+2026-06-05 12:57:51,791 | all_charts     | INFO     | [charts] intraday: 222 raw 1-min candles
+2026-06-05 12:58:21,974 | all_charts     | INFO     | [charts] intraday: 223 raw 1-min candles
+2026-06-05 12:58:51,835 | all_charts     | INFO     | [charts] intraday: 223 raw 1-min candles
+2026-06-05 12:59:21,995 | all_charts     | INFO     | [charts] intraday: 224 raw 1-min candles
+2026-06-05 12:59:51,954 | all_charts     | INFO     | [charts] intraday: 224 raw 1-min candles
+2026-06-05 12:59:59,957 | candle_engine  | INFO     | [5min] CLOSE 12:55 | O=23375.75 H=23376.70 L=23362.90 C=23367.25 | buf=200
+2026-06-05 12:59:59,958 | paper          | INFO     | [PAPER] [12:55] Price=23367.25 | EMA25=23411.19 EMA33=23414.80 | EMA21=23408.42 EMA39=23416.35
+2026-06-05 12:59:59,958 | paper          | INFO     | [PAPER] [12:55] No crossover — no signal
+2026-06-05 13:00:22,009 | all_charts     | INFO     | [charts] intraday: 225 raw 1-min candles
+2026-06-05 13:00:51,719 | all_charts     | INFO     | [charts] intraday: 225 raw 1-min candles
+2026-06-05 13:01:21,648 | all_charts     | INFO     | [charts] intraday: 226 raw 1-min candles
+2026-06-05 13:01:51,620 | all_charts     | INFO     | [charts] intraday: 226 raw 1-min candles
+2026-06-05 13:02:21,917 | all_charts     | INFO     | [charts] intraday: 227 raw 1-min candles
+2026-06-05 13:02:51,628 | all_charts     | INFO     | [charts] intraday: 227 raw 1-min candles
+2026-06-05 13:03:21,645 | all_charts     | INFO     | [charts] intraday: 228 raw 1-min candles
+2026-06-05 13:03:51,696 | all_charts     | INFO     | [charts] intraday: 228 raw 1-min candles
+2026-06-05 13:04:22,015 | all_charts     | INFO     | [charts] intraday: 229 raw 1-min candles
+2026-06-05 13:04:52,082 | all_charts     | INFO     | [charts] intraday: 229 raw 1-min candles
+2026-06-05 13:04:59,957 | candle_engine  | INFO     | [5min] CLOSE 13:00 | O=23370.60 H=23373.15 L=23358.75 C=23372.35 | buf=200
+2026-06-05 13:04:59,958 | paper          | INFO     | [PAPER] [13:00] Price=23372.35 | EMA25=23408.20 EMA33=23412.30 | EMA21=23405.14 EMA39=23414.15
+2026-06-05 13:04:59,958 | paper          | INFO     | [PAPER] [13:00] No crossover — no signal
+2026-06-05 13:05:21,740 | all_charts     | INFO     | [charts] intraday: 230 raw 1-min candles
+2026-06-05 13:05:53,304 | all_charts     | INFO     | [charts] intraday: 230 raw 1-min candles
+2026-06-05 13:06:21,762 | all_charts     | INFO     | [charts] intraday: 231 raw 1-min candles
+2026-06-05 13:06:52,167 | all_charts     | INFO     | [charts] intraday: 231 raw 1-min candles
+2026-06-05 13:07:22,077 | all_charts     | INFO     | [charts] intraday: 232 raw 1-min candles
+2026-06-05 13:07:52,084 | all_charts     | INFO     | [charts] intraday: 232 raw 1-min candles
+2026-06-05 13:08:22,202 | all_charts     | INFO     | [charts] intraday: 233 raw 1-min candles
+2026-06-05 13:08:51,837 | all_charts     | INFO     | [charts] intraday: 233 raw 1-min candles
+2026-06-05 13:09:22,528 | all_charts     | INFO     | [charts] intraday: 234 raw 1-min candles
+2026-06-05 13:09:52,410 | all_charts     | INFO     | [charts] intraday: 234 raw 1-min candles
+2026-06-05 13:09:59,973 | candle_engine  | INFO     | [5min] CLOSE 13:05 | O=23364.05 H=23374.90 L=23343.90 C=23346.85 | buf=200
+2026-06-05 13:09:59,974 | paper          | INFO     | [PAPER] [13:05] Price=23346.85 | EMA25=23403.48 EMA33=23408.45 | EMA21=23399.84 EMA39=23410.78
+2026-06-05 13:09:59,974 | paper          | INFO     | [PAPER] [13:05] No crossover — no signal
+2026-06-05 13:10:21,596 | all_charts     | INFO     | [charts] intraday: 235 raw 1-min candles
+2026-06-05 13:10:51,630 | all_charts     | INFO     | [charts] intraday: 235 raw 1-min candles
+2026-06-05 13:11:21,608 | all_charts     | INFO     | [charts] intraday: 236 raw 1-min candles
+2026-06-05 13:11:51,721 | all_charts     | INFO     | [charts] intraday: 236 raw 1-min candles
+2026-06-05 13:12:21,951 | all_charts     | INFO     | [charts] intraday: 237 raw 1-min candles
+2026-06-05 13:12:51,754 | all_charts     | INFO     | [charts] intraday: 237 raw 1-min candles
+2026-06-05 13:13:21,550 | all_charts     | INFO     | [charts] intraday: 238 raw 1-min candles
+2026-06-05 13:13:51,641 | all_charts     | INFO     | [charts] intraday: 238 raw 1-min candles
+2026-06-05 13:14:21,755 | all_charts     | INFO     | [charts] intraday: 239 raw 1-min candles
+2026-06-05 13:14:51,900 | all_charts     | INFO     | [charts] intraday: 239 raw 1-min candles
+2026-06-05 13:14:59,986 | candle_engine  | INFO     | [5min] CLOSE 13:10 | O=23347.65 H=23352.75 L=23333.80 C=23337.45 | buf=200
+2026-06-05 13:14:59,986 | paper          | INFO     | [PAPER] [13:10] Price=23337.45 | EMA25=23398.40 EMA33=23404.28 | EMA21=23394.17 EMA39=23407.11
+2026-06-05 13:14:59,987 | paper          | INFO     | [PAPER] [13:10] No crossover — no signal
+2026-06-05 13:15:21,949 | all_charts     | INFO     | [charts] intraday: 240 raw 1-min candles
+2026-06-05 13:15:51,755 | all_charts     | INFO     | [charts] intraday: 240 raw 1-min candles
+2026-06-05 13:16:21,948 | all_charts     | INFO     | [charts] intraday: 241 raw 1-min candles
+2026-06-05 13:16:52,214 | all_charts     | INFO     | [charts] intraday: 241 raw 1-min candles
+2026-06-05 13:17:22,195 | all_charts     | INFO     | [charts] intraday: 242 raw 1-min candles
+2026-06-05 13:17:51,878 | all_charts     | INFO     | [charts] intraday: 242 raw 1-min candles
+2026-06-05 13:18:22,629 | all_charts     | INFO     | [charts] intraday: 243 raw 1-min candles
+2026-06-05 13:18:52,068 | all_charts     | INFO     | [charts] intraday: 243 raw 1-min candles
+2026-06-05 13:19:22,023 | all_charts     | INFO     | [charts] intraday: 244 raw 1-min candles
+2026-06-05 13:19:52,224 | all_charts     | INFO     | [charts] intraday: 244 raw 1-min candles
+2026-06-05 13:19:59,991 | candle_engine  | INFO     | [5min] CLOSE 13:15 | O=23346.20 H=23360.35 L=23331.85 C=23355.40 | buf=200
+2026-06-05 13:19:59,992 | paper          | INFO     | [PAPER] [13:15] Price=23355.40 | EMA25=23395.10 EMA33=23401.40 | EMA21=23390.65 EMA39=23404.53
+2026-06-05 13:19:59,992 | paper          | INFO     | [PAPER] [13:15] No crossover — no signal
+2026-06-05 13:20:21,637 | all_charts     | INFO     | [charts] intraday: 245 raw 1-min candles
+2026-06-05 13:20:52,559 | all_charts     | INFO     | [charts] intraday: 245 raw 1-min candles
+2026-06-05 13:21:21,928 | all_charts     | INFO     | [charts] intraday: 246 raw 1-min candles
+2026-06-05 13:21:53,206 | all_charts     | INFO     | [charts] intraday: 246 raw 1-min candles
+2026-06-05 13:22:22,304 | all_charts     | INFO     | [charts] intraday: 247 raw 1-min candles
+2026-06-05 13:22:52,113 | all_charts     | INFO     | [charts] intraday: 247 raw 1-min candles
+2026-06-05 13:23:21,902 | all_charts     | INFO     | [charts] intraday: 248 raw 1-min candles
+2026-06-05 13:23:51,767 | all_charts     | INFO     | [charts] intraday: 248 raw 1-min candles
+2026-06-05 13:24:21,922 | all_charts     | INFO     | [charts] intraday: 249 raw 1-min candles
+2026-06-05 13:24:51,662 | all_charts     | INFO     | [charts] intraday: 249 raw 1-min candles
+2026-06-05 13:24:59,974 | candle_engine  | INFO     | [5min] CLOSE 13:20 | O=23352.95 H=23357.35 L=23315.60 C=23326.40 | buf=200
+2026-06-05 13:24:59,975 | paper          | INFO     | [PAPER] [13:20] Price=23326.40 | EMA25=23389.81 EMA33=23396.99 | EMA21=23384.81 EMA39=23400.62
+2026-06-05 13:24:59,975 | paper          | INFO     | [PAPER] [13:20] No crossover — no signal
+2026-06-05 13:25:22,098 | all_charts     | INFO     | [charts] intraday: 250 raw 1-min candles
+2026-06-05 13:25:52,007 | all_charts     | INFO     | [charts] intraday: 250 raw 1-min candles
+2026-06-05 13:26:21,738 | all_charts     | INFO     | [charts] intraday: 251 raw 1-min candles
+2026-06-05 13:26:52,072 | all_charts     | INFO     | [charts] intraday: 251 raw 1-min candles
+2026-06-05 13:27:22,341 | all_charts     | INFO     | [charts] intraday: 252 raw 1-min candles
+2026-06-05 13:27:52,019 | all_charts     | INFO     | [charts] intraday: 252 raw 1-min candles
+2026-06-05 13:28:22,429 | all_charts     | INFO     | [charts] intraday: 253 raw 1-min candles
+2026-06-05 13:28:52,065 | all_charts     | INFO     | [charts] intraday: 253 raw 1-min candles
+2026-06-05 13:29:22,646 | all_charts     | INFO     | [charts] intraday: 254 raw 1-min candles
+2026-06-05 13:29:52,580 | all_charts     | INFO     | [charts] intraday: 254 raw 1-min candles
+2026-06-05 13:29:59,978 | candle_engine  | INFO     | [5min] CLOSE 13:25 | O=23337.30 H=23344.80 L=23311.30 C=23311.30 | buf=200
+2026-06-05 13:29:59,978 | paper          | INFO     | [PAPER] [13:25] Price=23311.30 | EMA25=23383.77 EMA33=23391.95 | EMA21=23378.12 EMA39=23396.15
+2026-06-05 13:29:59,979 | paper          | INFO     | [PAPER] [13:25] No crossover — no signal
+2026-06-05 13:30:21,742 | all_charts     | INFO     | [charts] intraday: 255 raw 1-min candles
+2026-06-05 13:30:52,350 | all_charts     | INFO     | [charts] intraday: 255 raw 1-min candles
+2026-06-05 13:31:22,133 | all_charts     | INFO     | [charts] intraday: 256 raw 1-min candles
+2026-06-05 13:31:51,702 | all_charts     | INFO     | [charts] intraday: 256 raw 1-min candles
+2026-06-05 13:32:22,145 | all_charts     | INFO     | [charts] intraday: 257 raw 1-min candles
+2026-06-05 13:32:51,954 | all_charts     | INFO     | [charts] intraday: 257 raw 1-min candles
+2026-06-05 13:33:22,224 | all_charts     | INFO     | [charts] intraday: 258 raw 1-min candles
+2026-06-05 13:33:51,904 | all_charts     | INFO     | [charts] intraday: 258 raw 1-min candles
+2026-06-05 13:34:21,804 | all_charts     | INFO     | [charts] intraday: 259 raw 1-min candles
+2026-06-05 13:34:51,962 | all_charts     | INFO     | [charts] intraday: 259 raw 1-min candles
+2026-06-05 13:34:59,999 | candle_engine  | INFO     | [5min] CLOSE 13:30 | O=23325.80 H=23327.40 L=23294.35 C=23309.70 | buf=200
+2026-06-05 13:35:00,000 | paper          | INFO     | [PAPER] [13:30] Price=23309.70 | EMA25=23378.07 EMA33=23387.11 | EMA21=23371.90 EMA39=23391.83
+2026-06-05 13:35:00,000 | paper          | INFO     | [PAPER] [13:30] No crossover — no signal
+2026-06-05 13:35:21,863 | all_charts     | INFO     | [charts] intraday: 260 raw 1-min candles
+2026-06-05 13:35:51,878 | all_charts     | INFO     | [charts] intraday: 260 raw 1-min candles
+2026-06-05 13:36:22,019 | all_charts     | INFO     | [charts] intraday: 261 raw 1-min candles
+2026-06-05 13:36:51,911 | all_charts     | INFO     | [charts] intraday: 261 raw 1-min candles
+2026-06-05 13:37:22,115 | all_charts     | INFO     | [charts] intraday: 262 raw 1-min candles
+2026-06-05 13:37:52,083 | all_charts     | INFO     | [charts] intraday: 262 raw 1-min candles
+2026-06-05 13:38:21,899 | all_charts     | INFO     | [charts] intraday: 263 raw 1-min candles
+2026-06-05 13:38:51,749 | all_charts     | INFO     | [charts] intraday: 263 raw 1-min candles
+2026-06-05 13:39:22,343 | all_charts     | INFO     | [charts] intraday: 264 raw 1-min candles
+2026-06-05 13:39:52,100 | all_charts     | INFO     | [charts] intraday: 264 raw 1-min candles
+2026-06-05 13:39:59,955 | candle_engine  | INFO     | [5min] CLOSE 13:35 | O=23309.40 H=23321.55 L=23305.55 C=23319.00 | buf=200
+2026-06-05 13:39:59,956 | paper          | INFO     | [PAPER] [13:35] Price=23319.00 | EMA25=23373.53 EMA33=23383.10 | EMA21=23367.09 EMA39=23388.19
+2026-06-05 13:39:59,957 | paper          | INFO     | [PAPER] [13:35] No crossover — no signal
+2026-06-05 13:40:22,083 | all_charts     | INFO     | [charts] intraday: 265 raw 1-min candles
+2026-06-05 13:40:54,475 | all_charts     | INFO     | [charts] intraday: 265 raw 1-min candles
+2026-06-05 13:41:21,577 | all_charts     | INFO     | [charts] intraday: 266 raw 1-min candles
+2026-06-05 13:41:51,857 | all_charts     | INFO     | [charts] intraday: 266 raw 1-min candles
+2026-06-05 13:42:22,046 | all_charts     | INFO     | [charts] intraday: 267 raw 1-min candles
+2026-06-05 13:42:51,616 | all_charts     | INFO     | [charts] intraday: 267 raw 1-min candles
+2026-06-05 13:43:21,944 | all_charts     | INFO     | [charts] intraday: 268 raw 1-min candles
+2026-06-05 13:43:52,086 | all_charts     | INFO     | [charts] intraday: 268 raw 1-min candles
+2026-06-05 13:44:21,728 | all_charts     | INFO     | [charts] intraday: 269 raw 1-min candles
+2026-06-05 13:44:51,591 | all_charts     | INFO     | [charts] intraday: 269 raw 1-min candles
+2026-06-05 13:44:59,961 | candle_engine  | INFO     | [5min] CLOSE 13:40 | O=23319.95 H=23321.55 L=23282.90 C=23302.50 | buf=200
+2026-06-05 13:44:59,961 | paper          | INFO     | [PAPER] [13:40] Price=23302.50 | EMA25=23368.07 EMA33=23378.36 | EMA21=23361.22 EMA39=23383.90
+2026-06-05 13:44:59,962 | paper          | INFO     | [PAPER] [13:40] No crossover — no signal
+2026-06-05 13:45:22,000 | all_charts     | INFO     | [charts] intraday: 270 raw 1-min candles
+2026-06-05 13:45:51,995 | all_charts     | INFO     | [charts] intraday: 270 raw 1-min candles
+2026-06-05 13:46:21,819 | all_charts     | INFO     | [charts] intraday: 271 raw 1-min candles
+2026-06-05 13:46:51,635 | all_charts     | INFO     | [charts] intraday: 271 raw 1-min candles
+2026-06-05 13:47:22,245 | all_charts     | INFO     | [charts] intraday: 272 raw 1-min candles
+2026-06-05 13:47:51,879 | all_charts     | INFO     | [charts] intraday: 272 raw 1-min candles
+2026-06-05 13:48:21,827 | all_charts     | INFO     | [charts] intraday: 273 raw 1-min candles
+2026-06-05 13:48:52,071 | all_charts     | INFO     | [charts] intraday: 273 raw 1-min candles
+2026-06-05 13:49:22,074 | all_charts     | INFO     | [charts] intraday: 274 raw 1-min candles
+2026-06-05 13:49:52,281 | all_charts     | INFO     | [charts] intraday: 274 raw 1-min candles
+2026-06-05 13:49:59,982 | candle_engine  | INFO     | [5min] CLOSE 13:45 | O=23291.95 H=23320.80 L=23282.90 C=23315.95 | buf=200
+2026-06-05 13:49:59,983 | paper          | INFO     | [PAPER] [13:45] Price=23315.95 | EMA25=23364.06 EMA33=23374.69 | EMA21=23357.11 EMA39=23380.50
+2026-06-05 13:49:59,984 | paper          | INFO     | [PAPER] [13:45] No crossover — no signal
+2026-06-05 13:50:21,646 | all_charts     | INFO     | [charts] intraday: 275 raw 1-min candles
+2026-06-05 13:50:51,627 | all_charts     | INFO     | [charts] intraday: 275 raw 1-min candles
+2026-06-05 13:51:21,851 | all_charts     | INFO     | [charts] intraday: 276 raw 1-min candles
+2026-06-05 13:51:51,627 | all_charts     | INFO     | [charts] intraday: 276 raw 1-min candles
+2026-06-05 13:52:21,953 | all_charts     | INFO     | [charts] intraday: 277 raw 1-min candles
+2026-06-05 13:52:51,999 | all_charts     | INFO     | [charts] intraday: 277 raw 1-min candles
+2026-06-05 13:53:21,955 | all_charts     | INFO     | [charts] intraday: 278 raw 1-min candles
+2026-06-05 13:53:52,022 | all_charts     | INFO     | [charts] intraday: 278 raw 1-min candles
+2026-06-05 13:54:21,873 | all_charts     | INFO     | [charts] intraday: 279 raw 1-min candles
+2026-06-05 13:54:52,089 | all_charts     | INFO     | [charts] intraday: 279 raw 1-min candles
+2026-06-05 13:54:59,972 | candle_engine  | INFO     | [5min] CLOSE 13:50 | O=23314.15 H=23321.45 L=23307.05 C=23312.30 | buf=200
+2026-06-05 13:54:59,973 | paper          | INFO     | [PAPER] [13:50] Price=23312.30 | EMA25=23360.08 EMA33=23371.02 | EMA21=23353.03 EMA39=23377.09
+2026-06-05 13:54:59,973 | paper          | INFO     | [PAPER] [13:50] No crossover — no signal
+2026-06-05 13:55:21,730 | all_charts     | INFO     | [charts] intraday: 280 raw 1-min candles
+2026-06-05 13:55:51,780 | all_charts     | INFO     | [charts] intraday: 280 raw 1-min candles
+2026-06-05 13:56:22,119 | all_charts     | INFO     | [charts] intraday: 281 raw 1-min candles
+2026-06-05 13:56:51,759 | all_charts     | INFO     | [charts] intraday: 281 raw 1-min candles
+2026-06-05 13:57:21,922 | all_charts     | INFO     | [charts] intraday: 282 raw 1-min candles
+2026-06-05 13:57:51,982 | all_charts     | INFO     | [charts] intraday: 282 raw 1-min candles
+2026-06-05 13:58:23,071 | all_charts     | INFO     | [charts] intraday: 283 raw 1-min candles
+2026-06-05 13:58:51,837 | all_charts     | INFO     | [charts] intraday: 283 raw 1-min candles
+2026-06-05 13:59:21,839 | all_charts     | INFO     | [charts] intraday: 284 raw 1-min candles
+2026-06-05 13:59:52,042 | all_charts     | INFO     | [charts] intraday: 284 raw 1-min candles
+2026-06-05 13:59:59,976 | candle_engine  | INFO     | [5min] CLOSE 13:55 | O=23310.10 H=23327.95 L=23308.55 C=23327.70 | buf=200
+2026-06-05 13:59:59,977 | paper          | INFO     | [PAPER] [13:55] Price=23327.70 | EMA25=23357.59 EMA33=23368.47 | EMA21=23350.73 EMA39=23374.62
+2026-06-05 13:59:59,978 | paper          | INFO     | [PAPER] [13:55] No crossover — no signal
+2026-06-05 14:00:21,955 | all_charts     | INFO     | [charts] intraday: 285 raw 1-min candles
+2026-06-05 14:00:51,626 | all_charts     | INFO     | [charts] intraday: 285 raw 1-min candles
+2026-06-05 14:01:21,634 | all_charts     | INFO     | [charts] intraday: 286 raw 1-min candles
+2026-06-05 14:01:51,758 | all_charts     | INFO     | [charts] intraday: 286 raw 1-min candles
+2026-06-05 14:02:22,123 | all_charts     | INFO     | [charts] intraday: 287 raw 1-min candles
+2026-06-05 14:02:51,863 | all_charts     | INFO     | [charts] intraday: 287 raw 1-min candles
+2026-06-05 14:03:21,991 | all_charts     | INFO     | [charts] intraday: 288 raw 1-min candles
+2026-06-05 14:03:52,198 | all_charts     | INFO     | [charts] intraday: 288 raw 1-min candles
+2026-06-05 14:04:21,892 | all_charts     | INFO     | [charts] intraday: 289 raw 1-min candles
+2026-06-05 14:04:51,716 | all_charts     | INFO     | [charts] intraday: 289 raw 1-min candles
+2026-06-05 14:04:59,989 | candle_engine  | INFO     | [5min] CLOSE 14:00 | O=23314.75 H=23339.45 L=23314.75 C=23328.65 | buf=200
+2026-06-05 14:04:59,990 | paper          | INFO     | [PAPER] [14:00] Price=23328.65 | EMA25=23355.36 EMA33=23366.13 | EMA21=23348.72 EMA39=23372.32
+2026-06-05 14:04:59,990 | paper          | INFO     | [PAPER] [14:00] No crossover — no signal
+2026-06-05 14:05:21,646 | all_charts     | INFO     | [charts] intraday: 290 raw 1-min candles
+2026-06-05 14:05:52,120 | all_charts     | INFO     | [charts] intraday: 290 raw 1-min candles
+2026-06-05 14:06:22,373 | all_charts     | INFO     | [charts] intraday: 291 raw 1-min candles
+2026-06-05 14:06:52,229 | all_charts     | INFO     | [charts] intraday: 291 raw 1-min candles
+2026-06-05 14:07:22,144 | all_charts     | INFO     | [charts] intraday: 292 raw 1-min candles
+2026-06-05 14:07:51,836 | all_charts     | INFO     | [charts] intraday: 292 raw 1-min candles
+2026-06-05 14:08:22,023 | all_charts     | INFO     | [charts] intraday: 292 raw 1-min candles
+2026-06-05 14:08:53,210 | all_charts     | INFO     | [charts] intraday: 293 raw 1-min candles
+2026-06-05 14:09:22,133 | all_charts     | INFO     | [charts] intraday: 293 raw 1-min candles
+2026-06-05 14:09:52,270 | all_charts     | INFO     | [charts] intraday: 294 raw 1-min candles
+2026-06-05 14:09:59,966 | candle_engine  | INFO     | [5min] CLOSE 14:05 | O=23327.60 H=23341.40 L=23323.05 C=23330.90 | buf=200
+2026-06-05 14:09:59,967 | paper          | INFO     | [PAPER] [14:05] Price=23330.90 | EMA25=23353.48 EMA33=23364.06 | EMA21=23347.10 EMA39=23370.25
+2026-06-05 14:09:59,967 | paper          | INFO     | [PAPER] [14:05] No crossover — no signal
+2026-06-05 14:10:21,603 | all_charts     | INFO     | [charts] intraday: 294 raw 1-min candles
+2026-06-05 14:10:51,955 | all_charts     | INFO     | [charts] intraday: 295 raw 1-min candles
+2026-06-05 14:11:21,677 | all_charts     | INFO     | [charts] intraday: 295 raw 1-min candles
+2026-06-05 14:11:51,567 | all_charts     | INFO     | [charts] intraday: 296 raw 1-min candles
+2026-06-05 14:12:22,123 | all_charts     | INFO     | [charts] intraday: 296 raw 1-min candles
+2026-06-05 14:12:53,005 | all_charts     | INFO     | [charts] intraday: 297 raw 1-min candles
+2026-06-05 14:13:23,079 | all_charts     | INFO     | [charts] intraday: 297 raw 1-min candles
+2026-06-05 14:13:57,466 | all_charts     | INFO     | [charts] intraday: 298 raw 1-min candles
+2026-06-05 14:14:57,076 | all_charts     | INFO     | [charts] intraday: 299 raw 1-min candles
+2026-06-05 14:14:59,958 | candle_engine  | INFO     | [5min] CLOSE 14:10 | O=23333.95 H=23335.15 L=23313.80 C=23319.80 | buf=200
+2026-06-05 14:14:59,959 | paper          | INFO     | [PAPER] [14:10] Price=23319.80 | EMA25=23350.89 EMA33=23361.45 | EMA21=23344.62 EMA39=23367.73
+2026-06-05 14:14:59,959 | paper          | INFO     | [PAPER] [14:10] No crossover — no signal
+2026-06-05 14:15:23,257 | all_charts     | INFO     | [charts] intraday: 299 raw 1-min candles
+2026-06-05 14:15:53,235 | all_charts     | INFO     | [charts] intraday: 300 raw 1-min candles
+2026-06-05 14:16:57,907 | all_charts     | INFO     | [charts] intraday: 301 raw 1-min candles
+2026-06-05 14:17:56,879 | all_charts     | INFO     | [charts] intraday: 302 raw 1-min candles
+2026-06-05 14:18:57,205 | all_charts     | INFO     | [charts] intraday: 303 raw 1-min candles
+2026-06-05 14:19:57,066 | all_charts     | INFO     | [charts] intraday: 304 raw 1-min candles
+2026-06-05 14:19:59,979 | candle_engine  | INFO     | [5min] CLOSE 14:15 | O=23323.45 H=23326.80 L=23303.70 C=23310.50 | buf=200
+2026-06-05 14:19:59,980 | paper          | INFO     | [PAPER] [14:15] Price=23310.50 | EMA25=23347.78 EMA33=23358.46 | EMA21=23341.52 EMA39=23364.87
+2026-06-05 14:19:59,980 | paper          | INFO     | [PAPER] [14:15] No crossover — no signal
+2026-06-05 14:21:01,911 | all_charts     | INFO     | [charts] intraday: 305 raw 1-min candles
+2026-06-05 14:21:57,946 | all_charts     | INFO     | [charts] intraday: 306 raw 1-min candles
+2026-06-05 14:22:57,278 | all_charts     | INFO     | [charts] intraday: 307 raw 1-min candles
+2026-06-05 14:23:56,927 | all_charts     | INFO     | [charts] intraday: 308 raw 1-min candles
+2026-06-05 14:24:57,145 | all_charts     | INFO     | [charts] intraday: 309 raw 1-min candles
+2026-06-05 14:24:59,983 | candle_engine  | INFO     | [5min] CLOSE 14:20 | O=23308.35 H=23326.50 L=23301.00 C=23324.75 | buf=200
+2026-06-05 14:24:59,984 | paper          | INFO     | [PAPER] [14:20] Price=23324.75 | EMA25=23346.01 EMA33=23356.47 | EMA21=23339.99 EMA39=23362.86
+2026-06-05 14:24:59,984 | paper          | INFO     | [PAPER] [14:20] No crossover — no signal
+2026-06-05 14:25:57,420 | all_charts     | INFO     | [charts] intraday: 310 raw 1-min candles
+2026-06-05 14:26:56,879 | all_charts     | INFO     | [charts] intraday: 311 raw 1-min candles
+2026-06-05 14:27:57,966 | all_charts     | INFO     | [charts] intraday: 312 raw 1-min candles
+2026-06-05 14:28:57,115 | all_charts     | INFO     | [charts] intraday: 313 raw 1-min candles
+2026-06-05 14:29:56,987 | all_charts     | INFO     | [charts] intraday: 314 raw 1-min candles
+2026-06-05 14:29:59,979 | candle_engine  | INFO     | [5min] CLOSE 14:25 | O=23314.80 H=23353.25 L=23314.80 C=23350.10 | buf=200
+2026-06-05 14:29:59,980 | paper          | INFO     | [PAPER] [14:25] Price=23350.10 | EMA25=23346.32 EMA33=23356.10 | EMA21=23340.91 EMA39=23362.22
+2026-06-05 14:29:59,982 | paper          | INFO     | [PAPER] [14:25] No crossover — no signal
+2026-06-05 14:30:57,092 | all_charts     | INFO     | [charts] intraday: 315 raw 1-min candles
+2026-06-05 14:31:57,239 | all_charts     | INFO     | [charts] intraday: 316 raw 1-min candles
+2026-06-05 14:32:57,047 | all_charts     | INFO     | [charts] intraday: 317 raw 1-min candles
+2026-06-05 14:33:57,118 | all_charts     | INFO     | [charts] intraday: 318 raw 1-min candles
+2026-06-05 14:34:57,337 | all_charts     | INFO     | [charts] intraday: 319 raw 1-min candles
+2026-06-05 14:34:59,986 | candle_engine  | INFO     | [5min] CLOSE 14:30 | O=23350.30 H=23365.60 L=23344.65 C=23345.40 | buf=200
+2026-06-05 14:34:59,987 | paper          | INFO     | [PAPER] [14:30] Price=23345.40 | EMA25=23346.25 EMA33=23355.47 | EMA21=23341.32 EMA39=23361.38
+2026-06-05 14:34:59,988 | paper          | INFO     | [PAPER] [14:30] No crossover — no signal
+2026-06-05 14:35:57,466 | all_charts     | INFO     | [charts] intraday: 320 raw 1-min candles
+2026-06-05 14:36:57,881 | all_charts     | INFO     | [charts] intraday: 321 raw 1-min candles
+2026-06-05 14:37:57,165 | all_charts     | INFO     | [charts] intraday: 322 raw 1-min candles
+2026-06-05 14:38:56,955 | all_charts     | INFO     | [charts] intraday: 323 raw 1-min candles
+2026-06-05 14:39:57,429 | all_charts     | INFO     | [charts] intraday: 324 raw 1-min candles
+2026-06-05 14:39:59,950 | candle_engine  | INFO     | [5min] CLOSE 14:35 | O=23359.40 H=23359.60 L=23319.35 C=23336.75 | buf=200
+2026-06-05 14:39:59,951 | paper          | INFO     | [PAPER] [14:35] Price=23336.75 | EMA25=23345.52 EMA33=23354.37 | EMA21=23340.91 EMA39=23360.15
+2026-06-05 14:39:59,952 | paper          | INFO     | [PAPER] [14:35] No crossover — no signal
+2026-06-05 14:40:57,039 | all_charts     | INFO     | [charts] intraday: 325 raw 1-min candles
+2026-06-05 14:41:57,424 | all_charts     | INFO     | [charts] intraday: 326 raw 1-min candles
+2026-06-05 14:42:57,142 | all_charts     | INFO     | [charts] intraday: 327 raw 1-min candles
+2026-06-05 14:43:56,979 | all_charts     | INFO     | [charts] intraday: 328 raw 1-min candles
+2026-06-05 14:44:57,543 | all_charts     | INFO     | [charts] intraday: 329 raw 1-min candles
+2026-06-05 14:44:59,959 | candle_engine  | INFO     | [5min] CLOSE 14:40 | O=23330.90 H=23403.40 L=23327.45 C=23397.10 | buf=200
+2026-06-05 14:44:59,960 | paper          | INFO     | [PAPER] [14:40] Price=23397.10 | EMA25=23349.49 EMA33=23356.88 | EMA21=23346.01 EMA39=23361.99
+2026-06-05 14:44:59,961 | paper          | INFO     | [PAPER] [14:40] No crossover — no signal
+2026-06-05 14:45:31,315 | all_charts     | INFO     | [charts] intraday: 330 raw 1-min candles
+2026-06-05 14:45:51,743 | all_charts     | INFO     | [charts] intraday: 330 raw 1-min candles
+2026-06-05 14:46:21,709 | all_charts     | INFO     | [charts] intraday: 330 raw 1-min candles
+2026-06-05 14:46:51,898 | all_charts     | INFO     | [charts] intraday: 331 raw 1-min candles
+2026-06-05 14:47:22,841 | all_charts     | INFO     | [charts] intraday: 331 raw 1-min candles
+2026-06-05 14:47:52,083 | all_charts     | INFO     | [charts] intraday: 332 raw 1-min candles
+2026-06-05 14:48:21,861 | all_charts     | INFO     | [charts] intraday: 332 raw 1-min candles
+2026-06-05 14:48:52,480 | all_charts     | INFO     | [charts] intraday: 333 raw 1-min candles
+2026-06-05 14:49:22,864 | all_charts     | INFO     | [charts] intraday: 333 raw 1-min candles
+2026-06-05 14:49:51,733 | all_charts     | INFO     | [charts] intraday: 334 raw 1-min candles
+2026-06-05 14:49:59,955 | candle_engine  | INFO     | [5min] CLOSE 14:45 | O=23384.25 H=23417.25 L=23365.10 C=23374.60 | buf=200
+2026-06-05 14:49:59,956 | paper          | INFO     | [PAPER] [14:45] Price=23374.60 | EMA25=23351.42 EMA33=23357.92 | EMA21=23348.61 EMA39=23362.62
+2026-06-05 14:49:59,957 | paper          | INFO     | [PAPER] [14:45] No crossover — no signal
+2026-06-05 14:50:21,636 | all_charts     | INFO     | [charts] intraday: 334 raw 1-min candles
+2026-06-05 14:50:52,171 | all_charts     | INFO     | [charts] intraday: 335 raw 1-min candles
+2026-06-05 14:51:22,099 | all_charts     | INFO     | [charts] intraday: 335 raw 1-min candles
+2026-06-05 14:51:52,391 | all_charts     | INFO     | [charts] intraday: 336 raw 1-min candles
+2026-06-05 14:52:22,681 | all_charts     | INFO     | [charts] intraday: 336 raw 1-min candles
+2026-06-05 14:52:51,779 | all_charts     | INFO     | [charts] intraday: 337 raw 1-min candles
+2026-06-05 14:53:22,011 | all_charts     | INFO     | [charts] intraday: 337 raw 1-min candles
+2026-06-05 14:53:51,942 | all_charts     | INFO     | [charts] intraday: 338 raw 1-min candles
+2026-06-05 14:54:21,925 | all_charts     | INFO     | [charts] intraday: 338 raw 1-min candles
+2026-06-05 14:54:51,966 | all_charts     | INFO     | [charts] intraday: 339 raw 1-min candles
+2026-06-05 14:54:59,965 | candle_engine  | INFO     | [5min] CLOSE 14:50 | O=23393.55 H=23394.75 L=23365.10 C=23383.35 | buf=200
+2026-06-05 14:54:59,966 | paper          | INFO     | [PAPER] [14:50] Price=23383.35 | EMA25=23353.88 EMA33=23359.42 | EMA21=23351.77 EMA39=23363.66
+2026-06-05 14:54:59,966 | paper          | INFO     | [PAPER] [14:50] No crossover — no signal
+2026-06-05 14:55:22,095 | all_charts     | INFO     | [charts] intraday: 339 raw 1-min candles
+2026-06-05 14:55:52,288 | all_charts     | INFO     | [charts] intraday: 340 raw 1-min candles
+2026-06-05 14:56:21,837 | all_charts     | INFO     | [charts] intraday: 340 raw 1-min candles
+2026-06-05 14:56:52,257 | all_charts     | INFO     | [charts] intraday: 341 raw 1-min candles
+2026-06-05 14:57:22,162 | all_charts     | INFO     | [charts] intraday: 341 raw 1-min candles
+2026-06-05 14:57:51,644 | all_charts     | INFO     | [charts] intraday: 342 raw 1-min candles
+2026-06-05 14:58:21,614 | all_charts     | INFO     | [charts] intraday: 342 raw 1-min candles
+2026-06-05 14:58:51,705 | all_charts     | INFO     | [charts] intraday: 343 raw 1-min candles
+2026-06-05 14:59:21,872 | all_charts     | INFO     | [charts] intraday: 343 raw 1-min candles
+2026-06-05 14:59:51,570 | all_charts     | INFO     | [charts] intraday: 344 raw 1-min candles
+2026-06-05 14:59:59,962 | candle_engine  | INFO     | [5min] CLOSE 14:55 | O=23379.20 H=23385.45 L=23353.65 C=23360.20 | buf=200
+2026-06-05 14:59:59,963 | paper          | INFO     | [PAPER] [14:55] Price=23360.20 | EMA25=23354.36 EMA33=23359.47 | EMA21=23352.54 EMA39=23363.49
+2026-06-05 14:59:59,963 | paper          | INFO     | [PAPER] [14:55] No crossover — no signal
+2026-06-05 15:00:21,714 | all_charts     | INFO     | [charts] intraday: 344 raw 1-min candles
+2026-06-05 15:00:51,576 | all_charts     | INFO     | [charts] intraday: 345 raw 1-min candles
+2026-06-05 15:01:21,657 | all_charts     | INFO     | [charts] intraday: 345 raw 1-min candles
+2026-06-05 15:01:51,604 | all_charts     | INFO     | [charts] intraday: 346 raw 1-min candles
+2026-06-05 15:02:21,943 | all_charts     | INFO     | [charts] intraday: 346 raw 1-min candles
+2026-06-05 15:02:51,590 | all_charts     | INFO     | [charts] intraday: 347 raw 1-min candles
+2026-06-05 15:03:21,713 | all_charts     | INFO     | [charts] intraday: 348 raw 1-min candles
+2026-06-05 15:03:51,719 | all_charts     | INFO     | [charts] intraday: 348 raw 1-min candles
+2026-06-05 15:04:21,824 | all_charts     | INFO     | [charts] intraday: 349 raw 1-min candles
+2026-06-05 15:04:53,059 | all_charts     | INFO     | [charts] intraday: 349 raw 1-min candles
+2026-06-05 15:04:59,992 | candle_engine  | INFO     | [5min] CLOSE 15:00 | O=23353.65 H=23380.75 L=23326.95 C=23360.50 | buf=200
+2026-06-05 15:04:59,993 | paper          | INFO     | [PAPER] [15:00] Price=23360.50 | EMA25=23354.84 EMA33=23359.53 | EMA21=23353.26 EMA39=23363.34
+2026-06-05 15:04:59,993 | paper          | INFO     | [PAPER] [15:00] No crossover — no signal
+2026-06-05 15:05:23,136 | all_charts     | INFO     | [charts] intraday: 350 raw 1-min candles
+2026-06-05 15:05:57,202 | all_charts     | INFO     | [charts] intraday: 350 raw 1-min candles
+2026-06-05 15:06:57,149 | all_charts     | INFO     | [charts] intraday: 351 raw 1-min candles
+2026-06-05 15:07:57,761 | all_charts     | INFO     | [charts] intraday: 352 raw 1-min candles
+2026-06-05 15:08:56,903 | all_charts     | INFO     | [charts] intraday: 353 raw 1-min candles
+2026-06-05 15:09:56,984 | all_charts     | INFO     | [charts] intraday: 354 raw 1-min candles
+2026-06-05 15:09:59,980 | candle_engine  | INFO     | [5min] CLOSE 15:05 | O=23350.20 H=23368.25 L=23348.90 C=23362.75 | buf=200
+2026-06-05 15:09:59,981 | paper          | INFO     | [PAPER] [15:05] Price=23362.75 | EMA25=23355.44 EMA33=23359.72 | EMA21=23354.12 EMA39=23363.31
+2026-06-05 15:09:59,981 | paper          | INFO     | [PAPER] [15:05] No crossover — no signal
+2026-06-05 15:10:56,953 | all_charts     | INFO     | [charts] intraday: 355 raw 1-min candles
+2026-06-05 15:11:57,037 | all_charts     | INFO     | [charts] intraday: 356 raw 1-min candles
+2026-06-05 15:12:28,072 | all_charts     | INFO     | [charts] intraday: 357 raw 1-min candles
+2026-06-05 15:12:52,901 | all_charts     | INFO     | [charts] intraday: 357 raw 1-min candles
+2026-06-05 15:13:22,820 | all_charts     | INFO     | [charts] intraday: 358 raw 1-min candles
+2026-06-05 15:13:57,258 | all_charts     | INFO     | [charts] intraday: 358 raw 1-min candles
+2026-06-05 15:14:56,928 | all_charts     | INFO     | [charts] intraday: 359 raw 1-min candles
+2026-06-05 15:14:59,984 | candle_engine  | INFO     | [5min] CLOSE 15:10 | O=23367.00 H=23369.85 L=23355.85 C=23366.15 | buf=200
+2026-06-05 15:14:59,985 | paper          | INFO     | [PAPER] [15:10] Price=23366.15 | EMA25=23356.27 EMA33=23360.09 | EMA21=23355.22 EMA39=23363.45
+2026-06-05 15:14:59,985 | paper          | INFO     | [PAPER] [15:10] No crossover — no signal
+2026-06-05 15:15:57,001 | all_charts     | INFO     | [charts] intraday: 360 raw 1-min candles
+2026-06-05 15:16:56,941 | all_charts     | INFO     | [charts] intraday: 361 raw 1-min candles
+2026-06-05 15:17:56,914 | all_charts     | INFO     | [charts] intraday: 362 raw 1-min candles
+2026-06-05 15:18:57,005 | all_charts     | INFO     | [charts] intraday: 363 raw 1-min candles
+2026-06-05 15:19:56,852 | all_charts     | INFO     | [charts] intraday: 364 raw 1-min candles
+2026-06-05 15:19:59,976 | candle_engine  | INFO     | [5min] CLOSE 15:15 | O=23364.65 H=23386.35 L=23363.50 C=23373.15 | buf=200
+2026-06-05 15:19:59,977 | paper          | INFO     | [PAPER] [15:15] Price=23373.15 | EMA25=23357.57 EMA33=23360.86 | EMA21=23356.85 EMA39=23363.93
+2026-06-05 15:19:59,977 | paper          | INFO     | [PAPER] [15:15] Outside trading hours (15:19:59.976760) — no entry
+2026-06-05 15:20:57,359 | all_charts     | INFO     | [charts] intraday: 365 raw 1-min candles
+2026-06-05 15:21:56,970 | all_charts     | INFO     | [charts] intraday: 366 raw 1-min candles
+2026-06-05 15:22:57,020 | all_charts     | INFO     | [charts] intraday: 367 raw 1-min candles
+2026-06-05 15:23:56,909 | all_charts     | INFO     | [charts] intraday: 368 raw 1-min candles
+2026-06-05 15:24:57,451 | all_charts     | INFO     | [charts] intraday: 369 raw 1-min candles
+2026-06-05 15:24:59,978 | candle_engine  | INFO     | [5min] CLOSE 15:20 | O=23368.65 H=23376.80 L=23361.65 C=23369.85 | buf=200
+2026-06-05 15:24:59,979 | paper          | INFO     | [PAPER] [15:20] Price=23369.85 | EMA25=23358.51 EMA33=23361.39 | EMA21=23358.03 EMA39=23364.23
+2026-06-05 15:24:59,980 | paper          | INFO     | [PAPER] [15:20] Outside trading hours (15:24:59.979480) — no entry
+2026-06-05 15:25:56,941 | all_charts     | INFO     | [charts] intraday: 370 raw 1-min candles
+2026-06-05 15:26:56,880 | all_charts     | INFO     | [charts] intraday: 371 raw 1-min candles
+2026-06-05 15:27:56,983 | all_charts     | INFO     | [charts] intraday: 372 raw 1-min candles
+2026-06-05 15:28:56,924 | all_charts     | INFO     | [charts] intraday: 373 raw 1-min candles
+2026-06-05 15:29:56,947 | all_charts     | INFO     | [charts] intraday: 374 raw 1-min candles
+2026-06-05 15:29:59,977 | candle_engine  | INFO     | [5min] CLOSE 15:25 | O=23374.05 H=23378.75 L=23365.55 C=23365.55 | buf=200
+2026-06-05 15:29:59,978 | paper          | INFO     | [PAPER] [15:25] Price=23365.55 | EMA25=23359.05 EMA33=23361.64 | EMA21=23358.71 EMA39=23364.29
+2026-06-05 15:29:59,978 | paper          | INFO     | [PAPER] [15:25] Outside trading hours (15:29:59.978220) — no entry
+2026-06-05 15:30:58,367 | all_charts     | INFO     | [charts] historical: 1875 raw 1-min candles
+2026-06-05 15:30:58,374 | all_charts     | INFO     | [charts] using 2026-06-04 — 375 candles
+2026-06-05 15:31:57,253 | all_charts     | INFO     | [charts] historical: 1875 raw 1-min candles
+2026-06-05 15:31:57,259 | all_charts     | INFO     | [charts] using 2026-06-04 — 375 candles
+2026-06-05 15:32:58,053 | all_charts     | INFO     | [charts] historical: 1875 raw 1-min candles
+2026-06-05 15:32:58,059 | all_charts     | INFO     | [charts] using 2026-06-04 — 375 candles
+2026-06-05 15:33:57,087 | all_charts     | INFO     | [charts] historical: 1875 raw 1-min candles
+2026-06-05 15:33:57,094 | all_charts     | INFO     | [charts] using 2026-06-04 — 375 candles
+2026-06-05 15:34:57,002 | all_charts     | INFO     | [charts] historical: 1875 raw 1-min candles
+2026-06-05 15:34:57,008 | all_charts     | INFO     | [charts] using 2026-06-04 — 375 candles
+2026-06-05 15:34:59,963 | candle_engine  | INFO     | [5min] CLOSE 15:30 | O=23374.15 H=23374.95 L=23364.25 C=23366.70 | buf=200
+2026-06-05 15:34:59,964 | paper          | INFO     | [PAPER] [15:30] Price=23366.70 | EMA25=23359.64 EMA33=23361.93 | EMA21=23359.44 EMA39=23364.41
+2026-06-05 15:34:59,964 | paper          | INFO     | [PAPER] [15:30] Outside trading hours (15:34:59.963803) — no entry
+2026-06-05 15:35:56,919 | all_charts     | INFO     | [charts] historical: 1875 raw 1-min candles
+2026-06-05 15:35:56,926 | all_charts     | INFO     | [charts] using 2026-06-04 — 375 candles
+2026-06-05 15:36:58,063 | all_charts     | INFO     | [charts] historical: 1875 raw 1-min candles
+2026-06-05 15:36:58,069 | all_charts     | INFO     | [charts] using 2026-06-04 — 375 candles
+2026-06-05 15:37:57,284 | all_charts     | INFO     | [charts] historical: 1875 raw 1-min candles
+2026-06-05 15:37:57,290 | all_charts     | INFO     | [charts] using 2026-06-04 — 375 candles
+2026-06-05 15:38:56,906 | all_charts     | INFO     | [charts] historical: 1875 raw 1-min candles
+2026-06-05 15:38:56,911 | all_charts     | INFO     | [charts] using 2026-06-04 — 375 candles
+2026-06-05 15:39:57,034 | all_charts     | INFO     | [charts] historical: 1875 raw 1-min candles
+2026-06-05 15:39:57,042 | all_charts     | INFO     | [charts] using 2026-06-04 — 375 candles
+2026-06-05 15:39:59,958 | candle_engine  | INFO     | [5min] CLOSE 15:35 | O=23366.70 H=23366.70 L=23366.70 C=23366.70 | buf=200
+2026-06-05 15:39:59,959 | paper          | INFO     | [PAPER] [15:35] Price=23366.70 | EMA25=23360.18 EMA33=23362.21 | EMA21=23360.10 EMA39=23364.53
+2026-06-05 15:39:59,960 | paper          | INFO     | [PAPER] [15:35] Outside trading hours (15:39:59.959442) — no entry
+2026-06-05 15:40:56,896 | all_charts     | INFO     | [charts] historical: 1875 raw 1-min candles
+2026-06-05 15:40:56,901 | all_charts     | INFO     | [charts] using 2026-06-04 — 375 candles
+2026-06-05 15:41:57,202 | all_charts     | INFO     | [charts] historical: 1875 raw 1-min candles
+2026-06-05 15:41:57,210 | all_charts     | INFO     | [charts] using 2026-06-04 — 375 candles
+2026-06-05 15:44:59,959 | candle_engine  | INFO     | [5min] CLOSE 15:40 | O=23366.70 H=23366.70 L=23366.70 C=23366.70 | buf=200
+2026-06-05 15:44:59,959 | paper          | INFO     | [PAPER] [15:40] Price=23366.70 | EMA25=23360.69 EMA33=23362.48 | EMA21=23360.70 EMA39=23364.64
+2026-06-05 15:44:59,960 | paper          | INFO     | [PAPER] [15:40] Outside trading hours (15:44:59.959670) — no entry
+2026-06-05 15:49:59,995 | candle_engine  | INFO     | [5min] CLOSE 15:45 | O=23366.70 H=23366.70 L=23366.70 C=23366.70 | buf=200
+2026-06-05 15:49:59,996 | paper          | INFO     | [PAPER] [15:45] Price=23366.70 | EMA25=23361.15 EMA33=23362.73 | EMA21=23361.24 EMA39=23364.74
+2026-06-05 15:49:59,996 | paper          | INFO     | [PAPER] [15:45] Outside trading hours (15:49:59.996119) — no entry

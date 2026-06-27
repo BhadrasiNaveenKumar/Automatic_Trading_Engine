@@ -1,0 +1,562 @@
+2026-06-23 09:01:07,841 | [system]        | main           | INFO     | ==============================================================
+2026-06-23 09:01:07,842 | [system]        | main           | INFO     |          NIFTY EMA ALGO � Upstox  v3.0                        
+2026-06-23 09:01:07,843 | [system]        | main           | INFO     | ==============================================================
+2026-06-23 09:01:07,843 | [system]        | main           | INFO     | -----------------------------------------------------------------
+2026-06-23 09:01:07,843 | [system]        | main           | INFO     |   MODE: DASHBOARD SERVER  (port 8080)
+2026-06-23 09:01:07,844 | [system]        | main           | INFO     | -----------------------------------------------------------------
+2026-06-23 09:01:07,888 | [ema_straddle]  | orderbook      | INFO     | Order book DB initialised at D:\software\ALGO_SETUP\data\trades.db
+2026-06-23 09:01:08,088 | [system]        | main           | INFO     | [Dashboard] No valid token — running automated login ...
+2026-06-23 09:01:08,094 | [system]        | main           | INFO     | [Dashboard] Flask starting on port 8080 ...
+2026-06-23 09:01:08,890 | [system]        | auth           | INFO     | [Auth] Secondary callback server listening on port 5001
+2026-06-23 09:01:08,891 | [system]        | auth           | INFO     | [AutoLogin] Starting headless Selenium login
+2026-06-23 09:01:08,892 | [system]        | auth           | INFO     | [AutoLogin] Auth URL: https://api.upstox.com/v2/login/authorization/dialog?response_type=code&client_id=df32cd53-b7bb-4537-96e5-bda6ac322aba&redirect_uri=http://localhost:8080/callback
+2026-06-23 09:01:08,893 | [system]        | auth           | INFO     | [AutoLogin] Expecting redirect to: http://localhost:8080/callback
+2026-06-23 09:01:09,141 | [system]        | WDM            | INFO     | ====== WebDriver manager ======
+2026-06-23 09:01:11,093 | [system]        | auth           | CRITICAL | [TokenManager] [ALERT] AUTH FAILURE: [TokenManager] No valid token — cannot build auth headers
+2026-06-23 09:01:11,095 | [system]        | auth           | CRITICAL | [FailSafe] TRIGGERED: [TokenManager] No valid token — cannot build auth headers
+2026-06-23 09:01:11,591 | [system]        | WDM            | INFO     | Get LATEST chromedriver version for google-chrome
+2026-06-23 09:01:12,276 | [system]        | WDM            | INFO     | Get LATEST chromedriver version for google-chrome
+2026-06-23 09:01:12,767 | [system]        | WDM            | INFO     | Get LATEST chromedriver version for google-chrome
+2026-06-23 09:01:12,966 | [system]        | risk           | WARNING  | [Funds] Fetch error from /v3/user/get-funds-and-margin: [TokenManager] No valid token — cannot build auth headers
+2026-06-23 09:01:12,967 | [system]        | auth           | CRITICAL | [TokenManager] [ALERT] AUTH FAILURE: [TokenManager] No valid token — cannot build auth headers
+2026-06-23 09:01:12,967 | [system]        | risk           | WARNING  | [Funds] Fetch error from /user/get-funds-and-margin: [TokenManager] No valid token — cannot build auth headers
+2026-06-23 09:01:12,972 | [system]        | trading_calendar | WARNING  | [TradingCalendar] 'holidays' package not installed — falling back to weekday-only checks (Sat/Sun blocked, but NSE holidays will NOT be detected). Run: pip install holidays
+2026-06-23 09:01:14,248 | [system]        | WDM            | INFO     | WebDriver version 149.0.7827.155 selected
+2026-06-23 09:01:14,262 | [system]        | WDM            | INFO     | Modern chrome version https://storage.googleapis.com/chrome-for-testing-public/149.0.7827.155/win32/chromedriver-win32.zip
+2026-06-23 09:01:14,263 | [system]        | WDM            | INFO     | About to download new driver from https://storage.googleapis.com/chrome-for-testing-public/149.0.7827.155/win32/chromedriver-win32.zip
+2026-06-23 09:01:15,548 | [system]        | WDM            | INFO     | Driver downloading response is 200
+2026-06-23 09:01:25,778 | [system]        | WDM            | INFO     | Get LATEST chromedriver version for google-chrome
+2026-06-23 09:01:27,228 | [system]        | WDM            | INFO     | Driver has been saved in cache [C:\Users\bhadr\.wdm\drivers\chromedriver\win64\149.0.7827.155]
+2026-06-23 09:01:29,345 | [system]        | auth           | INFO     | [AutoLogin] Browser opened — navigating to Upstox login…
+2026-06-23 09:01:32,975 | [system]        | auth           | INFO     | [AutoLogin] Step 1 — entering mobile number
+2026-06-23 09:01:33,445 | [system]        | auth           | INFO     | [AutoLogin] Mobile entered
+2026-06-23 09:01:33,703 | [system]        | auth           | INFO     | [AutoLogin] Clicked Get OTP button
+2026-06-23 09:01:35,203 | [system]        | auth           | INFO     | [AutoLogin] Step 2 — waiting for TOTP field
+2026-06-23 09:01:35,237 | [system]        | auth           | INFO     | [AutoLogin] TOTP generated (25s remaining in window)
+2026-06-23 09:01:35,653 | [system]        | auth           | INFO     | [AutoLogin] TOTP entered: 496605
+2026-06-23 09:01:36,308 | [system]        | auth           | INFO     | [AutoLogin] TOTP submitted
+2026-06-23 09:01:37,809 | [system]        | auth           | INFO     | [AutoLogin] Step 3 — entering PIN
+2026-06-23 09:01:38,236 | [system]        | auth           | INFO     | [AutoLogin] PIN entered
+2026-06-23 09:01:58,961 | [system]        | auth           | INFO     | [TokenManager] OK Token stored. Expires 23:45:00
+2026-06-23 09:01:58,962 | [system]        | auth           | INFO     | [FailSafe] Reset OK
+2026-06-23 09:01:58,966 | [system]        | auth           | INFO     | [Auth] RISK.halted cleared after successful re-login
+2026-06-23 09:01:58,972 | [system]        | auth           | INFO     | Upstox OAuth2 login OK. Token expires ~23:45
+2026-06-23 09:02:06,941 | [system]        | dashboard      | INFO     | [Engine:ema_straddle] Starting mode=paper | strategy=ema_straddle (EMA Straddle)
+2026-06-23 09:02:06,997 | [ema_straddle]  | paper          | INFO     | [PAPER] DB ready: D:\software\ALGO_SETUP\data\paper_trades.db
+2026-06-23 09:02:07,002 | [ema_straddle]  | paper          | INFO     | [PAPER] ═══════════════════════════════════════════════════
+2026-06-23 09:02:07,002 | [ema_straddle]  | paper          | INFO     | [PAPER] Starting EMA Straddle paper trading engine v4.0
+2026-06-23 09:02:07,003 | [ema_straddle]  | paper          | INFO     | [PAPER]   Strategy : EMA Straddle (EMA crossover | NIFTY Options)
+2026-06-23 09:02:07,003 | [ema_straddle]  | paper          | INFO     | [PAPER]   Indicators: EMA25/33 (buy) | EMA21/39 (sell) | 5-min
+2026-06-23 09:02:07,003 | [ema_straddle]  | paper          | INFO     | [PAPER] ═══════════════════════════════════════════════════
+2026-06-23 09:02:07,004 | [ema_straddle]  | paper          | INFO     | [PAPER] Auth/margin services already running — skipping re-init
+2026-06-23 09:02:07,244 | [system]        | dashboard      | INFO     | [Engine:st_ema] Starting mode=paper | strategy=st_ema (SuperTrend + EMA)
+2026-06-23 09:02:07,271 | [st_ema]        | paper_st_ema   | INFO     | [PAPER_ST] DB ready: D:\software\ALGO_SETUP\data\paper_trades_st_ema.db
+2026-06-23 09:02:07,276 | [st_ema]        | paper_st_ema   | WARNING  | [PAPER_ST] Recovering position: S20260621115001
+2026-06-23 09:02:08,222 | [ema_straddle]  | paper          | INFO     | [PAPER] Auto-detected expiry: 2026-06-30
+2026-06-23 09:02:08,227 | [ema_straddle]  | paper          | INFO     | [PAPER] Expiry=2026-06-30 | Capital=Rs5000000
+2026-06-23 09:02:08,228 | [system]        | candle_engine  | INFO     | [CandleEngine] Clearing strategy callbacks — 5min:0 tick:0
+2026-06-23 09:02:08,231 | [st_ema]        | strategy_st_ema | INFO     | [FUT] Contract verified via LTP: NIFTY25JUN26FUT | LTP=0.00 | Key=NSE_FO|NIFTY25JUN26FUT
+2026-06-23 09:02:08,231 | [ema_straddle]  | paper          | INFO     | [PAPER] Registered EMA Straddle callbacks on CandleEngine
+2026-06-23 09:02:08,232 | [st_ema]        | strategy_st_ema | INFO     | [FUT] Active contract cached: NIFTY25JUN26FUT | Expiry=2026-06-25 | Lot=65 | Key=NSE_FO|NIFTY25JUN26FUT | LTP=unconfirmed (REST restricted)
+2026-06-23 09:02:08,237 | [st_ema]        | paper_st_ema   | INFO     | [PAPER_ST] Recovery successful: ref=S20260621115001 | type=LONG | entry=24037.11 | sl=23436.20 | lots=10 | ema100=23956.49 | ema200=23798.82
+2026-06-23 09:02:08,238 | [st_ema]        | paper_st_ema   | INFO     | [PAPER_ST] ═══════════════════════════════════════════════════
+2026-06-23 09:02:08,239 | [st_ema]        | paper_st_ema   | INFO     | [PAPER_ST] Starting SuperTrend + EMA paper trading engine v1.0
+2026-06-23 09:02:08,239 | [st_ema]        | paper_st_ema   | INFO     | [PAPER_ST]   Strategy  : SuperTrend + EMA
+2026-06-23 09:02:08,240 | [st_ema]        | paper_st_ema   | INFO     | [PAPER_ST]   Indicators: SuperTrend(10,3) on 5-min | 100 EMA on 15-min
+2026-06-23 09:02:08,240 | [st_ema]        | paper_st_ema   | INFO     | [PAPER_ST]   Instrument: NIFTY Spot (signal) → NIFTY Futures (execution)
+2026-06-23 09:02:08,240 | [st_ema]        | paper_st_ema   | INFO     | [PAPER_ST] ═══════════════════════════════════════════════════
+2026-06-23 09:02:08,241 | [st_ema]        | paper_st_ema   | INFO     | [PAPER_ST] Capital=Rs2500000 (50% of assigned Rs5000000)
+2026-06-23 09:02:08,241 | [st_ema]        | paper_st_ema   | INFO     | [PAPER_ST] Auth/margin services already running
+2026-06-23 09:02:08,241 | [st_ema]        | paper_st_ema   | INFO     | [PAPER_ST] Active futures: NIFTY25JUN26FUT | Expiry=2026-06-25 | Lot=65
+2026-06-23 09:02:08,242 | [system]        | candle_engine  | INFO     | [CandleEngine] Clearing strategy callbacks — 5min:1 tick:1
+2026-06-23 09:02:08,242 | [st_ema]        | paper_st_ema   | INFO     | [PAPER_ST] Registered SuperTrend+EMA callbacks on CandleEngine
+2026-06-23 09:02:08,390 | [system]        | candle_engine  | INFO     | [CandleEngine] [Warmup] Historical seed: 375 prior-day 5-min bars
+2026-06-23 09:02:08,540 | [system]        | candle_engine  | INFO     | [CandleEngine] [Warmup] Fetched 375 intraday 1-min bars (up to 15:29)
+2026-06-23 09:02:08,581 | [system]        | candle_engine  | INFO     | [CandleEngine] [Warmup] Today completed 5-min bars: 75 | current window starts: N/A
+2026-06-23 09:02:08,582 | [system]        | candle_engine  | INFO     | [CandleEngine] [Warmup] EMA buffer loaded: 200 5-min closes total
+2026-06-23 09:02:08,582 | [system]        | candle_engine  | INFO     | [CandleEngine] [Warmup] Complete: 200 5-min closes | market=False | partial_bars=0
+2026-06-23 09:02:08,584 | [system]        | candle_engine  | INFO     | [CandleEngine] Boundary thread started
+2026-06-23 09:02:08,585 | [system]        | candle_engine  | INFO     | [CandleEngine] Started (boundary thread running)
+2026-06-23 09:02:08,586 | [ema_straddle]  | paper          | INFO     | [PAPER] Running (event-driven). Waiting for 5-min candle closes…
+2026-06-23 09:02:09,012 | [system]        | candle_engine  | INFO     | [CandleEngine] [Warmup] Historical seed: 375 prior-day 5-min bars
+2026-06-23 09:02:09,143 | [system]        | candle_engine  | INFO     | [CandleEngine] [Warmup] Fetched 375 intraday 1-min bars (up to 15:29)
+2026-06-23 09:02:09,164 | [system]        | candle_engine  | INFO     | [CandleEngine] [Warmup] Today completed 5-min bars: 75 | current window starts: N/A
+2026-06-23 09:02:09,164 | [system]        | candle_engine  | INFO     | [CandleEngine] [Warmup] EMA buffer loaded: 200 5-min closes total
+2026-06-23 09:02:09,165 | [system]        | candle_engine  | INFO     | [CandleEngine] [Warmup] Complete: 200 5-min closes | market=False | partial_bars=0
+2026-06-23 09:02:09,166 | [system]        | candle_engine  | INFO     | [CandleEngine] Already running — start() ignored (idempotent)
+2026-06-23 09:02:09,166 | [st_ema]        | paper_st_ema   | INFO     | [PAPER_ST] CandleEngine has 0 completed 5-min bars in buffer
+2026-06-23 09:02:09,431 | [st_ema]        | paper_st_ema   | INFO     | [PAPER_ST] Fetched 900 additional bars from REST to prime indicators
+2026-06-23 09:02:09,444 | [st_ema]        | strategy_st_ema | INFO     | [ST_EMA] Warmup complete: 620 bars replayed | ST=READY (lower=24042.68 upper=24129.62) | EMA100(15m)=24025.64 | EMA200(15m)=23888.06
+2026-06-23 09:02:09,444 | [st_ema]        | paper_st_ema   | INFO     | [PAPER_ST] Indicator prime complete — 620 bars replayed | ST=READY | EMA100(15m)=READY | EMA200(15m)=READY
+2026-06-23 09:02:09,447 | [st_ema]        | paper_st_ema   | INFO     | [PAPER_ST] Running (event-driven). Waiting for 5-min candle closes…
+2026-06-23 09:02:13,245 | [system]        | charts         | INFO     | [charts] background updater started
+2026-06-23 09:02:14,232 | [system]        | charts         | INFO     | [charts] backfill NIFTY_SPOT: 2250 candles stored
+2026-06-23 09:02:17,003 | [system]        | charts         | INFO     | [charts] current-month NIFTY future: NIFTY FUT 30 JUN 26 (expiry 2026-06-30, key=NSE_FO|62329)
+2026-06-23 09:02:18,044 | [system]        | charts         | INFO     | [charts] backfill NIFTY_FUT: 2250 candles stored
+2026-06-23 09:02:44,821 | [system]        | auth           | INFO     | [AutoLogin] PIN submitted — waiting for OAuth2 redirect…
+2026-06-23 09:02:44,822 | [system]        | auth           | INFO     | [AutoLogin] Token already stored by dashboard /callback — login complete
+2026-06-23 09:02:47,966 | [system]        | auth           | INFO     | [AutoLogin] OK Token was stored by /callback route — skipping exchange_code()
+2026-06-23 09:02:47,967 | [system]        | auth           | INFO     | [AutoLogin] OK Automated login complete. Token expires ~23:45
+2026-06-23 09:02:49,418 | [system]        | main           | INFO     | [Dashboard] Automated login OK
+2026-06-23 09:02:49,419 | [system]        | auth           | INFO     | [Scheduler] Automated re-login in 85631s (08:50)
+2026-06-23 09:02:49,419 | [system]        | auth           | INFO     | [Scheduler] Daily automated re-login scheduled at 08:50
+2026-06-23 09:02:49,421 | [system]        | auth           | INFO     | [ProactiveRefresh] Started — refreshes at -15min before expiry
+2026-06-23 09:02:49,421 | [system]        | auth           | INFO     | [ProactiveRefresh] Thread started
+2026-06-23 09:02:49,540 | [system]        | risk           | INFO     | [Funds] Initial fetch: available_margin=Rs-708
+2026-06-23 09:02:49,568 | [system]        | risk           | INFO     | [Funds] Background refresh thread started (every 30s)
+2026-06-23 09:02:49,568 | [system]        | risk           | INFO     | [Funds] Background margin refresh thread started
+2026-06-23 09:02:49,719 | [system]        | candle_engine  | INFO     | [CandleEngine] [Warmup] Historical seed: 375 prior-day 5-min bars
+2026-06-23 09:02:49,831 | [system]        | candle_engine  | INFO     | [CandleEngine] [Warmup] Fetched 375 intraday 1-min bars (up to 15:29)
+2026-06-23 09:02:49,853 | [system]        | candle_engine  | INFO     | [CandleEngine] [Warmup] Today completed 5-min bars: 75 | current window starts: N/A
+2026-06-23 09:02:49,853 | [system]        | candle_engine  | INFO     | [CandleEngine] [Warmup] EMA buffer loaded: 200 5-min closes total
+2026-06-23 09:02:49,854 | [system]        | candle_engine  | INFO     | [CandleEngine] [Warmup] Complete: 200 5-min closes | market=False | partial_bars=0
+2026-06-23 09:02:49,855 | [system]        | main           | INFO     | CandleEngine warmup complete: 200 5-min closes loaded
+2026-06-23 09:02:49,856 | [system]        | candle_engine  | INFO     | [CandleEngine] Already running — start() ignored (idempotent)
+2026-06-23 09:02:49,857 | [ema_straddle]  | live           | INFO     | [WS-Tick] Thread started (SDK mode)
+2026-06-23 09:02:49,857 | [system]        | main           | INFO     | [Dashboard] WS tick thread started (SDK - MarketDataStreamerV3)
+2026-06-23 09:02:49,859 | [system]        | main           | INFO     | [Dashboard] Full initialisation complete — algo is live
+2026-06-23 09:02:51,085 | [system]        | websocket      | INFO     | Websocket connected
+2026-06-23 09:02:51,085 | [system]        | websocket      | ERROR    | error from callback <bound method MarketDataStreamerV3.handle_open of <upstox_client.feeder.market_data_streamer_v3.MarketDataStreamerV3 object at 0x000002C637DC8EC0>>: WebSocket is not open.
+2026-06-23 09:02:51,086 | [system]        | websocket      | ERROR    | 'NoneType' object has no attribute 'sock' - goodbye
+2026-06-23 09:02:51,086 | [ema_straddle]  | live           | WARNING  | [WS-Tick] SDK connection closed (code=None)
+2026-06-23 09:02:56,612 | [system]        | websocket      | INFO     | Websocket connected
+2026-06-23 09:02:56,612 | [system]        | websocket      | ERROR    | error from callback <bound method MarketDataStreamerV3.handle_open of <upstox_client.feeder.market_data_streamer_v3.MarketDataStreamerV3 object at 0x000002C637DD11D0>>: WebSocket is not open.
+2026-06-23 09:02:56,613 | [system]        | websocket      | ERROR    | 'NoneType' object has no attribute 'sock' - goodbye
+2026-06-23 09:02:56,613 | [ema_straddle]  | live           | WARNING  | [WS-Tick] SDK connection closed (code=None)
+2026-06-23 09:03:01,299 | [system]        | websocket      | INFO     | Websocket connected
+2026-06-23 09:03:01,300 | [system]        | websocket      | ERROR    | error from callback <bound method MarketDataStreamerV3.handle_open of <upstox_client.feeder.market_data_streamer_v3.MarketDataStreamerV3 object at 0x000002C637DD2350>>: WebSocket is not open.
+2026-06-23 09:03:01,300 | [system]        | websocket      | ERROR    | 'NoneType' object has no attribute 'sock' - goodbye
+2026-06-23 09:03:01,300 | [ema_straddle]  | live           | WARNING  | [WS-Tick] SDK connection closed (code=None)
+2026-06-23 09:03:01,711 | [system]        | dashboard      | INFO     | [Strategy] st_ema active=False
+2026-06-23 09:03:04,427 | [system]        | dashboard      | INFO     | [Strategy] ema_straddle active=False
+2026-06-23 09:03:04,455 | [system]        | candle_engine  | INFO     | [CandleEngine] Stopped
+2026-06-23 09:03:04,455 | [st_ema]        | paper_st_ema   | INFO     | [PAPER_ST] Engine stopped
+2026-06-23 09:03:04,504 | [system]        | candle_engine  | INFO     | [CandleEngine] Boundary thread stopped
+2026-06-23 09:03:06,234 | [system]        | websocket      | INFO     | Websocket connected
+2026-06-23 09:03:06,235 | [system]        | websocket      | ERROR    | error from callback <bound method MarketDataStreamerV3.handle_open of <upstox_client.feeder.market_data_streamer_v3.MarketDataStreamerV3 object at 0x000002C636CAC050>>: WebSocket is not open.
+2026-06-23 09:03:06,235 | [system]        | websocket      | ERROR    | 'NoneType' object has no attribute 'sock' - goodbye
+2026-06-23 09:03:06,236 | [ema_straddle]  | live           | WARNING  | [WS-Tick] SDK connection closed (code=None)
+2026-06-23 09:03:06,751 | [system]        | dashboard      | INFO     | [Strategy] ema_straddle active=True
+2026-06-23 09:03:08,615 | [system]        | candle_engine  | INFO     | [CandleEngine] Stopped
+2026-06-23 09:03:08,616 | [ema_straddle]  | paper          | INFO     | [PAPER] Engine stopped
+2026-06-23 09:03:09,584 | [system]        | dashboard      | INFO     | [Strategy] st_ema active=True
+2026-06-23 09:03:11,546 | [system]        | websocket      | INFO     | Websocket connected
+2026-06-23 09:03:11,547 | [system]        | websocket      | ERROR    | error from callback <bound method MarketDataStreamerV3.handle_open of <upstox_client.feeder.market_data_streamer_v3.MarketDataStreamerV3 object at 0x000002C636CAC770>>: WebSocket is not open.
+2026-06-23 09:03:11,547 | [system]        | websocket      | ERROR    | 'NoneType' object has no attribute 'sock' - goodbye
+2026-06-23 09:03:11,548 | [ema_straddle]  | live           | WARNING  | [WS-Tick] SDK connection closed (code=None)
+2026-06-23 09:03:16,468 | [system]        | websocket      | INFO     | Websocket connected
+2026-06-23 09:03:16,468 | [system]        | websocket      | ERROR    | error from callback <bound method MarketDataStreamerV3.handle_open of <upstox_client.feeder.market_data_streamer_v3.MarketDataStreamerV3 object at 0x000002C637DE9010>>: WebSocket is not open.
+2026-06-23 09:03:16,469 | [system]        | websocket      | ERROR    | 'NoneType' object has no attribute 'sock' - goodbye
+2026-06-23 09:03:16,469 | [ema_straddle]  | live           | WARNING  | [WS-Tick] SDK connection closed (code=None)
+2026-06-23 09:03:21,378 | [system]        | websocket      | INFO     | Websocket connected
+2026-06-23 09:03:21,379 | [system]        | websocket      | ERROR    | error from callback <bound method MarketDataStreamerV3.handle_open of <upstox_client.feeder.market_data_streamer_v3.MarketDataStreamerV3 object at 0x000002C637DB56A0>>: WebSocket is not open.
+2026-06-23 09:03:21,379 | [system]        | websocket      | ERROR    | 'NoneType' object has no attribute 'sock' - goodbye
+2026-06-23 09:03:21,379 | [ema_straddle]  | live           | WARNING  | [WS-Tick] SDK connection closed (code=None)
+2026-06-23 09:03:26,308 | [system]        | websocket      | INFO     | Websocket connected
+2026-06-23 09:03:26,309 | [system]        | websocket      | ERROR    | error from callback <bound method MarketDataStreamerV3.handle_open of <upstox_client.feeder.market_data_streamer_v3.MarketDataStreamerV3 object at 0x000002C637DB5F20>>: WebSocket is not open.
+2026-06-23 09:03:26,309 | [system]        | websocket      | ERROR    | 'NoneType' object has no attribute 'sock' - goodbye
+2026-06-23 09:03:26,309 | [ema_straddle]  | live           | WARNING  | [WS-Tick] SDK connection closed (code=None)
+2026-06-23 09:03:31,169 | [system]        | websocket      | INFO     | Websocket connected
+2026-06-23 09:03:31,170 | [system]        | websocket      | ERROR    | error from callback <bound method MarketDataStreamerV3.handle_open of <upstox_client.feeder.market_data_streamer_v3.MarketDataStreamerV3 object at 0x000002C637F4C250>>: WebSocket is not open.
+2026-06-23 09:03:31,170 | [system]        | websocket      | ERROR    | 'NoneType' object has no attribute 'sock' - goodbye
+2026-06-23 09:03:31,171 | [ema_straddle]  | live           | WARNING  | [WS-Tick] SDK connection closed (code=None)
+2026-06-23 09:03:36,290 | [system]        | websocket      | INFO     | Websocket connected
+2026-06-23 09:03:36,291 | [system]        | websocket      | ERROR    | error from callback <bound method MarketDataStreamerV3.handle_open of <upstox_client.feeder.market_data_streamer_v3.MarketDataStreamerV3 object at 0x000002C637F4CF50>>: WebSocket is not open.
+2026-06-23 09:03:36,291 | [system]        | websocket      | ERROR    | 'NoneType' object has no attribute 'sock' - goodbye
+2026-06-23 09:03:36,291 | [ema_straddle]  | live           | WARNING  | [WS-Tick] SDK connection closed (code=None)
+2026-06-23 09:03:41,278 | [system]        | websocket      | INFO     | Websocket connected
+2026-06-23 09:03:41,279 | [system]        | websocket      | ERROR    | error from callback <bound method MarketDataStreamerV3.handle_open of <upstox_client.feeder.market_data_streamer_v3.MarketDataStreamerV3 object at 0x000002C637DE4F50>>: WebSocket is not open.
+2026-06-23 09:03:41,279 | [system]        | websocket      | ERROR    | 'NoneType' object has no attribute 'sock' - goodbye
+2026-06-23 09:03:41,279 | [ema_straddle]  | live           | WARNING  | [WS-Tick] SDK connection closed (code=None)
+2026-06-23 09:03:46,304 | [system]        | websocket      | INFO     | Websocket connected
+2026-06-23 09:03:46,305 | [system]        | websocket      | ERROR    | error from callback <bound method MarketDataStreamerV3.handle_open of <upstox_client.feeder.market_data_streamer_v3.MarketDataStreamerV3 object at 0x000002C637F2DE50>>: WebSocket is not open.
+2026-06-23 09:03:46,306 | [system]        | websocket      | ERROR    | 'NoneType' object has no attribute 'sock' - goodbye
+2026-06-23 09:03:46,307 | [ema_straddle]  | live           | WARNING  | [WS-Tick] SDK connection closed (code=None)
+2026-06-23 09:03:51,272 | [system]        | websocket      | INFO     | Websocket connected
+2026-06-23 09:03:51,272 | [system]        | websocket      | ERROR    | error from callback <bound method MarketDataStreamerV3.handle_open of <upstox_client.feeder.market_data_streamer_v3.MarketDataStreamerV3 object at 0x000002C637FF0D70>>: WebSocket is not open.
+2026-06-23 09:03:51,273 | [system]        | websocket      | ERROR    | 'NoneType' object has no attribute 'sock' - goodbye
+2026-06-23 09:03:51,273 | [ema_straddle]  | live           | WARNING  | [WS-Tick] SDK connection closed (code=None)
+2026-06-23 09:03:58,475 | [system]        | websocket      | INFO     | Websocket connected
+2026-06-23 09:03:58,476 | [system]        | websocket      | ERROR    | error from callback <bound method MarketDataStreamerV3.handle_open of <upstox_client.feeder.market_data_streamer_v3.MarketDataStreamerV3 object at 0x000002C636CEC210>>: WebSocket is not open.
+2026-06-23 09:03:58,476 | [system]        | websocket      | ERROR    | 'NoneType' object has no attribute 'sock' - goodbye
+2026-06-23 09:03:58,477 | [ema_straddle]  | live           | WARNING  | [WS-Tick] SDK connection closed (code=None)
+2026-06-23 09:04:01,310 | [system]        | websocket      | INFO     | Websocket connected
+2026-06-23 09:04:01,311 | [system]        | websocket      | ERROR    | error from callback <bound method MarketDataStreamerV3.handle_open of <upstox_client.feeder.market_data_streamer_v3.MarketDataStreamerV3 object at 0x000002C637DEC940>>: WebSocket is not open.
+2026-06-23 09:04:01,311 | [system]        | websocket      | ERROR    | 'NoneType' object has no attribute 'sock' - goodbye
+2026-06-23 09:04:01,312 | [ema_straddle]  | live           | WARNING  | [WS-Tick] SDK connection closed (code=None)
+2026-06-23 09:04:06,516 | [ema_straddle]  | live           | WARNING  | [WS-Tick] SDK error: Handshake status 403 Forbidden -+-+- {'date': 'Tue, 23 Jun 2026 03:34:06 GMT', 'transfer-encoding': 'chunked', 'connecti
+2026-06-23 09:04:06,517 | [system]        | websocket      | ERROR    | Handshake status 403 Forbidden -+-+- {'date': 'Tue, 23 Jun 2026 03:34:06 GMT', 'transfer-encoding': 'chunked', 'connection': 'keep-alive'} -+-+- None - goodbye
+2026-06-23 09:04:06,517 | [ema_straddle]  | live           | WARNING  | [WS-Tick] SDK connection closed (code=None)
+2026-06-23 09:04:10,721 | [ema_straddle]  | live           | WARNING  | [WS-Tick] 403 received (1 time(s)) — switching to REST LTP poll. Register a static IP in Upstox My Apps to restore WebSocket.
+2026-06-23 09:04:10,721 | [ema_straddle]  | live           | INFO     | [WS-Tick] Switching to REST LTP poll (1s interval) — WS blocked by 403. Register static IP in Upstox My Apps to enable WebSocket for live trading.
+2026-06-23 09:04:11,378 | [system]        | websocket      | INFO     | Websocket connected
+2026-06-23 09:04:11,378 | [system]        | websocket      | ERROR    | error from callback <bound method MarketDataStreamerV3.handle_open of <upstox_client.feeder.market_data_streamer_v3.MarketDataStreamerV3 object at 0x000002C636CC0650>>: WebSocket is not open.
+2026-06-23 09:04:11,378 | [system]        | websocket      | ERROR    | 'NoneType' object has no attribute 'sock' - goodbye
+2026-06-23 09:04:11,379 | [ema_straddle]  | live           | WARNING  | [WS-Tick] SDK connection closed (code=None)
+2026-06-23 09:04:17,432 | [system]        | dashboard      | INFO     | [Engine:ema_straddle] Starting mode=paper | strategy=ema_straddle (EMA Straddle)
+2026-06-23 09:04:17,440 | [ema_straddle]  | paper          | INFO     | [PAPER] DB ready: D:\software\ALGO_SETUP\data\paper_trades.db
+2026-06-23 09:04:17,444 | [ema_straddle]  | paper          | INFO     | [PAPER] ═══════════════════════════════════════════════════
+2026-06-23 09:04:17,444 | [ema_straddle]  | paper          | INFO     | [PAPER] Starting EMA Straddle paper trading engine v4.0
+2026-06-23 09:04:17,445 | [ema_straddle]  | paper          | INFO     | [PAPER]   Strategy : EMA Straddle (EMA crossover | NIFTY Options)
+2026-06-23 09:04:17,445 | [ema_straddle]  | paper          | INFO     | [PAPER]   Indicators: EMA25/33 (buy) | EMA21/39 (sell) | 5-min
+2026-06-23 09:04:17,445 | [ema_straddle]  | paper          | INFO     | [PAPER] ═══════════════════════════════════════════════════
+2026-06-23 09:04:17,445 | [ema_straddle]  | paper          | INFO     | [PAPER] Auth/margin services already running — skipping re-init
+2026-06-23 09:04:17,688 | [system]        | dashboard      | INFO     | [Engine:st_ema] Starting mode=paper | strategy=st_ema (SuperTrend + EMA)
+2026-06-23 09:04:17,695 | [st_ema]        | paper_st_ema   | INFO     | [PAPER_ST] DB ready: D:\software\ALGO_SETUP\data\paper_trades_st_ema.db
+2026-06-23 09:04:17,700 | [st_ema]        | paper_st_ema   | WARNING  | [PAPER_ST] Recovering position: S20260621115001
+2026-06-23 09:04:17,736 | [st_ema]        | paper_st_ema   | INFO     | [PAPER_ST] Recovery successful: ref=S20260621115001 | type=LONG | entry=24037.11 | sl=23436.20 | lots=10 | ema100=23956.49 | ema200=23798.82
+2026-06-23 09:04:17,736 | [st_ema]        | paper_st_ema   | INFO     | [PAPER_ST] ═══════════════════════════════════════════════════
+2026-06-23 09:04:17,737 | [st_ema]        | paper_st_ema   | INFO     | [PAPER_ST] Starting SuperTrend + EMA paper trading engine v1.0
+2026-06-23 09:04:17,737 | [st_ema]        | paper_st_ema   | INFO     | [PAPER_ST]   Strategy  : SuperTrend + EMA
+2026-06-23 09:04:17,737 | [st_ema]        | paper_st_ema   | INFO     | [PAPER_ST]   Indicators: SuperTrend(10,3) on 5-min | 100 EMA on 15-min
+2026-06-23 09:04:17,738 | [st_ema]        | paper_st_ema   | INFO     | [PAPER_ST]   Instrument: NIFTY Spot (signal) → NIFTY Futures (execution)
+2026-06-23 09:04:17,738 | [st_ema]        | paper_st_ema   | INFO     | [PAPER_ST] ═══════════════════════════════════════════════════
+2026-06-23 09:04:17,738 | [st_ema]        | paper_st_ema   | INFO     | [PAPER_ST] Capital=Rs2500000 (50% of assigned Rs5000000)
+2026-06-23 09:04:17,738 | [st_ema]        | paper_st_ema   | INFO     | [PAPER_ST] Auth/margin services already running
+2026-06-23 09:04:17,739 | [st_ema]        | paper_st_ema   | INFO     | [PAPER_ST] Active futures: NIFTY25JUN26FUT | Expiry=2026-06-25 | Lot=65
+2026-06-23 09:04:17,739 | [system]        | candle_engine  | INFO     | [CandleEngine] Clearing strategy callbacks — 5min:0 tick:0
+2026-06-23 09:04:17,739 | [st_ema]        | paper_st_ema   | INFO     | [PAPER_ST] Registered SuperTrend+EMA callbacks on CandleEngine
+2026-06-23 09:04:17,873 | [system]        | candle_engine  | INFO     | [CandleEngine] [Warmup] Historical seed: 375 prior-day 5-min bars
+2026-06-23 09:04:18,033 | [system]        | candle_engine  | INFO     | [CandleEngine] [Warmup] Fetched 375 intraday 1-min bars (up to 15:29)
+2026-06-23 09:04:18,059 | [system]        | candle_engine  | INFO     | [CandleEngine] [Warmup] Today completed 5-min bars: 75 | current window starts: N/A
+2026-06-23 09:04:18,060 | [system]        | candle_engine  | INFO     | [CandleEngine] [Warmup] EMA buffer loaded: 200 5-min closes total
+2026-06-23 09:04:18,060 | [system]        | candle_engine  | INFO     | [CandleEngine] [Warmup] Complete: 200 5-min closes | market=False | partial_bars=0
+2026-06-23 09:04:18,062 | [system]        | candle_engine  | INFO     | [CandleEngine] Boundary thread started
+2026-06-23 09:04:18,063 | [system]        | candle_engine  | INFO     | [CandleEngine] Started (boundary thread running)
+2026-06-23 09:04:18,063 | [st_ema]        | paper_st_ema   | INFO     | [PAPER_ST] CandleEngine has 0 completed 5-min bars in buffer
+2026-06-23 09:04:18,370 | [st_ema]        | paper_st_ema   | INFO     | [PAPER_ST] Fetched 900 additional bars from REST to prime indicators
+2026-06-23 09:04:18,374 | [st_ema]        | strategy_st_ema | INFO     | [ST_EMA] Warmup complete: 620 bars replayed | ST=READY (lower=24042.68 upper=24129.62) | EMA100(15m)=24025.64 | EMA200(15m)=23888.06
+2026-06-23 09:04:18,374 | [st_ema]        | paper_st_ema   | INFO     | [PAPER_ST] Indicator prime complete — 620 bars replayed | ST=READY | EMA100(15m)=READY | EMA200(15m)=READY
+2026-06-23 09:04:18,377 | [st_ema]        | paper_st_ema   | INFO     | [PAPER_ST] Running (event-driven). Waiting for 5-min candle closes…
+2026-06-23 09:04:18,410 | [ema_straddle]  | paper          | INFO     | [PAPER] Auto-detected expiry: 2026-06-30
+2026-06-23 09:04:18,418 | [ema_straddle]  | paper          | INFO     | [PAPER] Expiry=2026-06-30 | Capital=Rs5000000
+2026-06-23 09:04:18,419 | [system]        | candle_engine  | INFO     | [CandleEngine] Clearing strategy callbacks — 5min:1 tick:1
+2026-06-23 09:04:18,419 | [ema_straddle]  | paper          | INFO     | [PAPER] Registered EMA Straddle callbacks on CandleEngine
+2026-06-23 09:04:18,419 | [ema_straddle]  | paper          | INFO     | [PAPER] CandleEngine already running — skipping re-start
+2026-06-23 09:04:18,421 | [ema_straddle]  | paper          | INFO     | [PAPER] Running (event-driven). Waiting for 5-min candle closes…
+2026-06-23 09:05:00,035 | [system]        | candle_engine  | INFO     | [5min] CLOSE 09:00 | O=24116.65 H=24118.45 L=24080.15 C=24086.30 | buf=200
+2026-06-23 09:05:00,075 | [ema_straddle]  | paper          | INFO     | [PAPER][EMA_Straddle] [09:00] Price=24086.30 | BUY-EMAs: 25=24114.51 33=24117.36 | SELL-EMAs: 21=24112.60 39=24118.92
+2026-06-23 09:05:00,075 | [ema_straddle]  | paper          | INFO     | [PAPER] [09:00] Outside trading hours (09:05:00.035911) — no entry
+2026-06-23 09:09:59,966 | [system]        | candle_engine  | INFO     | [5min] CLOSE 09:05 | O=24086.30 H=24086.40 L=24054.80 C=24071.30 | buf=200
+2026-06-23 09:09:59,968 | [ema_straddle]  | paper          | INFO     | [PAPER][EMA_Straddle] [09:05] Price=24071.30 | BUY-EMAs: 25=24111.19 33=24114.65 | SELL-EMAs: 21=24108.84 39=24116.54
+2026-06-23 09:09:59,968 | [ema_straddle]  | paper          | INFO     | [PAPER] [09:05] Outside trading hours (09:09:59.967709) — no entry
+2026-06-23 09:14:59,989 | [system]        | candle_engine  | INFO     | [5min] CLOSE 09:10 | O=24071.30 H=24071.30 L=24071.30 C=24071.30 | buf=200
+2026-06-23 09:14:59,990 | [ema_straddle]  | paper          | INFO     | [PAPER][EMA_Straddle] [09:10] Price=24071.30 | BUY-EMAs: 25=24108.12 33=24112.10 | SELL-EMAs: 21=24105.43 39=24114.28
+2026-06-23 09:14:59,991 | [ema_straddle]  | paper          | INFO     | [PAPER] [09:10] Outside trading hours (09:14:59.990647) — no entry
+2026-06-23 09:19:59,981 | [system]        | candle_engine  | INFO     | [5min] CLOSE 09:15 | O=24071.30 H=24081.15 L=24041.35 C=24075.75 | buf=200
+2026-06-23 09:19:59,983 | [ema_straddle]  | paper          | INFO     | [PAPER][EMA_Straddle] [09:15] Price=24075.75 | BUY-EMAs: 25=24105.63 33=24109.96 | SELL-EMAs: 21=24102.73 39=24112.35
+2026-06-23 09:19:59,984 | [ema_straddle]  | paper          | INFO     | [PAPER] [09:15] Outside trading hours (09:19:59.982905) — no entry
+2026-06-23 09:24:59,989 | [system]        | candle_engine  | INFO     | [5min] CLOSE 09:20 | O=24066.05 H=24094.85 L=24066.05 C=24086.55 | buf=200
+2026-06-23 09:24:59,990 | [ema_straddle]  | paper          | INFO     | [PAPER][EMA_Straddle] [09:20] Price=24086.55 | BUY-EMAs: 25=24104.16 33=24108.59 | SELL-EMAs: 21=24101.26 39=24111.06
+2026-06-23 09:24:59,992 | [ema_straddle]  | paper          | INFO     | [PAPER] [09:20] Outside trading hours (09:24:59.989833) — no entry
+2026-06-23 09:29:59,972 | [system]        | candle_engine  | INFO     | [5min] CLOSE 09:25 | O=24091.95 H=24093.10 L=24081.40 C=24088.10 | buf=200
+2026-06-23 09:29:59,973 | [ema_straddle]  | paper          | INFO     | [PAPER][EMA_Straddle] [09:25] Price=24088.10 | BUY-EMAs: 25=24102.93 33=24107.38 | SELL-EMAs: 21=24100.06 39=24109.91
+2026-06-23 09:29:59,973 | [ema_straddle]  | paper          | INFO     | [PAPER] [09:25] Outside trading hours (09:29:59.973094) — no entry
+2026-06-23 09:33:25,347 | [system]        | dashboard      | INFO     | [Strategy] st_ema active=False
+2026-06-23 09:33:26,807 | [system]        | dashboard      | INFO     | [Strategy] st_ema active=True
+2026-06-23 09:33:27,685 | [system]        | dashboard      | INFO     | [Engine:st_ema] Starting mode=paper | strategy=st_ema (SuperTrend + EMA)
+2026-06-23 09:33:27,694 | [st_ema]        | paper_st_ema   | INFO     | [PAPER_ST] DB ready: D:\software\ALGO_SETUP\data\paper_trades_st_ema.db
+2026-06-23 09:33:27,702 | [st_ema]        | paper_st_ema   | WARNING  | [PAPER_ST] Recovering position: S20260621115001
+2026-06-23 09:33:27,703 | [st_ema]        | paper_st_ema   | INFO     | [PAPER_ST] Recovery successful: ref=S20260621115001 | type=LONG | entry=24037.11 | sl=23436.20 | lots=10 | ema100=23956.49 | ema200=23798.82
+2026-06-23 09:33:27,703 | [st_ema]        | paper_st_ema   | INFO     | [PAPER_ST] ═══════════════════════════════════════════════════
+2026-06-23 09:33:27,704 | [st_ema]        | paper_st_ema   | INFO     | [PAPER_ST] Starting SuperTrend + EMA paper trading engine v1.0
+2026-06-23 09:33:27,704 | [st_ema]        | paper_st_ema   | INFO     | [PAPER_ST]   Strategy  : SuperTrend + EMA
+2026-06-23 09:33:27,704 | [st_ema]        | paper_st_ema   | INFO     | [PAPER_ST]   Indicators: SuperTrend(10,3) on 5-min | 100 EMA on 15-min
+2026-06-23 09:33:27,704 | [st_ema]        | paper_st_ema   | INFO     | [PAPER_ST]   Instrument: NIFTY Spot (signal) → NIFTY Futures (execution)
+2026-06-23 09:33:27,704 | [st_ema]        | paper_st_ema   | INFO     | [PAPER_ST] ═══════════════════════════════════════════════════
+2026-06-23 09:33:27,705 | [st_ema]        | paper_st_ema   | INFO     | [PAPER_ST] Capital=Rs2500000 (50% of assigned Rs5000000)
+2026-06-23 09:33:27,705 | [st_ema]        | paper_st_ema   | INFO     | [PAPER_ST] Auth/margin services already running
+2026-06-23 09:33:27,705 | [st_ema]        | paper_st_ema   | INFO     | [PAPER_ST] Active futures: NIFTY25JUN26FUT | Expiry=2026-06-25 | Lot=65
+2026-06-23 09:33:27,705 | [system]        | candle_engine  | INFO     | [CandleEngine] Clearing strategy callbacks — 5min:1 tick:1
+2026-06-23 09:33:27,705 | [st_ema]        | paper_st_ema   | INFO     | [PAPER_ST] Registered SuperTrend+EMA callbacks on CandleEngine
+2026-06-23 09:33:27,706 | [st_ema]        | paper_st_ema   | INFO     | [PAPER_ST] CandleEngine already running
+2026-06-23 09:33:27,706 | [st_ema]        | paper_st_ema   | INFO     | [PAPER_ST] CandleEngine has 6 completed 5-min bars in buffer
+2026-06-23 09:33:27,919 | [st_ema]        | paper_st_ema   | INFO     | [PAPER_ST] Fetched 900 additional bars from REST to prime indicators
+2026-06-23 09:33:27,925 | [st_ema]        | strategy_st_ema | INFO     | [ST_EMA] Warmup complete: 620 bars replayed | ST=READY (lower=24030.19 upper=24144.31) | EMA100(15m)=24027.02 | EMA200(15m)=23885.66
+2026-06-23 09:33:27,926 | [st_ema]        | paper_st_ema   | INFO     | [PAPER_ST] Indicator prime complete — 620 bars replayed | ST=READY | EMA100(15m)=READY | EMA200(15m)=READY
+2026-06-23 09:33:27,929 | [st_ema]        | paper_st_ema   | INFO     | [PAPER_ST] Running (event-driven). Waiting for 5-min candle closes…
+2026-06-23 09:33:37,403 | [system]        | dashboard      | INFO     | [Strategy] ema_straddle active=False
+2026-06-23 09:33:38,488 | [system]        | candle_engine  | INFO     | [CandleEngine] Stopped
+2026-06-23 09:33:38,489 | [ema_straddle]  | paper          | INFO     | [PAPER] Engine stopped
+2026-06-23 09:33:38,524 | [system]        | candle_engine  | INFO     | [CandleEngine] Boundary thread stopped
+2026-06-23 09:33:39,398 | [system]        | dashboard      | INFO     | [Strategy] ema_straddle active=True
+2026-06-23 09:33:39,720 | [system]        | dashboard      | INFO     | [Engine:ema_straddle] Starting mode=paper | strategy=ema_straddle (EMA Straddle)
+2026-06-23 09:33:39,727 | [ema_straddle]  | paper          | INFO     | [PAPER] DB ready: D:\software\ALGO_SETUP\data\paper_trades.db
+2026-06-23 09:33:39,731 | [ema_straddle]  | paper          | INFO     | [PAPER] ═══════════════════════════════════════════════════
+2026-06-23 09:33:39,732 | [ema_straddle]  | paper          | INFO     | [PAPER] Starting EMA Straddle paper trading engine v4.0
+2026-06-23 09:33:39,732 | [ema_straddle]  | paper          | INFO     | [PAPER]   Strategy : EMA Straddle (EMA crossover | NIFTY Options)
+2026-06-23 09:33:39,733 | [ema_straddle]  | paper          | INFO     | [PAPER]   Indicators: EMA25/33 (buy) | EMA21/39 (sell) | 5-min
+2026-06-23 09:33:39,733 | [ema_straddle]  | paper          | INFO     | [PAPER] ═══════════════════════════════════════════════════
+2026-06-23 09:33:39,733 | [ema_straddle]  | paper          | INFO     | [PAPER] Auth/margin services already running — skipping re-init
+2026-06-23 09:33:40,652 | [ema_straddle]  | paper          | INFO     | [PAPER] Auto-detected expiry: 2026-06-30
+2026-06-23 09:33:40,658 | [ema_straddle]  | paper          | INFO     | [PAPER] Expiry=2026-06-30 | Capital=Rs5000000
+2026-06-23 09:33:40,659 | [system]        | candle_engine  | INFO     | [CandleEngine] Clearing strategy callbacks — 5min:0 tick:0
+2026-06-23 09:33:40,659 | [ema_straddle]  | paper          | INFO     | [PAPER] Registered EMA Straddle callbacks on CandleEngine
+2026-06-23 09:33:40,807 | [system]        | candle_engine  | INFO     | [CandleEngine] [Warmup] Historical seed: 375 prior-day 5-min bars
+2026-06-23 09:33:40,906 | [system]        | candle_engine  | INFO     | [CandleEngine] [Warmup] Fetched 18 intraday 1-min bars (up to 09:32)
+2026-06-23 09:33:40,961 | [system]        | candle_engine  | INFO     | [CandleEngine] [Warmup] Today completed 5-min bars: 3 | current window starts: 09:30
+2026-06-23 09:33:40,962 | [system]        | candle_engine  | INFO     | [CandleEngine] [Warmup] Partial 5-min window: 3 1-min bars collected
+2026-06-23 09:33:40,962 | [system]        | candle_engine  | INFO     | [CandleEngine] [Warmup] EMA buffer loaded: 200 5-min closes total
+2026-06-23 09:33:40,963 | [system]        | candle_engine  | INFO     | [CandleEngine] [Warmup] 5-min agg rebuilt: window=09:30 | bars=3 | O=24090.05 H=24103.30 L=24088.20 C=24097.75 | next_close=09:35:00
+2026-06-23 09:33:40,963 | [system]        | candle_engine  | INFO     | [CandleEngine] [Warmup] 1-min candle seeded: bar=09:32 | C=24097.75 | closes_at=09:33:00
+2026-06-23 09:33:40,963 | [system]        | candle_engine  | INFO     | [CandleEngine] [Warmup] Complete: 200 5-min closes | market=True | partial_bars=3
+2026-06-23 09:33:40,966 | [system]        | candle_engine  | INFO     | [CandleEngine] Boundary thread started
+2026-06-23 09:33:40,966 | [system]        | candle_engine  | INFO     | [CandleEngine] Started (boundary thread running)
+2026-06-23 09:33:40,968 | [ema_straddle]  | paper          | INFO     | [PAPER] Running (event-driven). Waiting for 5-min candle closes…
+2026-06-23 09:34:59,991 | [system]        | candle_engine  | INFO     | [5min] CLOSE 09:30 | O=24090.05 H=24103.30 L=24088.20 C=24101.60 | buf=200
+2026-06-23 09:34:59,992 | [ema_straddle]  | paper          | INFO     | [PAPER][EMA_Straddle] [09:30] Price=24101.60 | BUY-EMAs: 25=24109.06 33=24111.64 | SELL-EMAs: 21=24106.97 39=24112.35
+2026-06-23 09:34:59,993 | [ema_straddle]  | paper          | INFO     | [PAPER] [09:30] No crossover — no signal
+2026-06-23 09:39:59,971 | [system]        | candle_engine  | INFO     | [5min] CLOSE 09:35 | O=24101.55 H=24124.95 L=24098.20 C=24124.95 | buf=200
+2026-06-23 09:39:59,972 | [ema_straddle]  | paper          | INFO     | [PAPER][EMA_Straddle] [09:35] Price=24124.95 | BUY-EMAs: 25=24110.28 33=24112.42 | SELL-EMAs: 21=24108.60 39=24112.98
+2026-06-23 09:39:59,972 | [ema_straddle]  | paper          | INFO     | [PAPER] [09:35] No crossover — no signal
+2026-06-23 09:44:59,997 | [system]        | candle_engine  | INFO     | [5min] CLOSE 09:40 | O=24117.90 H=24131.90 L=24109.45 C=24114.90 | buf=200
+2026-06-23 09:44:59,998 | [ema_straddle]  | paper          | INFO     | [PAPER][EMA_Straddle] [09:40] Price=24114.90 | BUY-EMAs: 25=24110.64 33=24112.57 | SELL-EMAs: 21=24109.18 39=24113.08
+2026-06-23 09:44:59,998 | [ema_straddle]  | paper          | INFO     | [PAPER] [09:40] No crossover — no signal
+2026-06-23 09:49:59,974 | [system]        | candle_engine  | INFO     | [5min] CLOSE 09:45 | O=24115.40 H=24122.75 L=24107.35 C=24120.30 | buf=200
+2026-06-23 09:49:59,975 | [ema_straddle]  | paper          | INFO     | [PAPER][EMA_Straddle] [09:45] Price=24120.30 | BUY-EMAs: 25=24111.38 33=24113.02 | SELL-EMAs: 21=24110.19 39=24113.44
+2026-06-23 09:49:59,975 | [ema_straddle]  | paper          | INFO     | [PAPER] [09:45] No crossover — no signal
+2026-06-23 09:54:59,953 | [system]        | candle_engine  | INFO     | [5min] CLOSE 09:50 | O=24118.10 H=24129.25 L=24117.70 C=24125.60 | buf=200
+2026-06-23 09:54:59,954 | [ema_straddle]  | paper          | INFO     | [PAPER][EMA_Straddle] [09:50] Price=24125.60 | BUY-EMAs: 25=24112.47 33=24113.76 | SELL-EMAs: 21=24111.59 39=24114.04
+2026-06-23 09:54:59,954 | [ema_straddle]  | paper          | INFO     | [PAPER] [09:50] No crossover — no signal
+2026-06-23 09:59:59,975 | [system]        | candle_engine  | INFO     | [5min] CLOSE 09:55 | O=24120.20 H=24132.80 L=24118.75 C=24131.60 | buf=200
+2026-06-23 09:59:59,976 | [ema_straddle]  | paper          | INFO     | [PAPER][EMA_Straddle] [09:55] Price=24131.60 | BUY-EMAs: 25=24113.95 33=24114.81 | SELL-EMAs: 21=24113.41 39=24114.92
+2026-06-23 09:59:59,977 | [ema_straddle]  | paper          | INFO     | [PAPER] [09:55] No crossover — no signal
+2026-06-23 10:04:59,957 | [system]        | candle_engine  | INFO     | [5min] CLOSE 10:00 | O=24128.80 H=24135.00 L=24119.45 C=24125.25 | buf=200
+2026-06-23 10:04:59,958 | [ema_straddle]  | paper          | INFO     | [PAPER][EMA_Straddle] [10:00] Price=24125.25 | BUY-EMAs: 25=24114.82 33=24115.43 | SELL-EMAs: 21=24114.48 39=24115.44
+2026-06-23 10:04:59,959 | [ema_straddle]  | paper          | INFO     | [PAPER] [10:00] No crossover — no signal
+2026-06-23 10:09:59,998 | [system]        | candle_engine  | INFO     | [5min] CLOSE 10:05 | O=24125.70 H=24130.35 L=24114.35 C=24126.45 | buf=200
+2026-06-23 10:09:59,999 | [ema_straddle]  | paper          | INFO     | [PAPER][EMA_Straddle] [10:05] Price=24126.45 | BUY-EMAs: 25=24115.71 33=24116.08 | SELL-EMAs: 21=24115.57 39=24115.99
+2026-06-23 10:10:00,000 | [ema_straddle]  | paper          | INFO     | [PAPER] [10:05] No crossover — no signal
+2026-06-23 10:14:59,991 | [system]        | candle_engine  | INFO     | [5min] CLOSE 10:10 | O=24118.30 H=24130.95 L=24117.85 C=24122.45 | buf=200
+2026-06-23 10:14:59,992 | [ema_straddle]  | paper          | INFO     | [PAPER][EMA_Straddle] [10:10] Price=24122.45 | BUY-EMAs: 25=24116.23 33=24116.45 | SELL-EMAs: 21=24116.20 39=24116.31
+2026-06-23 10:14:59,992 | [ema_straddle]  | paper          | INFO     | [PAPER] [10:10] No crossover — no signal
+2026-06-23 10:19:59,985 | [system]        | candle_engine  | INFO     | [5min] CLOSE 10:15 | O=24123.60 H=24126.65 L=24113.90 C=24126.35 | buf=200
+2026-06-23 10:19:59,986 | [ema_straddle]  | paper          | INFO     | [PAPER][EMA_Straddle] [10:15] Price=24126.35 | BUY-EMAs: 25=24117.01 33=24117.03 | SELL-EMAs: 21=24117.12 39=24116.82
+2026-06-23 10:19:59,987 | [ema_straddle]  | paper          | INFO     | [PAPER] [10:15] No crossover — no signal
+2026-06-23 10:24:59,961 | [system]        | candle_engine  | INFO     | [5min] CLOSE 10:20 | O=24116.15 H=24129.95 L=24116.15 C=24120.70 | buf=200
+2026-06-23 10:24:59,962 | [ema_straddle]  | paper          | INFO     | [PAPER][EMA_Straddle] [10:20] Price=24120.70 | BUY-EMAs: 25=24117.29 33=24117.25 | SELL-EMAs: 21=24117.45 39=24117.01
+2026-06-23 10:24:59,963 | [ema_straddle]  | paper          | INFO     | [PAPER] [10:20] BUY ENTRY signal | Price=24120.70
+2026-06-23 10:25:01,740 | [system]        | risk           | INFO     | [Margin] Real SPAN: Rs183330.09 for BUY 24200 2026-06-30
+2026-06-23 10:25:01,749 | [ema_straddle]  | paper          | INFO     | [PAPER] ENTRY BUY | Strike=24200 CE=Rs106.56 PE=Rs172.73 Lots=27 Margin=₹4949913 CE_SL=0.05 PE_SL=1362.05
+2026-06-23 10:25:02,028 | [ema_straddle]  | paper          | INFO     | [PAPER] SL triggered at 24118.75 (ce_sl=0.05 pe_sl=1362.05)
+2026-06-23 10:25:03,021 | [ema_straddle]  | paper          | INFO     | [PAPER] EXIT BUY | SL-M TRIGGERED | Lots=27 | Gross=Rs-1770.36 Charges=Rs1030.07 Net=Rs-2800.43 (-0.36%) | Equity=₹4997200
+2026-06-23 10:29:59,959 | [system]        | candle_engine  | INFO     | [5min] CLOSE 10:25 | O=24121.30 H=24122.15 L=24106.50 C=24112.50 | buf=200
+2026-06-23 10:29:59,960 | [ema_straddle]  | paper          | INFO     | [PAPER][EMA_Straddle] [10:25] Price=24112.50 | BUY-EMAs: 25=24116.92 33=24116.97 | SELL-EMAs: 21=24117.00 39=24116.79
+2026-06-23 10:29:59,961 | [ema_straddle]  | paper          | INFO     | [PAPER] [10:25] No crossover — no signal
+2026-06-23 10:34:59,978 | [system]        | candle_engine  | INFO     | [5min] CLOSE 10:30 | O=24110.30 H=24114.00 L=24104.55 C=24111.00 | buf=200
+2026-06-23 10:34:59,979 | [ema_straddle]  | paper          | INFO     | [PAPER][EMA_Straddle] [10:30] Price=24111.00 | BUY-EMAs: 25=24116.47 33=24116.62 | SELL-EMAs: 21=24116.45 39=24116.50
+2026-06-23 10:34:59,979 | [ema_straddle]  | paper          | INFO     | [PAPER] [10:30] SELL ENTRY signal | Price=24111.00
+2026-06-23 10:35:01,122 | [system]        | risk           | INFO     | [Margin] Real SPAN: Rs185351.44 for SELL 24000 2026-06-30
+2026-06-23 10:35:01,169 | [ema_straddle]  | paper          | INFO     | [PAPER] ENTRY SELL | Strike=24000 CE=Rs216.08 PE=Rs82.98 Lots=26 Margin=₹4819137 CE_SL=1604.75 PE_SL=0.05
+2026-06-23 10:35:01,549 | [ema_straddle]  | paper          | INFO     | [PAPER] SL triggered at 24111.45 (ce_sl=1604.75 pe_sl=0.05)
+2026-06-23 10:35:02,764 | [ema_straddle]  | paper          | INFO     | [PAPER] EXIT SELL | SL-M TRIGGERED | Lots=26 | Gross=Rs-1181.48 Charges=Rs1060.87 Net=Rs-2242.35 (-0.23%) | Equity=₹4994957
+2026-06-23 10:39:59,997 | [system]        | candle_engine  | INFO     | [5min] CLOSE 10:35 | O=24105.10 H=24119.30 L=24104.55 C=24113.55 | buf=200
+2026-06-23 10:39:59,998 | [ema_straddle]  | paper          | INFO     | [PAPER][EMA_Straddle] [10:35] Price=24113.55 | BUY-EMAs: 25=24116.24 33=24116.44 | SELL-EMAs: 21=24116.19 39=24116.35
+2026-06-23 10:39:59,999 | [ema_straddle]  | paper          | INFO     | [PAPER] [10:35] No crossover — no signal
+2026-06-23 10:44:59,954 | [system]        | candle_engine  | INFO     | [5min] CLOSE 10:40 | O=24107.40 H=24117.00 L=24106.40 C=24106.40 | buf=200
+2026-06-23 10:44:59,955 | [ema_straddle]  | paper          | INFO     | [PAPER][EMA_Straddle] [10:40] Price=24106.40 | BUY-EMAs: 25=24115.49 33=24115.85 | SELL-EMAs: 21=24115.30 39=24115.85
+2026-06-23 10:44:59,955 | [ema_straddle]  | paper          | INFO     | [PAPER] [10:40] No crossover — no signal
+2026-06-23 10:49:59,982 | [system]        | candle_engine  | INFO     | [5min] CLOSE 10:45 | O=24113.10 H=24113.10 L=24094.95 C=24099.00 | buf=200
+2026-06-23 10:49:59,983 | [ema_straddle]  | paper          | INFO     | [PAPER][EMA_Straddle] [10:45] Price=24099.00 | BUY-EMAs: 25=24114.22 33=24114.86 | SELL-EMAs: 21=24113.82 39=24115.01
+2026-06-23 10:49:59,983 | [ema_straddle]  | paper          | INFO     | [PAPER] [10:45] No crossover — no signal
+2026-06-23 10:54:59,973 | [system]        | candle_engine  | INFO     | [5min] CLOSE 10:50 | O=24094.95 H=24105.85 L=24094.70 C=24099.70 | buf=200
+2026-06-23 10:54:59,974 | [ema_straddle]  | paper          | INFO     | [PAPER][EMA_Straddle] [10:50] Price=24099.70 | BUY-EMAs: 25=24113.10 33=24113.96 | SELL-EMAs: 21=24112.53 39=24114.25
+2026-06-23 10:54:59,974 | [ema_straddle]  | paper          | INFO     | [PAPER] [10:50] No crossover — no signal
+2026-06-23 10:59:59,978 | [system]        | candle_engine  | INFO     | [5min] CLOSE 10:55 | O=24098.70 H=24100.70 L=24091.25 C=24093.45 | buf=200
+2026-06-23 10:59:59,979 | [ema_straddle]  | paper          | INFO     | [PAPER][EMA_Straddle] [10:55] Price=24093.45 | BUY-EMAs: 25=24111.59 33=24112.76 | SELL-EMAs: 21=24110.80 39=24113.21
+2026-06-23 10:59:59,979 | [ema_straddle]  | paper          | INFO     | [PAPER] [10:55] No crossover — no signal
+2026-06-23 11:04:59,985 | [system]        | candle_engine  | INFO     | [5min] CLOSE 11:00 | O=24092.80 H=24099.30 L=24083.70 C=24097.05 | buf=200
+2026-06-23 11:04:59,986 | [ema_straddle]  | paper          | INFO     | [PAPER][EMA_Straddle] [11:00] Price=24097.05 | BUY-EMAs: 25=24110.47 33=24111.83 | SELL-EMAs: 21=24109.55 39=24112.40
+2026-06-23 11:04:59,988 | [ema_straddle]  | paper          | INFO     | [PAPER] [11:00] No crossover — no signal
+2026-06-23 11:09:16,404 | [system]        | dashboard      | INFO     | NIFTY expiries — this-month weeklies: ['2026-06-23'] | nearest monthly: 2026-06-30
+2026-06-23 11:09:16,405 | [system]        | dashboard      | INFO     | NIFTY expiries fetched from API: ['2026-06-23', '2026-06-30']
+2026-06-23 11:09:17,442 | [system]        | dashboard      | INFO     | [WS-OC] WebSocket option chain thread started (SDK mode)
+2026-06-23 11:09:17,442 | [system]        | dashboard      | INFO     | [WS-OC] Thread started for expiry=2026-06-23
+2026-06-23 11:09:59,952 | [system]        | candle_engine  | INFO     | [5min] CLOSE 11:05 | O=24097.60 H=24109.00 L=24096.65 C=24102.50 | buf=200
+2026-06-23 11:09:59,952 | [ema_straddle]  | paper          | INFO     | [PAPER][EMA_Straddle] [11:05] Price=24102.50 | BUY-EMAs: 25=24109.86 33=24111.29 | SELL-EMAs: 21=24108.91 39=24111.91
+2026-06-23 11:09:59,953 | [ema_straddle]  | paper          | INFO     | [PAPER] [11:05] No crossover — no signal
+2026-06-23 11:14:59,973 | [system]        | candle_engine  | INFO     | [5min] CLOSE 11:10 | O=24104.85 H=24114.80 L=24100.55 C=24114.70 | buf=200
+2026-06-23 11:14:59,974 | [ema_straddle]  | paper          | INFO     | [PAPER][EMA_Straddle] [11:10] Price=24114.70 | BUY-EMAs: 25=24110.23 33=24111.49 | SELL-EMAs: 21=24109.43 39=24112.05
+2026-06-23 11:14:59,975 | [ema_straddle]  | paper          | INFO     | [PAPER] [11:10] No crossover — no signal
+2026-06-23 11:19:59,953 | [system]        | candle_engine  | INFO     | [5min] CLOSE 11:15 | O=24111.95 H=24130.45 L=24109.75 C=24126.60 | buf=200
+2026-06-23 11:19:59,954 | [ema_straddle]  | paper          | INFO     | [PAPER][EMA_Straddle] [11:15] Price=24126.60 | BUY-EMAs: 25=24111.49 33=24112.38 | SELL-EMAs: 21=24110.99 39=24112.77
+2026-06-23 11:19:59,954 | [ema_straddle]  | paper          | INFO     | [PAPER] [11:15] No crossover — no signal
+2026-06-23 11:24:59,993 | [system]        | candle_engine  | INFO     | [5min] CLOSE 11:20 | O=24126.80 H=24128.45 L=24114.45 C=24122.75 | buf=200
+2026-06-23 11:24:59,994 | [ema_straddle]  | paper          | INFO     | [PAPER][EMA_Straddle] [11:20] Price=24122.75 | BUY-EMAs: 25=24112.36 33=24112.99 | SELL-EMAs: 21=24112.06 39=24113.27
+2026-06-23 11:24:59,995 | [ema_straddle]  | paper          | INFO     | [PAPER] [11:20] No crossover — no signal
+2026-06-23 11:30:00,000 | [system]        | candle_engine  | INFO     | [5min] CLOSE 11:25 | O=24124.75 H=24125.85 L=24113.05 C=24113.05 | buf=200
+2026-06-23 11:30:00,001 | [ema_straddle]  | paper          | INFO     | [PAPER][EMA_Straddle] [11:25] Price=24113.05 | BUY-EMAs: 25=24112.41 33=24112.99 | SELL-EMAs: 21=24112.15 39=24113.26
+2026-06-23 11:30:00,002 | [ema_straddle]  | paper          | INFO     | [PAPER] [11:25] No crossover — no signal
+2026-06-23 11:34:59,955 | [system]        | candle_engine  | INFO     | [5min] CLOSE 11:30 | O=24115.10 H=24115.45 L=24100.55 C=24101.35 | buf=200
+2026-06-23 11:34:59,956 | [ema_straddle]  | paper          | INFO     | [PAPER][EMA_Straddle] [11:30] Price=24101.35 | BUY-EMAs: 25=24111.56 33=24112.31 | SELL-EMAs: 21=24111.17 39=24112.67
+2026-06-23 11:34:59,956 | [ema_straddle]  | paper          | INFO     | [PAPER] [11:30] No crossover — no signal
+2026-06-23 11:39:59,961 | [system]        | candle_engine  | INFO     | [5min] CLOSE 11:35 | O=24102.40 H=24106.15 L=24096.20 C=24098.70 | buf=200
+2026-06-23 11:39:59,967 | [ema_straddle]  | paper          | INFO     | [PAPER][EMA_Straddle] [11:35] Price=24098.70 | BUY-EMAs: 25=24110.57 33=24111.50 | SELL-EMAs: 21=24110.04 39=24111.97
+2026-06-23 11:39:59,969 | [ema_straddle]  | paper          | INFO     | [PAPER] [11:35] No crossover — no signal
+2026-06-23 11:44:59,991 | [system]        | candle_engine  | INFO     | [5min] CLOSE 11:40 | O=24097.90 H=24104.10 L=24079.30 C=24084.55 | buf=200
+2026-06-23 11:44:59,992 | [ema_straddle]  | paper          | INFO     | [PAPER][EMA_Straddle] [11:40] Price=24084.55 | BUY-EMAs: 25=24108.57 33=24109.92 | SELL-EMAs: 21=24107.72 39=24110.60
+2026-06-23 11:44:59,993 | [ema_straddle]  | paper          | INFO     | [PAPER] [11:40] No crossover — no signal
+2026-06-23 11:49:59,965 | [system]        | candle_engine  | INFO     | [5min] CLOSE 11:45 | O=24081.40 H=24086.95 L=24019.10 C=24020.45 | buf=200
+2026-06-23 11:49:59,966 | [ema_straddle]  | paper          | INFO     | [PAPER][EMA_Straddle] [11:45] Price=24020.45 | BUY-EMAs: 25=24101.79 33=24104.66 | SELL-EMAs: 21=24099.79 39=24106.09
+2026-06-23 11:49:59,967 | [ema_straddle]  | paper          | INFO     | [PAPER] [11:45] No crossover — no signal
+2026-06-23 11:52:25,177 | [system]        | dashboard      | INFO     | Backtest: strategy=rsi_mean_reversion  2026-03-23 -> 2026-06-23
+2026-06-23 11:52:25,178 | [system]        | backtester     | INFO     | GARCH+VIX Backtest v4.0 | strategy=rsi_mean_reversion | 2026-03-23 to 2026-06-23
+2026-06-23 11:52:25,415 | [system]        | backtester     | INFO     | GARCH bars generated: 5025 bars | 67 days | S0=27417 → Sfinal=30321
+2026-06-23 11:52:26,926 | [system]        | backtester     | INFO     | GARCH Backtest done: 158 trades | strategy=rsi_mean_reversion
+2026-06-23 11:52:26,937 | [system]        | backtester     | INFO     | Exported 158 trades → D:\software\ALGO_SETUP\outputs\backtest_rsi_mean_reversion_2026-03-23_2026-06-23.csv
+2026-06-23 11:53:01,549 | [system]        | dashboard      | INFO     | Backtest: strategy=dual_ema_trend  2026-03-23 -> 2026-06-23
+2026-06-23 11:53:01,551 | [system]        | backtester     | INFO     | GARCH+VIX Backtest v4.0 | strategy=dual_ema_trend | 2026-03-23 to 2026-06-23
+2026-06-23 11:53:01,744 | [system]        | backtester     | INFO     | GARCH bars generated: 5025 bars | 67 days | S0=27417 → Sfinal=30321
+2026-06-23 11:53:02,789 | [system]        | backtester     | INFO     | GARCH Backtest done: 45 trades | strategy=dual_ema_trend
+2026-06-23 11:53:02,793 | [system]        | backtester     | INFO     | Exported 45 trades → D:\software\ALGO_SETUP\outputs\backtest_dual_ema_trend_2026-03-23_2026-06-23.csv
+2026-06-23 11:53:16,266 | [system]        | dashboard      | INFO     | Backtest: strategy=ema_straddle  2026-03-23 -> 2026-06-23
+2026-06-23 11:53:16,267 | [system]        | backtester     | INFO     | GARCH+VIX Backtest v4.0 | strategy=ema_straddle | 2026-03-23 to 2026-06-23
+2026-06-23 11:53:16,462 | [system]        | backtester     | INFO     | GARCH bars generated: 5025 bars | 67 days | S0=27417 → Sfinal=30321
+2026-06-23 11:53:17,538 | [system]        | backtester     | INFO     | GARCH Backtest done: 46 trades | strategy=ema_straddle
+2026-06-23 11:53:17,544 | [system]        | backtester     | INFO     | Exported 46 trades → D:\software\ALGO_SETUP\outputs\backtest_ema_straddle_2026-03-23_2026-06-23.csv
+2026-06-23 11:54:59,990 | [system]        | candle_engine  | INFO     | [5min] CLOSE 11:50 | O=24028.30 H=24028.85 L=24010.25 C=24014.80 | buf=200
+2026-06-23 11:54:59,991 | [ema_straddle]  | paper          | INFO     | [PAPER][EMA_Straddle] [11:50] Price=24014.80 | BUY-EMAs: 25=24095.10 33=24099.37 | SELL-EMAs: 21=24092.06 39=24101.53
+2026-06-23 11:54:59,992 | [ema_straddle]  | paper          | INFO     | [PAPER] [11:50] No crossover — no signal
+2026-06-23 11:59:59,967 | [system]        | candle_engine  | INFO     | [5min] CLOSE 11:55 | O=24019.50 H=24019.50 L=23972.65 C=23982.15 | buf=200
+2026-06-23 11:59:59,968 | [ema_straddle]  | paper          | INFO     | [PAPER][EMA_Straddle] [11:55] Price=23982.15 | BUY-EMAs: 25=24086.41 33=24092.48 | SELL-EMAs: 21=24082.07 39=24095.56
+2026-06-23 11:59:59,969 | [ema_straddle]  | paper          | INFO     | [PAPER] [11:55] No crossover — no signal
+2026-06-23 12:04:59,960 | [system]        | candle_engine  | INFO     | [5min] CLOSE 12:00 | O=23975.10 H=23990.45 L=23967.80 C=23970.45 | buf=200
+2026-06-23 12:04:59,960 | [ema_straddle]  | paper          | INFO     | [PAPER][EMA_Straddle] [12:00] Price=23970.45 | BUY-EMAs: 25=24077.49 33=24085.30 | SELL-EMAs: 21=24071.92 39=24089.30
+2026-06-23 12:04:59,961 | [ema_straddle]  | paper          | INFO     | [PAPER] [12:00] No crossover — no signal
+2026-06-23 12:09:59,972 | [system]        | candle_engine  | INFO     | [5min] CLOSE 12:05 | O=23973.70 H=23974.90 L=23957.90 C=23967.00 | buf=200
+2026-06-23 12:09:59,973 | [ema_straddle]  | paper          | INFO     | [PAPER][EMA_Straddle] [12:05] Price=23967.00 | BUY-EMAs: 25=24068.99 33=24078.34 | SELL-EMAs: 21=24062.38 39=24083.19
+2026-06-23 12:09:59,973 | [ema_straddle]  | paper          | INFO     | [PAPER] [12:05] No crossover — no signal
+2026-06-23 12:14:59,965 | [system]        | candle_engine  | INFO     | [5min] CLOSE 12:10 | O=23965.05 H=23968.25 L=23954.40 C=23965.15 | buf=200
+2026-06-23 12:14:59,966 | [ema_straddle]  | paper          | INFO     | [PAPER][EMA_Straddle] [12:10] Price=23965.15 | BUY-EMAs: 25=24061.00 33=24071.68 | SELL-EMAs: 21=24053.54 39=24077.29
+2026-06-23 12:14:59,967 | [ema_straddle]  | paper          | INFO     | [PAPER] [12:10] No crossover — no signal
+2026-06-23 12:19:59,993 | [system]        | candle_engine  | INFO     | [5min] CLOSE 12:15 | O=23961.85 H=23973.25 L=23959.05 C=23965.95 | buf=200
+2026-06-23 12:19:59,994 | [ema_straddle]  | paper          | INFO     | [PAPER][EMA_Straddle] [12:15] Price=23965.95 | BUY-EMAs: 25=24053.69 33=24065.46 | SELL-EMAs: 21=24045.58 39=24071.72
+2026-06-23 12:19:59,995 | [ema_straddle]  | paper          | INFO     | [PAPER] [12:15] No crossover — no signal
+2026-06-23 12:24:59,950 | [system]        | candle_engine  | INFO     | [5min] CLOSE 12:20 | O=23963.25 H=23966.00 L=23918.15 C=23921.00 | buf=200
+2026-06-23 12:24:59,951 | [ema_straddle]  | paper          | INFO     | [PAPER][EMA_Straddle] [12:20] Price=23921.00 | BUY-EMAs: 25=24043.48 33=24056.96 | SELL-EMAs: 21=24034.26 39=24064.18
+2026-06-23 12:24:59,951 | [ema_straddle]  | paper          | INFO     | [PAPER] [12:20] No crossover — no signal
+2026-06-23 12:29:59,995 | [system]        | candle_engine  | INFO     | [5min] CLOSE 12:25 | O=23924.45 H=23953.60 L=23920.10 C=23948.60 | buf=200
+2026-06-23 12:29:59,996 | [ema_straddle]  | paper          | INFO     | [PAPER][EMA_Straddle] [12:25] Price=23948.60 | BUY-EMAs: 25=24036.19 33=24050.59 | SELL-EMAs: 21=24026.47 39=24058.40
+2026-06-23 12:29:59,997 | [ema_straddle]  | paper          | INFO     | [PAPER] [12:25] No crossover — no signal
+2026-06-23 12:31:41,861 | [system]        | risk           | WARNING  | [Funds] Fetch error from /v3/user/get-funds-and-margin: HTTPSConnectionPool(host='api.upstox.com', port=443): Read timed out. (read timeout=10)
+2026-06-23 12:31:43,544 | [system]        | charts         | WARNING  | [charts] intraday fetch failed for NSE_FO|62329: HTTPSConnectionPool(host='api.upstox.com', port=443): Read timed out. (read timeout=10)
+2026-06-23 12:31:52,509 | [system]        | risk           | WARNING  | [Funds] Fetch error from /user/get-funds-and-margin: HTTPSConnectionPool(host='api.upstox.com', port=443): Read timed out. (read timeout=10)
+2026-06-23 12:32:33,198 | [system]        | risk           | WARNING  | [Funds] Fetch error from /v3/user/get-funds-and-margin: HTTPSConnectionPool(host='api.upstox.com', port=443): Read timed out. (read timeout=10)
+2026-06-23 12:33:17,995 | [system]        | risk           | WARNING  | [Funds] Fetch error from /v3/user/get-funds-and-margin: HTTPSConnectionPool(host='api.upstox.com', port=443): Read timed out. (read timeout=10)
+2026-06-23 12:34:49,553 | [system]        | charts         | WARNING  | [charts] intraday fetch failed for NSE_FO|62329: ('Connection aborted.', ConnectionResetError(10054, 'An existing connection was forcibly closed by the remote host', None, 10054, None))
+2026-06-23 12:34:54,229 | [system]        | risk           | WARNING  | [Funds] Fetch error from /v3/user/get-funds-and-margin: ('Connection aborted.', ConnectionResetError(10054, 'An existing connection was forcibly closed by the remote host', None, 10054, None))
+2026-06-23 12:34:59,969 | [system]        | candle_engine  | INFO     | [5min] CLOSE 12:30 | O=23947.15 H=23950.75 L=23933.10 C=23937.60 | buf=200
+2026-06-23 12:34:59,970 | [ema_straddle]  | paper          | INFO     | [PAPER][EMA_Straddle] [12:30] Price=23937.60 | BUY-EMAs: 25=24028.60 33=24043.94 | SELL-EMAs: 21=24018.39 39=24052.36
+2026-06-23 12:34:59,970 | [ema_straddle]  | paper          | INFO     | [PAPER] [12:30] No crossover — no signal
+2026-06-23 12:39:59,955 | [system]        | candle_engine  | INFO     | [5min] CLOSE 12:35 | O=23935.75 H=23957.80 L=23931.90 C=23954.70 | buf=200
+2026-06-23 12:39:59,956 | [ema_straddle]  | paper          | INFO     | [PAPER][EMA_Straddle] [12:35] Price=23954.70 | BUY-EMAs: 25=24022.92 33=24038.69 | SELL-EMAs: 21=24012.60 39=24047.48
+2026-06-23 12:39:59,956 | [ema_straddle]  | paper          | INFO     | [PAPER] [12:35] No crossover — no signal
+2026-06-23 12:44:59,998 | [system]        | candle_engine  | INFO     | [5min] CLOSE 12:40 | O=23953.55 H=23957.80 L=23943.80 C=23948.60 | buf=200
+2026-06-23 12:44:59,999 | [ema_straddle]  | paper          | INFO     | [PAPER][EMA_Straddle] [12:40] Price=23948.60 | BUY-EMAs: 25=24017.20 33=24033.39 | SELL-EMAs: 21=24006.78 39=24042.54
+2026-06-23 12:45:00,000 | [ema_straddle]  | paper          | INFO     | [PAPER] [12:40] No crossover — no signal
+2026-06-23 12:49:59,998 | [system]        | candle_engine  | INFO     | [5min] CLOSE 12:45 | O=23949.30 H=23950.20 L=23924.80 C=23928.35 | buf=200
+2026-06-23 12:49:59,999 | [ema_straddle]  | paper          | INFO     | [PAPER][EMA_Straddle] [12:45] Price=23928.35 | BUY-EMAs: 25=24010.37 33=24027.21 | SELL-EMAs: 21=23999.65 39=24036.83
+2026-06-23 12:50:00,000 | [ema_straddle]  | paper          | INFO     | [PAPER] [12:45] No crossover — no signal
+2026-06-23 12:54:59,991 | [system]        | candle_engine  | INFO     | [5min] CLOSE 12:50 | O=23930.20 H=23934.75 L=23924.80 C=23930.75 | buf=200
+2026-06-23 12:54:59,992 | [ema_straddle]  | paper          | INFO     | [PAPER][EMA_Straddle] [12:50] Price=23930.75 | BUY-EMAs: 25=24004.24 33=24021.54 | SELL-EMAs: 21=23993.39 39=24031.52
+2026-06-23 12:54:59,993 | [ema_straddle]  | paper          | INFO     | [PAPER] [12:50] No crossover — no signal
+2026-06-23 12:59:34,394 | [system]        | auth           | INFO     | [TokenManager] Token cleared
+2026-06-23 12:59:55,635 | [system]        | auth           | INFO     | [TokenManager] OK Token stored. Expires 23:45:00
+2026-06-23 12:59:55,636 | [system]        | auth           | INFO     | Upstox OAuth2 login OK. Token expires ~23:45
+2026-06-23 12:59:59,968 | [system]        | candle_engine  | INFO     | [5min] CLOSE 12:55 | O=23933.20 H=23934.70 L=23923.70 C=23933.35 | buf=200
+2026-06-23 12:59:59,969 | [ema_straddle]  | paper          | INFO     | [PAPER][EMA_Straddle] [12:55] Price=23933.35 | BUY-EMAs: 25=23998.79 33=24016.35 | SELL-EMAs: 21=23987.93 39=24026.61
+2026-06-23 12:59:59,970 | [ema_straddle]  | paper          | INFO     | [PAPER] [12:55] No crossover — no signal
+2026-06-23 13:04:59,984 | [system]        | candle_engine  | INFO     | [5min] CLOSE 13:00 | O=23929.80 H=23934.70 L=23909.00 C=23919.65 | buf=200
+2026-06-23 13:04:59,985 | [ema_straddle]  | paper          | INFO     | [PAPER][EMA_Straddle] [13:00] Price=23919.65 | BUY-EMAs: 25=23992.70 33=24010.66 | SELL-EMAs: 21=23981.72 39=24021.26
+2026-06-23 13:04:59,985 | [ema_straddle]  | paper          | INFO     | [PAPER] [13:00] No crossover — no signal
+2026-06-23 13:09:59,968 | [system]        | candle_engine  | INFO     | [5min] CLOSE 13:05 | O=23915.70 H=23937.70 L=23914.70 C=23935.05 | buf=200
+2026-06-23 13:09:59,969 | [ema_straddle]  | paper          | INFO     | [PAPER][EMA_Straddle] [13:05] Price=23935.05 | BUY-EMAs: 25=23988.27 33=24006.22 | SELL-EMAs: 21=23977.48 39=24016.95
+2026-06-23 13:09:59,969 | [ema_straddle]  | paper          | INFO     | [PAPER] [13:05] No crossover — no signal
+2026-06-23 13:14:59,999 | [system]        | candle_engine  | INFO     | [5min] CLOSE 13:10 | O=23931.10 H=23937.10 L=23923.90 C=23924.15 | buf=200
+2026-06-23 13:15:00,000 | [ema_straddle]  | paper          | INFO     | [PAPER][EMA_Straddle] [13:10] Price=23924.15 | BUY-EMAs: 25=23983.33 33=24001.39 | SELL-EMAs: 21=23972.63 39=24012.31
+2026-06-23 13:15:00,001 | [ema_straddle]  | paper          | INFO     | [PAPER] [13:10] No crossover — no signal
+2026-06-23 13:19:59,983 | [system]        | candle_engine  | INFO     | [5min] CLOSE 13:15 | O=23929.85 H=23931.95 L=23907.05 C=23923.15 | buf=200
+2026-06-23 13:19:59,984 | [ema_straddle]  | paper          | INFO     | [PAPER][EMA_Straddle] [13:15] Price=23923.15 | BUY-EMAs: 25=23978.70 33=23996.79 | SELL-EMAs: 21=23968.13 39=24007.85
+2026-06-23 13:19:59,984 | [ema_straddle]  | paper          | INFO     | [PAPER] [13:15] No crossover — no signal
+2026-06-23 13:24:59,981 | [system]        | candle_engine  | INFO     | [5min] CLOSE 13:20 | O=23924.45 H=23931.15 L=23919.95 C=23923.05 | buf=200
+2026-06-23 13:24:59,982 | [ema_straddle]  | paper          | INFO     | [PAPER][EMA_Straddle] [13:20] Price=23923.05 | BUY-EMAs: 25=23974.42 33=23992.45 | SELL-EMAs: 21=23964.03 39=24003.61
+2026-06-23 13:24:59,982 | [ema_straddle]  | paper          | INFO     | [PAPER] [13:20] No crossover — no signal
+2026-06-23 13:29:59,964 | [system]        | candle_engine  | INFO     | [5min] CLOSE 13:25 | O=23923.30 H=23923.60 L=23902.55 C=23907.85 | buf=200
+2026-06-23 13:29:59,965 | [ema_straddle]  | paper          | INFO     | [PAPER][EMA_Straddle] [13:25] Price=23907.85 | BUY-EMAs: 25=23969.30 33=23987.47 | SELL-EMAs: 21=23958.93 39=23998.82
+2026-06-23 13:29:59,966 | [ema_straddle]  | paper          | INFO     | [PAPER] [13:25] No crossover — no signal
+2026-06-23 13:34:59,952 | [system]        | candle_engine  | INFO     | [5min] CLOSE 13:30 | O=23905.65 H=23910.15 L=23869.05 C=23870.95 | buf=200
+2026-06-23 13:34:59,953 | [ema_straddle]  | paper          | INFO     | [PAPER][EMA_Straddle] [13:30] Price=23870.95 | BUY-EMAs: 25=23961.74 33=23980.62 | SELL-EMAs: 21=23950.93 39=23992.43
+2026-06-23 13:34:59,953 | [ema_straddle]  | paper          | INFO     | [PAPER] [13:30] No crossover — no signal
+2026-06-23 13:39:59,950 | [system]        | candle_engine  | INFO     | [5min] CLOSE 13:35 | O=23877.65 H=23881.05 L=23863.00 C=23876.60 | buf=200
+2026-06-23 13:39:59,951 | [ema_straddle]  | paper          | INFO     | [PAPER][EMA_Straddle] [13:35] Price=23876.60 | BUY-EMAs: 25=23955.19 33=23974.50 | SELL-EMAs: 21=23944.17 39=23986.64
+2026-06-23 13:39:59,952 | [ema_straddle]  | paper          | INFO     | [PAPER] [13:35] No crossover — no signal
+2026-06-23 13:44:59,970 | [system]        | candle_engine  | INFO     | [5min] CLOSE 13:40 | O=23875.65 H=23895.55 L=23875.30 C=23892.80 | buf=200
+2026-06-23 13:44:59,970 | [ema_straddle]  | paper          | INFO     | [PAPER][EMA_Straddle] [13:40] Price=23892.80 | BUY-EMAs: 25=23950.39 33=23969.69 | SELL-EMAs: 21=23939.50 39=23981.94
+2026-06-23 13:44:59,971 | [ema_straddle]  | paper          | INFO     | [PAPER] [13:40] No crossover — no signal
+2026-06-23 13:49:59,977 | [system]        | candle_engine  | INFO     | [5min] CLOSE 13:45 | O=23893.60 H=23897.75 L=23883.20 C=23892.85 | buf=200
+2026-06-23 13:49:59,977 | [ema_straddle]  | paper          | INFO     | [PAPER][EMA_Straddle] [13:45] Price=23892.85 | BUY-EMAs: 25=23945.96 33=23965.17 | SELL-EMAs: 21=23935.26 39=23977.49
+2026-06-23 13:49:59,978 | [ema_straddle]  | paper          | INFO     | [PAPER] [13:45] No crossover — no signal
+2026-06-23 13:54:59,950 | [system]        | candle_engine  | INFO     | [5min] CLOSE 13:50 | O=23890.05 H=23897.75 L=23865.60 C=23876.50 | buf=200
+2026-06-23 13:54:59,951 | [ema_straddle]  | paper          | INFO     | [PAPER][EMA_Straddle] [13:50] Price=23876.50 | BUY-EMAs: 25=23940.62 33=23959.96 | SELL-EMAs: 21=23929.92 39=23972.44
+2026-06-23 13:54:59,951 | [ema_straddle]  | paper          | INFO     | [PAPER] [13:50] No crossover — no signal
+2026-06-23 13:59:59,988 | [system]        | candle_engine  | INFO     | [5min] CLOSE 13:55 | O=23875.50 H=23877.75 L=23864.55 C=23867.70 | buf=200
+2026-06-23 13:59:59,989 | [ema_straddle]  | paper          | INFO     | [PAPER][EMA_Straddle] [13:55] Price=23867.70 | BUY-EMAs: 25=23935.01 33=23954.53 | SELL-EMAs: 21=23924.26 39=23967.20
+2026-06-23 13:59:59,989 | [ema_straddle]  | paper          | INFO     | [PAPER] [13:55] No crossover — no signal
+2026-06-23 14:03:36,779 | [system]        | risk           | WARNING  | [Funds] Fetch error from /v3/user/get-funds-and-margin: ('Connection aborted.', ConnectionResetError(10054, 'An existing connection was forcibly closed by the remote host', None, 10054, None))
+2026-06-23 14:04:59,988 | [system]        | candle_engine  | INFO     | [5min] CLOSE 14:00 | O=23875.30 H=23892.85 L=23864.65 C=23892.60 | buf=200
+2026-06-23 14:04:59,989 | [ema_straddle]  | paper          | INFO     | [PAPER][EMA_Straddle] [14:00] Price=23892.60 | BUY-EMAs: 25=23931.75 33=23950.89 | SELL-EMAs: 21=23921.38 39=23963.47
+2026-06-23 14:04:59,989 | [ema_straddle]  | paper          | INFO     | [PAPER] [14:00] No crossover — no signal
+2026-06-23 14:09:59,971 | [system]        | candle_engine  | INFO     | [5min] CLOSE 14:05 | O=23881.20 H=23899.30 L=23876.60 C=23889.55 | buf=200
+2026-06-23 14:09:59,971 | [ema_straddle]  | paper          | INFO     | [PAPER][EMA_Straddle] [14:05] Price=23889.55 | BUY-EMAs: 25=23928.50 33=23947.28 | SELL-EMAs: 21=23918.49 39=23959.78
+2026-06-23 14:09:59,972 | [ema_straddle]  | paper          | INFO     | [PAPER] [14:05] No crossover — no signal
+2026-06-23 14:14:59,973 | [system]        | candle_engine  | INFO     | [5min] CLOSE 14:10 | O=23889.85 H=23916.45 L=23884.15 C=23911.75 | buf=200
+2026-06-23 14:14:59,973 | [ema_straddle]  | paper          | INFO     | [PAPER][EMA_Straddle] [14:10] Price=23911.75 | BUY-EMAs: 25=23927.21 33=23945.19 | SELL-EMAs: 21=23917.88 39=23957.38
+2026-06-23 14:14:59,974 | [ema_straddle]  | paper          | INFO     | [PAPER] [14:10] No crossover — no signal
+2026-06-23 14:19:59,973 | [system]        | candle_engine  | INFO     | [5min] CLOSE 14:15 | O=23913.80 H=23919.00 L=23897.30 C=23897.80 | buf=200
+2026-06-23 14:19:59,974 | [ema_straddle]  | paper          | INFO     | [PAPER][EMA_Straddle] [14:15] Price=23897.80 | BUY-EMAs: 25=23924.95 33=23942.40 | SELL-EMAs: 21=23916.05 39=23954.40
+2026-06-23 14:19:59,975 | [ema_straddle]  | paper          | INFO     | [PAPER] [14:15] No crossover — no signal
+2026-06-23 14:24:59,991 | [system]        | candle_engine  | INFO     | [5min] CLOSE 14:20 | O=23911.60 H=23917.75 L=23893.95 C=23917.65 | buf=200
+2026-06-23 14:24:59,992 | [ema_straddle]  | paper          | INFO     | [PAPER][EMA_Straddle] [14:20] Price=23917.65 | BUY-EMAs: 25=23924.39 33=23940.95 | SELL-EMAs: 21=23916.20 39=23952.56
+2026-06-23 14:24:59,992 | [ema_straddle]  | paper          | INFO     | [PAPER] [14:20] No crossover — no signal
+2026-06-23 14:29:59,954 | [system]        | candle_engine  | INFO     | [5min] CLOSE 14:25 | O=23914.45 H=23920.80 L=23909.60 C=23916.05 | buf=200
+2026-06-23 14:29:59,955 | [ema_straddle]  | paper          | INFO     | [PAPER][EMA_Straddle] [14:25] Price=23916.05 | BUY-EMAs: 25=23923.75 33=23939.48 | SELL-EMAs: 21=23916.18 39=23950.73
+2026-06-23 14:29:59,955 | [ema_straddle]  | paper          | INFO     | [PAPER] [14:25] No crossover — no signal
+2026-06-23 14:34:59,955 | [system]        | candle_engine  | INFO     | [5min] CLOSE 14:30 | O=23911.50 H=23919.60 L=23909.60 C=23914.15 | buf=200
+2026-06-23 14:34:59,956 | [ema_straddle]  | paper          | INFO     | [PAPER][EMA_Straddle] [14:30] Price=23914.15 | BUY-EMAs: 25=23923.01 33=23937.99 | SELL-EMAs: 21=23916.00 39=23948.90
+2026-06-23 14:34:59,958 | [ema_straddle]  | paper          | INFO     | [PAPER] [14:30] No crossover — no signal
+2026-06-23 14:39:59,990 | [system]        | candle_engine  | INFO     | [5min] CLOSE 14:35 | O=23915.00 H=23917.40 L=23906.05 C=23910.95 | buf=200
+2026-06-23 14:39:59,991 | [ema_straddle]  | paper          | INFO     | [PAPER][EMA_Straddle] [14:35] Price=23910.95 | BUY-EMAs: 25=23922.08 33=23936.40 | SELL-EMAs: 21=23915.54 39=23947.01
+2026-06-23 14:39:59,991 | [ema_straddle]  | paper          | INFO     | [PAPER] [14:35] No crossover — no signal
+2026-06-23 14:44:59,952 | [system]        | candle_engine  | INFO     | [5min] CLOSE 14:40 | O=23912.80 H=23932.80 L=23897.95 C=23927.10 | buf=200
+2026-06-23 14:44:59,953 | [ema_straddle]  | paper          | INFO     | [PAPER][EMA_Straddle] [14:40] Price=23927.10 | BUY-EMAs: 25=23922.47 33=23935.85 | SELL-EMAs: 21=23916.59 39=23946.01
+2026-06-23 14:44:59,954 | [ema_straddle]  | paper          | INFO     | [PAPER] [14:40] No crossover — no signal
+2026-06-23 14:49:59,970 | [system]        | candle_engine  | INFO     | [5min] CLOSE 14:45 | O=23931.15 H=23935.20 L=23908.70 C=23921.85 | buf=200
+2026-06-23 14:49:59,971 | [ema_straddle]  | paper          | INFO     | [PAPER][EMA_Straddle] [14:45] Price=23921.85 | BUY-EMAs: 25=23922.42 33=23935.03 | SELL-EMAs: 21=23917.07 39=23944.80
+2026-06-23 14:49:59,972 | [ema_straddle]  | paper          | INFO     | [PAPER] [14:45] No crossover — no signal
+2026-06-23 14:54:59,973 | [system]        | candle_engine  | INFO     | [5min] CLOSE 14:50 | O=23910.50 H=23926.50 L=23908.70 C=23921.55 | buf=200
+2026-06-23 14:54:59,974 | [ema_straddle]  | paper          | INFO     | [PAPER][EMA_Straddle] [14:50] Price=23921.55 | BUY-EMAs: 25=23922.35 33=23934.24 | SELL-EMAs: 21=23917.48 39=23943.64
+2026-06-23 14:54:59,975 | [ema_straddle]  | paper          | INFO     | [PAPER] [14:50] No crossover — no signal
+2026-06-23 14:59:59,967 | [system]        | candle_engine  | INFO     | [5min] CLOSE 14:55 | O=23912.85 H=23933.50 L=23908.25 C=23913.15 | buf=200
+2026-06-23 14:59:59,967 | [ema_straddle]  | paper          | INFO     | [PAPER][EMA_Straddle] [14:55] Price=23913.15 | BUY-EMAs: 25=23921.65 33=23933.00 | SELL-EMAs: 21=23917.08 39=23942.12
+2026-06-23 14:59:59,968 | [ema_straddle]  | paper          | INFO     | [PAPER] [14:55] No crossover — no signal
+2026-06-23 15:04:59,977 | [system]        | candle_engine  | INFO     | [5min] CLOSE 15:00 | O=23922.20 H=23933.50 L=23816.30 C=23832.95 | buf=200
+2026-06-23 15:04:59,978 | [ema_straddle]  | paper          | INFO     | [PAPER][EMA_Straddle] [15:00] Price=23832.95 | BUY-EMAs: 25=23914.82 33=23927.11 | SELL-EMAs: 21=23909.43 39=23936.66
+2026-06-23 15:04:59,979 | [ema_straddle]  | paper          | INFO     | [PAPER] [15:00] No crossover — no signal
+2026-06-23 15:09:59,971 | [system]        | candle_engine  | INFO     | [5min] CLOSE 15:05 | O=23826.25 H=23855.20 L=23816.30 C=23843.85 | buf=200
+2026-06-23 15:09:59,972 | [ema_straddle]  | paper          | INFO     | [PAPER][EMA_Straddle] [15:05] Price=23843.85 | BUY-EMAs: 25=23909.36 33=23922.21 | SELL-EMAs: 21=23903.47 39=23932.02
+2026-06-23 15:09:59,972 | [ema_straddle]  | paper          | INFO     | [PAPER] [15:05] No crossover — no signal
+2026-06-23 15:14:59,983 | [system]        | candle_engine  | INFO     | [5min] CLOSE 15:10 | O=23845.90 H=23856.10 L=23828.20 C=23828.20 | buf=200
+2026-06-23 15:14:59,984 | [ema_straddle]  | paper          | INFO     | [PAPER][EMA_Straddle] [15:10] Price=23828.20 | BUY-EMAs: 25=23903.12 33=23916.68 | SELL-EMAs: 21=23896.63 39=23926.83
+2026-06-23 15:14:59,985 | [ema_straddle]  | paper          | INFO     | [PAPER] [15:10] No crossover — no signal
+2026-06-23 15:19:59,974 | [system]        | candle_engine  | INFO     | [5min] CLOSE 15:15 | O=23832.20 H=23833.65 L=23799.70 C=23807.55 | buf=200
+2026-06-23 15:19:59,975 | [ema_straddle]  | paper          | INFO     | [PAPER][EMA_Straddle] [15:15] Price=23807.55 | BUY-EMAs: 25=23895.77 33=23910.26 | SELL-EMAs: 21=23888.53 39=23920.86
+2026-06-23 15:19:59,975 | [ema_straddle]  | paper          | INFO     | [PAPER] [15:15] Outside trading hours (15:19:59.974776) — no entry
+2026-06-23 15:24:59,959 | [system]        | candle_engine  | INFO     | [5min] CLOSE 15:20 | O=23804.90 H=23812.55 L=23793.05 C=23796.95 | buf=200
+2026-06-23 15:24:59,960 | [ema_straddle]  | paper          | INFO     | [PAPER][EMA_Straddle] [15:20] Price=23796.95 | BUY-EMAs: 25=23888.17 33=23903.60 | SELL-EMAs: 21=23880.21 39=23914.67
+2026-06-23 15:24:59,961 | [ema_straddle]  | paper          | INFO     | [PAPER] [15:20] Outside trading hours (15:24:59.960241) — no entry
+2026-06-23 15:29:59,961 | [system]        | candle_engine  | INFO     | [5min] CLOSE 15:25 | O=23797.85 H=23799.00 L=23785.85 C=23791.35 | buf=200
+2026-06-23 15:29:59,962 | [ema_straddle]  | paper          | INFO     | [PAPER][EMA_Straddle] [15:25] Price=23791.35 | BUY-EMAs: 25=23880.72 33=23897.00 | SELL-EMAs: 21=23872.13 39=23908.50
+2026-06-23 15:29:59,963 | [ema_straddle]  | paper          | INFO     | [PAPER] [15:25] Outside trading hours (15:29:59.962640) — no entry
+2026-06-23 15:31:49,368 | [st_ema]        | strategy_st_ema | INFO     | [FUT] Contract verified via LTP: NIFTY25JUN26FUT | LTP=0.00 | Key=NSE_FO|NIFTY25JUN26FUT
+2026-06-23 15:31:49,369 | [st_ema]        | strategy_st_ema | INFO     | [FUT] Active contract cached: NIFTY25JUN26FUT | Expiry=2026-06-25 | Lot=65 | Key=NSE_FO|NIFTY25JUN26FUT | LTP=unconfirmed (REST restricted)
+2026-06-23 15:32:06,023 | [system]        | risk           | WARNING  | [Funds] Fetch error from /v3/user/get-funds-and-margin: ('Connection aborted.', ConnectionResetError(10054, 'An existing connection was forcibly closed by the remote host', None, 10054, None))

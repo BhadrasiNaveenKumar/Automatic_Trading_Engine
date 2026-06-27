@@ -1,0 +1,843 @@
+2026-06-12 09:09:15,605 | main           | INFO     | ==============================================================
+2026-06-12 09:09:15,606 | main           | INFO     |          NIFTY EMA ALGO � Upstox  v3.0                        
+2026-06-12 09:09:15,607 | main           | INFO     | ==============================================================
+2026-06-12 09:09:15,608 | main           | INFO     | -----------------------------------------------------------------
+2026-06-12 09:09:15,609 | main           | INFO     |   MODE: DASHBOARD SERVER  (port 8080)
+2026-06-12 09:09:15,609 | main           | INFO     | -----------------------------------------------------------------
+2026-06-12 09:09:15,689 | orderbook      | INFO     | Order book DB initialised at D:\software\ALGO_SETUP\data\trades.db
+2026-06-12 09:09:15,961 | main           | INFO     | [Dashboard] No valid token — running automated login ...
+2026-06-12 09:09:15,967 | main           | INFO     | [Dashboard] Flask starting on port 8080 ...
+2026-06-12 09:09:16,763 | auth           | INFO     | [Auth] Secondary callback server listening on port 5001
+2026-06-12 09:09:16,763 | auth           | INFO     | [AutoLogin] Starting headless Selenium login
+2026-06-12 09:09:16,764 | auth           | INFO     | [AutoLogin] Auth URL: https://api.upstox.com/v2/login/authorization/dialog?response_type=code&client_id=df32cd53-b7bb-4537-96e5-bda6ac322aba&redirect_uri=http://localhost:8080/callback
+2026-06-12 09:09:16,764 | auth           | INFO     | [AutoLogin] Expecting redirect to: http://localhost:8080/callback
+2026-06-12 09:09:17,066 | WDM            | INFO     | ====== WebDriver manager ======
+2026-06-12 09:09:19,323 | auth           | CRITICAL | [TokenManager] [ALERT] AUTH FAILURE: [TokenManager] No valid token — cannot build auth headers
+2026-06-12 09:09:19,328 | auth           | CRITICAL | [FailSafe] TRIGGERED: [TokenManager] No valid token — cannot build auth headers
+2026-06-12 09:09:21,441 | risk           | WARNING  | [Funds] Fetch error from /v3/user/get-funds-and-margin: [TokenManager] No valid token — cannot build auth headers
+2026-06-12 09:09:21,441 | auth           | CRITICAL | [TokenManager] [ALERT] AUTH FAILURE: [TokenManager] No valid token — cannot build auth headers
+2026-06-12 09:09:21,442 | risk           | WARNING  | [Funds] Fetch error from /user/get-funds-and-margin: [TokenManager] No valid token — cannot build auth headers
+2026-06-12 09:09:24,541 | WDM            | INFO     | Get LATEST chromedriver version for google-chrome
+2026-06-12 09:09:26,024 | WDM            | INFO     | Get LATEST chromedriver version for google-chrome
+2026-06-12 09:09:26,913 | WDM            | INFO     | There is no [win64] chromedriver "149.0.7827.115" for browser google-chrome "149.0.7827" in cache
+2026-06-12 09:09:26,913 | WDM            | INFO     | Get LATEST chromedriver version for google-chrome
+2026-06-12 09:09:28,938 | WDM            | INFO     | WebDriver version 149.0.7827.115 selected
+2026-06-12 09:09:28,958 | WDM            | INFO     | Modern chrome version https://storage.googleapis.com/chrome-for-testing-public/149.0.7827.115/win32/chromedriver-win32.zip
+2026-06-12 09:09:28,958 | WDM            | INFO     | About to download new driver from https://storage.googleapis.com/chrome-for-testing-public/149.0.7827.115/win32/chromedriver-win32.zip
+2026-06-12 09:09:30,017 | WDM            | INFO     | Driver downloading response is 200
+2026-06-12 09:09:34,063 | WDM            | INFO     | Get LATEST chromedriver version for google-chrome
+2026-06-12 09:09:35,244 | WDM            | INFO     | Driver has been saved in cache [C:\Users\bhadr\.wdm\drivers\chromedriver\win64\149.0.7827.115]
+2026-06-12 09:09:38,538 | auth           | INFO     | [AutoLogin] Browser opened — navigating to Upstox login…
+2026-06-12 09:09:42,657 | auth           | INFO     | [AutoLogin] Step 1 — entering mobile number
+2026-06-12 09:09:43,248 | auth           | INFO     | [AutoLogin] Mobile entered
+2026-06-12 09:09:43,619 | auth           | INFO     | [AutoLogin] Clicked Get OTP button
+2026-06-12 09:09:45,121 | auth           | INFO     | [AutoLogin] Step 2 — waiting for TOTP field
+2026-06-12 09:09:45,181 | auth           | INFO     | [AutoLogin] TOTP generated (15s remaining in window)
+2026-06-12 09:09:45,614 | auth           | INFO     | [AutoLogin] TOTP entered: 115989
+2026-06-12 09:09:46,297 | auth           | INFO     | [AutoLogin] TOTP submitted
+2026-06-12 09:09:47,798 | auth           | INFO     | [AutoLogin] Step 3 — entering PIN
+2026-06-12 09:09:48,287 | auth           | INFO     | [AutoLogin] PIN entered
+2026-06-12 09:10:05,074 | auth           | INFO     | [TokenManager] OK Token stored. Expires 23:45:00
+2026-06-12 09:10:05,075 | auth           | INFO     | [FailSafe] Reset OK
+2026-06-12 09:10:05,075 | auth           | INFO     | [Auth] RISK.halted cleared after successful re-login
+2026-06-12 09:10:05,076 | auth           | INFO     | Upstox OAuth2 login OK. Token expires ~23:45
+2026-06-12 09:10:15,866 | dashboard      | INFO     | [Engine] Starting mode=paper | strategy=st_ema (SuperTrend + EMA)
+2026-06-12 09:10:16,302 | paper_st_ema   | INFO     | [PAPER_ST] DB ready: D:\software\ALGO_SETUP\data\paper_trades_st_ema.db
+2026-06-12 09:10:16,307 | paper_st_ema   | INFO     | [PAPER_ST] ═══════════════════════════════════════════════════
+2026-06-12 09:10:16,307 | paper_st_ema   | INFO     | [PAPER_ST] Starting SuperTrend + EMA paper trading engine v1.0
+2026-06-12 09:10:16,307 | paper_st_ema   | INFO     | [PAPER_ST]   Strategy  : SuperTrend + EMA
+2026-06-12 09:10:16,308 | paper_st_ema   | INFO     | [PAPER_ST]   Indicators: SuperTrend(10,3) on 5-min | 100 EMA on 15-min
+2026-06-12 09:10:16,308 | paper_st_ema   | INFO     | [PAPER_ST]   Instrument: NIFTY Spot (signal) → NIFTY Futures (execution)
+2026-06-12 09:10:16,308 | paper_st_ema   | INFO     | [PAPER_ST] ═══════════════════════════════════════════════════
+2026-06-12 09:10:16,309 | paper_st_ema   | INFO     | [PAPER_ST] Capital=Rs2500000 (50% of assigned Rs5000000)
+2026-06-12 09:10:16,309 | paper_st_ema   | INFO     | [PAPER_ST] Auth/margin services already running
+2026-06-12 09:10:17,334 | strategy_st_ema | INFO     | [FUT] Contract verified via LTP: NIFTY25JUN26FUT | LTP=0.00 | Key=NSE_FO|NIFTY25JUN26FUT
+2026-06-12 09:10:17,335 | strategy_st_ema | INFO     | [FUT] Active contract cached: NIFTY25JUN26FUT | Expiry=2026-06-25 | Lot=65 | Key=NSE_FO|NIFTY25JUN26FUT | LTP=unconfirmed (REST restricted)
+2026-06-12 09:10:17,345 | paper_st_ema   | INFO     | [PAPER_ST] Active futures: NIFTY25JUN26FUT | Expiry=2026-06-25 | Lot=65
+2026-06-12 09:10:17,346 | candle_engine  | INFO     | [CandleEngine] Clearing strategy callbacks — 5min:0 tick:0
+2026-06-12 09:10:17,347 | paper_st_ema   | INFO     | [PAPER_ST] Registered SuperTrend+EMA callbacks on CandleEngine
+2026-06-12 09:10:18,414 | numexpr.utils  | INFO     | NumExpr defaulting to 12 threads.
+2026-06-12 09:10:19,278 | candle_engine  | INFO     | [CandleEngine] [Warmup] Historical seed: 375 prior-day 5-min bars
+2026-06-12 09:10:19,447 | candle_engine  | INFO     | [CandleEngine] [Warmup] Fetched 375 intraday 1-min bars (up to 15:29)
+2026-06-12 09:10:19,484 | candle_engine  | INFO     | [CandleEngine] [Warmup] Today completed 5-min bars: 75 | current window starts: N/A
+2026-06-12 09:10:19,484 | candle_engine  | INFO     | [CandleEngine] [Warmup] EMA buffer loaded: 200 5-min closes total
+2026-06-12 09:10:19,485 | candle_engine  | INFO     | [CandleEngine] [Warmup] Complete: 200 5-min closes | market=False | partial_bars=0
+2026-06-12 09:10:19,487 | candle_engine  | INFO     | [CandleEngine] Boundary thread started
+2026-06-12 09:10:19,487 | candle_engine  | INFO     | [CandleEngine] Started (boundary thread running)
+2026-06-12 09:10:19,488 | paper_st_ema   | INFO     | [PAPER_ST] CandleEngine has 0 completed 5-min bars in buffer
+2026-06-12 09:10:19,696 | paper_st_ema   | INFO     | [PAPER_ST] Fetched 375 additional bars from REST to prime indicators
+2026-06-12 09:10:19,737 | strategy_st_ema | INFO     | [ST_EMA] Warmup complete: 320 bars replayed | ST=READY (lower=23099.79 upper=23266.06) | EMA15=23256.30
+2026-06-12 09:10:19,738 | paper_st_ema   | INFO     | [PAPER_ST] Indicator prime complete — 320 bars replayed | ST ready=True | EMA15 ready=True
+2026-06-12 09:10:19,739 | paper_st_ema   | INFO     | [PAPER_ST] Running (event-driven). Waiting for 5-min candle closes…
+2026-06-12 09:10:54,145 | auth           | INFO     | [AutoLogin] PIN submitted — waiting for OAuth2 redirect…
+2026-06-12 09:10:54,145 | auth           | INFO     | [AutoLogin] Token already stored by dashboard /callback — login complete
+2026-06-12 09:10:57,313 | auth           | INFO     | [AutoLogin] OK Token was stored by /callback route — skipping exchange_code()
+2026-06-12 09:10:57,313 | auth           | INFO     | [AutoLogin] OK Automated login complete. Token expires ~23:45
+2026-06-12 09:11:03,885 | main           | INFO     | [Dashboard] Automated login OK
+2026-06-12 09:11:03,887 | auth           | INFO     | [Scheduler] Automated re-login in 85137s (08:50)
+2026-06-12 09:11:03,887 | auth           | INFO     | [Scheduler] Daily automated re-login scheduled at 08:50
+2026-06-12 09:11:03,888 | auth           | INFO     | [ProactiveRefresh] Started — refreshes at -15min before expiry
+2026-06-12 09:11:03,888 | auth           | INFO     | [ProactiveRefresh] Thread started
+2026-06-12 09:11:04,068 | risk           | INFO     | [Funds] Initial fetch: available_margin=Rs-708
+2026-06-12 09:11:04,069 | risk           | INFO     | [Funds] Background refresh thread started (every 30s)
+2026-06-12 09:11:04,069 | risk           | INFO     | [Funds] Background margin refresh thread started
+2026-06-12 09:11:04,221 | candle_engine  | INFO     | [CandleEngine] [Warmup] Historical seed: 375 prior-day 5-min bars
+2026-06-12 09:11:04,353 | candle_engine  | INFO     | [CandleEngine] [Warmup] Fetched 375 intraday 1-min bars (up to 15:29)
+2026-06-12 09:11:04,377 | candle_engine  | INFO     | [CandleEngine] [Warmup] Today completed 5-min bars: 75 | current window starts: N/A
+2026-06-12 09:11:04,377 | candle_engine  | INFO     | [CandleEngine] [Warmup] EMA buffer loaded: 200 5-min closes total
+2026-06-12 09:11:04,378 | candle_engine  | INFO     | [CandleEngine] [Warmup] Complete: 200 5-min closes | market=False | partial_bars=0
+2026-06-12 09:11:04,379 | main           | INFO     | CandleEngine warmup complete: 200 5-min closes loaded
+2026-06-12 09:11:04,379 | candle_engine  | INFO     | [CandleEngine] Already running — start() ignored (idempotent)
+2026-06-12 09:11:04,460 | live           | INFO     | [WS-Tick] Thread started (SDK mode)
+2026-06-12 09:11:04,461 | main           | INFO     | [Dashboard] WS tick thread started (SDK - MarketDataStreamerV3)
+2026-06-12 09:11:04,463 | main           | INFO     | [Dashboard] Full initialisation complete — algo is live
+2026-06-12 09:11:05,892 | websocket      | INFO     | Websocket connected
+2026-06-12 09:11:05,893 | websocket      | ERROR    | error from callback <bound method MarketDataStreamerV3.handle_open of <upstox_client.feeder.market_data_streamer_v3.MarketDataStreamerV3 object at 0x00000165D18E4440>>: WebSocket is not open.
+2026-06-12 09:11:05,893 | websocket      | ERROR    | 'NoneType' object has no attribute 'sock' - goodbye
+2026-06-12 09:11:05,894 | live           | WARNING  | [WS-Tick] SDK connection closed (code=None)
+2026-06-12 09:11:16,077 | websocket      | INFO     | Websocket connected
+2026-06-12 09:11:16,078 | websocket      | ERROR    | error from callback <bound method MarketDataStreamerV3.handle_open of <upstox_client.feeder.market_data_streamer_v3.MarketDataStreamerV3 object at 0x00000165D1857ED0>>: WebSocket is not open.
+2026-06-12 09:11:16,078 | websocket      | ERROR    | 'NoneType' object has no attribute 'sock' - goodbye
+2026-06-12 09:11:16,078 | live           | WARNING  | [WS-Tick] SDK connection closed (code=None)
+2026-06-12 09:11:21,356 | websocket      | INFO     | Websocket connected
+2026-06-12 09:11:21,357 | websocket      | ERROR    | error from callback <bound method MarketDataStreamerV3.handle_open of <upstox_client.feeder.market_data_streamer_v3.MarketDataStreamerV3 object at 0x00000165D1897490>>: WebSocket is not open.
+2026-06-12 09:11:21,358 | websocket      | ERROR    | 'NoneType' object has no attribute 'sock' - goodbye
+2026-06-12 09:11:21,359 | live           | WARNING  | [WS-Tick] SDK connection closed (code=None)
+2026-06-12 09:11:26,137 | websocket      | INFO     | Websocket connected
+2026-06-12 09:11:26,137 | websocket      | ERROR    | error from callback <bound method MarketDataStreamerV3.handle_open of <upstox_client.feeder.market_data_streamer_v3.MarketDataStreamerV3 object at 0x00000165D1C882B0>>: WebSocket is not open.
+2026-06-12 09:11:26,137 | websocket      | ERROR    | 'NoneType' object has no attribute 'sock' - goodbye
+2026-06-12 09:11:26,138 | live           | WARNING  | [WS-Tick] SDK connection closed (code=None)
+2026-06-12 09:11:31,233 | websocket      | INFO     | Websocket connected
+2026-06-12 09:11:31,234 | websocket      | ERROR    | error from callback <bound method MarketDataStreamerV3.handle_open of <upstox_client.feeder.market_data_streamer_v3.MarketDataStreamerV3 object at 0x00000165D1853E30>>: WebSocket is not open.
+2026-06-12 09:11:31,234 | websocket      | ERROR    | 'NoneType' object has no attribute 'sock' - goodbye
+2026-06-12 09:11:31,235 | live           | WARNING  | [WS-Tick] SDK connection closed (code=None)
+2026-06-12 09:11:31,773 | live           | WARNING  | [WS-Tick] SDK error: [WinError 10060] A connection attempt failed because the connected party did not properly respond after a period of time
+2026-06-12 09:11:31,774 | websocket      | ERROR    | [WinError 10060] A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond - goodbye
+2026-06-12 09:11:31,775 | live           | WARNING  | [WS-Tick] SDK connection closed (code=None)
+2026-06-12 09:11:35,862 | websocket      | INFO     | Websocket connected
+2026-06-12 09:11:35,863 | websocket      | ERROR    | error from callback <bound method MarketDataStreamerV3.handle_open of <upstox_client.feeder.market_data_streamer_v3.MarketDataStreamerV3 object at 0x00000165D191C7C0>>: WebSocket is not open.
+2026-06-12 09:11:35,863 | websocket      | ERROR    | 'NoneType' object has no attribute 'sock' - goodbye
+2026-06-12 09:11:35,863 | live           | WARNING  | [WS-Tick] SDK connection closed (code=None)
+2026-06-12 09:11:41,044 | websocket      | INFO     | Websocket connected
+2026-06-12 09:11:41,044 | websocket      | ERROR    | error from callback <bound method MarketDataStreamerV3.handle_open of <upstox_client.feeder.market_data_streamer_v3.MarketDataStreamerV3 object at 0x00000165D191D590>>: WebSocket is not open.
+2026-06-12 09:11:41,045 | websocket      | ERROR    | 'NoneType' object has no attribute 'sock' - goodbye
+2026-06-12 09:11:41,046 | live           | WARNING  | [WS-Tick] SDK connection closed (code=None)
+2026-06-12 09:11:45,899 | websocket      | INFO     | Websocket connected
+2026-06-12 09:11:45,899 | websocket      | ERROR    | error from callback <bound method MarketDataStreamerV3.handle_open of <upstox_client.feeder.market_data_streamer_v3.MarketDataStreamerV3 object at 0x00000165D189AF50>>: WebSocket is not open.
+2026-06-12 09:11:45,900 | websocket      | ERROR    | 'NoneType' object has no attribute 'sock' - goodbye
+2026-06-12 09:11:45,900 | live           | WARNING  | [WS-Tick] SDK connection closed (code=None)
+2026-06-12 09:11:46,335 | all_charts     | INFO     | [charts] historical: 1875 raw 1-min candles
+2026-06-12 09:11:46,345 | all_charts     | INFO     | [charts] using 2026-06-11 — 375 candles
+2026-06-12 09:11:51,308 | websocket      | INFO     | Websocket connected
+2026-06-12 09:11:51,308 | websocket      | ERROR    | error from callback <bound method MarketDataStreamerV3.handle_open of <upstox_client.feeder.market_data_streamer_v3.MarketDataStreamerV3 object at 0x00000165D189BC50>>: WebSocket is not open.
+2026-06-12 09:11:51,309 | websocket      | ERROR    | 'NoneType' object has no attribute 'sock' - goodbye
+2026-06-12 09:11:51,309 | live           | WARNING  | [WS-Tick] SDK connection closed (code=None)
+2026-06-12 09:11:56,407 | live           | WARNING  | [WS-Tick] SDK error: Handshake status 403 Forbidden -+-+- {'date': 'Fri, 12 Jun 2026 03:41:56 GMT', 'transfer-encoding': 'chunked', 'connecti
+2026-06-12 09:11:56,408 | websocket      | ERROR    | Handshake status 403 Forbidden -+-+- {'date': 'Fri, 12 Jun 2026 03:41:56 GMT', 'transfer-encoding': 'chunked', 'connection': 'keep-alive'} -+-+- None - goodbye
+2026-06-12 09:11:56,408 | live           | WARNING  | [WS-Tick] SDK connection closed (code=None)
+2026-06-12 09:11:56,598 | all_charts     | INFO     | [charts] historical: 1875 raw 1-min candles
+2026-06-12 09:11:56,605 | all_charts     | INFO     | [charts] using 2026-06-11 — 375 candles
+2026-06-12 09:12:00,404 | live           | WARNING  | [WS-Tick] 403 received (1 time(s)) — switching to REST LTP poll. Register a static IP in Upstox My Apps to restore WebSocket.
+2026-06-12 09:12:00,404 | live           | INFO     | [WS-Tick] Switching to REST LTP poll (1s interval) — WS blocked by 403. Register static IP in Upstox My Apps to enable WebSocket for live trading.
+2026-06-12 09:12:01,297 | websocket      | INFO     | Websocket connected
+2026-06-12 09:12:01,297 | websocket      | ERROR    | error from callback <bound method MarketDataStreamerV3.handle_open of <upstox_client.feeder.market_data_streamer_v3.MarketDataStreamerV3 object at 0x00000165D187BF20>>: WebSocket is not open.
+2026-06-12 09:12:01,298 | websocket      | ERROR    | 'NoneType' object has no attribute 'sock' - goodbye
+2026-06-12 09:12:01,298 | live           | WARNING  | [WS-Tick] SDK connection closed (code=None)
+2026-06-12 09:12:26,791 | all_charts     | INFO     | [charts] historical: 1875 raw 1-min candles
+2026-06-12 09:12:26,800 | all_charts     | INFO     | [charts] using 2026-06-11 — 375 candles
+2026-06-12 09:12:56,625 | all_charts     | INFO     | [charts] historical: 1875 raw 1-min candles
+2026-06-12 09:12:56,632 | all_charts     | INFO     | [charts] using 2026-06-11 — 375 candles
+2026-06-12 09:13:26,614 | all_charts     | INFO     | [charts] historical: 1875 raw 1-min candles
+2026-06-12 09:13:26,621 | all_charts     | INFO     | [charts] using 2026-06-11 — 375 candles
+2026-06-12 09:13:56,707 | all_charts     | INFO     | [charts] historical: 1875 raw 1-min candles
+2026-06-12 09:13:56,715 | all_charts     | INFO     | [charts] using 2026-06-11 — 375 candles
+2026-06-12 09:14:26,818 | all_charts     | INFO     | [charts] historical: 1875 raw 1-min candles
+2026-06-12 09:14:26,826 | all_charts     | INFO     | [charts] using 2026-06-11 — 375 candles
+2026-06-12 09:14:56,709 | all_charts     | INFO     | [charts] historical: 1875 raw 1-min candles
+2026-06-12 09:14:56,718 | all_charts     | INFO     | [charts] using 2026-06-11 — 375 candles
+2026-06-12 09:14:59,971 | candle_engine  | INFO     | [5min] CLOSE 09:10 | O=23412.55 H=23412.55 L=23412.55 C=23412.55 | buf=200
+2026-06-12 09:14:59,972 | paper_st_ema   | INFO     | [PAPER_ST] [09:10] SPOT=23412.55 | ST=UP ↑ lower=23269.93 upper=23555.17 | EMA15=23259.40 (above EMA) | Signal=none | Futures=NIFTY25JUN26FUT | Position=NONE
+2026-06-12 09:15:26,369 | all_charts     | INFO     | [charts] intraday: 0 raw 1-min candles
+2026-06-12 09:15:56,232 | all_charts     | INFO     | [charts] intraday: 0 raw 1-min candles
+2026-06-12 09:16:26,321 | all_charts     | INFO     | [charts] intraday: 1 raw 1-min candles
+2026-06-12 09:16:56,219 | all_charts     | INFO     | [charts] intraday: 1 raw 1-min candles
+2026-06-12 09:17:26,200 | all_charts     | INFO     | [charts] intraday: 2 raw 1-min candles
+2026-06-12 09:17:56,312 | all_charts     | INFO     | [charts] intraday: 2 raw 1-min candles
+2026-06-12 09:18:26,378 | all_charts     | INFO     | [charts] intraday: 3 raw 1-min candles
+2026-06-12 09:18:56,553 | all_charts     | INFO     | [charts] intraday: 3 raw 1-min candles
+2026-06-12 09:19:26,195 | all_charts     | INFO     | [charts] intraday: 4 raw 1-min candles
+2026-06-12 09:19:56,349 | all_charts     | INFO     | [charts] intraday: 4 raw 1-min candles
+2026-06-12 09:19:59,952 | candle_engine  | INFO     | [5min] CLOSE 09:15 | O=23412.55 H=23454.85 L=23412.00 C=23443.85 | buf=200
+2026-06-12 09:19:59,953 | paper_st_ema   | INFO     | [PAPER_ST] [09:15] SPOT=23443.85 | ST=UP ↑ lower=23292.21 upper=23574.64 | EMA15=23259.40 (above EMA) | Signal=none | Futures=NIFTY25JUN26FUT | Position=NONE
+2026-06-12 09:20:26,348 | all_charts     | INFO     | [charts] intraday: 5 raw 1-min candles
+2026-06-12 09:20:57,243 | all_charts     | INFO     | [charts] intraday: 5 raw 1-min candles
+2026-06-12 09:21:26,223 | all_charts     | INFO     | [charts] intraday: 6 raw 1-min candles
+2026-06-12 09:21:56,235 | all_charts     | INFO     | [charts] intraday: 6 raw 1-min candles
+2026-06-12 09:22:26,203 | all_charts     | INFO     | [charts] intraday: 7 raw 1-min candles
+2026-06-12 09:22:56,245 | all_charts     | INFO     | [charts] intraday: 7 raw 1-min candles
+2026-06-12 09:23:26,291 | all_charts     | INFO     | [charts] intraday: 8 raw 1-min candles
+2026-06-12 09:23:56,459 | all_charts     | INFO     | [charts] intraday: 8 raw 1-min candles
+2026-06-12 09:24:29,920 | all_charts     | INFO     | [charts] intraday: 9 raw 1-min candles
+2026-06-12 09:24:56,612 | all_charts     | INFO     | [charts] intraday: 9 raw 1-min candles
+2026-06-12 09:24:59,964 | candle_engine  | INFO     | [5min] CLOSE 09:20 | O=23438.45 H=23451.75 L=23423.75 C=23423.85 | buf=200
+2026-06-12 09:24:59,964 | paper_st_ema   | INFO     | [PAPER_ST] [09:20] SPOT=23423.85 | ST=UP ↑ lower=23302.26 upper=23573.24 | EMA15=23259.40 (above EMA) | Signal=none | Futures=NIFTY25JUN26FUT | Position=NONE
+2026-06-12 09:25:26,650 | all_charts     | INFO     | [charts] intraday: 10 raw 1-min candles
+2026-06-12 09:25:57,121 | all_charts     | INFO     | [charts] intraday: 10 raw 1-min candles
+2026-06-12 09:26:26,754 | all_charts     | INFO     | [charts] intraday: 11 raw 1-min candles
+2026-06-12 09:27:45,848 | all_charts     | INFO     | [charts] intraday: 12 raw 1-min candles
+2026-06-12 09:28:45,891 | all_charts     | INFO     | [charts] intraday: 13 raw 1-min candles
+2026-06-12 09:29:46,289 | all_charts     | INFO     | [charts] intraday: 14 raw 1-min candles
+2026-06-12 09:29:59,993 | candle_engine  | INFO     | [5min] CLOSE 09:25 | O=23430.50 H=23432.70 L=23400.70 C=23403.10 | buf=200
+2026-06-12 09:29:59,994 | paper_st_ema   | INFO     | [PAPER_ST] [09:25] SPOT=23403.10 | ST=UP ↑ lower=23285.16 upper=23548.24 | EMA15=23262.24 (above EMA) | Signal=none | Futures=NIFTY25JUN26FUT | Position=NONE
+2026-06-12 09:30:45,880 | all_charts     | INFO     | [charts] intraday: 15 raw 1-min candles
+2026-06-12 09:31:45,604 | all_charts     | INFO     | [charts] intraday: 16 raw 1-min candles
+2026-06-12 09:32:46,010 | all_charts     | INFO     | [charts] intraday: 17 raw 1-min candles
+2026-06-12 09:33:46,283 | all_charts     | INFO     | [charts] intraday: 18 raw 1-min candles
+2026-06-12 09:34:46,258 | all_charts     | INFO     | [charts] intraday: 19 raw 1-min candles
+2026-06-12 09:34:59,983 | candle_engine  | INFO     | [5min] CLOSE 09:30 | O=23407.85 H=23409.95 L=23386.35 C=23407.50 | buf=200
+2026-06-12 09:34:59,984 | strategy_st_ema | INFO     | [ST_EMA] [09:30] BUY signal | Price=23407.50 EMA15=23262.24 ST_lower=23272.68
+2026-06-12 09:34:59,984 | paper_st_ema   | INFO     | [PAPER_ST] [09:30] SPOT=23407.50 | ST=UP ↑ lower=23272.68 upper=23523.62 | EMA15=23262.24 (above EMA) | Signal=BUY | Futures=NIFTY25JUN26FUT | Position=NONE
+2026-06-12 09:35:00,988 | candle_engine  | ERROR    | [CandleEngine] 5min callback error: 'CandleEngine' object has no attribute 'get_close_buffer'
+2026-06-12 09:35:46,063 | all_charts     | INFO     | [charts] intraday: 20 raw 1-min candles
+2026-06-12 09:36:46,457 | all_charts     | INFO     | [charts] intraday: 21 raw 1-min candles
+2026-06-12 09:37:45,676 | all_charts     | INFO     | [charts] intraday: 22 raw 1-min candles
+2026-06-12 09:38:45,834 | all_charts     | INFO     | [charts] intraday: 23 raw 1-min candles
+2026-06-12 09:39:45,771 | all_charts     | INFO     | [charts] intraday: 24 raw 1-min candles
+2026-06-12 09:39:59,968 | candle_engine  | INFO     | [5min] CLOSE 09:35 | O=23395.15 H=23409.95 L=23388.85 C=23397.45 | buf=200
+2026-06-12 09:39:59,969 | strategy_st_ema | INFO     | [ST_EMA] [09:35] BUY signal | Price=23397.45 EMA15=23262.24 ST_lower=23280.15
+2026-06-12 09:39:59,969 | paper_st_ema   | INFO     | [PAPER_ST] [09:35] SPOT=23397.45 | ST=UP ↑ lower=23280.15 upper=23518.65 | EMA15=23262.24 (above EMA) | Signal=BUY | Futures=NIFTY25JUN26FUT | Position=NONE
+2026-06-12 09:40:00,630 | candle_engine  | ERROR    | [CandleEngine] 5min callback error: 'CandleEngine' object has no attribute 'get_close_buffer'
+2026-06-12 09:40:45,747 | all_charts     | INFO     | [charts] intraday: 25 raw 1-min candles
+2026-06-12 09:41:45,775 | all_charts     | INFO     | [charts] intraday: 26 raw 1-min candles
+2026-06-12 09:42:45,813 | all_charts     | INFO     | [charts] intraday: 27 raw 1-min candles
+2026-06-12 09:43:45,666 | all_charts     | INFO     | [charts] intraday: 28 raw 1-min candles
+2026-06-12 09:44:45,714 | all_charts     | INFO     | [charts] intraday: 29 raw 1-min candles
+2026-06-12 09:44:59,985 | candle_engine  | INFO     | [5min] CLOSE 09:40 | O=23403.90 H=23404.30 L=23364.45 C=23369.70 | buf=200
+2026-06-12 09:44:59,985 | strategy_st_ema | INFO     | [ST_EMA] [09:40] BUY signal | Price=23369.70 EMA15=23264.37 ST_lower=23265.09
+2026-06-12 09:44:59,986 | paper_st_ema   | INFO     | [PAPER_ST] [09:40] SPOT=23369.70 | ST=UP ↑ lower=23265.09 upper=23503.66 | EMA15=23264.37 (above EMA) | Signal=BUY | Futures=NIFTY25JUN26FUT | Position=NONE
+2026-06-12 09:45:00,639 | candle_engine  | ERROR    | [CandleEngine] 5min callback error: 'CandleEngine' object has no attribute 'get_close_buffer'
+2026-06-12 09:45:45,659 | all_charts     | INFO     | [charts] intraday: 30 raw 1-min candles
+2026-06-12 09:46:45,711 | all_charts     | INFO     | [charts] intraday: 31 raw 1-min candles
+2026-06-12 09:47:45,790 | all_charts     | INFO     | [charts] intraday: 32 raw 1-min candles
+2026-06-12 09:48:45,737 | all_charts     | INFO     | [charts] intraday: 33 raw 1-min candles
+2026-06-12 09:49:45,712 | all_charts     | INFO     | [charts] intraday: 34 raw 1-min candles
+2026-06-12 09:49:59,974 | candle_engine  | INFO     | [5min] CLOSE 09:45 | O=23366.75 H=23379.35 L=23357.75 C=23378.90 | buf=200
+2026-06-12 09:49:59,974 | strategy_st_ema | INFO     | [ST_EMA] [09:45] BUY signal | Price=23378.90 EMA15=23264.37 ST_lower=23254.72
+2026-06-12 09:49:59,975 | paper_st_ema   | INFO     | [PAPER_ST] [09:45] SPOT=23378.90 | ST=UP ↑ lower=23254.72 upper=23482.38 | EMA15=23264.37 (above EMA) | Signal=BUY | Futures=NIFTY25JUN26FUT | Position=NONE
+2026-06-12 09:50:00,642 | candle_engine  | ERROR    | [CandleEngine] 5min callback error: 'CandleEngine' object has no attribute 'get_close_buffer'
+2026-06-12 09:50:45,679 | all_charts     | INFO     | [charts] intraday: 35 raw 1-min candles
+2026-06-12 09:51:45,742 | all_charts     | INFO     | [charts] intraday: 36 raw 1-min candles
+2026-06-12 09:52:45,703 | all_charts     | INFO     | [charts] intraday: 37 raw 1-min candles
+2026-06-12 09:53:45,701 | all_charts     | INFO     | [charts] intraday: 38 raw 1-min candles
+2026-06-12 09:54:45,797 | all_charts     | INFO     | [charts] intraday: 39 raw 1-min candles
+2026-06-12 09:54:59,951 | candle_engine  | INFO     | [5min] CLOSE 09:50 | O=23373.50 H=23380.75 L=23355.90 C=23359.10 | buf=200
+2026-06-12 09:54:59,952 | strategy_st_ema | INFO     | [ST_EMA] [09:50] BUY signal | Price=23359.10 EMA15=23264.37 ST_lower=23258.42
+2026-06-12 09:54:59,952 | paper_st_ema   | INFO     | [PAPER_ST] [09:50] SPOT=23359.10 | ST=UP ↑ lower=23258.42 upper=23478.23 | EMA15=23264.37 (above EMA) | Signal=BUY | Futures=NIFTY25JUN26FUT | Position=NONE
+2026-06-12 09:55:00,568 | candle_engine  | ERROR    | [CandleEngine] 5min callback error: 'CandleEngine' object has no attribute 'get_close_buffer'
+2026-06-12 09:55:45,790 | all_charts     | INFO     | [charts] intraday: 40 raw 1-min candles
+2026-06-12 09:56:45,782 | all_charts     | INFO     | [charts] intraday: 41 raw 1-min candles
+2026-06-12 09:57:45,708 | all_charts     | INFO     | [charts] intraday: 42 raw 1-min candles
+2026-06-12 09:58:45,717 | all_charts     | INFO     | [charts] intraday: 43 raw 1-min candles
+2026-06-12 09:59:45,789 | all_charts     | INFO     | [charts] intraday: 44 raw 1-min candles
+2026-06-12 09:59:59,960 | candle_engine  | INFO     | [5min] CLOSE 09:55 | O=23367.95 H=23367.95 L=23346.80 C=23346.80 | buf=200
+2026-06-12 09:59:59,961 | strategy_st_ema | INFO     | [ST_EMA] [09:55] BUY signal | Price=23346.80 EMA15=23266.00 ST_lower=23252.11
+2026-06-12 09:59:59,962 | paper_st_ema   | INFO     | [PAPER_ST] [09:55] SPOT=23346.80 | ST=UP ↑ lower=23252.11 upper=23462.64 | EMA15=23266.00 (above EMA) | Signal=BUY | Futures=NIFTY25JUN26FUT | Position=NONE
+2026-06-12 10:00:00,612 | candle_engine  | ERROR    | [CandleEngine] 5min callback error: 'CandleEngine' object has no attribute 'get_close_buffer'
+2026-06-12 10:00:19,647 | risk           | WARNING  | [Funds] Fetch error from /v3/user/get-funds-and-margin: ('Connection aborted.', ConnectionResetError(10054, 'An existing connection was forcibly closed by the remote host', None, 10054, None))
+2026-06-12 10:00:45,725 | all_charts     | INFO     | [charts] intraday: 45 raw 1-min candles
+2026-06-12 10:01:45,683 | all_charts     | INFO     | [charts] intraday: 46 raw 1-min candles
+2026-06-12 10:02:45,691 | all_charts     | INFO     | [charts] intraday: 47 raw 1-min candles
+2026-06-12 10:03:45,747 | all_charts     | INFO     | [charts] intraday: 48 raw 1-min candles
+2026-06-12 10:04:45,678 | all_charts     | INFO     | [charts] intraday: 49 raw 1-min candles
+2026-06-12 10:04:59,973 | candle_engine  | INFO     | [5min] CLOSE 10:00 | O=23354.50 H=23355.75 L=23328.45 C=23342.40 | buf=200
+2026-06-12 10:04:59,974 | strategy_st_ema | INFO     | [ST_EMA] [10:00] BUY signal | Price=23342.40 EMA15=23266.00 ST_lower=23239.18
+2026-06-12 10:04:59,974 | paper_st_ema   | INFO     | [PAPER_ST] [10:00] SPOT=23342.40 | ST=UP ↑ lower=23239.18 upper=23445.02 | EMA15=23266.00 (above EMA) | Signal=BUY | Futures=NIFTY25JUN26FUT | Position=NONE
+2026-06-12 10:05:00,634 | candle_engine  | ERROR    | [CandleEngine] 5min callback error: 'CandleEngine' object has no attribute 'get_close_buffer'
+2026-06-12 10:05:45,692 | all_charts     | INFO     | [charts] intraday: 50 raw 1-min candles
+2026-06-12 10:06:45,741 | all_charts     | INFO     | [charts] intraday: 51 raw 1-min candles
+2026-06-12 10:07:45,666 | all_charts     | INFO     | [charts] intraday: 52 raw 1-min candles
+2026-06-12 10:08:45,683 | all_charts     | INFO     | [charts] intraday: 53 raw 1-min candles
+2026-06-12 10:09:45,718 | all_charts     | INFO     | [charts] intraday: 54 raw 1-min candles
+2026-06-12 10:09:59,993 | candle_engine  | INFO     | [5min] CLOSE 10:05 | O=23336.90 H=23359.15 L=23328.45 C=23347.40 | buf=200
+2026-06-12 10:09:59,993 | strategy_st_ema | INFO     | [ST_EMA] [10:05] BUY signal | Price=23347.40 EMA15=23266.00 ST_lower=23241.96
+2026-06-12 10:09:59,993 | paper_st_ema   | INFO     | [PAPER_ST] [10:05] SPOT=23347.40 | ST=UP ↑ lower=23241.96 upper=23445.64 | EMA15=23266.00 (above EMA) | Signal=BUY | Futures=NIFTY25JUN26FUT | Position=NONE
+2026-06-12 10:10:00,589 | candle_engine  | ERROR    | [CandleEngine] 5min callback error: 'CandleEngine' object has no attribute 'get_close_buffer'
+2026-06-12 10:10:45,697 | all_charts     | INFO     | [charts] intraday: 55 raw 1-min candles
+2026-06-12 10:11:45,632 | all_charts     | INFO     | [charts] intraday: 56 raw 1-min candles
+2026-06-12 10:12:45,593 | all_charts     | INFO     | [charts] intraday: 57 raw 1-min candles
+2026-06-12 10:13:45,645 | all_charts     | INFO     | [charts] intraday: 58 raw 1-min candles
+2026-06-12 10:14:45,758 | all_charts     | INFO     | [charts] intraday: 59 raw 1-min candles
+2026-06-12 10:14:59,960 | candle_engine  | INFO     | [5min] CLOSE 10:10 | O=23350.15 H=23353.05 L=23339.40 C=23342.40 | buf=200
+2026-06-12 10:14:59,961 | strategy_st_ema | INFO     | [ST_EMA] [10:10] BUY signal | Price=23342.40 EMA15=23267.52 ST_lower=23250.47
+2026-06-12 10:14:59,961 | paper_st_ema   | INFO     | [PAPER_ST] [10:10] SPOT=23342.40 | ST=UP ↑ lower=23250.47 upper=23441.98 | EMA15=23267.52 (above EMA) | Signal=BUY | Futures=NIFTY25JUN26FUT | Position=NONE
+2026-06-12 10:15:00,629 | candle_engine  | ERROR    | [CandleEngine] 5min callback error: 'CandleEngine' object has no attribute 'get_close_buffer'
+2026-06-12 10:15:45,633 | all_charts     | INFO     | [charts] intraday: 60 raw 1-min candles
+2026-06-12 10:16:45,600 | all_charts     | INFO     | [charts] intraday: 61 raw 1-min candles
+2026-06-12 10:17:45,642 | all_charts     | INFO     | [charts] intraday: 62 raw 1-min candles
+2026-06-12 10:18:45,681 | all_charts     | INFO     | [charts] intraday: 63 raw 1-min candles
+2026-06-12 10:19:45,650 | all_charts     | INFO     | [charts] intraday: 64 raw 1-min candles
+2026-06-12 10:19:59,978 | candle_engine  | INFO     | [5min] CLOSE 10:15 | O=23344.65 H=23348.50 L=23324.30 C=23325.80 | buf=200
+2026-06-12 10:19:59,978 | strategy_st_ema | INFO     | [ST_EMA] [10:15] BUY signal | Price=23325.80 EMA15=23267.52 ST_lower=23242.96
+2026-06-12 10:19:59,979 | paper_st_ema   | INFO     | [PAPER_ST] [10:15] SPOT=23325.80 | ST=UP ↑ lower=23242.96 upper=23429.84 | EMA15=23267.52 (above EMA) | Signal=BUY | Futures=NIFTY25JUN26FUT | Position=NONE
+2026-06-12 10:20:00,635 | candle_engine  | ERROR    | [CandleEngine] 5min callback error: 'CandleEngine' object has no attribute 'get_close_buffer'
+2026-06-12 10:20:45,625 | all_charts     | INFO     | [charts] intraday: 65 raw 1-min candles
+2026-06-12 10:21:45,589 | all_charts     | INFO     | [charts] intraday: 66 raw 1-min candles
+2026-06-12 10:22:45,600 | all_charts     | INFO     | [charts] intraday: 67 raw 1-min candles
+2026-06-12 10:23:45,661 | all_charts     | INFO     | [charts] intraday: 68 raw 1-min candles
+2026-06-12 10:26:46,573 | main           | INFO     | ==============================================================
+2026-06-12 10:26:46,573 | main           | INFO     |          NIFTY EMA ALGO � Upstox  v3.0                        
+2026-06-12 10:26:46,573 | main           | INFO     | ==============================================================
+2026-06-12 10:26:46,574 | main           | INFO     | -----------------------------------------------------------------
+2026-06-12 10:26:46,574 | main           | INFO     |   MODE: DASHBOARD SERVER  (port 8080)
+2026-06-12 10:26:46,574 | main           | INFO     | -----------------------------------------------------------------
+2026-06-12 10:26:46,611 | auth           | INFO     | [TokenManager] Loaded valid token from disk (expires 23:45:00)
+2026-06-12 10:26:46,698 | orderbook      | INFO     | Order book DB initialised at D:\software\ALGO_SETUP\data\trades.db
+2026-06-12 10:26:46,875 | auth           | INFO     | [Scheduler] Automated re-login in 80594s (08:50)
+2026-06-12 10:26:46,876 | auth           | INFO     | [Scheduler] Daily automated re-login scheduled at 08:50
+2026-06-12 10:26:46,876 | auth           | INFO     | [ProactiveRefresh] Started — refreshes at -15min before expiry
+2026-06-12 10:26:46,877 | auth           | INFO     | [ProactiveRefresh] Thread started
+2026-06-12 10:26:46,880 | main           | INFO     | [Dashboard] Flask starting on port 8080 ...
+2026-06-12 10:26:47,424 | risk           | INFO     | [Funds] Initial fetch: available_margin=Rs-708
+2026-06-12 10:26:47,425 | risk           | INFO     | [Funds] Background refresh thread started (every 30s)
+2026-06-12 10:26:47,425 | risk           | INFO     | [Funds] Background margin refresh thread started
+2026-06-12 10:26:50,453 | all_charts     | INFO     | [charts] intraday: 71 raw 1-min candles
+2026-06-12 10:26:50,469 | numexpr.utils  | INFO     | NumExpr defaulting to 12 threads.
+2026-06-12 10:26:51,386 | candle_engine  | INFO     | [CandleEngine] [Warmup] Historical seed: 375 prior-day 5-min bars
+2026-06-12 10:26:51,470 | candle_engine  | INFO     | [CandleEngine] [Warmup] Fetched 71 intraday 1-min bars (up to 10:25)
+2026-06-12 10:26:51,492 | candle_engine  | INFO     | [CandleEngine] [Warmup] Today completed 5-min bars: 14 | current window starts: 10:25
+2026-06-12 10:26:51,492 | candle_engine  | INFO     | [CandleEngine] [Warmup] Partial 5-min window: 1 1-min bars collected
+2026-06-12 10:26:51,492 | candle_engine  | INFO     | [CandleEngine] [Warmup] EMA buffer loaded: 200 5-min closes total
+2026-06-12 10:26:51,493 | candle_engine  | INFO     | [CandleEngine] [Warmup] 5-min agg rebuilt: window=10:25 | bars=1 | O=23356.35 H=23360.65 L=23352.20 C=23359.90 | next_close=10:30:00
+2026-06-12 10:26:51,493 | candle_engine  | INFO     | [CandleEngine] [Warmup] 1-min candle seeded: bar=10:25 | C=23359.90 | closes_at=10:26:00
+2026-06-12 10:26:51,493 | candle_engine  | INFO     | [CandleEngine] [Warmup] Complete: 200 5-min closes | market=True | partial_bars=1
+2026-06-12 10:26:51,494 | main           | INFO     | CandleEngine warmup complete: 200 5-min closes loaded
+2026-06-12 10:26:51,494 | candle_engine  | INFO     | [CandleEngine] Boundary thread started
+2026-06-12 10:26:51,494 | candle_engine  | INFO     | [CandleEngine] Started (boundary thread running)
+2026-06-12 10:26:51,495 | live           | INFO     | [WS-Tick] Thread started (SDK mode)
+2026-06-12 10:26:51,495 | main           | INFO     | [Dashboard] WS tick thread started (SDK - MarketDataStreamerV3)
+2026-06-12 10:26:51,496 | main           | INFO     | [Dashboard] Full initialisation complete — algo is live
+2026-06-12 10:26:52,582 | websocket      | INFO     | Websocket connected
+2026-06-12 10:26:52,583 | websocket      | ERROR    | error from callback <bound method MarketDataStreamerV3.handle_open of <upstox_client.feeder.market_data_streamer_v3.MarketDataStreamerV3 object at 0x0000025CF8877E00>>: WebSocket is not open.
+2026-06-12 10:26:52,583 | websocket      | ERROR    | 'NoneType' object has no attribute 'sock' - goodbye
+2026-06-12 10:26:52,583 | live           | WARNING  | [WS-Tick] SDK connection closed (code=None)
+2026-06-12 10:26:55,287 | dashboard      | INFO     | [Engine] Starting mode=paper | strategy=st_ema (SuperTrend + EMA)
+2026-06-12 10:26:55,333 | paper_st_ema   | INFO     | [PAPER_ST] DB ready: D:\software\ALGO_SETUP\data\paper_trades_st_ema.db
+2026-06-12 10:26:55,336 | paper_st_ema   | INFO     | [PAPER_ST] ═══════════════════════════════════════════════════
+2026-06-12 10:26:55,336 | paper_st_ema   | INFO     | [PAPER_ST] Starting SuperTrend + EMA paper trading engine v1.0
+2026-06-12 10:26:55,336 | paper_st_ema   | INFO     | [PAPER_ST]   Strategy  : SuperTrend + EMA
+2026-06-12 10:26:55,336 | paper_st_ema   | INFO     | [PAPER_ST]   Indicators: SuperTrend(10,3) on 5-min | 100 EMA on 15-min
+2026-06-12 10:26:55,337 | paper_st_ema   | INFO     | [PAPER_ST]   Instrument: NIFTY Spot (signal) → NIFTY Futures (execution)
+2026-06-12 10:26:55,337 | paper_st_ema   | INFO     | [PAPER_ST] ═══════════════════════════════════════════════════
+2026-06-12 10:26:55,337 | paper_st_ema   | INFO     | [PAPER_ST] Capital=Rs2500000 (50% of assigned Rs5000000)
+2026-06-12 10:26:55,337 | paper_st_ema   | INFO     | [PAPER_ST] Auth/margin services already running
+2026-06-12 10:26:55,814 | strategy_st_ema | INFO     | [FUT] Contract verified via LTP: NIFTY25JUN26FUT | LTP=0.00 | Key=NSE_FO|NIFTY25JUN26FUT
+2026-06-12 10:26:55,814 | strategy_st_ema | INFO     | [FUT] Active contract cached: NIFTY25JUN26FUT | Expiry=2026-06-25 | Lot=65 | Key=NSE_FO|NIFTY25JUN26FUT | LTP=unconfirmed (REST restricted)
+2026-06-12 10:26:55,817 | paper_st_ema   | INFO     | [PAPER_ST] Active futures: NIFTY25JUN26FUT | Expiry=2026-06-25 | Lot=65
+2026-06-12 10:26:55,817 | candle_engine  | INFO     | [CandleEngine] Clearing strategy callbacks — 5min:0 tick:0
+2026-06-12 10:26:55,817 | paper_st_ema   | INFO     | [PAPER_ST] Registered SuperTrend+EMA callbacks on CandleEngine
+2026-06-12 10:26:55,817 | paper_st_ema   | INFO     | [PAPER_ST] CandleEngine already running
+2026-06-12 10:26:55,818 | paper_st_ema   | INFO     | [PAPER_ST] CandleEngine has 0 completed 5-min bars in buffer
+2026-06-12 10:26:55,970 | paper_st_ema   | INFO     | [PAPER_ST] Fetched 600 additional bars from REST to prime indicators
+2026-06-12 10:26:55,973 | strategy_st_ema | INFO     | [ST_EMA] Warmup complete: 600 bars replayed | ST=READY (lower=23099.79 upper=23266.06) | EMA100(15m)=23261.00 | EMA200(15m)=23278.16
+2026-06-12 10:26:55,973 | paper_st_ema   | INFO     | [PAPER_ST] Indicator prime complete — 600 bars replayed | ST=READY | EMA100(15m)=READY | EMA200(15m)=READY
+2026-06-12 10:26:55,975 | paper_st_ema   | INFO     | [PAPER_ST] Running (event-driven). Waiting for 5-min candle closes…
+2026-06-12 10:26:57,427 | websocket      | INFO     | Websocket connected
+2026-06-12 10:26:57,427 | websocket      | ERROR    | error from callback <bound method MarketDataStreamerV3.handle_open of <upstox_client.feeder.market_data_streamer_v3.MarketDataStreamerV3 object at 0x0000025CF88B2850>>: WebSocket is not open.
+2026-06-12 10:26:57,427 | websocket      | ERROR    | 'NoneType' object has no attribute 'sock' - goodbye
+2026-06-12 10:26:57,428 | live           | WARNING  | [WS-Tick] SDK connection closed (code=None)
+2026-06-12 10:27:02,875 | websocket      | INFO     | Websocket connected
+2026-06-12 10:27:02,875 | websocket      | ERROR    | error from callback <bound method MarketDataStreamerV3.handle_open of <upstox_client.feeder.market_data_streamer_v3.MarketDataStreamerV3 object at 0x0000025CF88B39D0>>: WebSocket is not open.
+2026-06-12 10:27:02,875 | websocket      | ERROR    | 'NoneType' object has no attribute 'sock' - goodbye
+2026-06-12 10:27:02,876 | live           | WARNING  | [WS-Tick] SDK connection closed (code=None)
+2026-06-12 10:27:07,440 | live           | WARNING  | [WS-Tick] SDK error: Handshake status 403 Forbidden -+-+- {'date': 'Fri, 12 Jun 2026 04:57:07 GMT', 'transfer-encoding': 'chunked', 'connecti
+2026-06-12 10:27:07,440 | websocket      | ERROR    | Handshake status 403 Forbidden -+-+- {'date': 'Fri, 12 Jun 2026 04:57:07 GMT', 'transfer-encoding': 'chunked', 'connection': 'keep-alive'} -+-+- None - goodbye
+2026-06-12 10:27:07,440 | live           | WARNING  | [WS-Tick] SDK connection closed (code=None)
+2026-06-12 10:27:12,034 | live           | WARNING  | [WS-Tick] 403 received (1 time(s)) — switching to REST LTP poll. Register a static IP in Upstox My Apps to restore WebSocket.
+2026-06-12 10:27:12,034 | live           | INFO     | [WS-Tick] Switching to REST LTP poll (1s interval) — WS blocked by 403. Register static IP in Upstox My Apps to enable WebSocket for live trading.
+2026-06-12 10:27:12,457 | websocket      | INFO     | Websocket connected
+2026-06-12 10:27:12,457 | websocket      | ERROR    | error from callback <bound method MarketDataStreamerV3.handle_open of <upstox_client.feeder.market_data_streamer_v3.MarketDataStreamerV3 object at 0x0000025CF8915350>>: WebSocket is not open.
+2026-06-12 10:27:12,457 | websocket      | ERROR    | 'NoneType' object has no attribute 'sock' - goodbye
+2026-06-12 10:27:12,458 | live           | WARNING  | [WS-Tick] SDK connection closed (code=None)
+2026-06-12 10:29:59,970 | candle_engine  | INFO     | [5min] CLOSE 10:25 | O=23356.35 H=23362.50 L=23342.40 C=23345.70 | buf=200
+2026-06-12 10:29:59,970 | strategy_st_ema | INFO     | [ST_EMA] [10:25] *** BUY SIGNAL *** | SPOT=23345.70 | ST=UP | EMA100(15m)=23261.00 (price ABOVE) | ST_lower=23224.84
+2026-06-12 10:30:00,437 | paper_st_ema   | INFO     | [PAPER_ST] [10:25] MODE=PAPER | SPOT=23345.70 | FUT=NIFTY25JUN26FUT LTP=N/A | ST=UP ↑ lower=23224.84 upper=23480.06 | EMA100(15m)=23261.00 ↑above | EMA200(15m)=23278.16 ↑above | Signal=BUY | Position=NONE
+2026-06-12 10:30:00,997 | candle_engine  | ERROR    | [CandleEngine] 5min callback error: 'CandleEngine' object has no attribute 'get_close_buffer'
+2026-06-12 10:34:59,996 | candle_engine  | INFO     | [5min] CLOSE 10:30 | O=23346.60 H=23356.50 L=23342.40 C=23349.95 | buf=200
+2026-06-12 10:34:59,997 | strategy_st_ema | INFO     | [ST_EMA] [10:30] *** BUY SIGNAL *** | SPOT=23349.95 | ST=UP | EMA100(15m)=23261.00 (price ABOVE) | ST_lower=23230.37
+2026-06-12 10:35:00,518 | paper_st_ema   | INFO     | [PAPER_ST] [10:30] MODE=PAPER | SPOT=23349.95 | FUT=NIFTY25JUN26FUT LTP=N/A | ST=UP ↑ lower=23230.37 upper=23468.53 | EMA100(15m)=23261.00 ↑above | EMA200(15m)=23278.16 ↑above | Signal=BUY | Position=NONE [15m EMA updated]
+2026-06-12 10:35:01,097 | candle_engine  | ERROR    | [CandleEngine] 5min callback error: 'CandleEngine' object has no attribute 'get_close_buffer'
+2026-06-12 10:39:59,975 | candle_engine  | INFO     | [5min] CLOSE 10:35 | O=23346.40 H=23354.60 L=23341.55 C=23354.50 | buf=200
+2026-06-12 10:39:59,976 | strategy_st_ema | INFO     | [ST_EMA] [10:35] *** BUY SIGNAL *** | SPOT=23354.50 | ST=UP | EMA100(15m)=23262.85 (price ABOVE) | ST_lower=23236.99
+2026-06-12 10:40:00,439 | paper_st_ema   | INFO     | [PAPER_ST] [10:35] MODE=PAPER | SPOT=23354.50 | FUT=NIFTY25JUN26FUT LTP=N/A | ST=UP ↑ lower=23236.99 upper=23459.16 | EMA100(15m)=23262.85 ↑above | EMA200(15m)=23278.91 ↑above | Signal=BUY | Position=NONE
+2026-06-12 10:40:01,075 | candle_engine  | ERROR    | [CandleEngine] 5min callback error: 'CandleEngine' object has no attribute 'get_close_buffer'
+2026-06-12 10:44:59,980 | candle_engine  | INFO     | [5min] CLOSE 10:40 | O=23347.75 H=23355.90 L=23347.20 C=23350.35 | buf=200
+2026-06-12 10:44:59,980 | strategy_st_ema | INFO     | [ST_EMA] [10:40] *** BUY SIGNAL *** | SPOT=23350.35 | ST=UP | EMA100(15m)=23262.85 (price ABOVE) | ST_lower=23248.96
+2026-06-12 10:45:00,413 | paper_st_ema   | INFO     | [PAPER_ST] [10:40] MODE=PAPER | SPOT=23350.35 | FUT=NIFTY25JUN26FUT LTP=N/A | ST=UP ↑ lower=23248.96 upper=23454.14 | EMA100(15m)=23262.85 ↑above | EMA200(15m)=23278.91 ↑above | Signal=BUY | Position=NONE
+2026-06-12 10:45:00,966 | candle_engine  | ERROR    | [CandleEngine] 5min callback error: 'CandleEngine' object has no attribute 'get_close_buffer'
+2026-06-12 10:49:59,995 | candle_engine  | INFO     | [5min] CLOSE 10:45 | O=23347.20 H=23354.25 L=23330.00 C=23345.15 | buf=200
+2026-06-12 10:49:59,996 | strategy_st_ema | INFO     | [ST_EMA] [10:45] *** BUY SIGNAL *** | SPOT=23345.15 | ST=UP | EMA100(15m)=23262.85 (price ABOVE) | ST_lower=23242.52
+2026-06-12 10:50:00,600 | paper_st_ema   | INFO     | [PAPER_ST] [10:45] MODE=PAPER | SPOT=23345.15 | FUT=NIFTY25JUN26FUT LTP=N/A | ST=UP ↑ lower=23242.52 upper=23441.73 | EMA100(15m)=23262.85 ↑above | EMA200(15m)=23278.91 ↑above | Signal=BUY | Position=NONE [15m EMA updated]
+2026-06-12 10:50:01,158 | candle_engine  | ERROR    | [CandleEngine] 5min callback error: 'CandleEngine' object has no attribute 'get_close_buffer'
+2026-06-12 10:54:59,966 | candle_engine  | INFO     | [5min] CLOSE 10:50 | O=23341.50 H=23354.25 L=23337.00 C=23354.15 | buf=200
+2026-06-12 10:54:59,966 | strategy_st_ema | INFO     | [ST_EMA] [10:50] *** BUY SIGNAL *** | SPOT=23354.15 | ST=UP | EMA100(15m)=23264.66 (price ABOVE) | ST_lower=23250.81
+2026-06-12 10:55:00,511 | paper_st_ema   | INFO     | [PAPER_ST] [10:50] MODE=PAPER | SPOT=23354.15 | FUT=NIFTY25JUN26FUT LTP=N/A | ST=UP ↑ lower=23250.81 upper=23440.44 | EMA100(15m)=23264.66 ↑above | EMA200(15m)=23279.66 ↑above | Signal=BUY | Position=NONE
+2026-06-12 10:55:01,069 | candle_engine  | ERROR    | [CandleEngine] 5min callback error: 'CandleEngine' object has no attribute 'get_close_buffer'
+2026-06-12 10:59:59,988 | candle_engine  | INFO     | [5min] CLOSE 10:55 | O=23346.30 H=23359.85 L=23346.30 C=23357.50 | buf=200
+2026-06-12 10:59:59,988 | strategy_st_ema | INFO     | [ST_EMA] [10:55] *** BUY SIGNAL *** | SPOT=23357.50 | ST=UP | EMA100(15m)=23264.66 (price ABOVE) | ST_lower=23263.67
+2026-06-12 11:00:00,559 | paper_st_ema   | INFO     | [PAPER_ST] [10:55] MODE=PAPER | SPOT=23357.50 | FUT=NIFTY25JUN26FUT LTP=N/A | ST=UP ↑ lower=23263.67 upper=23442.48 | EMA100(15m)=23264.66 ↑above | EMA200(15m)=23279.66 ↑above | Signal=BUY | Position=NONE
+2026-06-12 11:00:01,224 | candle_engine  | ERROR    | [CandleEngine] 5min callback error: 'CandleEngine' object has no attribute 'get_close_buffer'
+2026-06-12 11:04:59,963 | candle_engine  | INFO     | [5min] CLOSE 11:00 | O=23354.65 H=23358.95 L=23345.70 C=23353.40 | buf=200
+2026-06-12 11:04:59,963 | strategy_st_ema | INFO     | [ST_EMA] [11:00] *** BUY SIGNAL *** | SPOT=23353.40 | ST=UP | EMA100(15m)=23264.66 (price ABOVE) | ST_lower=23267.89
+2026-06-12 11:05:00,459 | paper_st_ema   | INFO     | [PAPER_ST] [11:00] MODE=PAPER | SPOT=23353.40 | FUT=NIFTY25JUN26FUT LTP=N/A | ST=UP ↑ lower=23267.89 upper=23436.76 | EMA100(15m)=23264.66 ↑above | EMA200(15m)=23279.66 ↑above | Signal=BUY | Position=NONE [15m EMA updated]
+2026-06-12 11:05:01,091 | candle_engine  | ERROR    | [CandleEngine] 5min callback error: 'CandleEngine' object has no attribute 'get_close_buffer'
+2026-06-12 11:09:59,960 | candle_engine  | INFO     | [5min] CLOSE 11:05 | O=23350.10 H=23357.10 L=23344.85 C=23353.85 | buf=200
+2026-06-12 11:09:59,961 | strategy_st_ema | INFO     | [ST_EMA] [11:05] *** BUY SIGNAL *** | SPOT=23353.85 | ST=UP | EMA100(15m)=23266.43 (price ABOVE) | ST_lower=23271.31
+2026-06-12 11:10:00,523 | paper_st_ema   | INFO     | [PAPER_ST] [11:05] MODE=PAPER | SPOT=23353.85 | FUT=NIFTY25JUN26FUT LTP=N/A | ST=UP ↑ lower=23271.31 upper=23430.64 | EMA100(15m)=23266.43 ↑above | EMA200(15m)=23280.40 ↑above | Signal=BUY | Position=NONE
+2026-06-12 11:10:01,099 | candle_engine  | ERROR    | [CandleEngine] 5min callback error: 'CandleEngine' object has no attribute 'get_close_buffer'
+2026-06-12 11:14:59,963 | candle_engine  | INFO     | [5min] CLOSE 11:10 | O=23355.90 H=23378.25 L=23352.30 C=23378.25 | buf=200
+2026-06-12 11:14:59,964 | strategy_st_ema | INFO     | [ST_EMA] [11:10] *** BUY SIGNAL *** | SPOT=23378.25 | ST=UP | EMA100(15m)=23266.43 (price ABOVE) | ST_lower=23285.79
+2026-06-12 11:15:00,451 | paper_st_ema   | INFO     | [PAPER_ST] [11:10] MODE=PAPER | SPOT=23378.25 | FUT=NIFTY25JUN26FUT LTP=N/A | ST=UP ↑ lower=23285.79 upper=23444.76 | EMA100(15m)=23266.43 ↑above | EMA200(15m)=23280.40 ↑above | Signal=BUY | Position=NONE
+2026-06-12 11:15:01,143 | candle_engine  | ERROR    | [CandleEngine] 5min callback error: 'CandleEngine' object has no attribute 'get_close_buffer'
+2026-06-12 11:19:59,973 | candle_engine  | INFO     | [5min] CLOSE 11:15 | O=23372.30 H=23380.30 L=23360.05 C=23362.30 | buf=200
+2026-06-12 11:19:59,974 | strategy_st_ema | INFO     | [ST_EMA] [11:15] *** BUY SIGNAL *** | SPOT=23362.30 | ST=UP | EMA100(15m)=23266.43 (price ABOVE) | ST_lower=23292.56
+2026-06-12 11:20:00,467 | paper_st_ema   | INFO     | [PAPER_ST] [11:15] MODE=PAPER | SPOT=23362.30 | FUT=NIFTY25JUN26FUT LTP=N/A | ST=UP ↑ lower=23292.56 upper=23447.79 | EMA100(15m)=23266.43 ↑above | EMA200(15m)=23280.40 ↑above | Signal=BUY | Position=NONE [15m EMA updated]
+2026-06-12 11:20:01,030 | candle_engine  | ERROR    | [CandleEngine] 5min callback error: 'CandleEngine' object has no attribute 'get_close_buffer'
+2026-06-12 11:24:59,959 | candle_engine  | INFO     | [5min] CLOSE 11:20 | O=23371.55 H=23372.55 L=23350.00 C=23365.10 | buf=200
+2026-06-12 11:24:59,960 | strategy_st_ema | INFO     | [ST_EMA] [11:20] *** BUY SIGNAL *** | SPOT=23365.10 | ST=UP | EMA100(15m)=23268.38 (price ABOVE) | ST_lower=23284.66
+2026-06-12 11:25:00,414 | paper_st_ema   | INFO     | [PAPER_ST] [11:20] MODE=PAPER | SPOT=23365.10 | FUT=NIFTY25JUN26FUT LTP=N/A | ST=UP ↑ lower=23284.66 upper=23437.89 | EMA100(15m)=23268.38 ↑above | EMA200(15m)=23281.24 ↑above | Signal=BUY | Position=NONE
+2026-06-12 11:25:01,044 | candle_engine  | ERROR    | [CandleEngine] 5min callback error: 'CandleEngine' object has no attribute 'get_close_buffer'
+2026-06-12 11:29:59,983 | candle_engine  | INFO     | [5min] CLOSE 11:25 | O=23359.75 H=23366.95 L=23353.65 C=23356.10 | buf=200
+2026-06-12 11:29:59,983 | strategy_st_ema | INFO     | [ST_EMA] [11:25] *** BUY SIGNAL *** | SPOT=23356.10 | ST=UP | EMA100(15m)=23268.38 (price ABOVE) | ST_lower=23287.36
+2026-06-12 11:30:00,845 | paper_st_ema   | INFO     | [PAPER_ST] [11:25] MODE=PAPER | SPOT=23356.10 | FUT=NIFTY25JUN26FUT LTP=N/A | ST=UP ↑ lower=23287.36 upper=23433.24 | EMA100(15m)=23268.38 ↑above | EMA200(15m)=23281.24 ↑above | Signal=BUY | Position=NONE
+2026-06-12 11:30:01,492 | candle_engine  | ERROR    | [CandleEngine] 5min callback error: 'CandleEngine' object has no attribute 'get_close_buffer'
+2026-06-12 11:36:34,381 | main           | INFO     | ==============================================================
+2026-06-12 11:36:34,381 | main           | INFO     |          NIFTY EMA ALGO � Upstox  v3.0                        
+2026-06-12 11:36:34,381 | main           | INFO     | ==============================================================
+2026-06-12 11:36:34,382 | main           | INFO     | -----------------------------------------------------------------
+2026-06-12 11:36:34,382 | main           | INFO     |   MODE: DASHBOARD SERVER  (port 8080)
+2026-06-12 11:36:34,382 | main           | INFO     | -----------------------------------------------------------------
+2026-06-12 11:36:34,399 | auth           | INFO     | [TokenManager] Loaded valid token from disk (expires 23:45:00)
+2026-06-12 11:36:34,413 | orderbook      | INFO     | Order book DB initialised at D:\software\ALGO_SETUP\data\trades.db
+2026-06-12 11:36:34,525 | auth           | INFO     | [Scheduler] Automated re-login in 76406s (08:50)
+2026-06-12 11:36:34,526 | auth           | INFO     | [Scheduler] Daily automated re-login scheduled at 08:50
+2026-06-12 11:36:34,527 | auth           | INFO     | [ProactiveRefresh] Started — refreshes at -15min before expiry
+2026-06-12 11:36:34,527 | auth           | INFO     | [ProactiveRefresh] Thread started
+2026-06-12 11:36:34,531 | main           | INFO     | [Dashboard] Flask starting on port 8080 ...
+2026-06-12 11:36:35,090 | risk           | INFO     | [Funds] Initial fetch: available_margin=Rs-708
+2026-06-12 11:36:35,090 | risk           | INFO     | [Funds] Background refresh thread started (every 30s)
+2026-06-12 11:36:35,090 | risk           | INFO     | [Funds] Background margin refresh thread started
+2026-06-12 11:36:35,561 | numexpr.utils  | INFO     | NumExpr defaulting to 12 threads.
+2026-06-12 11:36:35,926 | candle_engine  | INFO     | [CandleEngine] [Warmup] Historical seed: 375 prior-day 5-min bars
+2026-06-12 11:36:36,009 | candle_engine  | INFO     | [CandleEngine] [Warmup] Fetched 141 intraday 1-min bars (up to 11:35)
+2026-06-12 11:36:36,021 | candle_engine  | INFO     | [CandleEngine] [Warmup] Today completed 5-min bars: 28 | current window starts: 11:35
+2026-06-12 11:36:36,021 | candle_engine  | INFO     | [CandleEngine] [Warmup] Partial 5-min window: 1 1-min bars collected
+2026-06-12 11:36:36,021 | candle_engine  | INFO     | [CandleEngine] [Warmup] EMA buffer loaded: 200 5-min closes total
+2026-06-12 11:36:36,022 | candle_engine  | INFO     | [CandleEngine] [Warmup] 5-min agg rebuilt: window=11:35 | bars=1 | O=23367.25 H=23367.25 L=23362.15 C=23365.60 | next_close=11:40:00
+2026-06-12 11:36:36,022 | candle_engine  | INFO     | [CandleEngine] [Warmup] 1-min candle seeded: bar=11:35 | C=23365.60 | closes_at=11:36:00
+2026-06-12 11:36:36,023 | candle_engine  | INFO     | [CandleEngine] [Warmup] Complete: 200 5-min closes | market=True | partial_bars=1
+2026-06-12 11:36:36,023 | main           | INFO     | CandleEngine warmup complete: 200 5-min closes loaded
+2026-06-12 11:36:36,024 | candle_engine  | INFO     | [CandleEngine] Boundary thread started
+2026-06-12 11:36:36,024 | candle_engine  | INFO     | [CandleEngine] Started (boundary thread running)
+2026-06-12 11:36:36,039 | live           | INFO     | [WS-Tick] Thread started (SDK mode)
+2026-06-12 11:36:36,039 | main           | INFO     | [Dashboard] WS tick thread started (SDK - MarketDataStreamerV3)
+2026-06-12 11:36:36,040 | main           | INFO     | [Dashboard] Full initialisation complete — algo is live
+2026-06-12 11:36:37,065 | websocket      | INFO     | Websocket connected
+2026-06-12 11:36:37,065 | websocket      | ERROR    | error from callback <bound method MarketDataStreamerV3.handle_open of <upstox_client.feeder.market_data_streamer_v3.MarketDataStreamerV3 object at 0x000002046487B770>>: WebSocket is not open.
+2026-06-12 11:36:37,066 | websocket      | ERROR    | 'NoneType' object has no attribute 'sock' - goodbye
+2026-06-12 11:36:37,066 | live           | WARNING  | [WS-Tick] SDK connection closed (code=None)
+2026-06-12 11:36:42,024 | live           | WARNING  | [WS-Tick] SDK error: Handshake status 403 Forbidden -+-+- {'date': 'Fri, 12 Jun 2026 06:06:41 GMT', 'transfer-encoding': 'chunked', 'connecti
+2026-06-12 11:36:42,031 | websocket      | ERROR    | Handshake status 403 Forbidden -+-+- {'date': 'Fri, 12 Jun 2026 06:06:41 GMT', 'transfer-encoding': 'chunked', 'connection': 'close'} -+-+- None - goodbye
+2026-06-12 11:36:42,031 | live           | WARNING  | [WS-Tick] SDK connection closed (code=None)
+2026-06-12 11:36:42,390 | dashboard      | INFO     | [Engine] Starting mode=paper | strategy=st_ema (SuperTrend + EMA)
+2026-06-12 11:36:42,419 | paper_st_ema   | INFO     | [PAPER_ST] DB ready: D:\software\ALGO_SETUP\data\paper_trades_st_ema.db
+2026-06-12 11:36:42,421 | paper_st_ema   | INFO     | [PAPER_ST] ═══════════════════════════════════════════════════
+2026-06-12 11:36:42,421 | paper_st_ema   | INFO     | [PAPER_ST] Starting SuperTrend + EMA paper trading engine v1.0
+2026-06-12 11:36:42,422 | paper_st_ema   | INFO     | [PAPER_ST]   Strategy  : SuperTrend + EMA
+2026-06-12 11:36:42,422 | paper_st_ema   | INFO     | [PAPER_ST]   Indicators: SuperTrend(10,3) on 5-min | 100 EMA on 15-min
+2026-06-12 11:36:42,422 | paper_st_ema   | INFO     | [PAPER_ST]   Instrument: NIFTY Spot (signal) → NIFTY Futures (execution)
+2026-06-12 11:36:42,422 | paper_st_ema   | INFO     | [PAPER_ST] ═══════════════════════════════════════════════════
+2026-06-12 11:36:42,422 | paper_st_ema   | INFO     | [PAPER_ST] Capital=Rs2500000 (50% of assigned Rs5000000)
+2026-06-12 11:36:42,422 | paper_st_ema   | INFO     | [PAPER_ST] Auth/margin services already running
+2026-06-12 11:36:42,918 | strategy_st_ema | INFO     | [FUT] Contract verified via LTP: NIFTY25JUN26FUT | LTP=0.00 | Key=NSE_FO|NIFTY25JUN26FUT
+2026-06-12 11:36:42,918 | strategy_st_ema | INFO     | [FUT] Active contract cached: NIFTY25JUN26FUT | Expiry=2026-06-25 | Lot=65 | Key=NSE_FO|NIFTY25JUN26FUT | LTP=unconfirmed (REST restricted)
+2026-06-12 11:36:42,920 | paper_st_ema   | INFO     | [PAPER_ST] Active futures: NIFTY25JUN26FUT | Expiry=2026-06-25 | Lot=65
+2026-06-12 11:36:42,921 | candle_engine  | INFO     | [CandleEngine] Clearing strategy callbacks — 5min:0 tick:0
+2026-06-12 11:36:42,921 | paper_st_ema   | INFO     | [PAPER_ST] Registered SuperTrend+EMA callbacks on CandleEngine
+2026-06-12 11:36:42,922 | paper_st_ema   | INFO     | [PAPER_ST] CandleEngine already running
+2026-06-12 11:36:42,922 | paper_st_ema   | INFO     | [PAPER_ST] CandleEngine has 0 completed 5-min bars in buffer
+2026-06-12 11:36:43,084 | paper_st_ema   | INFO     | [PAPER_ST] Fetched 600 additional bars from REST to prime indicators
+2026-06-12 11:36:43,086 | strategy_st_ema | INFO     | [ST_EMA] Warmup complete: 600 bars replayed | ST=READY (lower=23099.79 upper=23266.06) | EMA100(15m)=23261.00 | EMA200(15m)=23278.16
+2026-06-12 11:36:43,087 | paper_st_ema   | INFO     | [PAPER_ST] Indicator prime complete — 600 bars replayed | ST=READY | EMA100(15m)=READY | EMA200(15m)=READY
+2026-06-12 11:36:43,088 | paper_st_ema   | INFO     | [PAPER_ST] Running (event-driven). Waiting for 5-min candle closes…
+2026-06-12 11:36:46,367 | live           | WARNING  | [WS-Tick] 403 received (1 time(s)) — switching to REST LTP poll. Register a static IP in Upstox My Apps to restore WebSocket.
+2026-06-12 11:36:46,368 | live           | INFO     | [WS-Tick] Switching to REST LTP poll (1s interval) — WS blocked by 403. Register static IP in Upstox My Apps to enable WebSocket for live trading.
+2026-06-12 11:36:46,900 | websocket      | INFO     | Websocket connected
+2026-06-12 11:36:46,900 | websocket      | ERROR    | error from callback <bound method MarketDataStreamerV3.handle_open of <upstox_client.feeder.market_data_streamer_v3.MarketDataStreamerV3 object at 0x00000204648CB610>>: WebSocket is not open.
+2026-06-12 11:36:46,901 | websocket      | ERROR    | 'NoneType' object has no attribute 'sock' - goodbye
+2026-06-12 11:36:46,901 | live           | WARNING  | [WS-Tick] SDK connection closed (code=None)
+2026-06-12 11:39:59,982 | candle_engine  | INFO     | [5min] CLOSE 11:35 | O=23367.25 H=23371.80 L=23361.45 C=23369.55 | buf=200
+2026-06-12 11:39:59,983 | strategy_st_ema | INFO     | [ST_EMA] [11:35] *** BUY SIGNAL *** | SPOT=23369.55 | ST=UP | EMA100(15m)=23261.00 (price ABOVE) | ST_lower=23236.23
+2026-06-12 11:40:00,440 | paper_st_ema   | INFO     | [PAPER_ST] [11:35] MODE=PAPER | SPOT=23369.55 | FUT=NIFTY25JUN26FUT LTP=N/A | ST=UP ↑ lower=23236.23 upper=23497.02 | EMA100(15m)=23261.00 ↑above | EMA200(15m)=23278.16 ↑above | Signal=BUY | Position=NONE
+2026-06-12 11:40:01,065 | candle_engine  | ERROR    | [CandleEngine] 5min callback error: table paper_trades_st has no column named ema100_value
+2026-06-12 11:44:59,996 | candle_engine  | INFO     | [5min] CLOSE 11:40 | O=23366.90 H=23377.25 L=23366.90 C=23374.65 | buf=200
+2026-06-12 11:45:00,498 | paper_st_ema   | INFO     | [PAPER_ST] [11:40] MODE=PAPER | SPOT=23374.65 | FUT=NIFTY25JUN26FUT LTP=N/A | ST=UP ↑ lower=23251.61 upper=23492.54 | EMA100(15m)=23261.00 ↑above | EMA200(15m)=23278.16 ↑above | Signal=none | Position=OPEN(LONG)
+2026-06-12 11:49:08,300 | main           | INFO     | ==============================================================
+2026-06-12 11:49:08,301 | main           | INFO     |          NIFTY EMA ALGO � Upstox  v3.0                        
+2026-06-12 11:49:08,301 | main           | INFO     | ==============================================================
+2026-06-12 11:49:08,301 | main           | INFO     | -----------------------------------------------------------------
+2026-06-12 11:49:08,301 | main           | INFO     |   MODE: DASHBOARD SERVER  (port 8080)
+2026-06-12 11:49:08,302 | main           | INFO     | -----------------------------------------------------------------
+2026-06-12 11:49:08,319 | auth           | INFO     | [TokenManager] Loaded valid token from disk (expires 23:45:00)
+2026-06-12 11:49:08,332 | orderbook      | INFO     | Order book DB initialised at D:\software\ALGO_SETUP\data\trades.db
+2026-06-12 11:49:08,442 | auth           | INFO     | [Scheduler] Automated re-login in 75652s (08:50)
+2026-06-12 11:49:08,442 | auth           | INFO     | [Scheduler] Daily automated re-login scheduled at 08:50
+2026-06-12 11:49:08,443 | auth           | INFO     | [ProactiveRefresh] Started — refreshes at -15min before expiry
+2026-06-12 11:49:08,443 | auth           | INFO     | [ProactiveRefresh] Thread started
+2026-06-12 11:49:08,448 | main           | INFO     | [Dashboard] Flask starting on port 8080 ...
+2026-06-12 11:49:09,068 | risk           | INFO     | [Funds] Initial fetch: available_margin=Rs-708
+2026-06-12 11:49:09,069 | risk           | INFO     | [Funds] Background refresh thread started (every 30s)
+2026-06-12 11:49:09,069 | risk           | INFO     | [Funds] Background margin refresh thread started
+2026-06-12 11:49:09,511 | numexpr.utils  | INFO     | NumExpr defaulting to 12 threads.
+2026-06-12 11:49:09,827 | candle_engine  | INFO     | [CandleEngine] [Warmup] Historical seed: 375 prior-day 5-min bars
+2026-06-12 11:49:09,933 | candle_engine  | INFO     | [CandleEngine] [Warmup] Fetched 153 intraday 1-min bars (up to 11:47)
+2026-06-12 11:49:09,944 | candle_engine  | INFO     | [CandleEngine] [Warmup] Today completed 5-min bars: 30 | current window starts: 11:45
+2026-06-12 11:49:09,945 | candle_engine  | INFO     | [CandleEngine] [Warmup] Partial 5-min window: 3 1-min bars collected
+2026-06-12 11:49:09,945 | candle_engine  | INFO     | [CandleEngine] [Warmup] EMA buffer loaded: 200 5-min closes total
+2026-06-12 11:49:09,946 | candle_engine  | INFO     | [CandleEngine] [Warmup] 5-min agg rebuilt: window=11:45 | bars=3 | O=23375.50 H=23385.25 L=23368.35 C=23385.00 | next_close=11:50:00
+2026-06-12 11:49:09,946 | candle_engine  | INFO     | [CandleEngine] [Warmup] 1-min candle seeded: bar=11:47 | C=23385.00 | closes_at=11:48:00
+2026-06-12 11:49:09,946 | candle_engine  | INFO     | [CandleEngine] [Warmup] Complete: 200 5-min closes | market=True | partial_bars=3
+2026-06-12 11:49:09,947 | main           | INFO     | CandleEngine warmup complete: 200 5-min closes loaded
+2026-06-12 11:49:09,947 | candle_engine  | INFO     | [CandleEngine] Boundary thread started
+2026-06-12 11:49:09,948 | candle_engine  | INFO     | [CandleEngine] Started (boundary thread running)
+2026-06-12 11:49:09,961 | live           | INFO     | [WS-Tick] Thread started (SDK mode)
+2026-06-12 11:49:09,962 | main           | INFO     | [Dashboard] WS tick thread started (SDK - MarketDataStreamerV3)
+2026-06-12 11:49:09,963 | main           | INFO     | [Dashboard] Full initialisation complete — algo is live
+2026-06-12 11:49:10,706 | websocket      | INFO     | Websocket connected
+2026-06-12 11:49:10,706 | websocket      | ERROR    | error from callback <bound method MarketDataStreamerV3.handle_open of <upstox_client.feeder.market_data_streamer_v3.MarketDataStreamerV3 object at 0x0000019EDCC7B770>>: WebSocket is not open.
+2026-06-12 11:49:10,707 | websocket      | ERROR    | 'NoneType' object has no attribute 'sock' - goodbye
+2026-06-12 11:49:10,707 | live           | WARNING  | [WS-Tick] SDK connection closed (code=None)
+2026-06-12 11:49:15,756 | live           | WARNING  | [WS-Tick] SDK error: Handshake status 403 Forbidden -+-+- {'date': 'Fri, 12 Jun 2026 06:19:15 GMT', 'transfer-encoding': 'chunked', 'connecti
+2026-06-12 11:49:15,756 | websocket      | ERROR    | Handshake status 403 Forbidden -+-+- {'date': 'Fri, 12 Jun 2026 06:19:15 GMT', 'transfer-encoding': 'chunked', 'connection': 'close'} -+-+- None - goodbye
+2026-06-12 11:49:15,757 | live           | WARNING  | [WS-Tick] SDK connection closed (code=None)
+2026-06-12 11:49:16,186 | dashboard      | INFO     | [Engine] Starting mode=paper | strategy=st_ema (SuperTrend + EMA)
+2026-06-12 11:49:16,234 | paper_st_ema   | INFO     | [PAPER_ST] [DB MIGRATION] Added missing column paper_trades_st.ema100_value (REAL)
+2026-06-12 11:49:16,236 | paper_st_ema   | INFO     | [PAPER_ST] [DB MIGRATION] Added missing column paper_trades_st.ema200_value (REAL)
+2026-06-12 11:49:16,238 | paper_st_ema   | INFO     | [PAPER_ST] DB ready: D:\software\ALGO_SETUP\data\paper_trades_st_ema.db
+2026-06-12 11:49:16,244 | paper_st_ema   | INFO     | [PAPER_ST] ═══════════════════════════════════════════════════
+2026-06-12 11:49:16,244 | paper_st_ema   | INFO     | [PAPER_ST] Starting SuperTrend + EMA paper trading engine v1.0
+2026-06-12 11:49:16,244 | paper_st_ema   | INFO     | [PAPER_ST]   Strategy  : SuperTrend + EMA
+2026-06-12 11:49:16,244 | paper_st_ema   | INFO     | [PAPER_ST]   Indicators: SuperTrend(10,3) on 5-min | 100 EMA on 15-min
+2026-06-12 11:49:16,244 | paper_st_ema   | INFO     | [PAPER_ST]   Instrument: NIFTY Spot (signal) → NIFTY Futures (execution)
+2026-06-12 11:49:16,244 | paper_st_ema   | INFO     | [PAPER_ST] ═══════════════════════════════════════════════════
+2026-06-12 11:49:16,245 | paper_st_ema   | INFO     | [PAPER_ST] Capital=Rs2500000 (50% of assigned Rs5000000)
+2026-06-12 11:49:16,245 | paper_st_ema   | INFO     | [PAPER_ST] Auth/margin services already running
+2026-06-12 11:49:16,695 | strategy_st_ema | INFO     | [FUT] Contract verified via LTP: NIFTY25JUN26FUT | LTP=0.00 | Key=NSE_FO|NIFTY25JUN26FUT
+2026-06-12 11:49:16,695 | strategy_st_ema | INFO     | [FUT] Active contract cached: NIFTY25JUN26FUT | Expiry=2026-06-25 | Lot=65 | Key=NSE_FO|NIFTY25JUN26FUT | LTP=unconfirmed (REST restricted)
+2026-06-12 11:49:16,697 | paper_st_ema   | INFO     | [PAPER_ST] Active futures: NIFTY25JUN26FUT | Expiry=2026-06-25 | Lot=65
+2026-06-12 11:49:16,698 | candle_engine  | INFO     | [CandleEngine] Clearing strategy callbacks — 5min:0 tick:0
+2026-06-12 11:49:16,698 | paper_st_ema   | INFO     | [PAPER_ST] Registered SuperTrend+EMA callbacks on CandleEngine
+2026-06-12 11:49:16,698 | paper_st_ema   | INFO     | [PAPER_ST] CandleEngine already running
+2026-06-12 11:49:16,699 | paper_st_ema   | INFO     | [PAPER_ST] CandleEngine has 0 completed 5-min bars in buffer
+2026-06-12 11:49:16,831 | paper_st_ema   | INFO     | [PAPER_ST] Fetched 600 additional bars from REST to prime indicators
+2026-06-12 11:49:16,833 | strategy_st_ema | INFO     | [ST_EMA] Warmup complete: 600 bars replayed | ST=READY (lower=23099.79 upper=23266.06) | EMA100(15m)=23261.00 | EMA200(15m)=23278.16
+2026-06-12 11:49:16,834 | paper_st_ema   | INFO     | [PAPER_ST] Indicator prime complete — 600 bars replayed | ST=READY | EMA100(15m)=READY | EMA200(15m)=READY
+2026-06-12 11:49:16,834 | paper_st_ema   | INFO     | [PAPER_ST] Running (event-driven). Waiting for 5-min candle closes…
+2026-06-12 11:49:20,252 | live           | WARNING  | [WS-Tick] 403 received (1 time(s)) — switching to REST LTP poll. Register a static IP in Upstox My Apps to restore WebSocket.
+2026-06-12 11:49:20,252 | live           | INFO     | [WS-Tick] Switching to REST LTP poll (1s interval) — WS blocked by 403. Register static IP in Upstox My Apps to enable WebSocket for live trading.
+2026-06-12 11:49:20,714 | websocket      | INFO     | Websocket connected
+2026-06-12 11:49:20,714 | websocket      | ERROR    | error from callback <bound method MarketDataStreamerV3.handle_open of <upstox_client.feeder.market_data_streamer_v3.MarketDataStreamerV3 object at 0x0000019EDCCC91D0>>: WebSocket is not open.
+2026-06-12 11:49:20,714 | websocket      | ERROR    | 'NoneType' object has no attribute 'sock' - goodbye
+2026-06-12 11:49:20,715 | live           | WARNING  | [WS-Tick] SDK connection closed (code=None)
+2026-06-12 11:49:59,990 | candle_engine  | INFO     | [5min] CLOSE 11:45 | O=23375.50 H=23386.80 L=23368.35 C=23385.10 | buf=200
+2026-06-12 11:49:59,991 | strategy_st_ema | INFO     | [ST_EMA] [11:45] *** BUY SIGNAL *** | SPOT=23385.10 | ST=UP | EMA100(15m)=23261.00 (price ABOVE) | ST_lower=23242.68
+2026-06-12 11:50:00,762 | paper_st_ema   | INFO     | [PAPER_ST] [11:45] MODE=PAPER | SPOT=23385.10 | FUT=NIFTY25JUN26FUT LTP=N/A | ST=UP ↑ lower=23242.68 upper=23512.47 | EMA100(15m)=23261.00 ↑above | EMA200(15m)=23278.16 ↑above | Signal=BUY | Position=NONE [15m EMA updated]
+2026-06-12 11:50:01,345 | paper_st_ema   | INFO     | [PAPER_ST] ENTRY LONG | NIFTY25JUN26FUT | Fill=Rs23408.49 SL=Rs22823.25 Lots=10 Margin=Rs2282327
+2026-06-12 11:51:16,793 | dashboard      | INFO     | NIFTY expiries — this-month weeklies: ['2026-06-16', '2026-06-23'] | nearest monthly: 2026-06-30
+2026-06-12 11:51:16,794 | dashboard      | INFO     | NIFTY expiries fetched from API: ['2026-06-16', '2026-06-23', '2026-06-30']
+2026-06-12 11:51:17,416 | dashboard      | INFO     | [WS-OC] WebSocket option chain thread started (SDK mode)
+2026-06-12 11:51:17,416 | dashboard      | INFO     | [WS-OC] Thread started for expiry=2026-06-16
+2026-06-12 11:51:25,605 | all_charts     | INFO     | [charts] intraday: 156 raw 1-min candles
+2026-06-12 11:51:35,271 | all_charts     | INFO     | [charts] intraday: 156 raw 1-min candles
+2026-06-12 11:52:05,288 | all_charts     | INFO     | [charts] intraday: 156 raw 1-min candles
+2026-06-12 11:52:35,270 | all_charts     | INFO     | [charts] intraday: 157 raw 1-min candles
+2026-06-12 11:53:05,387 | all_charts     | INFO     | [charts] intraday: 157 raw 1-min candles
+2026-06-12 11:53:35,287 | all_charts     | INFO     | [charts] intraday: 158 raw 1-min candles
+2026-06-12 11:54:05,324 | all_charts     | INFO     | [charts] intraday: 158 raw 1-min candles
+2026-06-12 11:54:35,283 | all_charts     | INFO     | [charts] intraday: 159 raw 1-min candles
+2026-06-12 11:54:59,979 | candle_engine  | INFO     | [5min] CLOSE 11:50 | O=23385.00 H=23386.80 L=23372.45 C=23381.35 | buf=200
+2026-06-12 11:55:00,459 | paper_st_ema   | INFO     | [PAPER_ST] [11:50] MODE=PAPER | SPOT=23381.35 | FUT=NIFTY25JUN26FUT LTP=N/A | ST=UP ↑ lower=23253.91 upper=23505.34 | EMA100(15m)=23261.00 ↑above | EMA200(15m)=23278.16 ↑above | Signal=none | Position=OPEN(LONG)
+2026-06-12 11:55:05,327 | all_charts     | INFO     | [charts] intraday: 159 raw 1-min candles
+2026-06-12 11:55:35,346 | all_charts     | INFO     | [charts] intraday: 160 raw 1-min candles
+2026-06-12 11:56:05,402 | all_charts     | INFO     | [charts] intraday: 160 raw 1-min candles
+2026-06-12 11:56:35,291 | all_charts     | INFO     | [charts] intraday: 161 raw 1-min candles
+2026-06-12 11:57:05,517 | all_charts     | INFO     | [charts] intraday: 161 raw 1-min candles
+2026-06-12 11:57:35,350 | all_charts     | INFO     | [charts] intraday: 162 raw 1-min candles
+2026-06-12 11:58:05,306 | all_charts     | INFO     | [charts] intraday: 162 raw 1-min candles
+2026-06-12 11:58:35,642 | all_charts     | INFO     | [charts] intraday: 163 raw 1-min candles
+2026-06-12 11:59:05,310 | all_charts     | INFO     | [charts] intraday: 163 raw 1-min candles
+2026-06-12 11:59:35,289 | all_charts     | INFO     | [charts] intraday: 164 raw 1-min candles
+2026-06-12 11:59:59,992 | candle_engine  | INFO     | [5min] CLOSE 11:55 | O=23378.35 H=23388.75 L=23378.35 C=23378.75 | buf=200
+2026-06-12 12:00:00,573 | paper_st_ema   | INFO     | [PAPER_ST] [11:55] MODE=PAPER | SPOT=23378.75 | FUT=NIFTY25JUN26FUT LTP=N/A | ST=UP ↑ lower=23267.29 upper=23499.81 | EMA100(15m)=23263.33 ↑above | EMA200(15m)=23279.16 ↑above | Signal=none | Position=OPEN(LONG)
+2026-06-12 12:00:05,388 | all_charts     | INFO     | [charts] intraday: 164 raw 1-min candles
+2026-06-12 12:00:35,261 | all_charts     | INFO     | [charts] intraday: 165 raw 1-min candles
+2026-06-12 12:01:05,303 | all_charts     | INFO     | [charts] intraday: 165 raw 1-min candles
+2026-06-12 12:01:35,307 | all_charts     | INFO     | [charts] intraday: 166 raw 1-min candles
+2026-06-12 12:02:05,315 | all_charts     | INFO     | [charts] intraday: 166 raw 1-min candles
+2026-06-12 12:02:35,299 | all_charts     | INFO     | [charts] intraday: 167 raw 1-min candles
+2026-06-12 12:03:05,607 | all_charts     | INFO     | [charts] intraday: 167 raw 1-min candles
+2026-06-12 12:03:35,391 | all_charts     | INFO     | [charts] intraday: 168 raw 1-min candles
+2026-06-12 12:04:05,340 | all_charts     | INFO     | [charts] intraday: 168 raw 1-min candles
+2026-06-12 12:04:35,332 | all_charts     | INFO     | [charts] intraday: 169 raw 1-min candles
+2026-06-12 12:04:59,968 | candle_engine  | INFO     | [5min] CLOSE 12:00 | O=23384.10 H=23384.50 L=23372.00 C=23378.65 | buf=200
+2026-06-12 12:05:00,642 | paper_st_ema   | INFO     | [PAPER_ST] [12:00] MODE=PAPER | SPOT=23378.65 | FUT=NIFTY25JUN26FUT LTP=N/A | ST=UP ↑ lower=23269.86 upper=23486.64 | EMA100(15m)=23263.33 ↑above | EMA200(15m)=23279.16 ↑above | Signal=none | Position=OPEN(LONG) [15m EMA updated]
+2026-06-12 12:05:05,497 | all_charts     | INFO     | [charts] intraday: 169 raw 1-min candles
+2026-06-12 12:05:35,338 | all_charts     | INFO     | [charts] intraday: 170 raw 1-min candles
+2026-06-12 12:06:05,744 | all_charts     | INFO     | [charts] intraday: 170 raw 1-min candles
+2026-06-12 12:06:45,643 | all_charts     | INFO     | [charts] intraday: 171 raw 1-min candles
+2026-06-12 12:07:45,749 | all_charts     | INFO     | [charts] intraday: 172 raw 1-min candles
+2026-06-12 12:08:45,670 | all_charts     | INFO     | [charts] intraday: 173 raw 1-min candles
+2026-06-12 12:09:45,630 | all_charts     | INFO     | [charts] intraday: 174 raw 1-min candles
+2026-06-12 12:09:59,957 | candle_engine  | INFO     | [5min] CLOSE 12:05 | O=23376.05 H=23382.80 L=23363.85 C=23363.85 | buf=200
+2026-06-12 12:10:00,410 | paper_st_ema   | INFO     | [PAPER_ST] [12:05] MODE=PAPER | SPOT=23363.85 | FUT=NIFTY25JUN26FUT LTP=N/A | ST=UP ↑ lower=23270.09 upper=23476.56 | EMA100(15m)=23263.33 ↑above | EMA200(15m)=23279.16 ↑above | Signal=none | Position=OPEN(LONG)
+2026-06-12 12:10:45,614 | all_charts     | INFO     | [charts] intraday: 175 raw 1-min candles
+2026-06-12 12:11:45,666 | all_charts     | INFO     | [charts] intraday: 176 raw 1-min candles
+2026-06-12 12:12:45,757 | all_charts     | INFO     | [charts] intraday: 177 raw 1-min candles
+2026-06-12 12:13:45,702 | all_charts     | INFO     | [charts] intraday: 178 raw 1-min candles
+2026-06-12 12:14:45,698 | all_charts     | INFO     | [charts] intraday: 179 raw 1-min candles
+2026-06-12 12:14:59,983 | candle_engine  | INFO     | [5min] CLOSE 12:10 | O=23369.35 H=23371.55 L=23344.00 C=23346.25 | buf=200
+2026-06-12 12:15:00,571 | paper_st_ema   | INFO     | [PAPER_ST] [12:10] MODE=PAPER | SPOT=23346.25 | FUT=NIFTY25JUN26FUT LTP=N/A | ST=UP ↑ lower=23256.60 upper=23458.95 | EMA100(15m)=23264.97 ↑above | EMA200(15m)=23279.82 ↑above | Signal=none | Position=OPEN(LONG)
+2026-06-12 12:15:34,185 | all_charts     | INFO     | [charts] intraday: 180 raw 1-min candles
+2026-06-12 12:16:05,557 | all_charts     | INFO     | [charts] intraday: 180 raw 1-min candles
+2026-06-12 12:16:35,289 | all_charts     | INFO     | [charts] intraday: 181 raw 1-min candles
+2026-06-12 12:19:37,744 | main           | INFO     | ==============================================================
+2026-06-12 12:19:37,744 | main           | INFO     |          NIFTY EMA ALGO � Upstox  v3.0                        
+2026-06-12 12:19:37,745 | main           | INFO     | ==============================================================
+2026-06-12 12:19:37,745 | main           | INFO     | -----------------------------------------------------------------
+2026-06-12 12:19:37,745 | main           | INFO     |   MODE: DASHBOARD SERVER  (port 8080)
+2026-06-12 12:19:37,745 | main           | INFO     | -----------------------------------------------------------------
+2026-06-12 12:19:37,806 | auth           | INFO     | [TokenManager] Loaded valid token from disk (expires 23:45:00)
+2026-06-12 12:19:37,818 | orderbook      | INFO     | Order book DB initialised at D:\software\ALGO_SETUP\data\trades.db
+2026-06-12 12:19:37,923 | auth           | INFO     | [Scheduler] Automated re-login in 73823s (08:50)
+2026-06-12 12:19:37,923 | auth           | INFO     | [Scheduler] Daily automated re-login scheduled at 08:50
+2026-06-12 12:19:37,924 | auth           | INFO     | [ProactiveRefresh] Started — refreshes at -15min before expiry
+2026-06-12 12:19:37,924 | auth           | INFO     | [ProactiveRefresh] Thread started
+2026-06-12 12:19:37,928 | main           | INFO     | [Dashboard] Flask starting on port 8080 ...
+2026-06-12 12:19:38,460 | risk           | INFO     | [Funds] Initial fetch: available_margin=Rs-708
+2026-06-12 12:19:38,461 | risk           | INFO     | [Funds] Background refresh thread started (every 30s)
+2026-06-12 12:19:38,462 | risk           | INFO     | [Funds] Background margin refresh thread started
+2026-06-12 12:19:38,911 | numexpr.utils  | INFO     | NumExpr defaulting to 12 threads.
+2026-06-12 12:19:39,247 | candle_engine  | INFO     | [CandleEngine] [Warmup] Historical seed: 375 prior-day 5-min bars
+2026-06-12 12:19:39,326 | candle_engine  | INFO     | [CandleEngine] [Warmup] Fetched 184 intraday 1-min bars (up to 12:18)
+2026-06-12 12:19:39,338 | candle_engine  | INFO     | [CandleEngine] [Warmup] Today completed 5-min bars: 36 | current window starts: 12:15
+2026-06-12 12:19:39,339 | candle_engine  | INFO     | [CandleEngine] [Warmup] Partial 5-min window: 4 1-min bars collected
+2026-06-12 12:19:39,339 | candle_engine  | INFO     | [CandleEngine] [Warmup] EMA buffer loaded: 200 5-min closes total
+2026-06-12 12:19:39,340 | candle_engine  | INFO     | [CandleEngine] [Warmup] 5-min agg rebuilt: window=12:15 | bars=4 | O=23349.45 H=23353.85 L=23344.15 C=23346.50 | next_close=12:20:00
+2026-06-12 12:19:39,340 | candle_engine  | INFO     | [CandleEngine] [Warmup] 1-min candle seeded: bar=12:18 | C=23346.50 | closes_at=12:19:00
+2026-06-12 12:19:39,340 | candle_engine  | INFO     | [CandleEngine] [Warmup] Complete: 200 5-min closes | market=True | partial_bars=4
+2026-06-12 12:19:39,341 | main           | INFO     | CandleEngine warmup complete: 200 5-min closes loaded
+2026-06-12 12:19:39,341 | candle_engine  | INFO     | [CandleEngine] Boundary thread started
+2026-06-12 12:19:39,342 | candle_engine  | INFO     | [CandleEngine] Started (boundary thread running)
+2026-06-12 12:19:39,357 | live           | INFO     | [WS-Tick] Thread started (SDK mode)
+2026-06-12 12:19:39,357 | main           | INFO     | [Dashboard] WS tick thread started (SDK - MarketDataStreamerV3)
+2026-06-12 12:19:39,358 | main           | INFO     | [Dashboard] Full initialisation complete — algo is live
+2026-06-12 12:19:40,079 | websocket      | INFO     | Websocket connected
+2026-06-12 12:19:40,079 | websocket      | ERROR    | error from callback <bound method MarketDataStreamerV3.handle_open of <upstox_client.feeder.market_data_streamer_v3.MarketDataStreamerV3 object at 0x000001AC28467770>>: WebSocket is not open.
+2026-06-12 12:19:40,080 | websocket      | ERROR    | 'NoneType' object has no attribute 'sock' - goodbye
+2026-06-12 12:19:40,081 | live           | WARNING  | [WS-Tick] SDK connection closed (code=None)
+2026-06-12 12:19:44,332 | dashboard      | INFO     | [Engine] Starting mode=paper | strategy=st_ema (SuperTrend + EMA)
+2026-06-12 12:19:44,368 | paper_st_ema   | INFO     | [PAPER_ST] DB ready: D:\software\ALGO_SETUP\data\paper_trades_st_ema.db
+2026-06-12 12:19:44,371 | paper_st_ema   | WARNING  | [PAPER_ST] Recovering position: S20260612115001
+2026-06-12 12:19:45,333 | websocket      | INFO     | Websocket connected
+2026-06-12 12:19:45,334 | websocket      | ERROR    | error from callback <bound method MarketDataStreamerV3.handle_open of <upstox_client.feeder.market_data_streamer_v3.MarketDataStreamerV3 object at 0x000001AC284BC550>>: WebSocket is not open.
+2026-06-12 12:19:45,334 | websocket      | ERROR    | 'NoneType' object has no attribute 'sock' - goodbye
+2026-06-12 12:19:45,334 | live           | WARNING  | [WS-Tick] SDK connection closed (code=None)
+2026-06-12 12:19:45,837 | strategy_st_ema | INFO     | [FUT] Contract verified via LTP: NIFTY25JUN26FUT | LTP=0.00 | Key=NSE_FO|NIFTY25JUN26FUT
+2026-06-12 12:19:45,838 | strategy_st_ema | INFO     | [FUT] Active contract cached: NIFTY25JUN26FUT | Expiry=2026-06-25 | Lot=65 | Key=NSE_FO|NIFTY25JUN26FUT | LTP=unconfirmed (REST restricted)
+2026-06-12 12:19:45,840 | paper_st_ema   | WARNING  | [PAPER_ST] Recovery failed: STPosition.__init__() missing 2 required positional arguments: 'ema100_value' and 'ema200_value'
+2026-06-12 12:19:45,841 | paper_st_ema   | INFO     | [PAPER_ST] ═══════════════════════════════════════════════════
+2026-06-12 12:19:45,841 | paper_st_ema   | INFO     | [PAPER_ST] Starting SuperTrend + EMA paper trading engine v1.0
+2026-06-12 12:19:45,841 | paper_st_ema   | INFO     | [PAPER_ST]   Strategy  : SuperTrend + EMA
+2026-06-12 12:19:45,842 | paper_st_ema   | INFO     | [PAPER_ST]   Indicators: SuperTrend(10,3) on 5-min | 100 EMA on 15-min
+2026-06-12 12:19:45,842 | paper_st_ema   | INFO     | [PAPER_ST]   Instrument: NIFTY Spot (signal) → NIFTY Futures (execution)
+2026-06-12 12:19:45,842 | paper_st_ema   | INFO     | [PAPER_ST] ═══════════════════════════════════════════════════
+2026-06-12 12:19:45,842 | paper_st_ema   | INFO     | [PAPER_ST] Capital=Rs2500000 (50% of assigned Rs5000000)
+2026-06-12 12:19:45,842 | paper_st_ema   | INFO     | [PAPER_ST] Auth/margin services already running
+2026-06-12 12:19:45,843 | paper_st_ema   | INFO     | [PAPER_ST] Active futures: NIFTY25JUN26FUT | Expiry=2026-06-25 | Lot=65
+2026-06-12 12:19:45,843 | candle_engine  | INFO     | [CandleEngine] Clearing strategy callbacks — 5min:0 tick:0
+2026-06-12 12:19:45,843 | paper_st_ema   | INFO     | [PAPER_ST] Registered SuperTrend+EMA callbacks on CandleEngine
+2026-06-12 12:19:45,843 | paper_st_ema   | INFO     | [PAPER_ST] CandleEngine already running
+2026-06-12 12:19:45,843 | paper_st_ema   | INFO     | [PAPER_ST] CandleEngine has 0 completed 5-min bars in buffer
+2026-06-12 12:19:45,999 | paper_st_ema   | INFO     | [PAPER_ST] Fetched 600 additional bars from REST to prime indicators
+2026-06-12 12:19:46,001 | strategy_st_ema | INFO     | [ST_EMA] Warmup complete: 600 bars replayed | ST=READY (lower=23099.79 upper=23266.06) | EMA100(15m)=23261.00 | EMA200(15m)=23278.16
+2026-06-12 12:19:46,001 | paper_st_ema   | INFO     | [PAPER_ST] Indicator prime complete — 600 bars replayed | ST=READY | EMA100(15m)=READY | EMA200(15m)=READY
+2026-06-12 12:19:46,002 | paper_st_ema   | INFO     | [PAPER_ST] Running (event-driven). Waiting for 5-min candle closes…
+2026-06-12 12:19:50,093 | websocket      | INFO     | Websocket connected
+2026-06-12 12:19:50,093 | websocket      | ERROR    | error from callback <bound method MarketDataStreamerV3.handle_open of <upstox_client.feeder.market_data_streamer_v3.MarketDataStreamerV3 object at 0x000001AC284BE210>>: WebSocket is not open.
+2026-06-12 12:19:50,094 | websocket      | ERROR    | 'NoneType' object has no attribute 'sock' - goodbye
+2026-06-12 12:19:50,094 | live           | WARNING  | [WS-Tick] SDK connection closed (code=None)
+2026-06-12 12:19:55,111 | live           | WARNING  | [WS-Tick] SDK error: Handshake status 403 Forbidden -+-+- {'date': 'Fri, 12 Jun 2026 06:49:54 GMT', 'transfer-encoding': 'chunked', 'connecti
+2026-06-12 12:19:55,111 | websocket      | ERROR    | Handshake status 403 Forbidden -+-+- {'date': 'Fri, 12 Jun 2026 06:49:54 GMT', 'transfer-encoding': 'chunked', 'connection': 'keep-alive'} -+-+- None - goodbye
+2026-06-12 12:19:55,111 | live           | WARNING  | [WS-Tick] SDK connection closed (code=None)
+2026-06-12 12:19:59,668 | live           | WARNING  | [WS-Tick] 403 received (1 time(s)) — switching to REST LTP poll. Register a static IP in Upstox My Apps to restore WebSocket.
+2026-06-12 12:19:59,669 | live           | INFO     | [WS-Tick] Switching to REST LTP poll (1s interval) — WS blocked by 403. Register static IP in Upstox My Apps to enable WebSocket for live trading.
+2026-06-12 12:19:59,995 | candle_engine  | INFO     | [5min] CLOSE 12:15 | O=23349.45 H=23353.85 L=23344.15 C=23346.50 | buf=200
+2026-06-12 12:19:59,995 | strategy_st_ema | INFO     | [ST_EMA] [12:15] *** BUY SIGNAL *** | SPOT=23346.50 | ST=UP | EMA100(15m)=23261.00 (price ABOVE) | ST_lower=23223.99
+2026-06-12 12:20:01,255 | paper_st_ema   | INFO     | [PAPER_ST] [12:15] MODE=PAPER | SPOT=23346.50 | FUT=NIFTY25JUN26FUT LTP=N/A | ST=UP ↑ lower=23223.99 upper=23474.01 | EMA100(15m)=23261.00 ↑above | EMA200(15m)=23278.16 ↑above | Signal=BUY | Position=NONE [15m EMA updated]
+2026-06-12 12:20:01,386 | live           | WARNING  | [WS-Tick] SDK error: Handshake status 403 Forbidden -+-+- {'date': 'Fri, 12 Jun 2026 06:50:00 GMT', 'transfer-encoding': 'chunked', 'connecti
+2026-06-12 12:20:01,387 | websocket      | ERROR    | Handshake status 403 Forbidden -+-+- {'date': 'Fri, 12 Jun 2026 06:50:00 GMT', 'transfer-encoding': 'chunked', 'connection': 'keep-alive'} -+-+- None - goodbye
+2026-06-12 12:20:01,387 | live           | WARNING  | [WS-Tick] SDK connection closed (code=None)
+2026-06-12 12:20:01,871 | paper_st_ema   | INFO     | [PAPER_ST] ENTRY LONG | NIFTY25JUN26FUT | Fill=Rs23369.85 SL=Rs22785.60 Lots=10 Margin=Rs2278560
+2026-06-12 12:24:59,975 | candle_engine  | INFO     | [5min] CLOSE 12:20 | O=23346.50 H=23365.45 L=23346.20 C=23364.70 | buf=200
+2026-06-12 12:25:00,700 | paper_st_ema   | INFO     | [PAPER_ST] [12:20] MODE=PAPER | SPOT=23364.70 | FUT=NIFTY25JUN26FUT LTP=N/A | ST=UP ↑ lower=23237.54 upper=23474.11 | EMA100(15m)=23261.00 ↑above | EMA200(15m)=23278.16 ↑above | Signal=none | Position=OPEN(LONG)
+2026-06-12 12:29:59,965 | candle_engine  | INFO     | [5min] CLOSE 12:25 | O=23362.90 H=23369.60 L=23361.85 C=23364.90 | buf=200
+2026-06-12 12:30:00,603 | paper_st_ema   | INFO     | [PAPER_ST] [12:25] MODE=PAPER | SPOT=23364.90 | FUT=NIFTY25JUN26FUT LTP=N/A | ST=UP ↑ lower=23256.94 upper=23474.51 | EMA100(15m)=23263.06 ↑above | EMA200(15m)=23279.02 ↑above | Signal=none | Position=OPEN(LONG)
+2026-06-12 12:34:59,965 | candle_engine  | INFO     | [5min] CLOSE 12:30 | O=23366.30 H=23366.95 L=23343.85 C=23350.90 | buf=200
+2026-06-12 12:35:00,874 | paper_st_ema   | INFO     | [PAPER_ST] [12:30] MODE=PAPER | SPOT=23350.90 | FUT=NIFTY25JUN26FUT LTP=N/A | ST=UP ↑ lower=23250.57 upper=23460.23 | EMA100(15m)=23263.06 ↑above | EMA200(15m)=23279.02 ↑above | Signal=none | Position=OPEN(LONG) [15m EMA updated]
+2026-06-12 12:39:59,970 | candle_engine  | INFO     | [5min] CLOSE 12:35 | O=23345.00 H=23351.70 L=23338.20 C=23341.25 | buf=200
+2026-06-12 12:40:00,696 | paper_st_ema   | INFO     | [PAPER_ST] [12:35] MODE=PAPER | SPOT=23341.25 | FUT=NIFTY25JUN26FUT LTP=N/A | ST=UP ↑ lower=23246.55 upper=23443.35 | EMA100(15m)=23263.06 ↑above | EMA200(15m)=23279.02 ↑above | Signal=none | Position=OPEN(LONG)
+2026-06-12 12:44:59,982 | candle_engine  | INFO     | [5min] CLOSE 12:40 | O=23343.30 H=23345.50 L=23320.80 C=23321.25 | buf=200
+2026-06-12 12:45:00,778 | paper_st_ema   | INFO     | [PAPER_ST] [12:40] MODE=PAPER | SPOT=23321.25 | FUT=NIFTY25JUN26FUT LTP=N/A | ST=UP ↑ lower=23237.18 upper=23429.12 | EMA100(15m)=23264.21 ↑above | EMA200(15m)=23279.44 ↑above | Signal=none | Position=OPEN(LONG)
+2026-06-12 12:49:59,989 | candle_engine  | INFO     | [5min] CLOSE 12:45 | O=23323.60 H=23324.95 L=23314.55 C=23315.85 | buf=200
+2026-06-12 12:50:00,708 | paper_st_ema   | INFO     | [PAPER_ST] [12:45] MODE=PAPER | SPOT=23315.85 | FUT=NIFTY25JUN26FUT LTP=N/A | ST=UP ↑ lower=23230.26 upper=23409.24 | EMA100(15m)=23264.21 ↑above | EMA200(15m)=23279.44 ↑above | Signal=none | Position=OPEN(LONG) [15m EMA updated]
+2026-06-12 12:52:01,162 | main           | INFO     | ==============================================================
+2026-06-12 12:52:01,162 | main           | INFO     |          NIFTY EMA ALGO � Upstox  v3.0                        
+2026-06-12 12:52:01,163 | main           | INFO     | ==============================================================
+2026-06-12 12:52:01,163 | main           | INFO     | -----------------------------------------------------------------
+2026-06-12 12:52:01,163 | main           | INFO     |   MODE: DASHBOARD SERVER  (port 8080)
+2026-06-12 12:52:01,164 | main           | INFO     | -----------------------------------------------------------------
+2026-06-12 12:52:01,189 | auth           | INFO     | [TokenManager] Loaded valid token from disk (expires 23:45:00)
+2026-06-12 12:52:01,207 | orderbook      | INFO     | Order book DB initialised at D:\software\ALGO_SETUP\data\trades.db
+2026-06-12 12:52:01,374 | auth           | INFO     | [Scheduler] Automated re-login in 71879s (08:50)
+2026-06-12 12:52:01,374 | auth           | INFO     | [Scheduler] Daily automated re-login scheduled at 08:50
+2026-06-12 12:52:01,375 | auth           | INFO     | [ProactiveRefresh] Started — refreshes at -15min before expiry
+2026-06-12 12:52:01,376 | auth           | INFO     | [ProactiveRefresh] Thread started
+2026-06-12 12:52:01,380 | main           | INFO     | [Dashboard] Flask starting on port 8080 ...
+2026-06-12 12:52:02,219 | risk           | INFO     | [Funds] Initial fetch: available_margin=Rs-708
+2026-06-12 12:52:02,220 | risk           | INFO     | [Funds] Background refresh thread started (every 30s)
+2026-06-12 12:52:02,220 | risk           | INFO     | [Funds] Background margin refresh thread started
+2026-06-12 12:52:03,183 | numexpr.utils  | INFO     | NumExpr defaulting to 12 threads.
+2026-06-12 12:52:03,780 | candle_engine  | INFO     | [CandleEngine] [Warmup] Historical seed: 375 prior-day 5-min bars
+2026-06-12 12:52:03,890 | candle_engine  | INFO     | [CandleEngine] [Warmup] Fetched 216 intraday 1-min bars (up to 12:50)
+2026-06-12 12:52:03,910 | candle_engine  | INFO     | [CandleEngine] [Warmup] Today completed 5-min bars: 43 | current window starts: 12:50
+2026-06-12 12:52:03,911 | candle_engine  | INFO     | [CandleEngine] [Warmup] Partial 5-min window: 1 1-min bars collected
+2026-06-12 12:52:03,911 | candle_engine  | INFO     | [CandleEngine] [Warmup] EMA buffer loaded: 200 5-min closes total
+2026-06-12 12:52:03,912 | candle_engine  | INFO     | [CandleEngine] [Warmup] 5-min agg rebuilt: window=12:50 | bars=1 | O=23318.05 H=23319.10 L=23314.55 C=23319.10 | next_close=12:55:00
+2026-06-12 12:52:03,912 | candle_engine  | INFO     | [CandleEngine] [Warmup] 1-min candle seeded: bar=12:50 | C=23319.10 | closes_at=12:51:00
+2026-06-12 12:52:03,912 | candle_engine  | INFO     | [CandleEngine] [Warmup] Complete: 200 5-min closes | market=True | partial_bars=1
+2026-06-12 12:52:03,912 | main           | INFO     | CandleEngine warmup complete: 200 5-min closes loaded
+2026-06-12 12:52:03,913 | candle_engine  | INFO     | [CandleEngine] Boundary thread started
+2026-06-12 12:52:03,913 | candle_engine  | INFO     | [CandleEngine] Started (boundary thread running)
+2026-06-12 12:52:03,939 | live           | INFO     | [WS-Tick] Thread started (SDK mode)
+2026-06-12 12:52:03,940 | main           | INFO     | [Dashboard] WS tick thread started (SDK - MarketDataStreamerV3)
+2026-06-12 12:52:03,941 | main           | INFO     | [Dashboard] Full initialisation complete — algo is live
+2026-06-12 12:52:05,757 | websocket      | INFO     | Websocket connected
+2026-06-12 12:52:05,758 | websocket      | ERROR    | error from callback <bound method MarketDataStreamerV3.handle_open of <upstox_client.feeder.market_data_streamer_v3.MarketDataStreamerV3 object at 0x000001CD3C4ABE00>>: WebSocket is not open.
+2026-06-12 12:52:05,758 | websocket      | ERROR    | 'NoneType' object has no attribute 'sock' - goodbye
+2026-06-12 12:52:05,758 | live           | WARNING  | [WS-Tick] SDK connection closed (code=None)
+2026-06-12 12:52:07,958 | dashboard      | INFO     | [Engine] Starting mode=paper | strategy=st_ema (SuperTrend + EMA)
+2026-06-12 12:52:08,006 | paper_st_ema   | INFO     | [PAPER_ST] DB ready: D:\software\ALGO_SETUP\data\paper_trades_st_ema.db
+2026-06-12 12:52:08,009 | paper_st_ema   | WARNING  | [PAPER_ST] Recovering position: S20260612122001
+2026-06-12 12:52:08,958 | strategy_st_ema | INFO     | [FUT] Contract verified via LTP: NIFTY25JUN26FUT | LTP=0.00 | Key=NSE_FO|NIFTY25JUN26FUT
+2026-06-12 12:52:08,958 | strategy_st_ema | INFO     | [FUT] Active contract cached: NIFTY25JUN26FUT | Expiry=2026-06-25 | Lot=65 | Key=NSE_FO|NIFTY25JUN26FUT | LTP=unconfirmed (REST restricted)
+2026-06-12 12:52:08,961 | paper_st_ema   | INFO     | [PAPER_ST] Recovery successful: ref=S20260612122001 | type=LONG | entry=23369.85 | sl=22785.60 | lots=10 | ema100=23261.00 | ema200=23278.16
+2026-06-12 12:52:08,962 | paper_st_ema   | INFO     | [PAPER_ST] ═══════════════════════════════════════════════════
+2026-06-12 12:52:08,962 | paper_st_ema   | INFO     | [PAPER_ST] Starting SuperTrend + EMA paper trading engine v1.0
+2026-06-12 12:52:08,963 | paper_st_ema   | INFO     | [PAPER_ST]   Strategy  : SuperTrend + EMA
+2026-06-12 12:52:08,963 | paper_st_ema   | INFO     | [PAPER_ST]   Indicators: SuperTrend(10,3) on 5-min | 100 EMA on 15-min
+2026-06-12 12:52:08,963 | paper_st_ema   | INFO     | [PAPER_ST]   Instrument: NIFTY Spot (signal) → NIFTY Futures (execution)
+2026-06-12 12:52:08,963 | paper_st_ema   | INFO     | [PAPER_ST] ═══════════════════════════════════════════════════
+2026-06-12 12:52:08,964 | paper_st_ema   | INFO     | [PAPER_ST] Capital=Rs2500000 (50% of assigned Rs5000000)
+2026-06-12 12:52:08,964 | paper_st_ema   | INFO     | [PAPER_ST] Auth/margin services already running
+2026-06-12 12:52:08,964 | paper_st_ema   | INFO     | [PAPER_ST] Active futures: NIFTY25JUN26FUT | Expiry=2026-06-25 | Lot=65
+2026-06-12 12:52:08,964 | candle_engine  | INFO     | [CandleEngine] Clearing strategy callbacks — 5min:0 tick:0
+2026-06-12 12:52:08,965 | paper_st_ema   | INFO     | [PAPER_ST] Registered SuperTrend+EMA callbacks on CandleEngine
+2026-06-12 12:52:08,965 | paper_st_ema   | INFO     | [PAPER_ST] CandleEngine already running
+2026-06-12 12:52:08,965 | paper_st_ema   | INFO     | [PAPER_ST] CandleEngine has 0 completed 5-min bars in buffer
+2026-06-12 12:52:09,178 | paper_st_ema   | INFO     | [PAPER_ST] Fetched 600 additional bars from REST to prime indicators
+2026-06-12 12:52:09,182 | strategy_st_ema | INFO     | [ST_EMA] Warmup complete: 600 bars replayed | ST=READY (lower=23099.79 upper=23266.06) | EMA100(15m)=23261.00 | EMA200(15m)=23278.16
+2026-06-12 12:52:09,182 | paper_st_ema   | INFO     | [PAPER_ST] Indicator prime complete — 600 bars replayed | ST=READY | EMA100(15m)=READY | EMA200(15m)=READY
+2026-06-12 12:52:09,183 | paper_st_ema   | INFO     | [PAPER_ST] Running (event-driven). Waiting for 5-min candle closes…
+2026-06-12 12:52:10,068 | websocket      | INFO     | Websocket connected
+2026-06-12 12:52:10,069 | websocket      | ERROR    | error from callback <bound method MarketDataStreamerV3.handle_open of <upstox_client.feeder.market_data_streamer_v3.MarketDataStreamerV3 object at 0x000001CD3C4F6850>>: WebSocket is not open.
+2026-06-12 12:52:10,070 | websocket      | ERROR    | 'NoneType' object has no attribute 'sock' - goodbye
+2026-06-12 12:52:10,070 | live           | WARNING  | [WS-Tick] SDK connection closed (code=None)
+2026-06-12 12:52:15,029 | live           | WARNING  | [WS-Tick] SDK error: Handshake status 403 Forbidden -+-+- {'date': 'Fri, 12 Jun 2026 07:22:14 GMT', 'transfer-encoding': 'chunked', 'connecti
+2026-06-12 12:52:15,029 | websocket      | ERROR    | Handshake status 403 Forbidden -+-+- {'date': 'Fri, 12 Jun 2026 07:22:14 GMT', 'transfer-encoding': 'chunked', 'connection': 'keep-alive'} -+-+- None - goodbye
+2026-06-12 12:52:15,030 | live           | WARNING  | [WS-Tick] SDK connection closed (code=None)
+2026-06-12 12:52:19,547 | live           | WARNING  | [WS-Tick] 403 received (1 time(s)) — switching to REST LTP poll. Register a static IP in Upstox My Apps to restore WebSocket.
+2026-06-12 12:52:19,548 | live           | INFO     | [WS-Tick] Switching to REST LTP poll (1s interval) — WS blocked by 403. Register static IP in Upstox My Apps to enable WebSocket for live trading.
+2026-06-12 12:52:21,029 | live           | WARNING  | [WS-Tick] SDK error: Handshake status 403 Forbidden -+-+- {'date': 'Fri, 12 Jun 2026 07:22:20 GMT', 'transfer-encoding': 'chunked', 'connecti
+2026-06-12 12:52:21,030 | websocket      | ERROR    | Handshake status 403 Forbidden -+-+- {'date': 'Fri, 12 Jun 2026 07:22:20 GMT', 'transfer-encoding': 'chunked', 'connection': 'keep-alive'} -+-+- None - goodbye
+2026-06-12 12:52:21,030 | live           | WARNING  | [WS-Tick] SDK connection closed (code=None)
+2026-06-12 12:54:59,970 | candle_engine  | INFO     | [5min] CLOSE 12:50 | O=23318.05 H=23327.30 L=23314.55 C=23325.55 | buf=200
+2026-06-12 12:55:00,914 | paper_st_ema   | INFO     | [PAPER_ST] [12:50] MODE=PAPER | SPOT=23325.55 | FUT=NIFTY25JUN26FUT LTP=N/A | ST=UP ↑ lower=23203.88 upper=23437.97 | EMA100(15m)=23261.00 ↑above | EMA200(15m)=23278.16 ↑above | Signal=none | Position=OPEN(LONG)
+2026-06-12 12:59:59,966 | candle_engine  | INFO     | [5min] CLOSE 12:55 | O=23323.80 H=23329.10 L=23320.20 C=23324.90 | buf=200
+2026-06-12 13:00:00,783 | paper_st_ema   | INFO     | [PAPER_ST] [12:55] MODE=PAPER | SPOT=23324.90 | FUT=NIFTY25JUN26FUT LTP=N/A | ST=UP ↑ lower=23216.64 upper=23432.66 | EMA100(15m)=23261.00 ↑above | EMA200(15m)=23278.16 ↑above | Signal=none | Position=OPEN(LONG)
+2026-06-12 13:04:59,967 | candle_engine  | INFO     | [5min] CLOSE 13:00 | O=23323.75 H=23333.60 L=23322.00 C=23330.80 | buf=200
+2026-06-12 13:05:00,929 | paper_st_ema   | INFO     | [PAPER_ST] [13:00] MODE=PAPER | SPOT=23330.80 | FUT=NIFTY25JUN26FUT LTP=N/A | ST=UP ↑ lower=23227.11 upper=23428.49 | EMA100(15m)=23262.38 ↑above | EMA200(15m)=23278.68 ↑above | Signal=none | Position=OPEN(LONG) [15m EMA updated]
+2026-06-12 13:09:59,997 | candle_engine  | INFO     | [5min] CLOSE 13:05 | O=23332.40 H=23340.70 L=23328.80 C=23333.65 | buf=200
+2026-06-12 13:10:00,974 | paper_st_ema   | INFO     | [PAPER_ST] [13:05] MODE=PAPER | SPOT=23333.65 | FUT=NIFTY25JUN26FUT LTP=N/A | ST=UP ↑ lower=23240.56 upper=23428.94 | EMA100(15m)=23262.38 ↑above | EMA200(15m)=23278.68 ↑above | Signal=none | Position=OPEN(LONG)
+2026-06-12 13:14:59,961 | candle_engine  | INFO     | [5min] CLOSE 13:10 | O=23329.75 H=23344.00 L=23329.05 C=23336.10 | buf=200
+2026-06-12 13:15:00,755 | paper_st_ema   | INFO     | [PAPER_ST] [13:10] MODE=PAPER | SPOT=23336.10 | FUT=NIFTY25JUN26FUT LTP=N/A | ST=UP ↑ lower=23247.27 upper=23425.78 | EMA100(15m)=23262.38 ↑above | EMA200(15m)=23278.68 ↑above | Signal=none | Position=OPEN(LONG)
+2026-06-12 13:19:59,991 | candle_engine  | INFO     | [5min] CLOSE 13:15 | O=23332.30 H=23347.10 L=23329.60 C=23343.35 | buf=200
+2026-06-12 13:20:00,874 | paper_st_ema   | INFO     | [PAPER_ST] [13:15] MODE=PAPER | SPOT=23343.35 | FUT=NIFTY25JUN26FUT LTP=N/A | ST=UP ↑ lower=23252.77 upper=23423.93 | EMA100(15m)=23263.99 ↑above | EMA200(15m)=23279.32 ↑above | Signal=none | Position=OPEN(LONG) [15m EMA updated]
+2026-06-12 13:24:59,965 | candle_engine  | INFO     | [5min] CLOSE 13:20 | O=23345.75 H=23346.75 L=23330.85 C=23331.15 | buf=200
+2026-06-12 13:25:00,710 | paper_st_ema   | INFO     | [PAPER_ST] [13:20] MODE=PAPER | SPOT=23331.15 | FUT=NIFTY25JUN26FUT LTP=N/A | ST=UP ↑ lower=23257.01 upper=23420.59 | EMA100(15m)=23263.99 ↑above | EMA200(15m)=23279.32 ↑above | Signal=none | Position=OPEN(LONG)
+2026-06-12 13:29:59,997 | candle_engine  | INFO     | [5min] CLOSE 13:25 | O=23343.35 H=23391.65 L=23322.25 C=23390.60 | buf=200
+2026-06-12 13:30:00,770 | paper_st_ema   | INFO     | [PAPER_ST] [13:25] MODE=PAPER | SPOT=23390.60 | FUT=NIFTY25JUN26FUT LTP=N/A | ST=UP ↑ lower=23262.51 upper=23451.39 | EMA100(15m)=23263.99 ↑above | EMA200(15m)=23279.32 ↑above | Signal=none | Position=OPEN(LONG)
+2026-06-12 13:34:59,989 | candle_engine  | INFO     | [5min] CLOSE 13:30 | O=23382.55 H=23429.40 L=23382.55 C=23424.50 | buf=200
+2026-06-12 13:35:01,437 | paper_st_ema   | INFO     | [PAPER_ST] [13:30] MODE=PAPER | SPOT=23424.50 | FUT=NIFTY25JUN26FUT LTP=N/A | ST=UP ↑ lower=23306.93 upper=23505.02 | EMA100(15m)=23267.16 ↑above | EMA200(15m)=23280.77 ↑above | Signal=none | Position=OPEN(LONG) [15m EMA updated]
+2026-06-12 13:39:59,971 | candle_engine  | INFO     | [5min] CLOSE 13:35 | O=23424.85 H=23462.60 L=23419.70 C=23461.65 | buf=200
+2026-06-12 13:40:00,960 | paper_st_ema   | INFO     | [PAPER_ST] [13:35] MODE=PAPER | SPOT=23461.65 | FUT=NIFTY25JUN26FUT LTP=N/A | ST=UP ↑ lower=23339.14 upper=23543.16 | EMA100(15m)=23267.16 ↑above | EMA200(15m)=23280.77 ↑above | Signal=none | Position=OPEN(LONG)
+2026-06-12 13:44:59,988 | candle_engine  | INFO     | [5min] CLOSE 13:40 | O=23454.30 H=23479.80 L=23454.30 C=23474.50 | buf=200
+2026-06-12 13:45:00,776 | paper_st_ema   | INFO     | [PAPER_ST] [13:40] MODE=PAPER | SPOT=23474.50 | FUT=NIFTY25JUN26FUT LTP=N/A | ST=UP ↑ lower=23367.59 upper=23566.51 | EMA100(15m)=23267.16 ↑above | EMA200(15m)=23280.77 ↑above | Signal=none | Position=OPEN(LONG)
+2026-06-12 13:49:59,999 | candle_engine  | INFO     | [5min] CLOSE 13:45 | O=23466.05 H=23497.45 L=23466.05 C=23492.15 | buf=200
+2026-06-12 13:50:00,649 | paper_st_ema   | INFO     | [PAPER_ST] [13:45] MODE=PAPER | SPOT=23492.15 | FUT=NIFTY25JUN26FUT LTP=N/A | ST=UP ↑ lower=23382.82 upper=23580.68 | EMA100(15m)=23271.62 ↑above | EMA200(15m)=23282.87 ↑above | Signal=none | Position=OPEN(LONG) [15m EMA updated]
+2026-06-12 13:54:59,999 | candle_engine  | INFO     | [5min] CLOSE 13:50 | O=23493.75 H=23497.45 L=23475.65 C=23488.00 | buf=200
+2026-06-12 13:55:00,856 | paper_st_ema   | INFO     | [PAPER_ST] [13:50] MODE=PAPER | SPOT=23488.00 | FUT=NIFTY25JUN26FUT LTP=N/A | ST=UP ↑ lower=23390.97 upper=23582.13 | EMA100(15m)=23271.62 ↑above | EMA200(15m)=23282.87 ↑above | Signal=none | Position=OPEN(LONG)
+2026-06-12 13:59:59,973 | candle_engine  | INFO     | [5min] CLOSE 13:55 | O=23490.80 H=23510.25 L=23486.60 C=23507.25 | buf=200
+2026-06-12 14:00:00,761 | paper_st_ema   | INFO     | [PAPER_ST] [13:55] MODE=PAPER | SPOT=23507.25 | FUT=NIFTY25JUN26FUT LTP=N/A | ST=UP ↑ lower=23405.31 upper=23591.54 | EMA100(15m)=23271.62 ↑above | EMA200(15m)=23282.87 ↑above | Signal=none | Position=OPEN(LONG)
+2026-06-12 14:04:59,990 | candle_engine  | INFO     | [5min] CLOSE 14:00 | O=23505.50 H=23519.10 L=23496.95 C=23518.70 | buf=200
+2026-06-12 14:05:00,639 | paper_st_ema   | INFO     | [PAPER_ST] [14:00] MODE=PAPER | SPOT=23518.70 | FUT=NIFTY25JUN26FUT LTP=N/A | ST=UP ↑ lower=23417.57 upper=23598.48 | EMA100(15m)=23276.51 ↑above | EMA200(15m)=23285.22 ↑above | Signal=none | Position=OPEN(LONG) [15m EMA updated]
+2026-06-12 14:09:59,994 | candle_engine  | INFO     | [5min] CLOSE 14:05 | O=23513.15 H=23522.80 L=23506.80 C=23509.40 | buf=200
+2026-06-12 14:10:00,447 | paper_st_ema   | INFO     | [PAPER_ST] [14:05] MODE=PAPER | SPOT=23509.40 | FUT=NIFTY25JUN26FUT LTP=N/A | ST=UP ↑ lower=23428.59 upper=23601.01 | EMA100(15m)=23276.51 ↑above | EMA200(15m)=23285.22 ↑above | Signal=none | Position=OPEN(LONG)
+2026-06-12 14:14:59,988 | candle_engine  | INFO     | [5min] CLOSE 14:10 | O=23510.05 H=23529.85 L=23496.55 C=23526.75 | buf=200
+2026-06-12 14:15:00,511 | paper_st_ema   | INFO     | [PAPER_ST] [14:10] MODE=PAPER | SPOT=23526.75 | FUT=NIFTY25JUN26FUT LTP=N/A | ST=UP ↑ lower=23425.62 upper=23600.78 | EMA100(15m)=23276.51 ↑above | EMA200(15m)=23285.22 ↑above | Signal=none | Position=OPEN(LONG)
+2026-06-12 14:19:59,994 | candle_engine  | INFO     | [5min] CLOSE 14:15 | O=23520.40 H=23536.80 L=23520.40 C=23535.45 | buf=200
+2026-06-12 14:20:00,527 | paper_st_ema   | INFO     | [PAPER_ST] [14:15] MODE=PAPER | SPOT=23535.45 | FUT=NIFTY25JUN26FUT LTP=N/A | ST=UP ↑ lower=23444.86 upper=23612.34 | EMA100(15m)=23281.64 ↑above | EMA200(15m)=23287.71 ↑above | Signal=none | Position=OPEN(LONG) [15m EMA updated]
+2026-06-12 14:24:59,969 | candle_engine  | INFO     | [5min] CLOSE 14:20 | O=23531.10 H=23539.20 L=23527.15 C=23534.00 | buf=200
+2026-06-12 14:25:00,722 | paper_st_ema   | INFO     | [PAPER_ST] [14:20] MODE=PAPER | SPOT=23534.00 | FUT=NIFTY25JUN26FUT LTP=N/A | ST=UP ↑ lower=23454.20 upper=23612.15 | EMA100(15m)=23281.64 ↑above | EMA200(15m)=23287.71 ↑above | Signal=none | Position=OPEN(LONG)
+2026-06-12 14:29:59,991 | candle_engine  | INFO     | [5min] CLOSE 14:25 | O=23534.50 H=23549.25 L=23525.50 C=23547.65 | buf=200
+2026-06-12 14:30:00,578 | paper_st_ema   | INFO     | [PAPER_ST] [14:25] MODE=PAPER | SPOT=23547.65 | FUT=NIFTY25JUN26FUT LTP=N/A | ST=UP ↑ lower=23459.17 upper=23615.58 | EMA100(15m)=23281.64 ↑above | EMA200(15m)=23287.71 ↑above | Signal=none | Position=OPEN(LONG)
+2026-06-12 14:34:59,973 | candle_engine  | INFO     | [5min] CLOSE 14:30 | O=23542.15 H=23557.10 L=23542.15 C=23548.25 | buf=200
+2026-06-12 14:35:00,647 | paper_st_ema   | INFO     | [PAPER_ST] [14:30] MODE=PAPER | SPOT=23548.25 | FUT=NIFTY25JUN26FUT LTP=N/A | ST=UP ↑ lower=23474.75 upper=23624.50 | EMA100(15m)=23286.92 ↑above | EMA200(15m)=23290.30 ↑above | Signal=none | Position=OPEN(LONG) [15m EMA updated]
+2026-06-12 14:39:59,983 | candle_engine  | INFO     | [5min] CLOSE 14:35 | O=23552.05 H=23567.65 L=23533.60 C=23567.65 | buf=200
+2026-06-12 14:40:00,548 | paper_st_ema   | INFO     | [PAPER_ST] [14:35] MODE=PAPER | SPOT=23567.65 | FUT=NIFTY25JUN26FUT LTP=N/A | ST=UP ↑ lower=23473.03 upper=23628.22 | EMA100(15m)=23286.92 ↑above | EMA200(15m)=23290.30 ↑above | Signal=none | Position=OPEN(LONG)
+2026-06-12 14:44:59,973 | candle_engine  | INFO     | [5min] CLOSE 14:40 | O=23544.30 H=23576.40 L=23544.15 C=23570.60 | buf=200
+2026-06-12 14:45:00,610 | paper_st_ema   | INFO     | [PAPER_ST] [14:40] MODE=PAPER | SPOT=23570.60 | FUT=NIFTY25JUN26FUT LTP=N/A | ST=UP ↑ lower=23480.76 upper=23639.79 | EMA100(15m)=23286.92 ↑above | EMA200(15m)=23290.30 ↑above | Signal=none | Position=OPEN(LONG)
+2026-06-12 14:49:59,970 | candle_engine  | INFO     | [5min] CLOSE 14:45 | O=23564.05 H=23588.30 L=23561.95 C=23587.90 | buf=200
+2026-06-12 14:50:00,496 | paper_st_ema   | INFO     | [PAPER_ST] [14:45] MODE=PAPER | SPOT=23587.90 | FUT=NIFTY25JUN26FUT LTP=N/A | ST=UP ↑ lower=23495.66 upper=23654.59 | EMA100(15m)=23292.88 ↑above | EMA200(15m)=23293.26 ↑above | Signal=none | Position=OPEN(LONG) [15m EMA updated]
+2026-06-12 14:54:59,978 | candle_engine  | INFO     | [5min] CLOSE 14:50 | O=23587.05 H=23606.10 L=23584.75 C=23605.40 | buf=200
+2026-06-12 14:55:00,677 | paper_st_ema   | INFO     | [PAPER_ST] [14:50] MODE=PAPER | SPOT=23605.40 | FUT=NIFTY25JUN26FUT LTP=N/A | ST=UP ↑ lower=23517.50 upper=23673.35 | EMA100(15m)=23292.88 ↑above | EMA200(15m)=23293.26 ↑above | Signal=none | Position=OPEN(LONG)
+2026-06-12 14:59:59,980 | candle_engine  | INFO     | [5min] CLOSE 14:55 | O=23600.60 H=23615.65 L=23600.60 C=23608.85 | buf=200
+2026-06-12 15:00:00,574 | paper_st_ema   | INFO     | [PAPER_ST] [14:55] MODE=PAPER | SPOT=23608.85 | FUT=NIFTY25JUN26FUT LTP=N/A | ST=UP ↑ lower=23533.48 upper=23682.77 | EMA100(15m)=23292.88 ↑above | EMA200(15m)=23293.26 ↑above | Signal=none | Position=OPEN(LONG)
+2026-06-12 15:05:00,000 | candle_engine  | INFO     | [5min] CLOSE 15:00 | O=23611.10 H=23637.80 L=23581.65 C=23635.45 | buf=200
+2026-06-12 15:05:00,606 | paper_st_ema   | INFO     | [PAPER_ST] [15:00] MODE=PAPER | SPOT=23635.45 | FUT=NIFTY25JUN26FUT LTP=N/A | ST=UP ↑ lower=23525.70 upper=23693.75 | EMA100(15m)=23299.66 ↑above | EMA200(15m)=23296.67 ↑above | Signal=none | Position=OPEN(LONG) [15m EMA updated]
+2026-06-12 15:09:59,967 | candle_engine  | INFO     | [5min] CLOSE 15:05 | O=23632.20 H=23644.15 L=23619.80 C=23620.30 | buf=200
+2026-06-12 15:10:00,473 | paper_st_ema   | INFO     | [PAPER_ST] [15:05] MODE=PAPER | SPOT=23620.30 | FUT=NIFTY25JUN26FUT LTP=N/A | ST=UP ↑ lower=23549.04 upper=23714.91 | EMA100(15m)=23299.66 ↑above | EMA200(15m)=23296.67 ↑above | Signal=none | Position=OPEN(LONG)
+2026-06-12 15:14:59,971 | candle_engine  | INFO     | [5min] CLOSE 15:10 | O=23631.20 H=23631.35 L=23607.70 C=23621.75 | buf=200
+2026-06-12 15:15:00,496 | paper_st_ema   | INFO     | [PAPER_ST] [15:10] MODE=PAPER | SPOT=23621.75 | FUT=NIFTY25JUN26FUT LTP=N/A | ST=UP ↑ lower=23537.79 upper=23701.26 | EMA100(15m)=23299.66 ↑above | EMA200(15m)=23296.67 ↑above | Signal=none | Position=OPEN(LONG)
+2026-06-12 15:19:59,992 | candle_engine  | INFO     | [5min] CLOSE 15:15 | O=23620.45 H=23636.70 L=23612.20 C=23628.70 | buf=200
+2026-06-12 15:20:00,532 | paper_st_ema   | INFO     | [PAPER_ST] [15:15] MODE=PAPER | SPOT=23628.70 | FUT=NIFTY25JUN26FUT LTP=N/A | ST=UP ↑ lower=23543.54 upper=23705.36 | EMA100(15m)=23306.18 ↑above | EMA200(15m)=23299.97 ↑above | Signal=none | Position=OPEN(LONG) [15m EMA updated]
+2026-06-12 15:20:01,179 | paper_st_ema   | INFO     | [PAPER_ST] EXIT LONG | FORCE EXIT 15:15 | Pts=235.22 Charges=Rs2989.52 Net=Rs149906.60 | Equity=₹2649907
+2026-06-12 15:24:59,988 | candle_engine  | INFO     | [5min] CLOSE 15:20 | O=23631.45 H=23631.95 L=23616.10 C=23616.10 | buf=200
+2026-06-12 15:25:02,828 | risk           | WARNING  | [Funds] Fetch error from /v3/user/get-funds-and-margin: HTTPSConnectionPool(host='api.upstox.com', port=443): Read timed out. (read timeout=10)
+2026-06-12 15:25:20,012 | paper_st_ema   | INFO     | [PAPER_ST] [15:20] MODE=PAPER | SPOT=23616.10 | FUT=NIFTY25JUN26FUT LTP=N/A | ST=UP ↑ lower=23546.45 upper=23701.60 | EMA100(15m)=23306.18 ↑above | EMA200(15m)=23299.97 ↑above | Signal=none | Position=NONE
+2026-06-12 15:25:21,973 | risk           | WARNING  | [Funds] Fetch error from /user/get-funds-and-margin: ('Connection aborted.', ConnectionResetError(10054, 'An existing connection was forcibly closed by the remote host', None, 10054, None))
+2026-06-12 15:29:59,962 | candle_engine  | INFO     | [5min] CLOSE 15:25 | O=23621.35 H=23634.45 L=23616.10 C=23629.20 | buf=200
+2026-06-12 15:30:00,568 | paper_st_ema   | INFO     | [PAPER_ST] [15:25] MODE=PAPER | SPOT=23629.20 | FUT=NIFTY25JUN26FUT LTP=N/A | ST=UP ↑ lower=23549.95 upper=23700.60 | EMA100(15m)=23306.18 ↑above | EMA200(15m)=23299.97 ↑above | Signal=none | Position=NONE
+2026-06-12 15:34:39,839 | auth           | INFO     | [TokenManager] Token cleared
+2026-06-12 15:34:50,243 | auth           | INFO     | [TokenManager] OK Token stored. Expires 23:45:00
+2026-06-12 15:34:50,244 | auth           | INFO     | Upstox OAuth2 login OK. Token expires ~23:45
+2026-06-12 15:34:59,956 | candle_engine  | INFO     | [5min] CLOSE 15:30 | O=23629.50 H=23634.20 L=23622.90 C=23622.90 | buf=200
+2026-06-12 15:35:00,710 | paper_st_ema   | INFO     | [PAPER_ST] [15:30] MODE=PAPER | SPOT=23622.90 | FUT=NIFTY25JUN26FUT LTP=N/A | ST=UP ↑ lower=23557.37 upper=23699.73 | EMA100(15m)=23312.45 ↑above | EMA200(15m)=23303.18 ↑above | Signal=none | Position=NONE [15m EMA updated]

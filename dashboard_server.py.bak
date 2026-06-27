@@ -1,0 +1,1802 @@
+# -*- coding: utf-8 -*-
+"""
+DASHBOARD SERVER v3.1 — Flask REST API
+Fixes in v3.1:
+    - /api/chart/candles   — Fixed 400 error: use urllib.parse.quote() for
+                             INDEX_TOKEN so "NSE_INDEX|Nifty 50" encodes
+                             correctly as NSE_INDEX%7CNifty%2050 in the path.
+    - /api/optionchain     — Fixed "Cannot read properties of undefined (reading
+                             'spot')" by catching get_spot_ltp() failure
+                             gracefully and always returning a valid JSON
+                             structure with spot=0 on error instead of raising.
+"""
+
+import logging
+import os
+import glob
+import csv
+import json
+import threading
+import time
+import requests
+import urllib.parse
+
+from flask import Flask, jsonify, request as freq, render_template, redirect, url_for
+from flask_cors import CORS
+from datetime import datetime, date, time as dtime
+
+from auth import exchange_code
+
+# ─── OPTION CHAIN WEBSOCKET — additional stdlib imports ──────────────────────
+import ssl
+import socket
+import base64
+import hashlib
+import struct
+import queue
+
+# ─── ENGINE CONTROL ──────────────────────────────────────────────────────────
+ENGINE = {
+    "running":   False,
+    "thread":    None,
+    "mode":      None,
+    "stop_flag": False,   # set True to signal engine loop to exit cleanly
+}
+
+OPTION_CACHE  = {"data": None, "time": 0}
+
+# ═══════════════════════════════════════════════════════════════════════════════
+# ─── WEBSOCKET OPTION CHAIN SYSTEM ────────────────────────────────────────────
+# Replaces REST-based fetch_option_chain_for_expiry for live data.
+# All logic is self-contained in this block — nothing outside is touched.
+# ═══════════════════════════════════════════════════════════════════════════════
+
+# ── Global live option chain store ────────────────────────────────────────────
+# Structure: { strike_float: {"CE": {ltp, oi, volume}, "PE": {ltp, oi, volume}} }
+LIVE_OPTION_CHAIN: dict = {}
+_OC_LOCK = threading.Lock()
+
+# ── WebSocket manager state ───────────────────────────────────────────────────
+_WS_STATE = {
+    "thread":          None,       # background daemon thread
+    "stop_flag":       False,      # set True to kill the WS thread
+    "connected":       False,
+    "current_expiry":  None,       # expiry the WS is currently subscribed to
+    "subscribed_keys": [],         # list of instrument_key strings
+    "spot":            0.0,        # last known spot used to compute ATM
+    "error":           None,       # last WS error string
+}
+_WS_LOCK = threading.Lock()
+
+# ── Upstox WebSocket constants ────────────────────────────────────────────────
+_WS_URL   = "wss://api-v2.upstox.com/feed/market-data-feed"
+_WS_HOST  = "api-v2.upstox.com"
+_WS_PATH  = "/feed/market-data-feed"
+
+
+# ─── Instrument key loader ─────────────────────────────────────────────────────
+def _load_instrument_keys_for_expiry(expiry_date: str, spot: float) -> list[str]:
+    """
+    Fetch ATM ±10 instrument_keys for a given expiry via Upstox /option/contract.
+    Returns list like ["NFO_OPT|NIFTY26APR24250CE", ...]
+    """
+    try:
+        from auth import auth_headers
+        from config import INDEX_TOKEN, UPSTOX_BASE
+
+        url    = f"{UPSTOX_BASE}/option/contract"
+        params = {"instrument_key": INDEX_TOKEN, "expiry_date": expiry_date}
+        resp   = requests.get(url, headers=auth_headers(), params=params, timeout=10)
+
+        if resp.status_code != 200:
+            log.warning("_load_instrument_keys: API %d — %s",
+                        resp.status_code, resp.text[:120])
+            return []
+
+        data = resp.json().get("data", [])
+        if not data:
+            return []
+
+        # Build {strike: {CE: key, PE: key}} map
+        strike_map: dict[float, dict] = {}
+        for rec in data:
+            strike = float(rec.get("strike_price", 0) or 0)
+            otype  = str(rec.get("option_type", "")).upper()      # CE / PE
+            ikey   = rec.get("instrument_key", "")
+            if strike <= 0 or otype not in ("CE", "PE") or not ikey:
+                continue
+            if strike not in strike_map:
+                strike_map[strike] = {}
+            strike_map[strike][otype] = ikey
+
+        strikes = sorted(strike_map.keys())
+        if not strikes:
+            return []
+
+        # ATM ± 10
+        if spot and spot > 0:
+            atm = min(strikes, key=lambda s: abs(s - spot))
+        else:
+            atm = strikes[len(strikes) // 2]
+
+        atm_idx = strikes.index(atm)
+        lo      = max(0, atm_idx - 10)
+        hi      = min(len(strikes), atm_idx + 11)
+        selected = strikes[lo:hi]
+
+        keys = []
+        for s in selected:
+            for otype in ("CE", "PE"):
+                k = strike_map[s].get(otype, "")
+                if k:
+                    keys.append(k)
+
+        log.info("_load_instrument_keys: expiry=%s atm=%.0f keys=%d",
+                 expiry_date, atm, len(keys))
+        return keys
+
+    except Exception as e:
+        log.error("_load_instrument_keys_for_expiry failed: %s", e)
+        return []
+
+
+# ─── Raw stdlib WebSocket handshake + frame codec ─────────────────────────────
+
+def _ws_handshake_headers(host: str, path: str, token: str) -> bytes:
+    """Build HTTP/1.1 WebSocket upgrade request bytes."""
+    key_bytes = base64.b64encode(hashlib.sha1(
+        b"upstox-ws-" + str(time.time()).encode()
+    ).digest()).decode()
+    headers = (
+        f"GET {path} HTTP/1.1\r\n"
+        f"Host: {host}\r\n"
+        f"Upgrade: websocket\r\n"
+        f"Connection: Upgrade\r\n"
+        f"Sec-WebSocket-Key: {key_bytes}\r\n"
+        f"Sec-WebSocket-Version: 13\r\n"
+        f"Authorization: Bearer {token}\r\n"
+        f"\r\n"
+    )
+    return headers.encode()
+
+
+def _ws_recv_frame(sock) -> bytes | None:
+    """Read one complete WebSocket frame from sock. Returns payload bytes or None."""
+    try:
+        # Read first 2 bytes
+        header = b""
+        while len(header) < 2:
+            chunk = sock.recv(2 - len(header))
+            if not chunk:
+                return None
+            header += chunk
+
+        fin  = (header[0] & 0x80) != 0      # noqa: F841 (not used but kept for clarity)
+        opcode = header[0] & 0x0F
+        masked = (header[1] & 0x80) != 0
+        plen  = header[1] & 0x7F
+
+        if opcode == 8:  # close frame
+            return None
+
+        if plen == 126:
+            ext = b""
+            while len(ext) < 2:
+                ext += sock.recv(2 - len(ext))
+            plen = struct.unpack("!H", ext)[0]
+        elif plen == 127:
+            ext = b""
+            while len(ext) < 8:
+                ext += sock.recv(8 - len(ext))
+            plen = struct.unpack("!Q", ext)[0]
+
+        mask_key = b""
+        if masked:
+            while len(mask_key) < 4:
+                mask_key += sock.recv(4 - len(mask_key))
+
+        payload = b""
+        while len(payload) < plen:
+            chunk = sock.recv(min(4096, plen - len(payload)))
+            if not chunk:
+                return None
+            payload += chunk
+
+        if masked:
+            payload = bytes(b ^ mask_key[i % 4] for i, b in enumerate(payload))
+
+        return payload
+    except Exception:
+        return None
+
+
+def _ws_send_frame(sock, data: bytes) -> bool:
+    """Send a masked client WebSocket text frame."""
+    try:
+        plen = len(data)
+        mask = os.urandom(4)
+        masked_data = bytes(b ^ mask[i % 4] for i, b in enumerate(data))
+
+        if plen < 126:
+            header = bytes([0x81, 0x80 | plen])
+        elif plen < 65536:
+            header = bytes([0x81, 0xFE]) + struct.pack("!H", plen)
+        else:
+            header = bytes([0x81, 0xFF]) + struct.pack("!Q", plen)
+
+        sock.sendall(header + mask + masked_data)
+        return True
+    except Exception as e:
+        log.debug("_ws_send_frame error: %s", e)
+        return False
+
+
+# ─── Tick parser ──────────────────────────────────────────────────────────────
+
+def _parse_tick_json(payload: bytes):
+    """
+    Parse Upstox market-data-feed tick.
+    Upstox sends JSON ticks (v2 feed). Each message is a JSON dict or list.
+    We extract ltp, oi, volume for each instrument_key and update LIVE_OPTION_CHAIN.
+    """
+    try:
+        msg = json.loads(payload.decode("utf-8", errors="ignore"))
+    except Exception:
+        return  # binary / non-JSON frame; ignore silently
+
+    # Upstox v2 feed wraps ticks in {"feeds": {"INSTRUMENT_KEY": {...}}}
+    if not isinstance(msg, dict):
+        return
+
+    feeds = msg.get("feeds") or {}
+    if not feeds:
+        # Some messages are status/heartbeat — ignore
+        return
+
+    with _OC_LOCK:
+        for ikey, feed_data in feeds.items():
+            # instrument_key format: "NFO_OPT|NIFTY26APR24250CE"
+            # Parse strike and option type from the key
+            try:
+                parts = ikey.split("|")
+                if len(parts) < 2:
+                    continue
+                symbol = parts[-1]  # e.g. NIFTY26APR24250CE
+
+                # Extract option type (last 2 chars)
+                otype = symbol[-2:].upper()
+                if otype not in ("CE", "PE"):
+                    continue
+
+                # Extract strike: walk backwards past option type suffix
+                # Upstox symbol: NIFTY + DDMMMYY + STRIKE + CE/PE
+                # We find the strike as the numeric part before CE/PE
+                sym_body = symbol[:-2]  # drop CE/PE
+                # Find where digits start from the right
+                i = len(sym_body) - 1
+                while i >= 0 and sym_body[i].isdigit():
+                    i -= 1
+                strike_str = sym_body[i+1:]
+                if not strike_str:
+                    continue
+                strike = float(strike_str)
+
+                # Extract quote data
+                ff     = feed_data.get("ff") or {}
+                mktFF  = ff.get("marketFF") or {}
+                ltpc   = mktFF.get("ltpc") or {}
+                oi_d   = mktFF.get("oi")   or {}
+                vol_d  = mktFF.get("vol")  or {}
+
+                ltp    = float(ltpc.get("ltp") or 0)
+                oi     = int(oi_d   if isinstance(oi_d,  (int, float)) else
+                             oi_d.get("oi", 0)  if isinstance(oi_d,  dict) else 0)
+                volume = int(vol_d  if isinstance(vol_d, (int, float)) else
+                             vol_d.get("volume", 0) if isinstance(vol_d, dict) else 0)
+
+                if strike not in LIVE_OPTION_CHAIN:
+                    LIVE_OPTION_CHAIN[strike] = {}
+                LIVE_OPTION_CHAIN[strike][otype] = {
+                    "ltp":    ltp,
+                    "oi":     oi,
+                    "volume": volume,
+                }
+
+            except Exception as ex:
+                log.debug("_parse_tick_json key=%s err=%s", ikey, ex)
+
+
+# ─── Subscription helper ──────────────────────────────────────────────────────
+
+def _ws_subscribe(sock, instrument_keys: list[str]) -> bool:
+    """Send Upstox subscription JSON message over the websocket."""
+    if not instrument_keys:
+        return True
+    payload = json.dumps({
+        "guid":   "oc-sub",
+        "method": "sub",
+        "data": {
+            "mode":            "full",
+            "instrumentKeys": instrument_keys,
+        }
+    }).encode()
+    return _ws_send_frame(sock, payload)
+
+
+def _ws_unsubscribe(sock, instrument_keys: list[str]) -> bool:
+    """Send Upstox unsubscription JSON message."""
+    if not instrument_keys:
+        return True
+    payload = json.dumps({
+        "guid":   "oc-unsub",
+        "method": "unsub",
+        "data": {
+            "mode":            "full",
+            "instrumentKeys": instrument_keys,
+        }
+    }).encode()
+    return _ws_send_frame(sock, payload)
+
+
+# ─── WebSocket background thread ──────────────────────────────────────────────
+
+def _ws_option_chain_thread():
+    """
+    Persistent background thread that:
+    1. Connects to Upstox market-data-feed via WSS (stdlib ssl+socket).
+    2. Subscribes to the instrument keys in _WS_STATE["subscribed_keys"].
+    3. Parses every tick and updates LIVE_OPTION_CHAIN.
+    4. Auto-reconnects on failure (exponential back-off, max 60 s).
+    5. Supports mid-run expiry switching via _WS_STATE["subscribed_keys"] changes.
+    """
+    backoff = 2  # seconds, doubles each failed attempt up to 60
+    log.info("[WS-OC] WebSocket option chain thread started")
+
+    while not _WS_STATE["stop_flag"]:
+        token = None
+        sock  = None
+        try:
+            # ── Get access token ──────────────────────────────────────────────
+            from auth import load_tokens, is_valid
+            tokens = load_tokens()
+            if not is_valid(tokens):
+                log.warning("[WS-OC] Not authenticated — retry in %ds", backoff)
+                time.sleep(backoff)
+                continue
+            token = tokens.get("access_token", "")
+            if not token:
+                time.sleep(backoff)
+                continue
+
+            # ── Open TLS socket ───────────────────────────────────────────────
+            ctx = ssl.create_default_context()
+            raw_sock = socket.create_connection((_WS_HOST, 443), timeout=15)
+            sock     = ctx.wrap_socket(raw_sock, server_hostname=_WS_HOST)
+            sock.settimeout(30)  # recv timeout
+
+            # ── WebSocket handshake ───────────────────────────────────────────
+            sock.sendall(_ws_handshake_headers(_WS_HOST, _WS_PATH, token))
+
+            # Read HTTP response until \r\n\r\n
+            resp_buf = b""
+            while b"\r\n\r\n" not in resp_buf:
+                chunk = sock.recv(512)
+                if not chunk:
+                    raise ConnectionError("WS handshake: empty response")
+                resp_buf += chunk
+
+            if b"101 Switching Protocols" not in resp_buf:
+                raise ConnectionError(
+                    f"WS handshake failed: {resp_buf[:200].decode(errors='replace')}"
+                )
+
+            log.info("[WS-OC] Connected to Upstox market-data-feed")
+            with _WS_LOCK:
+                _WS_STATE["connected"] = True
+                _WS_STATE["error"]     = None
+
+            backoff = 2  # reset back-off on successful connect
+
+            # ── Initial subscribe ─────────────────────────────────────────────
+            with _WS_LOCK:
+                keys_to_sub = list(_WS_STATE["subscribed_keys"])
+
+            if keys_to_sub:
+                _ws_subscribe(sock, keys_to_sub)
+                log.info("[WS-OC] Subscribed to %d instruments", len(keys_to_sub))
+
+            last_seen_keys = list(keys_to_sub)
+
+            # ── Read loop ─────────────────────────────────────────────────────
+            while not _WS_STATE["stop_flag"]:
+                # Check for expiry switch (subscribed_keys changed externally)
+                with _WS_LOCK:
+                    current_keys = list(_WS_STATE["subscribed_keys"])
+
+                if current_keys != last_seen_keys:
+                    # Unsubscribe old, subscribe new
+                    if last_seen_keys:
+                        _ws_unsubscribe(sock, last_seen_keys)
+                    if current_keys:
+                        _ws_subscribe(sock, current_keys)
+                        log.info("[WS-OC] Re-subscribed: %d instruments", len(current_keys))
+                    last_seen_keys = list(current_keys)
+
+                # Receive next frame
+                payload = _ws_recv_frame(sock)
+                if payload is None:
+                    log.warning("[WS-OC] Connection closed by server — reconnecting")
+                    break
+
+                _parse_tick_json(payload)
+
+        except Exception as e:
+            err_str = str(e)
+            log.warning("[WS-OC] Error: %s — reconnecting in %ds", err_str, backoff)
+            with _WS_LOCK:
+                _WS_STATE["connected"] = False
+                _WS_STATE["error"]     = err_str
+        finally:
+            try:
+                if sock:
+                    sock.close()
+            except Exception:
+                pass
+            with _WS_LOCK:
+                _WS_STATE["connected"] = False
+
+        if _WS_STATE["stop_flag"]:
+            break
+
+        time.sleep(backoff)
+        backoff = min(backoff * 2, 60)
+
+    log.info("[WS-OC] WebSocket option chain thread stopped")
+
+
+# ─── Public API: start / stop / switch expiry ─────────────────────────────────
+
+def start_ws_option_chain(expiry_date: str, spot: float):
+    """
+    Load instruments for expiry_date, populate _WS_STATE, and launch the
+    background WebSocket thread if not already running.
+    Safe to call multiple times — idempotent.
+    """
+    keys = _load_instrument_keys_for_expiry(expiry_date, spot)
+
+    with _WS_LOCK:
+        _WS_STATE["current_expiry"]  = expiry_date
+        _WS_STATE["subscribed_keys"] = keys
+        _WS_STATE["spot"]            = spot
+
+    with _OC_LOCK:
+        LIVE_OPTION_CHAIN.clear()
+
+    # Launch thread only if not already alive
+    with _WS_LOCK:
+        t = _WS_STATE["thread"]
+        if t is None or not t.is_alive():
+            _WS_STATE["stop_flag"] = False
+            new_t = threading.Thread(
+                target=_ws_option_chain_thread,
+                daemon=True,
+                name="ws-option-chain",
+            )
+            _WS_STATE["thread"] = new_t
+            new_t.start()
+            log.info("[WS-OC] Thread started for expiry=%s", expiry_date)
+        else:
+            log.info("[WS-OC] Thread already running — switched to expiry=%s", expiry_date)
+
+
+def switch_ws_expiry(new_expiry: str, spot: float):
+    """
+    Switch the live subscription to a new expiry.
+    Clears LIVE_OPTION_CHAIN, loads new instrument_keys, and
+    lets the running thread re-subscribe automatically.
+    """
+    log.info("[WS-OC] Switching expiry: %s → %s", _WS_STATE.get("current_expiry"), new_expiry)
+    keys = _load_instrument_keys_for_expiry(new_expiry, spot)
+
+    with _OC_LOCK:
+        LIVE_OPTION_CHAIN.clear()
+
+    with _WS_LOCK:
+        _WS_STATE["current_expiry"]  = new_expiry
+        _WS_STATE["subscribed_keys"] = keys
+        _WS_STATE["spot"]            = spot
+
+    log.info("[WS-OC] Switched. New instrument count: %d", len(keys))
+
+
+def stop_ws_option_chain():
+    """Gracefully stop the WebSocket thread."""
+    with _WS_LOCK:
+        _WS_STATE["stop_flag"] = True
+    log.info("[WS-OC] Stop flag set")
+
+
+def get_live_option_chain_snapshot() -> dict:
+    """Return a safe copy of LIVE_OPTION_CHAIN for API responses."""
+    with _OC_LOCK:
+        return {
+            str(int(strike)): {
+                "CE": dict(data.get("CE", {"ltp": 0, "oi": 0, "volume": 0})),
+                "PE": dict(data.get("PE", {"ltp": 0, "oi": 0, "volume": 0})),
+            }
+            for strike, data in sorted(LIVE_OPTION_CHAIN.items())
+        }
+
+# ═══════════════════════════════════════════════════════════════════════════════
+# ─── END WEBSOCKET OPTION CHAIN SYSTEM ────────────────────────────────────────
+# ═══════════════════════════════════════════════════════════════════════════════
+
+# ─── Strategy registry (in-memory, persisted to JSON) ────────────────────────
+STRATEGIES_FILE = os.path.join(os.path.dirname(__file__), "data", "strategies.json")
+
+DEFAULT_STRATEGIES = [
+    {"id": "ema_straddle", "name": "EMA Straddle", "active": True},
+]
+
+def load_strategies():
+    if os.path.exists(STRATEGIES_FILE):
+        try:
+            with open(STRATEGIES_FILE) as f:
+                return json.load(f)
+        except Exception:
+            pass
+    return DEFAULT_STRATEGIES[:]
+
+def save_strategies(strategies):
+    os.makedirs(os.path.dirname(STRATEGIES_FILE), exist_ok=True)
+    with open(STRATEGIES_FILE, "w") as f:
+        json.dump(strategies, f, indent=2)
+
+# ─── OTP Login state ─────────────────────────────────────────────────────────
+OTP_SESSION = {"mobile": None, "otp_token": None}
+
+# ─── Flask app ───────────────────────────────────────────────────────────────
+app = Flask(__name__)
+CORS(app)
+
+log = logging.getLogger("dashboard")
+
+from order_book import (
+    init_db, get_open_trade, get_all_trades,
+    get_all_orders, get_daily_pnl, get_trade_stats,
+)
+from risk_management import get_risk_status, RISK
+
+from config import (
+    TOTAL_CAPITAL, DEPLOYED_CAPITAL, TRADING_MODE,
+    OUTPUT_DIR, PAPER_DB, UPSTOX_BASE, API_KEY, API_SECRET, REDIRECT_URI,
+)
+
+init_db()
+
+# ─── Helpers ──────────────────────────────────────────────────────────────────
+def ok(data):
+    return jsonify({"status": "ok", "data": data})
+
+def err(msg, code=400):
+    return jsonify({"status": "error", "message": msg}), code
+
+def is_market_open() -> bool:
+    """Returns True only during NSE market hours Mon–Fri 09:15–15:30."""
+    now = datetime.now()
+    if now.weekday() >= 5:
+        return False
+    t = now.time()
+    return dtime(9, 15) <= t <= dtime(15, 30)
+
+def is_market_closed_today() -> bool:
+    """After 15:30 today."""
+    now = datetime.now()
+    if now.weekday() >= 5:
+        return True
+    return now.time() > dtime(15, 30)
+
+# ─── Last-close price cache (used after market hours) ────────────────────────
+_CLOSE_PRICE_CACHE = {"price": None, "date": None}
+
+def get_last_close_price() -> float:
+    """
+    Returns the last known closing price of NIFTY 50.
+    Works after market hours by fetching the last candle from
+    Upstox historical-candle API for the most recent trading day.
+    Result is cached per calendar day so we don't spam the API.
+    """
+    global _CLOSE_PRICE_CACHE
+    today_str = date.today().isoformat()
+
+    # Return cached value if already fetched today
+    if _CLOSE_PRICE_CACHE["date"] == today_str and _CLOSE_PRICE_CACHE["price"]:
+        return _CLOSE_PRICE_CACHE["price"]
+
+    try:
+        from auth import auth_headers, load_tokens, is_valid
+        from config import INDEX_TOKEN
+        from datetime import timedelta
+
+        tokens = load_tokens()
+        if not is_valid(tokens):
+            return 0.0
+
+        # Find last weekday (most recent trading day)
+        d = date.today()
+        while d.weekday() >= 5:
+            d -= timedelta(days=1)
+
+        from_date     = d.isoformat()
+        to_date       = d.isoformat()
+        encoded_token = urllib.parse.quote(INDEX_TOKEN, safe="")
+        url = f"{UPSTOX_BASE}/historical-candle/{encoded_token}/1minute/{to_date}/{from_date}"
+        resp = requests.get(url, headers=auth_headers(), timeout=10)
+
+        if resp.status_code != 200:
+            log.warning("get_last_close_price: API %d — %s", resp.status_code, resp.text[:200])
+            return 0.0
+
+        raw = resp.json().get("data", {}).get("candles", [])
+        if not raw:
+            return 0.0
+
+        # candles newest-first from historical API; index 0 = last candle of day
+        last_candle = raw[0]
+        close_price = float(last_candle[4])  # index 4 = close
+
+        _CLOSE_PRICE_CACHE["price"] = close_price
+        _CLOSE_PRICE_CACHE["date"]  = today_str
+        log.info("Last NIFTY close price: %.2f (date=%s)", close_price, from_date)
+        return close_price
+
+    except Exception as e:
+        log.warning("get_last_close_price() failed: %s", e)
+        return 0.0
+
+# ─── Expiry list helper ───────────────────────────────────────────────────────
+_EXPIRY_CACHE = {"expiries": None, "fetched": 0}
+
+
+def _synthetic_expiries() -> list:
+    """
+    REMOVED — synthetic/hardcoded expiries are no longer used.
+    Stub exists only so accidental calls produce a clear error, not silent fake data.
+    """
+    raise RuntimeError(
+        "_synthetic_expiries() called but synthetic fallback is disabled. "
+        "Ensure the Upstox API is reachable and the user is authenticated."
+    )
+
+
+def _synthetic_strikes(spot: float) -> list:
+    """
+    REMOVED — synthetic/hardcoded strikes are no longer used.
+    Stub exists only so accidental calls produce a clear error, not silent fake data.
+    """
+    raise RuntimeError(
+        "_synthetic_strikes() called but synthetic fallback is disabled. "
+        "Ensure the Upstox API is reachable and the user is authenticated."
+    )
+
+
+def get_nifty_expiries() -> list[str]:
+    """
+    Fetch real upcoming NIFTY expiry dates strictly from the Upstox authenticated API.
+
+    Rules:
+      - NO synthetic / hardcoded fallback dates.
+      - NO weekday-based logic (no Thursday assumption).
+      - Only records whose instrument_key contains 'NIFTY' (case-insensitive)
+        and whose name/underlying confirms NIFTY (not BANKNIFTY, FINNIFTY, etc.)
+        are kept.
+      - Returns [] and logs an error if the API call fails or returns no data.
+      - Caller is responsible for deciding what to show on empty list.
+
+    Returns:
+        Sorted list of date strings: ["2026-04-17", "2026-04-24", ...]
+        Up to 6 upcoming expiries.
+    """
+    global _EXPIRY_CACHE
+    # Cache for 1 hour — avoids hammering the API on every poll
+    if _EXPIRY_CACHE["expiries"] and time.time() - _EXPIRY_CACHE["fetched"] < 3600:
+        return _EXPIRY_CACHE["expiries"]
+
+    from auth import auth_headers, load_tokens, is_valid
+    tokens = load_tokens()
+    if not is_valid(tokens):
+        log.warning("get_nifty_expiries: not authenticated — cannot fetch real expiries")
+        return []
+
+    try:
+        from config import INDEX_TOKEN      # e.g. "NSE_INDEX|Nifty 50"
+
+        url    = f"{UPSTOX_BASE}/option/contract"
+        params = {"instrument_key": INDEX_TOKEN}
+        resp   = requests.get(url, headers=auth_headers(), params=params, timeout=10)
+
+        if resp.status_code != 200:
+            log.error(
+                "get_nifty_expiries: Upstox API returned HTTP %d — %s",
+                resp.status_code, resp.text[:200]
+            )
+            return []
+
+        raw_records = resp.json().get("data", [])
+        if not raw_records:
+            log.error("get_nifty_expiries: API returned empty data list for %s", INDEX_TOKEN)
+            return []
+
+        today = date.today()
+
+        # ── Strict NIFTY-only filter ──────────────────────────────────────────
+        # The /option/contract endpoint returns ALL F&O contracts for the
+        # underlying index.  When called with NSE_INDEX|Nifty 50 it should
+        # already be scoped, but guard against any bleed-in from
+        # BANKNIFTY / FINNIFTY / MIDCPNIFTY by validating the instrument key
+        # and the 'name' field if present.
+        seen_expiries: set[str] = set()
+        for rec in raw_records:
+            expiry_str = rec.get("expiry", "")
+            if not expiry_str:
+                continue
+
+            # Validate expiry format
+            try:
+                expiry_date = datetime.strptime(expiry_str, "%Y-%m-%d").date()
+            except ValueError:
+                log.debug("get_nifty_expiries: skipping bad expiry format %r", expiry_str)
+                continue
+
+            # Only future (or today) expiries
+            if expiry_date < today:
+                continue
+
+            # Confirm this record actually belongs to NIFTY (not BANKNIFTY etc.)
+            ikey = str(rec.get("instrument_key", "")).upper()
+            name = str(rec.get("name", "") or rec.get("tradingsymbol", "")).upper()
+
+            # Accept if key contains "NIFTY" but NOT "BANKNIFTY", "FINNIFTY",
+            # "MIDCPNIFTY", "NIFTYNXT", etc.
+            # Strategy: require exactly "NIFTY" as a word or prefix, but reject
+            # known non-NIFTY variants.
+            _bad = ("BANKNIFTY", "FINNIFTY", "MIDCPNIFTY", "NIFTYNXT", "NIFTYIT")
+            if not any(b in ikey for b in _bad) and ("NIFTY" in ikey or "NIFTY" in name):
+                seen_expiries.add(expiry_str)
+
+        if not seen_expiries:
+            log.error(
+                "get_nifty_expiries: no valid NIFTY expiries found in API response "
+                "(got %d total records for %s)", len(raw_records), INDEX_TOKEN
+            )
+            return []
+
+        expiries = sorted(seen_expiries)[:6]
+        _EXPIRY_CACHE["expiries"] = expiries
+        _EXPIRY_CACHE["fetched"]  = time.time()
+        log.info("NIFTY expiries fetched from API: %s", expiries)
+        return expiries
+
+    except Exception as e:
+        log.error("get_nifty_expiries: unexpected error — %s", e, exc_info=True)
+        return []
+
+
+def fetch_option_chain_for_expiry(expiry_date: str, spot: float) -> list[dict]:
+    """
+    Fetch NIFTY option chain for a single expiry using Upstox v2 REST API.
+    GET /v2/option/chain?instrument_key=NSE_INDEX|Nifty 50&expiry_date=YYYY-MM-DD
+
+    Returns list of {strike, ce_ltp, pe_ltp} sorted by strike, centred on ATM ±10.
+    Returns [] (empty list) on any failure — NO synthetic/hardcoded strike fallback.
+    Caller must handle an empty list explicitly.
+    """
+    try:
+        from auth import auth_headers
+        from config import INDEX_TOKEN
+
+        url    = f"{UPSTOX_BASE}/option/chain"
+        params = {"instrument_key": INDEX_TOKEN, "expiry_date": expiry_date}
+        resp   = requests.get(url, headers=auth_headers(), params=params, timeout=10)
+
+        if resp.status_code != 200:
+            log.error(
+                "fetch_option_chain_for_expiry(%s): Upstox API returned HTTP %d — %s",
+                expiry_date, resp.status_code, resp.text[:200]
+            )
+            return []
+
+        data = resp.json().get("data", [])
+        if not data:
+            log.error(
+                "fetch_option_chain_for_expiry(%s): API returned empty data",
+                expiry_date
+            )
+            return []
+
+        strike_map: dict[float, dict] = {}
+        for rec in data:
+            strike = float(rec.get("strike_price", 0) or 0)
+            if strike <= 0:
+                continue
+            if strike not in strike_map:
+                strike_map[strike] = {"ce_ltp": 0.0, "pe_ltp": 0.0}
+
+            co    = rec.get("call_options") or {}
+            po    = rec.get("put_options")  or {}
+            ce_md = co.get("market_data")   or {}
+            pe_md = po.get("market_data")   or {}
+
+            # Primary: live ltp.  Fallback chain: last_price → close_price → prev_close
+            ce_ltp = float(ce_md.get("ltp") or 0)
+            if ce_ltp == 0:
+                ce_ltp = float(
+                    co.get("last_price") or ce_md.get("close_price") or
+                    ce_md.get("prev_close_price") or 0
+                )
+
+            pe_ltp = float(pe_md.get("ltp") or 0)
+            if pe_ltp == 0:
+                pe_ltp = float(
+                    po.get("last_price") or pe_md.get("close_price") or
+                    pe_md.get("prev_close_price") or 0
+                )
+
+            strike_map[strike]["ce_ltp"] = ce_ltp
+            strike_map[strike]["pe_ltp"] = pe_ltp
+
+        strikes = sorted(strike_map.keys())
+        if not strikes:
+            log.error(
+                "fetch_option_chain_for_expiry(%s): no valid strikes parsed from API data",
+                expiry_date
+            )
+            return []
+
+        # Centre on ATM ± 10 strikes
+        atm     = min(strikes, key=lambda s: abs(s - spot)) if spot else strikes[len(strikes) // 2]
+        atm_idx = strikes.index(atm)
+        lo      = max(0, atm_idx - 10)
+        hi      = min(len(strikes), atm_idx + 11)
+
+        return [
+            {"strike": s, "ce_ltp": strike_map[s]["ce_ltp"], "pe_ltp": strike_map[s]["pe_ltp"]}
+            for s in strikes[lo:hi]
+        ]
+
+    except Exception as e:
+        log.error(
+            "fetch_option_chain_for_expiry(%s): unexpected error — %s",
+            expiry_date, e, exc_info=True
+        )
+        return []
+
+# ─── Routes ───────────────────────────────────────────────────────────────────
+@app.route("/")
+def home():
+    return render_template("index.html")
+
+# ── Auth: OAuth2 redirect flow ───────────────────────────────────────────────
+@app.route("/api/auth/login_url")
+def auth_login_url():
+    from auth import get_auth_url
+    return ok({"url": get_auth_url()})
+
+@app.route("/callback")
+def callback():
+    try:
+        code = freq.args.get("code")
+        if not code:
+            print("❌ No code received")
+            return redirect("/?auth=error")
+        exchange_code(code)
+        print("✅ Login successful")
+        return redirect("/?auth=success")
+    except Exception as e:
+        print("❌ CALLBACK ERROR:", str(e))
+        return redirect("/?auth=error")
+
+@app.route("/api/auth/status")
+def auth_status():
+    from auth import load_tokens, is_valid
+    tokens = load_tokens()
+    authenticated = is_valid(tokens)
+    return ok({"authenticated": authenticated})
+
+@app.route("/api/auth/logout", methods=["POST"])
+def auth_logout():
+    from auth import clear_tokens
+    clear_tokens()
+    return ok({"message": "Logged out successfully"})
+
+# ── Engine control ────────────────────────────────────────────────────────────
+@app.route("/api/start", methods=["POST"])
+def api_start():
+    data = freq.json or {}
+    mode = data.get("mode", "live")
+
+    if mode not in ("live", "paper"):
+        return err("Invalid mode. Use 'live' or 'paper'")
+
+    # If already running in the SAME mode, treat as no-op (idempotent)
+    if ENGINE["running"] and ENGINE["mode"] == mode:
+        return ok({"message": f"{mode.upper()} already running"})
+
+    # If running in a DIFFERENT mode, stop it instantly first
+    if ENGINE["running"] or (ENGINE["thread"] and ENGINE["thread"].is_alive()):
+        ENGINE["stop_flag"] = True
+        ENGINE["running"]   = False
+        # Give the thread up to 300 ms to notice the flag; don't block the request
+        old_thread = ENGINE["thread"]
+        if old_thread and old_thread.is_alive():
+            old_thread.join(timeout=0.3)
+
+    def run_engine():
+        ENGINE["stop_flag"] = False
+        try:
+            if mode == "live":
+                import live_trading
+                live_trading.main()
+            else:
+                from paper_trading import PaperTrader
+                trader = PaperTrader()
+                trader.run()
+        except Exception as e:
+            log.error("Engine crashed: %s", e)
+        finally:
+            ENGINE["running"]   = False
+            ENGINE["stop_flag"] = False
+
+    t = threading.Thread(target=run_engine, daemon=True, name=f"engine-{mode}")
+    ENGINE["thread"]  = t
+    ENGINE["running"] = True
+    ENGINE["mode"]    = mode
+    t.start()
+    return ok({"message": f"{mode.upper()} trading started"})
+
+
+@app.route("/api/stop", methods=["POST"])
+def api_stop():
+    # Always succeeds — idempotent.  If already stopped, just return ok.
+    if not ENGINE["running"] and not (ENGINE["thread"] and ENGINE["thread"].is_alive()):
+        ENGINE["running"]   = False
+        ENGINE["stop_flag"] = False
+        return ok({"message": "Bot already stopped"})
+
+    # 1. Signal the engine loop to exit on its next iteration (non-blocking)
+    ENGINE["stop_flag"] = True
+    ENGINE["running"]   = False   # UI reflects stopped immediately
+
+    # 2. Exit any open position in a background thread so this request returns fast
+    def _exit_position_async():
+        try:
+            pos = get_open_trade()
+            if pos:
+                from execution import exit_trade_orders
+                from risk_management import on_trade_exit
+                pos_dict = {
+                    "trade_ref":  pos["trade_ref"],
+                    "trade_type": pos["trade_type"],
+                    "strike":     pos["strike"],
+                    "expiry_str": pos["expiry"],
+                    "ce_entry":   pos["ce_entry_price"],
+                    "pe_entry":   pos["pe_entry_price"],
+                    "margin":     pos["margin"],
+                    "ce_key":     f"NFO_OPT|NIFTY|{pos['expiry']}|{pos['strike']}|CE",
+                    "pe_key":     f"NFO_OPT|NIFTY|{pos['expiry']}|{pos['strike']}|PE",
+                    "ce_symbol":  f"NIFTY{pos['expiry']}{pos['strike']}CE",
+                    "pe_symbol":  f"NIFTY{pos['expiry']}{pos['strike']}PE",
+                }
+                result = exit_trade_orders(pos_dict, "MANUAL STOP")
+                on_trade_exit(result["pnl_inr"], pos["margin"])
+                log.info("Background position exit complete")
+        except Exception as e:
+            log.error("Background exit error: %s", e)
+        finally:
+            ENGINE["stop_flag"] = False
+
+    threading.Thread(target=_exit_position_async, daemon=True, name="stop-exit").start()
+    return ok({"message": "Bot stopped"})
+
+# ── Status / core ─────────────────────────────────────────────────────────────
+@app.route("/api/mode")
+def api_mode():
+    return ok({"mode": ENGINE["mode"] or TRADING_MODE})
+
+@app.route("/api/status")
+def api_status():
+    rs    = get_risk_status()
+    stats = get_trade_stats()
+    return ok({
+        "risk":          rs,
+        "stats":         stats,
+        "mode":          ENGINE["mode"] or TRADING_MODE,
+        "running":       ENGINE["running"],
+        "time":          datetime.now().strftime("%H:%M:%S"),
+        "date":          datetime.now().strftime("%d %b %Y"),
+        "market_open":   is_market_open(),
+        "market_closed": is_market_closed_today(),
+    })
+
+# ── Capital ───────────────────────────────────────────────────────────────────
+@app.route("/api/capital")
+def api_capital():
+    rs = get_risk_status()
+
+    available_margin = None
+    used_margin_live = None
+    opening_balance  = None
+    try:
+        from auth import auth_headers, load_tokens, is_valid
+        tokens = load_tokens()
+        if is_valid(tokens):
+            url  = f"{UPSTOX_BASE}/user/get-funds-and-margin"
+            resp = requests.get(
+                url, headers=auth_headers(),
+                params={"segment": "SEC"}, timeout=5
+            )
+            if resp.status_code == 200:
+                d = resp.json().get("data", {})
+                eq = d.get("equity", d)
+                available_margin = float(eq.get("available_margin", eq.get("net", 0)))
+                used_margin_live = float(eq.get("used_margin", 0))
+                opening_balance  = float(eq.get("opening_balance", eq.get("payin", 0)))
+    except Exception as e:
+        log.debug("Funds API error: %s", e)
+
+    return ok({
+        "total_capital":    rs["total_capital"],
+        "deployed_capital": rs["deployed_capital"],
+        "capital_used":     rs["capital_used"],
+        "capital_free":     rs["capital_free"],
+        "utilisation_pct":  rs["utilisation_pct"],
+        "daily_pnl":        rs["daily_pnl"],
+        "daily_loss_limit": rs["daily_loss_limit"],
+        "available_margin":  available_margin,
+        "used_margin_live":  used_margin_live,
+        "opening_balance":   opening_balance,
+    })
+
+
+# ── Chart candles ─────────────────────────────────────────────────────────────
+@app.route("/api/chart/candles")
+def api_chart_candles():
+    """
+    Returns NIFTY 1-min candles.
+    """
+
+    count = int(freq.args.get("count", 100))
+
+    today_str     = date.today().isoformat()
+    market_open   = is_market_open()
+    market_closed = is_market_closed_today()
+
+    try:
+        from auth import auth_headers, load_tokens, is_valid
+        tokens = load_tokens()
+        if not is_valid(tokens):
+            return ok({
+                "candles": [],
+                "market_open":   market_open,
+                "market_closed": market_closed,
+                "error": "Not authenticated — please login with Upstox first.",
+            })
+
+        from config import INDEX_TOKEN
+        from datetime import timedelta
+
+        # Upstox requires the instrument key to be URL-encoded when used in a
+        # path segment (NSE_INDEX|Nifty 50  →  NSE_INDEX%7CNifty%2050)
+        encoded_token = urllib.parse.quote(INDEX_TOKEN, safe="")
+
+        # ── URL BUILD ──
+        if market_open:
+            # Live intraday candles
+            url = f"{UPSTOX_BASE}/historical-candle/intraday/{encoded_token}/1minute"
+            resp = requests.get(url, headers=auth_headers(), timeout=10)
+            raw_candles = []
+            if resp.status_code == 200:
+                raw_candles = resp.json().get("data", {}).get("candles", [])
+            log.info("Intraday candles: %d", len(raw_candles))
+
+            # Parse — intraday returns oldest-first
+            candles = []
+            for c in raw_candles:
+                try:
+                    dt = datetime.fromisoformat(c[0][:19])
+                    candles.append({
+                        "time":   dt.strftime("%H:%M"),
+                        "open":   float(c[1]), "high": float(c[2]),
+                        "low":    float(c[3]), "close": float(c[4]),
+                        "volume": int(c[5]) if len(c) > 5 else 0,
+                    })
+                except Exception:
+                    continue
+            candles = candles[-count:]
+            spot_price = candles[-1]["close"] if candles else 0.0
+            try:
+                from execution import get_spot_ltp
+                spot_price = get_spot_ltp() or spot_price
+            except Exception:
+                pass
+            return ok({
+                "candles": candles, "spot": round(spot_price, 2),
+                "market_open": True, "market_closed": False,
+                "date": date.today().isoformat(),
+            })
+
+        else:
+            # ── After-hours / weekend: fetch last 7 days and use the most recent day that has data ──
+            to_date   = date.today()
+            from_date = to_date - timedelta(days=7)
+            url = (f"{UPSTOX_BASE}/historical-candle/{encoded_token}/1minute"
+                   f"/{to_date.isoformat()}/{from_date.isoformat()}")
+
+            resp = requests.get(url, headers=auth_headers(), timeout=15)
+
+            if resp.status_code != 200:
+                log.error("Upstox chart API error %d: %s", resp.status_code, resp.text[:300])
+                return ok({
+                    "candles": [], "spot": 0,
+                    "market_open": False, "market_closed": market_closed,
+                    "error": f"Upstox API returned {resp.status_code}: {resp.text[:200]}",
+                })
+
+            try:
+                data = resp.json()
+            except Exception as e:
+                return ok({
+                    "candles": [], "spot": 0,
+                    "market_open": False, "market_closed": market_closed,
+                    "error": "Invalid JSON from Upstox",
+                })
+
+            raw_candles = data.get("data", {}).get("candles", [])
+            log.info("Historical candles fetched: %d (7-day window %s → %s)",
+                     len(raw_candles), from_date, to_date)
+            if raw_candles:
+                log.info("Sample timestamps: first=%s  last=%s",
+                         raw_candles[0][0], raw_candles[-1][0])
+
+            # Upstox historical returns newest-first → reverse to oldest-first
+            raw_candles = list(reversed(raw_candles))
+
+            # Group candles by date, find the most recent date that has data
+            date_groups: dict = {}
+            for c in raw_candles:
+                try:
+                    dt = datetime.fromisoformat(c[0][:19])
+                    d  = dt.date()
+                    if d not in date_groups:
+                        date_groups[d] = []
+                    date_groups[d].append((dt, c))
+                except Exception:
+                    continue
+
+            if not date_groups:
+                close_price = get_last_close_price()
+                return ok({
+                    "candles": [], "spot": round(close_price, 2),
+                    "market_open": False, "market_closed": market_closed,
+                    "error": "No candle data in 7-day window",
+                })
+
+            # Pick the most recent date
+            from datetime import timedelta
+            today = date.today()
+            chart_date = None
+            # iterate backward from yesterday up to 7 days ago
+            for i in range(1, 8):
+                d = today - timedelta(days=i)
+                if d in date_groups and len(date_groups[d]) > 10:   # ensure sufficient candles
+                    chart_date = d
+                    break
+            if chart_date is None:
+                # fallback: take latest available anyway
+                chart_date = max(date_groups.keys())
+            day_candles = sorted(date_groups[chart_date], key=lambda x: x[0])
+            log.info("Using chart_date=%s  candles=%d", chart_date, len(day_candles))
+            candles = []
+            for dt, c in day_candles:
+                candles.append({
+                    "time":   dt.strftime("%H:%M"),
+                    "open":   float(c[1]), "high": float(c[2]),
+                    "low":    float(c[3]), "close": float(c[4]),
+                    "volume": int(c[5]) if len(c) > 5 else 0,
+                })
+
+            candles    = candles[-count:]
+            spot_price = candles[-1]["close"] if candles else get_last_close_price()
+
+            return ok({
+                "candles":       candles,
+                "spot":          round(spot_price, 2),
+                "market_open":   False,
+                "market_closed": market_closed,
+                "date":          chart_date.isoformat(),
+            })
+
+    except Exception as e:
+        log.error("Chart candles error: %s", e, exc_info=True)
+        return ok({
+            "candles":       [],
+            "spot":          0,
+            "market_open":   market_open,
+            "market_closed": market_closed,
+            "error":         str(e),
+        })
+    
+    
+    
+    
+# ── Position ──────────────────────────────────────────────────────────────────
+@app.route("/api/position")
+def api_position():
+    pos = get_open_trade()
+    if not pos:
+        return ok(None)
+    try:
+        from execution import get_ltp
+        from strategy import calc_pnl
+        ce_key = f"NFO_OPT|NIFTY|{pos['expiry']}|{pos['strike']}|CE"
+        pe_key = f"NFO_OPT|NIFTY|{pos['expiry']}|{pos['strike']}|PE"
+        ce_ltp = get_ltp(ce_key)
+        pe_ltp = get_ltp(pe_key)
+        _, live_pnl, live_pct = calc_pnl(
+            pos["trade_type"],
+            pos["ce_entry_price"], pos["pe_entry_price"],
+            ce_ltp, pe_ltp
+        )
+        pos["live_ce_ltp"]  = round(ce_ltp, 2)
+        pos["live_pe_ltp"]  = round(pe_ltp, 2)
+        pos["live_pnl"]     = round(live_pnl, 2)
+        pos["live_pnl_pct"] = round(live_pct, 4)
+    except Exception as e:
+        log.debug("Live LTP enrichment failed: %s", e)
+        pos["live_pnl"] = 0.0
+    return ok(pos)
+
+@app.route("/api/trades")
+def api_trades():
+    limit = int(freq.args.get("limit", 100))
+    return ok(get_all_trades(limit))
+
+@app.route("/api/orders")
+def api_orders():
+    limit = int(freq.args.get("limit", 200))
+    return ok(get_all_orders(limit))
+
+@app.route("/api/pnl/daily")
+def api_pnl_daily():
+    days = int(freq.args.get("days", 30))
+    return ok(list(reversed(get_daily_pnl(days))))
+
+@app.route("/api/pnl/cumulative")
+def api_pnl_cumulative():
+    days   = int(freq.args.get("days", 60))
+    data   = list(reversed(get_daily_pnl(days)))
+    cum    = 0
+    result = []
+    for row in data:
+        cum += row["gross_pnl"] or 0
+        result.append({"date": row["trade_date"], "cumulative_pnl": round(cum, 2)})
+    return ok(result)
+
+@app.route("/api/exit", methods=["POST"])
+def api_manual_exit():
+    pos = get_open_trade()
+    if not pos:
+        return err("No open position to exit")
+    try:
+        from execution import exit_trade_orders
+        from risk_management import on_trade_exit
+        pos_dict = {
+            "trade_ref":  pos["trade_ref"],
+            "trade_type": pos["trade_type"],
+            "strike":     pos["strike"],
+            "expiry_str": pos["expiry"],
+            "ce_entry":   pos["ce_entry_price"],
+            "pe_entry":   pos["pe_entry_price"],
+            "margin":     pos["margin"],
+            "ce_key":     f"NFO_OPT|NIFTY|{pos['expiry']}|{pos['strike']}|CE",
+            "pe_key":     f"NFO_OPT|NIFTY|{pos['expiry']}|{pos['strike']}|PE",
+            "ce_symbol":  f"NIFTY{pos['expiry']}{pos['strike']}CE",
+            "pe_symbol":  f"NIFTY{pos['expiry']}{pos['strike']}PE",
+        }
+        result = exit_trade_orders(pos_dict, "MANUAL EXIT")
+        on_trade_exit(result["pnl_inr"], pos["margin"])
+        return ok({"message": "Exit placed", "pnl": result["pnl_inr"]})
+    except Exception as e:
+        log.error("Manual exit error: %s", e)
+        return err(str(e), 500)
+
+# ── Strategy management ───────────────────────────────────────────────────────
+@app.route("/api/strategies")
+def api_strategies():
+    return ok(load_strategies())
+
+@app.route("/api/strategies", methods=["POST"])
+def api_add_strategy():
+    data = freq.json or {}
+    name = str(data.get("name", "")).strip()
+    if not name:
+        return err("Strategy name required")
+    strategies = load_strategies()
+    new_id     = name.lower().replace(" ", "_")
+    if any(s["id"] == new_id for s in strategies):
+        return err("Strategy already exists")
+    strategies.append({"id": new_id, "name": name, "active": True})
+    save_strategies(strategies)
+    return ok(strategies)
+
+@app.route("/api/strategies/<sid>", methods=["DELETE"])
+def api_delete_strategy(sid):
+    strategies = load_strategies()
+    strategies = [s for s in strategies if s["id"] != sid]
+    save_strategies(strategies)
+    return ok(strategies)
+
+@app.route("/api/strategies/<sid>/toggle", methods=["POST"])
+def api_toggle_strategy(sid):
+    strategies = load_strategies()
+    for s in strategies:
+        if s["id"] == sid:
+            s["active"] = not s["active"]
+    save_strategies(strategies)
+    return ok(strategies)
+
+# ── Paper trading ─────────────────────────────────────────────────────────────
+@app.route("/api/paper/trades")
+def api_paper_trades():
+    if not os.path.exists(PAPER_DB):
+        return ok([])
+    import sqlite3
+    limit = int(freq.args.get("limit", 100))
+    try:
+        con  = sqlite3.connect(PAPER_DB)
+        con.row_factory = sqlite3.Row
+        rows = con.execute(
+            "SELECT * FROM paper_trades ORDER BY entry_time DESC LIMIT ?", (limit,)
+        ).fetchall()
+        con.close()
+        return ok([dict(r) for r in rows])
+    except Exception as e:
+        return err(str(e))
+
+@app.route("/api/paper/equity")
+def api_paper_equity():
+    if not os.path.exists(PAPER_DB):
+        return ok([])
+    import sqlite3
+    limit = int(freq.args.get("limit", 200))
+    try:
+        con  = sqlite3.connect(PAPER_DB)
+        con.row_factory = sqlite3.Row
+        rows = con.execute(
+            "SELECT * FROM paper_equity ORDER BY timestamp DESC LIMIT ?", (limit,)
+        ).fetchall()
+        con.close()
+        return ok(list(reversed([dict(r) for r in rows])))
+    except Exception as e:
+        return err(str(e))
+
+@app.route("/api/paper/stats")
+def api_paper_stats():
+    if not os.path.exists(PAPER_DB):
+        return ok({})
+    import sqlite3
+    try:
+        con = sqlite3.connect(PAPER_DB)
+        con.row_factory = sqlite3.Row
+        row = con.execute("""
+            SELECT COUNT(*) total,
+                   SUM(CASE WHEN pnl_inr>0 THEN 1 ELSE 0 END) wins,
+                   SUM(pnl_inr) total_pnl,
+                   AVG(pnl_inr) avg_pnl,
+                   MAX(pnl_inr) best_trade,
+                   MIN(pnl_inr) worst_trade
+            FROM paper_trades WHERE status='CLOSED'
+        """).fetchone()
+        eq = con.execute(
+            "SELECT equity FROM paper_equity ORDER BY id DESC LIMIT 1"
+        ).fetchone()
+        con.close()
+        result = dict(row) if row else {}
+        result["current_equity"] = eq["equity"] if eq else None
+        return ok(result)
+    except Exception as e:
+        return err(str(e))
+
+# ── Option chain ──────────────────────────────────────────────────────────────
+
+@app.route("/api/set-expiry", methods=["POST"])
+def api_set_expiry():
+    """
+    POST /api/set-expiry  { "expiry": "2026-04-24" }
+
+    Switches the WebSocket option chain to a new expiry:
+      a. Clears LIVE_OPTION_CHAIN
+      b. Unsubscribes old instruments (handled by thread on next cycle)
+      c. Fetches new instrument_keys for the new expiry
+      d. Re-subscribes automatically
+    """
+    try:
+        data   = freq.json or {}
+        expiry = str(data.get("expiry", "")).strip()
+
+        if not expiry:
+            return err("expiry field required (YYYY-MM-DD)")
+
+        try:
+            datetime.strptime(expiry, "%Y-%m-%d")
+        except ValueError:
+            return err("expiry must be in YYYY-MM-DD format")
+
+        # Get current spot for ATM calculation
+        spot = 0.0
+        try:
+            from execution import get_spot_ltp
+            spot = get_spot_ltp() or 0.0
+        except Exception:
+            pass
+        if spot <= 0:
+            spot = get_last_close_price()
+
+        switch_ws_expiry(expiry, spot)
+
+        return ok({
+            "message":         f"Expiry switched to {expiry}",
+            "expiry":          expiry,
+            "spot_used":       round(spot, 2),
+            "ws_connected":    _WS_STATE["connected"],
+            "subscribed_keys": len(_WS_STATE["subscribed_keys"]),
+        })
+
+    except Exception as e:
+        log.error("api_set_expiry error: %s", e, exc_info=True)
+        return err(str(e), 500)
+
+
+@app.route("/api/optionchain")
+def api_option_chain():
+    """
+    v5.0 — WebSocket-backed live option chain.
+
+    Returns LIVE_OPTION_CHAIN built from Upstox market-data-feed WebSocket.
+    Falls back to REST (fetch_option_chain_for_expiry) if WS chain is empty
+    or not yet connected, so the UI always has data.
+
+    Also auto-starts the WebSocket thread on first call if not running.
+    """
+    try:
+        # Allow forced refresh via ?refresh=1
+        force_refresh = freq.args.get("refresh") == "1"
+        if force_refresh:
+            _EXPIRY_CACHE["expiries"] = None
+            OPTION_CACHE["time"] = 0
+
+        from auth import load_tokens, is_valid
+        tokens = load_tokens()
+        if not is_valid(tokens):
+            return ok({
+                "chains":        [],
+                "spot":          0,
+                "ltp_available": False,
+                "spot_is_close": False,
+                "market_open":   is_market_open(),
+                "ws_active":     False,
+                "error":         "Not authenticated — please login with Upstox first.",
+            })
+
+        # ── Step 1: Get spot price ─────────────────────────────────────────────
+        spot          = 0.0
+        ltp_available = False
+        try:
+            from execution import get_spot_ltp
+            live_spot = get_spot_ltp()
+            if live_spot and live_spot > 0:
+                spot          = live_spot
+                ltp_available = True
+        except Exception as e:
+            log.debug("get_spot_ltp() failed: %s", e)
+
+        if not ltp_available:
+            close_price = get_last_close_price()
+            if close_price > 0:
+                spot = close_price
+
+        # ── Step 2: Get expiry dates from API (no synthetic fallback) ─────────
+        expiries = get_nifty_expiries()
+        if not expiries:
+            # get_nifty_expiries already logged the root cause
+            return ok({
+                "chains":        [],
+                "spot":          round(spot, 2),
+                "ltp_available": ltp_available,
+                "spot_is_close": not ltp_available and spot > 0,
+                "market_open":   is_market_open(),
+                "ws_active":     False,
+                "error":         "Could not fetch real NIFTY expiry dates from Upstox API. "
+                                 "Check authentication and API connectivity.",
+            })
+
+        nearest_expiry = expiries[0] if expiries else None
+
+        # ── Step 3: Auto-start WebSocket thread if needed ─────────────────────
+        if nearest_expiry:
+            ws_running = (
+                _WS_STATE["thread"] is not None
+                and _WS_STATE["thread"].is_alive()
+            )
+            if not ws_running:
+                # Launch WS for nearest expiry on first GET
+                start_ws_option_chain(nearest_expiry, spot)
+            elif _WS_STATE["current_expiry"] is None:
+                # Thread running but no expiry assigned yet
+                switch_ws_expiry(nearest_expiry, spot)
+
+        # ── Step 4: Build response from LIVE_OPTION_CHAIN ─────────────────────
+        ws_snapshot = get_live_option_chain_snapshot()
+        ws_active   = bool(ws_snapshot) and _WS_STATE["connected"]
+
+        if ws_active:
+            # Convert LIVE_OPTION_CHAIN to legacy {strike, ce_ltp, pe_ltp} format
+            # so the frontend stays fully compatible
+            ws_expiry = _WS_STATE["current_expiry"] or nearest_expiry
+            chain_data = []
+            for strike_str, sides in sorted(ws_snapshot.items(), key=lambda x: float(x[0])):
+                chain_data.append({
+                    "strike":   float(strike_str),
+                    "ce_ltp":   sides.get("CE", {}).get("ltp", 0.0),
+                    "pe_ltp":   sides.get("PE", {}).get("ltp", 0.0),
+                    "ce_oi":    sides.get("CE", {}).get("oi", 0),
+                    "pe_oi":    sides.get("PE", {}).get("oi", 0),
+                    "ce_volume":sides.get("CE", {}).get("volume", 0),
+                    "pe_volume":sides.get("PE", {}).get("volume", 0),
+                })
+
+            # Remaining expiries use REST (only active expiry is on WS)
+            rest_chains = []
+            for expiry in expiries[:3]:
+                if expiry == ws_expiry:
+                    rest_chains.append({"expiry": expiry, "data": chain_data})
+                else:
+                    rest_chain = fetch_option_chain_for_expiry(expiry, spot)
+                    rest_chains.append({"expiry": expiry, "data": rest_chain})
+
+            result = {
+                "chains":        rest_chains,
+                "spot":          round(spot, 2),
+                "ltp_available": ltp_available,
+                "spot_is_close": not ltp_available and spot > 0,
+                "market_open":   is_market_open(),
+                "ws_active":     True,
+                "ws_expiry":     ws_expiry,
+                "ws_error":      _WS_STATE.get("error"),
+            }
+            OPTION_CACHE["data"] = result
+            OPTION_CACHE["time"] = time.time()
+            return ok(result)
+
+        # ── Step 5: WS not ready yet — use REST fallback ──────────────────────
+        # fetch_option_chain_for_expiry returns [] on API failure (no synthetic data).
+        # Use cache if fresh
+        if not force_refresh and time.time() - OPTION_CACHE["time"] < 15 and OPTION_CACHE["data"]:
+            cached = dict(OPTION_CACHE["data"])
+            cached["ws_active"] = False
+            cached["ws_fallback"] = True
+            return ok(cached)
+
+        final_data = []
+        for expiry in expiries[:3]:
+            chain_data = fetch_option_chain_for_expiry(expiry, spot)
+            final_data.append({"expiry": expiry, "data": chain_data})
+
+        result = {
+            "chains":        final_data,
+            "spot":          round(spot, 2),
+            "ltp_available": ltp_available,
+            "spot_is_close": not ltp_available and spot > 0,
+            "market_open":   is_market_open(),
+            "ws_active":     False,
+            "ws_fallback":   True,
+            "ws_error":      _WS_STATE.get("error"),
+        }
+        OPTION_CACHE["data"] = result
+        OPTION_CACHE["time"] = time.time()
+        return ok(result)
+
+    except Exception as e:
+        log.error("Option chain error: %s", e, exc_info=True)
+        return ok({
+            "chains": [], "spot": 0, "ltp_available": False,
+            "spot_is_close": False, "market_open": is_market_open(),
+            "ws_active": False, "error": str(e),
+        })
+
+# ── Backtest results ──────────────────────────────────────────────────────────
+@app.route("/api/backtest/results")
+def api_bt_results():
+    files = sorted(glob.glob(os.path.join(OUTPUT_DIR, "backtest_*.csv")), reverse=True)
+    if not files:
+        return ok([])
+    try:
+        with open(files[0], newline="") as f:
+            rows = list(csv.DictReader(f))
+        return ok({"file": os.path.basename(files[0]), "trades": rows})
+    except Exception as e:
+        return err(str(e))
+
+# ── Backtest run ──────────────────────────────────────────────────────────────
+@app.route("/api/backtest/run", methods=["POST"])
+def api_bt_run():
+    data       = freq.json or {}
+    start_date = str(data.get("start_date", "")).strip()
+    end_date   = str(data.get("end_date",   "")).strip()
+
+    if not start_date or not end_date:
+        return err("start_date and end_date are required (YYYY-MM-DD)")
+    try:
+        from datetime import datetime as _dt
+        _dt.strptime(start_date, "%Y-%m-%d")
+        _dt.strptime(end_date,   "%Y-%m-%d")
+    except ValueError:
+        return err("Dates must be in YYYY-MM-DD format")
+    if start_date > end_date:
+        return err("start_date must be before end_date")
+
+    active_mode = ENGINE.get("mode") or TRADING_MODE
+    log.info("Backtest using strategy from mode: %s", active_mode)
+
+    from config import BT_DEFAULT_SPOT_CSV, BT_DEFAULT_OPTS_CSV
+
+    if not os.path.exists(BT_DEFAULT_SPOT_CSV):
+        return err(f"Spot data file not found: {BT_DEFAULT_SPOT_CSV}.")
+    if not os.path.exists(BT_DEFAULT_OPTS_CSV):
+        return err(f"Options data file not found: {BT_DEFAULT_OPTS_CSV}.")
+
+    try:
+        from backtester import Backtester
+        bt = Backtester(
+            spot_csv=BT_DEFAULT_SPOT_CSV,
+            opts_csv=BT_DEFAULT_OPTS_CSV,
+            start_date=start_date,
+            end_date=end_date,
+        )
+        trades = bt.run()
+
+        out_filename = f"backtest_{start_date}_{end_date}.csv"
+        out_path     = os.path.join(OUTPUT_DIR, out_filename)
+        if trades:
+            bt.export_csv(trades, out_path)
+
+        if not trades:
+            return ok({
+                "summary": {"total_trades": 0, "message": "No trades found for this period"},
+                "trades":  [],
+            })
+
+        pnls   = [t["PnL INR"]           for t in trades]
+        roms   = [t["Return on Margin%"]  for t in trades]
+        wins   = [p for p in pnls if p > 0]
+        losses = [p for p in pnls if p <= 0]
+
+        profit_factor = (
+            round(abs(sum(wins) / sum(losses)), 2)
+            if sum(losses) != 0 else None
+        )
+        equity, peak, max_dd = 0.0, 0.0, 0.0
+        for p in pnls:
+            equity += p
+            if equity > peak:
+                peak = equity
+            dd = peak - equity
+            if dd > max_dd:
+                max_dd = dd
+
+        import numpy as _np
+        arr = _np.array(pnls)
+        sharpe = (
+            round(float(_np.mean(arr) / _np.std(arr, ddof=1) * _np.sqrt(252)), 2)
+            if len(pnls) > 1 and _np.std(arr, ddof=1) != 0 else 0.0
+        )
+
+        reasons: dict = {}
+        for t in trades:
+            r = t.get("Exit Reason", "UNKNOWN")
+            reasons.setdefault(r, {"trades": 0, "wins": 0, "pnl": 0.0})
+            reasons[r]["trades"] += 1
+            reasons[r]["wins"]   += 1 if t["PnL INR"] > 0 else 0
+            reasons[r]["pnl"]    += t["PnL INR"]
+
+        def _serial(v):
+            if hasattr(v, "isoformat"):
+                return v.isoformat()
+            if hasattr(v, "strftime"):
+                return str(v)
+            return v
+
+        serialised = [{k: _serial(v) for k, v in t.items()} for t in trades]
+
+        summary = {
+            "period":        f"{start_date}  →  {end_date}",
+            "total_trades":  len(trades),
+            "wins":          len(wins),
+            "losses":        len(losses),
+            "win_rate":      round(len(wins) / len(trades) * 100, 1),
+            "total_pnl":     round(sum(pnls), 2),
+            "avg_pnl":       round(sum(pnls) / len(pnls), 2),
+            "best_trade":    round(max(pnls), 2),
+            "worst_trade":   round(min(pnls), 2),
+            "profit_factor": profit_factor,
+            "max_drawdown":  round(-max_dd, 2),
+            "sharpe":        sharpe,
+            "avg_rom_pct":   round(sum(roms) / len(roms), 2),
+            "exit_reasons":  {r: {**v, "pnl": round(v["pnl"], 2)} for r, v in reasons.items()},
+            "output_file":   out_filename if trades else None,
+        }
+
+        return ok({"summary": summary, "trades": serialised})
+
+    except Exception as e:
+        log.error("Backtest run error: %s", e, exc_info=True)
+        return err(f"Backtest failed: {e}", 500)
+
+
+if __name__ == "__main__":
+    from config import DASHBOARD_PORT
+    app.run(host="0.0.0.0", port=DASHBOARD_PORT, debug=False)
+
+
+# ── Debug endpoints (remove in production) ────────────────────────────────────
+@app.route("/api/debug/instruments")
+def api_debug_instruments():
+    """Debug: shows real NIFTY expiries from Upstox v2 API and a sample option chain."""
+    try:
+        _EXPIRY_CACHE["expiries"] = None   # force reload
+        expiries = get_nifty_expiries()
+        if not expiries:
+            return ok({
+                "expiries":                 [],
+                "chain_sample_first_expiry": [],
+                "error": "No real NIFTY expiries returned from API. Check auth and connectivity.",
+            })
+
+        # Use live spot if available, otherwise 0 (chain will still centre on nearest strike)
+        spot = 0.0
+        try:
+            from execution import get_spot_ltp
+            spot = get_spot_ltp() or 0.0
+        except Exception:
+            pass
+
+        chain_sample = fetch_option_chain_for_expiry(expiries[0], spot)[:5]
+        return ok({
+            "expiries":                 expiries,
+            "spot_used":                round(spot, 2),
+            "chain_sample_first_expiry": chain_sample,
+        })
+    except Exception as e:
+        return ok({"error": str(e)})
+
+@app.route("/api/debug/chart")
+def api_debug_chart():
+    """Test the chart API URL directly."""
+    try:
+        from auth import auth_headers, load_tokens, is_valid
+        from config import INDEX_TOKEN
+        from datetime import timedelta
+        tokens = load_tokens()
+        if not is_valid(tokens):
+            return ok({"error": "Not authenticated"})
+        encoded = urllib.parse.quote(INDEX_TOKEN, safe="")
+        d = date.today()
+        while d.weekday() >= 5:
+            d -= timedelta(days=1)
+        url = f"{UPSTOX_BASE}/historical-candle/{encoded}/1minute/{d.isoformat()}/{d.isoformat()}"
+        resp = requests.get(url, headers=auth_headers(), timeout=10)
+        raw  = resp.json() if resp.status_code == 200 else {"status_code": resp.status_code, "text": resp.text[:300]}
+        candle_count = len(raw.get("data", {}).get("candles", [])) if isinstance(raw, dict) else 0
+        return ok({"url": url, "status": resp.status_code, "candle_count": candle_count, "raw_sample": raw if candle_count == 0 else None})
+    except Exception as e:
+        return ok({"error": str(e)})

@@ -1,0 +1,635 @@
+2026-04-15 22:51:42,553 | main           | INFO     | ==============================================================
+2026-04-15 22:51:42,554 | main           | INFO     |          NIFTY EMA ALGO — Upstox  v2.0                        
+2026-04-15 22:51:42,555 | main           | INFO     | ==============================================================
+2026-04-15 22:51:42,578 | main           | INFO     | -----------------------------------------------------------------
+2026-04-15 22:51:42,578 | main           | INFO     |   MODE: DASHBOARD SERVER  (port 8080)
+2026-04-15 22:51:42,579 | main           | INFO     | -----------------------------------------------------------------
+2026-04-15 22:51:43,970 | orderbook      | INFO     | Order book DB initialised at D:\software\ALGO_SETUP\data\trades.db
+2026-04-15 22:51:46,114 | auth           | WARNING  | [TokenManager] Token invalid — waiting for re-login (timeout=120s)
+2026-04-15 22:52:26,571 | auth           | INFO     | Upstox OAuth2 login OK. Token expires ~23:45
+2026-04-15 22:52:46,745 | dashboard      | INFO     | NIFTY expiries — this-month weeklies: ['2026-04-21'] | nearest monthly: 2026-04-28
+2026-04-15 22:52:46,746 | dashboard      | INFO     | NIFTY expiries fetched from API: ['2026-04-21', '2026-04-28']
+2026-04-15 22:52:49,861 | dashboard      | INFO     | [WS-OC] WebSocket option chain thread started
+2026-04-15 22:52:49,861 | dashboard      | INFO     | [WS-OC] Thread started for expiry=2026-04-21
+2026-04-15 22:52:51,798 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Wed, 15 Apr 2026 17:22:50 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: 08fd267f-649a-4ac5-9050-c081e9212a60
+Vary: Origin
+V — reconnecting in 2s
+2026-04-15 22:52:57,203 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Wed, 15 Apr 2026 17:22:56 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: 9317e11a-9ac5-498a-a01b-f879ce351747
+Vary: Origin
+V — reconnecting in 4s
+2026-04-15 22:53:03,013 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Wed, 15 Apr 2026 17:23:01 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: 21f51c73-df91-4230-bd0e-71ef642b8200
+Vary: Origin
+V — reconnecting in 8s
+2026-04-15 22:53:26,859 | dashboard      | WARNING  | [WS-OC] Error: [WinError 10054] An existing connection was forcibly closed by the remote host — reconnecting in 16s
+2026-04-15 22:53:35,986 | risk           | ERROR    | Could not fetch used margin: HTTPSConnectionPool(host='api.upstox.com', port=443): Read timed out. (read timeout=8)
+2026-04-15 22:53:47,679 | risk           | ERROR    | Could not fetch used margin: HTTPSConnectionPool(host='api.upstox.com', port=443): Read timed out. (read timeout=8)
+2026-04-15 22:53:58,843 | risk           | ERROR    | Could not fetch used margin: HTTPSConnectionPool(host='api.upstox.com', port=443): Max retries exceeded with url: /v2/user/get-funds-and-margin?segment=SEC (Caused by NameResolutionError("HTTPSConnection(host='api.upstox.com', port=443): Failed to resolve 'api.upstox.com' ([Errno 11001] getaddrinfo failed)"))
+2026-04-15 22:54:05,067 | dashboard      | WARNING  | [WS-OC] Error: [WinError 10053] An established connection was aborted by the software in your host machine — reconnecting in 32s
+2026-04-15 22:54:07,462 | risk           | ERROR    | Could not fetch used margin: HTTPSConnectionPool(host='api.upstox.com', port=443): Max retries exceeded with url: /v2/user/get-funds-and-margin?segment=SEC (Caused by NameResolutionError("HTTPSConnection(host='api.upstox.com', port=443): Failed to resolve 'api.upstox.com' ([Errno 11001] getaddrinfo failed)"))
+2026-04-15 22:54:37,610 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Wed, 15 Apr 2026 17:24:36 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: 36909aa8-0371-497a-a448-04a971a803a8
+Vary: Origin
+V — reconnecting in 60s
+2026-04-15 22:55:22,320 | dashboard      | INFO     | Sample timestamps: first=2026-04-13T15:29:00+05:30  last=2026-04-08T09:15:00+05:30
+2026-04-15 22:55:22,358 | dashboard      | INFO     | Using chart_date=2026-04-13  candles=375
+2026-04-15 22:55:38,242 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Wed, 15 Apr 2026 17:25:37 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: c5bac343-6471-4175-9379-25812125f2d4
+Vary: Origin
+V — reconnecting in 60s
+2026-04-15 22:55:41,024 | dashboard      | INFO     | Sample timestamps: first=2026-04-13T15:29:00+05:30  last=2026-04-08T09:15:00+05:30
+2026-04-15 22:55:41,026 | dashboard      | INFO     | Using chart_date=2026-04-13  candles=375
+2026-04-15 22:55:44,714 | dashboard      | INFO     | Sample timestamps: first=2026-04-13T15:29:00+05:30  last=2026-04-08T09:15:00+05:30
+2026-04-15 22:55:44,717 | dashboard      | INFO     | Using chart_date=2026-04-13  candles=375
+2026-04-15 22:56:38,948 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Wed, 15 Apr 2026 17:26:37 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: ba88b1fd-ae97-4d56-84b9-cc056d40d2cd
+Vary: Origin
+V — reconnecting in 60s
+2026-04-15 22:57:39,522 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Wed, 15 Apr 2026 17:27:38 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: 1bc16154-5398-41fc-aab1-c95463ed6ff5
+Vary: Origin
+V — reconnecting in 60s
+2026-04-15 22:58:40,120 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Wed, 15 Apr 2026 17:28:39 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: 534d8103-2910-406b-bd26-9427e5f24d93
+Vary: Origin
+V — reconnecting in 60s
+2026-04-15 22:59:41,178 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Wed, 15 Apr 2026 17:29:40 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: 1ea0f03a-5fae-4843-b59d-cc776322873c
+Vary: Origin
+V — reconnecting in 60s
+2026-04-15 23:00:26,661 | risk           | ERROR    | Could not fetch used margin: HTTPSConnectionPool(host='api.upstox.com', port=443): Max retries exceeded with url: /v2/user/get-funds-and-margin?segment=SEC (Caused by ConnectTimeoutError(<HTTPSConnection(host='api.upstox.com', port=443) at 0x20b77eebed0>, 'Connection to api.upstox.com timed out. (connect timeout=8)'))
+2026-04-15 23:00:43,394 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Wed, 15 Apr 2026 17:30:42 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: 42f654b7-64c6-4df8-b7f3-d85e604f8062
+Vary: Origin
+V — reconnecting in 60s
+2026-04-15 23:01:47,420 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Wed, 15 Apr 2026 17:31:46 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: 80f2c288-f072-4535-b380-91c305f486a1
+Vary: Origin
+V — reconnecting in 60s
+2026-04-15 23:02:47,972 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Wed, 15 Apr 2026 17:32:46 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: a51eae5c-b51e-437e-bfc3-b814119c7313
+Vary: Origin
+V — reconnecting in 60s
+2026-04-15 23:03:48,374 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Wed, 15 Apr 2026 17:33:47 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: 3bee3965-1384-43c3-9998-e101b180a846
+Vary: Origin
+V — reconnecting in 60s
+2026-04-15 23:04:49,020 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Wed, 15 Apr 2026 17:34:47 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: beb71d0a-780f-4331-b964-00a6740ea7c7
+Vary: Origin
+V — reconnecting in 60s
+2026-04-15 23:05:49,511 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Wed, 15 Apr 2026 17:35:48 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: d3f14538-e049-4a7f-8cf6-bf3f9a70a520
+Vary: Origin
+V — reconnecting in 60s
+2026-04-15 23:06:50,186 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Wed, 15 Apr 2026 17:36:49 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: fc65af0c-68aa-403f-94e0-1db462463d28
+Vary: Origin
+V — reconnecting in 60s
+2026-04-15 23:07:03,337 | main           | INFO     | ==============================================================
+2026-04-15 23:07:03,338 | main           | INFO     |          NIFTY EMA ALGO — Upstox  v2.0                        
+2026-04-15 23:07:03,338 | main           | INFO     | ==============================================================
+2026-04-15 23:07:03,349 | main           | INFO     | -----------------------------------------------------------------
+2026-04-15 23:07:03,349 | main           | INFO     |   MODE: DASHBOARD SERVER  (port 8080)
+2026-04-15 23:07:03,350 | main           | INFO     | -----------------------------------------------------------------
+2026-04-15 23:07:04,016 | auth           | INFO     | [TokenManager] Loaded valid token from disk (expires 23:45:00)
+2026-04-15 23:07:04,031 | orderbook      | INFO     | Order book DB initialised at D:\software\ALGO_SETUP\data\trades.db
+2026-04-15 23:07:11,745 | dashboard      | INFO     | NIFTY expiries — this-month weeklies: ['2026-04-21'] | nearest monthly: 2026-04-28
+2026-04-15 23:07:11,746 | dashboard      | INFO     | NIFTY expiries fetched from API: ['2026-04-21', '2026-04-28']
+2026-04-15 23:07:12,747 | dashboard      | INFO     | [WS-OC] WebSocket option chain thread started
+2026-04-15 23:07:12,747 | dashboard      | INFO     | [WS-OC] Thread started for expiry=2026-04-21
+2026-04-15 23:07:13,329 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Wed, 15 Apr 2026 17:37:12 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: c8ccae53-f870-4e4f-a11b-18e025deaa01
+Vary: Origin
+V — reconnecting in 2s
+2026-04-15 23:07:15,913 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Wed, 15 Apr 2026 17:37:14 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: 60b214ab-4f29-42f4-b75c-5368c396748d
+Vary: Origin
+V — reconnecting in 4s
+2026-04-15 23:07:20,590 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Wed, 15 Apr 2026 17:37:19 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: f7e26d63-c44f-4473-8c3f-881d76cd21cd
+Vary: Origin
+V — reconnecting in 8s
+2026-04-15 23:07:33,708 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Wed, 15 Apr 2026 17:37:30 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: 413a7d71-49ae-4569-9a15-26b3684446fa
+Vary: Origin
+V — reconnecting in 16s
+2026-04-15 23:07:39,543 | dashboard      | INFO     | Sample timestamps: first=2026-04-13T15:29:00+05:30  last=2026-04-08T09:15:00+05:30
+2026-04-15 23:07:39,545 | dashboard      | INFO     | Using chart_date=2026-04-13  candles=375
+2026-04-15 23:07:50,363 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Wed, 15 Apr 2026 17:37:49 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: 6541942e-2304-457c-998a-3e72b235186a
+Vary: Origin
+V — reconnecting in 32s
+2026-04-15 23:08:33,363 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Wed, 15 Apr 2026 17:38:32 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: 848539ec-76f6-45a4-8a7a-81e01b120ad0
+Vary: Origin
+V — reconnecting in 60s
+2026-04-15 23:09:33,939 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Wed, 15 Apr 2026 17:39:32 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: 8ae8d858-ccf3-4d87-b3d5-ed901c07c79e
+Vary: Origin
+V — reconnecting in 60s
+2026-04-15 23:10:36,271 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Wed, 15 Apr 2026 17:40:35 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: feef086a-ba1e-43d3-8ddc-f43bc60127d1
+Vary: Origin
+V — reconnecting in 60s
+2026-04-15 23:11:36,910 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Wed, 15 Apr 2026 17:41:35 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: 495783a1-d536-4bdc-bbb6-aa575f217070
+Vary: Origin
+V — reconnecting in 60s
+2026-04-15 23:12:37,350 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Wed, 15 Apr 2026 17:42:36 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: ec8d84ea-8663-4190-9f5d-9555e338d3c6
+Vary: Origin
+V — reconnecting in 60s
+2026-04-15 23:13:41,532 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Wed, 15 Apr 2026 17:43:39 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: 23a51475-bbbd-49fc-92e7-96bca9326180
+Vary: Origin
+V — reconnecting in 60s
+2026-04-15 23:14:41,967 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Wed, 15 Apr 2026 17:44:40 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: b434d57b-0a00-4311-8b15-24e9033583a4
+Vary: Origin
+V — reconnecting in 60s
+2026-04-15 23:15:42,426 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Wed, 15 Apr 2026 17:45:41 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: 06747760-9952-47ed-aada-cc74805cab3d
+Vary: Origin
+V — reconnecting in 60s
+2026-04-15 23:16:43,205 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Wed, 15 Apr 2026 17:46:42 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: 23f684d7-1461-482f-8fe7-a47f078a57df
+Vary: Origin
+V — reconnecting in 60s
+2026-04-15 23:17:43,876 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Wed, 15 Apr 2026 17:47:42 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: c2d96439-79e0-4616-807f-1aefa071d4af
+Vary: Origin
+V — reconnecting in 60s
+2026-04-15 23:18:44,202 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Wed, 15 Apr 2026 17:48:43 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: c2291fc5-e950-4849-932c-a82c525b4778
+Vary: Origin
+V — reconnecting in 60s
+2026-04-15 23:19:44,747 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Wed, 15 Apr 2026 17:49:43 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: a3ed9071-ef58-4937-8131-f905fe8ffdb6
+Vary: Origin
+V — reconnecting in 60s
+2026-04-15 23:20:45,185 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Wed, 15 Apr 2026 17:50:44 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: 64bfa65b-6443-4dae-9de5-f3f1d592e8a5
+Vary: Origin
+V — reconnecting in 60s
+2026-04-15 23:21:45,593 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Wed, 15 Apr 2026 17:51:44 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: 06bf77b1-f1e2-4a09-bbcb-4c36390f8ade
+Vary: Origin
+V — reconnecting in 60s
+2026-04-15 23:22:46,027 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Wed, 15 Apr 2026 17:52:44 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: 0992a1fb-687e-49f1-bcb1-3e0e8ea0096f
+Vary: Origin
+V — reconnecting in 60s
+2026-04-15 23:23:46,794 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Wed, 15 Apr 2026 17:53:45 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: 99fce8f8-945e-4ec4-a28f-505b481eb55c
+Vary: Origin
+V — reconnecting in 60s
+2026-04-15 23:24:49,721 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Wed, 15 Apr 2026 17:54:48 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: 2ebbd6d5-c8ee-49f9-95d9-d731bc3e94cf
+Vary: Origin
+V — reconnecting in 60s
+2026-04-15 23:25:50,136 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Wed, 15 Apr 2026 17:55:49 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: b1d59fb9-6ad8-4cc7-9ba0-932c60854a70
+Vary: Origin
+V — reconnecting in 60s
+2026-04-15 23:26:50,538 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Wed, 15 Apr 2026 17:56:49 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: ad1cf5c4-d500-4651-8864-ff29235928d0
+Vary: Origin
+V — reconnecting in 60s
+2026-04-15 23:27:51,207 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Wed, 15 Apr 2026 17:57:50 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: 0bb5fb98-36e0-4694-a7ae-5b3467f90d7b
+Vary: Origin
+V — reconnecting in 60s
+2026-04-15 23:28:51,820 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Wed, 15 Apr 2026 17:58:50 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: c9125432-46ba-422b-a898-6859f3e606af
+Vary: Origin
+V — reconnecting in 60s
+2026-04-15 23:29:52,209 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Wed, 15 Apr 2026 17:59:51 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: 2efafde1-6829-4484-8b85-f07b43c977fe
+Vary: Origin
+V — reconnecting in 60s
+2026-04-15 23:30:53,079 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Wed, 15 Apr 2026 18:00:51 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: 73b0348f-9136-46d2-885f-864bea3fc68e
+Vary: Origin
+V — reconnecting in 60s
+2026-04-15 23:31:53,769 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Wed, 15 Apr 2026 18:01:52 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: b10323ee-253f-45bc-9d2d-adf44e23d0ba
+Vary: Origin
+V — reconnecting in 60s
+2026-04-15 23:32:54,313 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Wed, 15 Apr 2026 18:02:53 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: ff320d57-1988-4be9-8756-f155ad549e2d
+Vary: Origin
+V — reconnecting in 60s
+2026-04-15 23:33:55,010 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Wed, 15 Apr 2026 18:03:53 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: 6db34d32-af89-4f63-bbd4-58904218a044
+Vary: Origin
+V — reconnecting in 60s
+2026-04-15 23:34:55,402 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Wed, 15 Apr 2026 18:04:54 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: d564fb05-ef86-41f4-b4b9-f94078d15196
+Vary: Origin
+V — reconnecting in 60s
+2026-04-15 23:35:56,211 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Wed, 15 Apr 2026 18:05:55 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: 8a071578-413f-4347-8e59-42cb245d5908
+Vary: Origin
+V — reconnecting in 60s
+2026-04-15 23:36:56,662 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Wed, 15 Apr 2026 18:06:55 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: dfb41f23-c5c5-4cf7-827f-16b5fd5101fc
+Vary: Origin
+V — reconnecting in 60s
+2026-04-15 23:37:57,279 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Wed, 15 Apr 2026 18:07:56 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: 36124e2d-e95f-407f-8ce6-105d4c3f5c9e
+Vary: Origin
+V — reconnecting in 60s
+2026-04-15 23:38:57,952 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Wed, 15 Apr 2026 18:08:56 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: 95ab0ad2-faf4-4090-b38e-f79705807fad
+Vary: Origin
+V — reconnecting in 60s
+2026-04-15 23:39:58,540 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Wed, 15 Apr 2026 18:09:57 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: f0ce062f-d7aa-47ee-8ea2-3de36cbe4ddd
+Vary: Origin
+V — reconnecting in 60s
+2026-04-15 23:40:58,922 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Wed, 15 Apr 2026 18:10:57 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: 571bd308-ffd7-4306-bc74-0f732bbc81b6
+Vary: Origin
+V — reconnecting in 60s
+2026-04-15 23:41:59,326 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Wed, 15 Apr 2026 18:11:58 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: 5a91e967-4d05-4762-beba-8637d6e5778a
+Vary: Origin
+V — reconnecting in 60s
+2026-04-15 23:42:59,867 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Wed, 15 Apr 2026 18:12:58 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: 6913a124-baf6-4b03-adbd-890f93f1b027
+Vary: Origin
+V — reconnecting in 60s
+2026-04-15 23:44:00,332 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Wed, 15 Apr 2026 18:13:59 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: e4e6a7fd-a6af-4467-8894-2e37a82b07b1
+Vary: Origin
+V — reconnecting in 60s
+2026-04-15 23:44:10,651 | auth           | WARNING  | [TokenManager] Token invalid — waiting for re-login (timeout=120s)
+2026-04-15 23:45:00,334 | auth           | WARNING  | [WS-Guard] No valid token for WebSocket — will retry after back-off
+2026-04-15 23:45:00,334 | dashboard      | WARNING  | [WS-OC] Not authenticated — retry in 60s
+2026-04-15 23:45:30,660 | auth           | WARNING  | [TokenManager] Token invalid — waiting for re-login (timeout=120s)
+2026-04-15 23:46:00,336 | auth           | WARNING  | [WS-Guard] No valid token for WebSocket — will retry after back-off
+2026-04-15 23:46:00,336 | dashboard      | WARNING  | [WS-OC] Not authenticated — retry in 60s
+2026-04-15 23:46:10,655 | risk           | ERROR    | Could not fetch used margin: [TokenManager] Login timed out — no valid token available
+2026-04-15 23:46:10,972 | auth           | WARNING  | [TokenManager] Token invalid — waiting for re-login (timeout=120s)
+2026-04-15 23:47:00,339 | auth           | WARNING  | [WS-Guard] No valid token for WebSocket — will retry after back-off
+2026-04-15 23:47:00,339 | dashboard      | WARNING  | [WS-OC] Not authenticated — retry in 60s
+2026-04-15 23:47:30,665 | risk           | ERROR    | Could not fetch used margin: [TokenManager] Login timed out — no valid token available
+2026-04-15 23:48:00,341 | auth           | WARNING  | [WS-Guard] No valid token for WebSocket — will retry after back-off
+2026-04-15 23:48:00,341 | dashboard      | WARNING  | [WS-OC] Not authenticated — retry in 60s
+2026-04-15 23:48:10,976 | risk           | ERROR    | Could not fetch used margin: [TokenManager] Login timed out — no valid token available
+2026-04-15 23:49:00,343 | auth           | WARNING  | [WS-Guard] No valid token for WebSocket — will retry after back-off
+2026-04-15 23:49:00,344 | dashboard      | WARNING  | [WS-OC] Not authenticated — retry in 60s
+2026-04-15 23:50:00,345 | auth           | WARNING  | [WS-Guard] No valid token for WebSocket — will retry after back-off
+2026-04-15 23:50:00,345 | dashboard      | WARNING  | [WS-OC] Not authenticated — retry in 60s
+2026-04-15 23:51:00,347 | auth           | WARNING  | [WS-Guard] No valid token for WebSocket — will retry after back-off
+2026-04-15 23:51:00,347 | dashboard      | WARNING  | [WS-OC] Not authenticated — retry in 60s
+2026-04-15 23:51:58,537 | auth           | WARNING  | [TokenManager] Token invalid — waiting for re-login (timeout=120s)
+2026-04-15 23:52:00,349 | auth           | WARNING  | [WS-Guard] No valid token for WebSocket — will retry after back-off
+2026-04-15 23:52:00,349 | dashboard      | WARNING  | [WS-OC] Not authenticated — retry in 60s
+2026-04-15 23:52:22,183 | main           | INFO     | ==============================================================
+2026-04-15 23:52:22,184 | main           | INFO     |          NIFTY EMA ALGO — Upstox  v2.0                        
+2026-04-15 23:52:22,184 | main           | INFO     | ==============================================================
+2026-04-15 23:52:22,198 | main           | INFO     | -----------------------------------------------------------------
+2026-04-15 23:52:22,198 | main           | INFO     |   MODE: DASHBOARD SERVER  (port 8080)
+2026-04-15 23:52:22,199 | main           | INFO     | -----------------------------------------------------------------
+2026-04-15 23:52:23,011 | orderbook      | INFO     | Order book DB initialised at D:\software\ALGO_SETUP\data\trades.db
+2026-04-15 23:52:25,024 | auth           | WARNING  | [TokenManager] Token invalid — waiting for re-login (timeout=120s)
+2026-04-15 23:52:33,042 | auth           | INFO     | Upstox OAuth2 login OK. Token expires ~23:45
+2026-04-15 23:52:39,212 | dashboard      | INFO     | Sample timestamps: first=2026-04-13T15:29:00+05:30  last=2026-04-08T09:15:00+05:30
+2026-04-15 23:52:39,214 | dashboard      | INFO     | Using chart_date=2026-04-13  candles=375
+2026-04-15 23:52:45,268 | dashboard      | INFO     | NIFTY expiries — this-month weeklies: ['2026-04-21'] | nearest monthly: 2026-04-28
+2026-04-15 23:52:45,269 | dashboard      | INFO     | NIFTY expiries fetched from API: ['2026-04-21', '2026-04-28']
+2026-04-15 23:52:46,102 | dashboard      | INFO     | [WS-OC] WebSocket option chain thread started
+2026-04-15 23:52:46,103 | dashboard      | INFO     | [WS-OC] Thread started for expiry=2026-04-21
+2026-04-15 23:52:46,747 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Wed, 15 Apr 2026 18:22:45 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: 11b17055-5e8f-4340-aa03-b95831e09cdc
+Vary: Origin
+V — reconnecting in 2s
+2026-04-15 23:52:49,143 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Wed, 15 Apr 2026 18:22:47 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: 9cc376ca-720c-482e-9c57-85d6197b7a78
+Vary: Origin
+V — reconnecting in 4s
+2026-04-15 23:52:52,362 | dashboard      | INFO     | Sample timestamps: first=2026-04-13T15:29:00+05:30  last=2026-04-08T09:15:00+05:30
+2026-04-15 23:52:52,363 | dashboard      | INFO     | Using chart_date=2026-04-13  candles=375
+2026-04-15 23:52:53,495 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Wed, 15 Apr 2026 18:22:52 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: d22f3d78-5c76-4555-8d8a-8d280f1b7963
+Vary: Origin
+V — reconnecting in 8s
+2026-04-15 23:53:01,952 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Wed, 15 Apr 2026 18:23:00 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: 9e66f2f4-31ab-4874-81e2-bce06edced6b
+Vary: Origin
+V — reconnecting in 16s
+2026-04-15 23:53:18,309 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Wed, 15 Apr 2026 18:23:17 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: f824755c-3bc3-4be1-a04b-f60a7fa0bef6
+Vary: Origin
+V — reconnecting in 32s
+2026-04-15 23:53:52,099 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Wed, 15 Apr 2026 18:23:50 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: 8c9eb6b9-710e-4676-bea2-4e7bc6dd9e58
+Vary: Origin
+V — reconnecting in 60s
+2026-04-15 23:54:52,476 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Wed, 15 Apr 2026 18:24:51 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: 012d4c1c-5df3-4bdc-b599-4e5d5520d4ca
+Vary: Origin
+V — reconnecting in 60s
+2026-04-15 23:55:54,269 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Wed, 15 Apr 2026 18:25:53 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: c102bb45-1a53-4870-baa4-b049896b8e18
+Vary: Origin
+V — reconnecting in 60s
+2026-04-15 23:56:54,621 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Wed, 15 Apr 2026 18:26:53 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: 7db87cbb-a353-4d50-83b8-3620d32b5ee5
+Vary: Origin
+V — reconnecting in 60s
+2026-04-15 23:57:55,173 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Wed, 15 Apr 2026 18:27:53 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: 107e582a-0c17-466c-aefd-4c630f0f262d
+Vary: Origin
+V — reconnecting in 60s
+2026-04-15 23:58:55,518 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Wed, 15 Apr 2026 18:28:54 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: 2998b0a6-ad30-4f21-af78-cb8f7df8d042
+Vary: Origin
+V — reconnecting in 60s
+2026-04-15 23:59:56,115 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Wed, 15 Apr 2026 18:29:54 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: f84172bb-acdf-49e7-a306-0a7b66ec275e
+Vary: Origin
+V — reconnecting in 60s
+2026-04-16 00:00:03,786 | risk           | INFO     | New trading day — resetting risk state
+2026-04-16 00:00:05,198 | risk           | ERROR    | Could not fetch used margin: 423 Client Error: Locked for url: https://api.upstox.com/v2/user/get-funds-and-margin?segment=SEC
+2026-04-16 00:00:20,515 | risk           | ERROR    | Could not fetch used margin: 423 Client Error: Locked for url: https://api.upstox.com/v2/user/get-funds-and-margin?segment=SEC

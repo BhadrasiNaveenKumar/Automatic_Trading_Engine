@@ -1,0 +1,51 @@
+2026-05-28 13:13:40,052 | main           | INFO     | ==============================================================
+2026-05-28 13:13:40,052 | main           | INFO     |          NIFTY EMA ALGO � Upstox  v3.0                        
+2026-05-28 13:13:40,052 | main           | INFO     | ==============================================================
+2026-05-28 13:13:40,052 | main           | INFO     | -----------------------------------------------------------------
+2026-05-28 13:13:40,052 | main           | INFO     |   MODE: DASHBOARD SERVER  (port 8080)
+2026-05-28 13:13:40,052 | main           | INFO     | -----------------------------------------------------------------
+2026-05-28 13:13:40,301 | orderbook      | INFO     | Order book DB initialised at D:\software\ALGO_SETUP\data\trades.db
+2026-05-28 13:13:40,532 | main           | INFO     | [Dashboard] No valid token — running automated login ...
+2026-05-28 13:13:40,532 | main           | INFO     | [Dashboard] Flask starting on port 8080 ...
+2026-05-28 13:13:41,342 | auth           | INFO     | [Auth] Secondary callback server listening on port 5001
+2026-05-28 13:13:41,342 | auth           | INFO     | [AutoLogin] Starting headless Selenium login
+2026-05-28 13:13:41,342 | auth           | INFO     | [AutoLogin] Auth URL: https://api.upstox.com/v2/login/authorization/dialog?response_type=code&client_id=df32cd53-b7bb-4537-96e5-bda6ac322aba&redirect_uri=http://localhost:8080/callback
+2026-05-28 13:13:41,342 | auth           | INFO     | [AutoLogin] Expecting redirect to: http://localhost:8080/callback
+2026-05-28 13:13:41,698 | WDM            | INFO     | ====== WebDriver manager ======
+2026-05-28 13:13:43,618 | auth           | CRITICAL | [TokenManager] [ALERT] AUTH FAILURE: [TokenManager] No valid token — cannot build auth headers
+2026-05-28 13:13:43,618 | auth           | CRITICAL | [FailSafe] TRIGGERED: [TokenManager] No valid token — cannot build auth headers
+2026-05-28 13:13:43,812 | WDM            | INFO     | Get LATEST chromedriver version for google-chrome
+2026-05-28 13:13:44,134 | WDM            | INFO     | Get LATEST chromedriver version for google-chrome
+2026-05-28 13:13:44,367 | WDM            | INFO     | Get LATEST chromedriver version for google-chrome
+2026-05-28 13:13:44,783 | WDM            | INFO     | WebDriver version 148.0.7778.178 selected
+2026-05-28 13:13:44,801 | WDM            | INFO     | Modern chrome version https://storage.googleapis.com/chrome-for-testing-public/148.0.7778.178/win32/chromedriver-win32.zip
+2026-05-28 13:13:44,801 | WDM            | INFO     | About to download new driver from https://storage.googleapis.com/chrome-for-testing-public/148.0.7778.178/win32/chromedriver-win32.zip
+2026-05-28 13:13:44,940 | WDM            | INFO     | Driver downloading response is 200
+2026-05-28 13:13:45,034 | risk           | WARNING  | [Funds] Fetch error from /v3/user/get-funds-and-margin: [TokenManager] No valid token — cannot build auth headers
+2026-05-28 13:13:45,034 | auth           | CRITICAL | [TokenManager] [ALERT] AUTH FAILURE: [TokenManager] No valid token — cannot build auth headers
+2026-05-28 13:13:45,034 | risk           | WARNING  | [Funds] Fetch error from /user/get-funds-and-margin: [TokenManager] No valid token — cannot build auth headers
+2026-05-28 13:13:47,830 | WDM            | INFO     | Get LATEST chromedriver version for google-chrome
+2026-05-28 13:13:48,134 | WDM            | INFO     | Driver has been saved in cache [C:\Users\bhadr\.wdm\drivers\chromedriver\win64\148.0.7778.178]
+2026-05-28 13:13:50,155 | auth           | INFO     | [AutoLogin] Browser opened — navigating to Upstox login…
+2026-05-28 13:13:53,288 | auth           | INFO     | [AutoLogin] Step 1 — entering mobile number
+2026-05-28 13:13:53,735 | auth           | INFO     | [AutoLogin] Mobile entered
+2026-05-28 13:13:53,920 | auth           | INFO     | [AutoLogin] Clicked Get OTP button
+2026-05-28 13:13:55,421 | auth           | INFO     | [AutoLogin] Step 2 — waiting for TOTP field
+2026-05-28 13:13:55,427 | auth           | INFO     | [AutoLogin] TOTP generated (5s remaining in window)
+2026-05-28 13:13:55,815 | auth           | INFO     | [AutoLogin] TOTP entered: 979752
+2026-05-28 13:13:56,415 | auth           | INFO     | [AutoLogin] TOTP submitted
+2026-05-28 13:13:57,916 | auth           | INFO     | [AutoLogin] Step 3 — entering PIN
+2026-05-28 13:13:58,309 | auth           | INFO     | [AutoLogin] PIN entered
+2026-05-28 13:13:58,638 | auth           | CRITICAL | [TokenManager] [ALERT] AUTH FAILURE: [TokenManager] No valid token — cannot build auth headers
+2026-05-28 13:13:58,638 | risk           | WARNING  | [Funds] Fetch error from /v3/user/get-funds-and-margin: [TokenManager] No valid token — cannot build auth headers
+2026-05-28 13:13:58,638 | auth           | CRITICAL | [TokenManager] [ALERT] AUTH FAILURE: [TokenManager] No valid token — cannot build auth headers
+2026-05-28 13:13:58,638 | risk           | WARNING  | [Funds] Fetch error from /user/get-funds-and-margin: [TokenManager] No valid token — cannot build auth headers
+2026-05-28 13:14:13,498 | auth           | INFO     | [TokenManager] OK Token stored. Expires 23:45:00
+2026-05-28 13:14:13,498 | auth           | INFO     | [FailSafe] Reset OK
+2026-05-28 13:14:13,499 | auth           | INFO     | [Auth] RISK.halted cleared after successful re-login
+2026-05-28 13:14:13,499 | auth           | INFO     | Upstox OAuth2 login OK. Token expires ~23:45
+2026-05-28 13:14:41,360 | dashboard      | INFO     | NIFTY expiries — this-month weeklies: [] | nearest monthly: 2026-06-30
+2026-05-28 13:14:41,360 | dashboard      | INFO     | NIFTY expiries fetched from API: ['2026-06-30']
+2026-05-28 13:14:41,541 | dashboard      | INFO     | [WS-OC] WebSocket option chain thread started (SDK mode)
+2026-05-28 13:14:41,541 | dashboard      | INFO     | [WS-OC] Thread started for expiry=2026-06-30
+2026-05-28 13:14:47,989 | all_charts     | INFO     | [charts] intraday: 0 raw 1-min candles

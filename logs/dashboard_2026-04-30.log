@@ -1,0 +1,131 @@
+2026-04-30 01:09:56,051 | main           | INFO     | ==============================================================
+2026-04-30 01:09:56,052 | main           | INFO     |          NIFTY EMA ALGO — Upstox  v3.0                        
+2026-04-30 01:09:56,052 | main           | INFO     | ==============================================================
+2026-04-30 01:09:56,053 | main           | INFO     | -----------------------------------------------------------------
+2026-04-30 01:09:56,053 | main           | INFO     |   MODE: DASHBOARD SERVER  (port 8080)
+2026-04-30 01:09:56,053 | main           | INFO     | -----------------------------------------------------------------
+2026-04-30 01:09:56,172 | orderbook      | INFO     | Order book DB initialised at D:\software\ALGO_SETUP\data\trades.db
+2026-04-30 01:10:33,792 | auth           | INFO     | [TokenManager] OK Token stored. Expires 23:45:00
+2026-04-30 01:10:33,792 | auth           | INFO     | Upstox OAuth2 login OK. Token expires ~23:45
+2026-04-30 01:10:36,312 | risk           | INFO     | Funds v3 returned 423 (market closed) — falling back to v2 endpoint
+2026-04-30 01:10:36,742 | risk           | ERROR    | Funds API HTTP error 423: 423 Client Error: Locked for url: https://api.upstox.com/v2/user/get-funds-and-margin?segment=SEC
+2026-04-30 01:11:06,523 | risk           | INFO     | Funds v3 returned 423 (market closed) — falling back to v2 endpoint
+2026-04-30 01:11:06,913 | risk           | ERROR    | Funds API HTTP error 423: 423 Client Error: Locked for url: https://api.upstox.com/v2/user/get-funds-and-margin?segment=SEC
+2026-04-30 01:11:33,393 | dashboard      | INFO     | NIFTY expiries — this-month weeklies: [] | nearest monthly: 2026-05-26
+2026-04-30 01:11:33,393 | dashboard      | INFO     | NIFTY expiries fetched from API: ['2026-05-26']
+2026-04-30 01:11:34,839 | dashboard      | INFO     | [WS-OC] WebSocket option chain thread started
+2026-04-30 01:11:34,840 | dashboard      | INFO     | [WS-OC] Thread started for expiry=2026-05-26
+2026-04-30 01:11:36,605 | risk           | INFO     | Funds v3 returned 423 (market closed) — falling back to v2 endpoint
+2026-04-30 01:11:37,065 | risk           | ERROR    | Funds API HTTP error 423: 423 Client Error: Locked for url: https://api.upstox.com/v2/user/get-funds-and-margin?segment=SEC
+2026-04-30 01:12:13,868 | risk           | INFO     | Funds v3 returned 423 (market closed) — falling back to v2 endpoint
+2026-04-30 01:12:14,347 | risk           | ERROR    | Funds API HTTP error 423: 423 Client Error: Locked for url: https://api.upstox.com/v2/user/get-funds-and-margin?segment=SEC
+2026-04-30 01:12:51,660 | risk           | INFO     | Funds v3 returned 423 (market closed) — falling back to v2 endpoint
+2026-04-30 01:12:52,070 | risk           | ERROR    | Funds API HTTP error 423: 423 Client Error: Locked for url: https://api.upstox.com/v2/user/get-funds-and-margin?segment=SEC
+2026-04-30 01:13:36,715 | risk           | INFO     | Funds v3 returned 423 (market closed) — falling back to v2 endpoint
+2026-04-30 01:13:37,143 | risk           | ERROR    | Funds API HTTP error 423: 423 Client Error: Locked for url: https://api.upstox.com/v2/user/get-funds-and-margin?segment=SEC
+2026-04-30 01:15:05,930 | risk           | INFO     | Funds v3 returned 423 (market closed) — falling back to v2 endpoint
+2026-04-30 01:15:06,389 | risk           | ERROR    | Funds API HTTP error 423: 423 Client Error: Locked for url: https://api.upstox.com/v2/user/get-funds-and-margin?segment=SEC
+2026-04-30 01:16:05,714 | risk           | INFO     | Funds v3 returned 423 (market closed) — falling back to v2 endpoint
+2026-04-30 01:16:06,118 | risk           | ERROR    | Funds API HTTP error 423: 423 Client Error: Locked for url: https://api.upstox.com/v2/user/get-funds-and-margin?segment=SEC
+2026-04-30 01:16:38,795 | risk           | INFO     | Funds v3 returned 423 (market closed) — falling back to v2 endpoint
+2026-04-30 01:16:39,185 | risk           | ERROR    | Funds API HTTP error 423: 423 Client Error: Locked for url: https://api.upstox.com/v2/user/get-funds-and-margin?segment=SEC
+2026-04-30 01:17:24,647 | main           | INFO     | ==============================================================
+2026-04-30 01:17:24,647 | main           | INFO     |          NIFTY EMA ALGO — Upstox  v3.0                        
+2026-04-30 01:17:24,648 | main           | INFO     | ==============================================================
+2026-04-30 01:17:24,648 | main           | INFO     | -----------------------------------------------------------------
+2026-04-30 01:17:24,648 | main           | INFO     |   MODE: DASHBOARD SERVER  (port 8080)
+2026-04-30 01:17:24,649 | main           | INFO     | -----------------------------------------------------------------
+2026-04-30 01:17:24,682 | orderbook      | INFO     | Order book DB initialised at D:\software\ALGO_SETUP\data\trades.db
+2026-04-30 01:17:28,249 | risk           | INFO     | Funds v3 returned 423 (market closed) — falling back to v2 (no segment param)
+2026-04-30 01:17:43,710 | risk           | INFO     | Funds v3 returned 423 (market closed) — falling back to v2 (no segment param)
+2026-04-30 01:17:58,672 | risk           | INFO     | Funds v3 returned 423 (market closed) — falling back to v2 (no segment param)
+2026-04-30 01:18:13,654 | risk           | INFO     | Funds v3 returned 423 (market closed) — falling back to v2 (no segment param)
+2026-04-30 01:18:23,083 | risk           | INFO     | Funds v3 returned 423 (market closed) — falling back to v2 (no segment param)
+2026-04-30 01:18:23,933 | risk           | INFO     | Funds v3 returned 423 (market closed) — falling back to v2 (no segment param)
+2026-04-30 01:18:28,353 | risk           | INFO     | Funds v3 returned 423 (market closed) — falling back to v2 (no segment param)
+2026-04-30 01:18:43,263 | risk           | INFO     | Funds v3 returned 423 (market closed) — falling back to v2 (no segment param)
+2026-04-30 01:18:43,498 | dashboard      | INFO     | NIFTY expiries — this-month weeklies: [] | nearest monthly: 2026-05-26
+2026-04-30 01:18:43,499 | dashboard      | INFO     | NIFTY expiries fetched from API: ['2026-05-26']
+2026-04-30 01:18:43,987 | dashboard      | INFO     | [WS-OC] WebSocket option chain thread started
+2026-04-30 01:18:43,987 | dashboard      | INFO     | [WS-OC] Thread started for expiry=2026-05-26
+2026-04-30 01:18:58,685 | risk           | INFO     | Funds v3 returned 423 (market closed) — falling back to v2 (no segment param)
+2026-04-30 01:19:13,696 | risk           | INFO     | Funds v3 returned 423 (market closed) — falling back to v2 (no segment param)
+2026-04-30 01:19:28,707 | risk           | INFO     | Funds v3 returned 423 (market closed) — falling back to v2 (no segment param)
+2026-04-30 01:19:43,677 | risk           | INFO     | Funds v3 returned 423 (market closed) — falling back to v2 (no segment param)
+2026-04-30 01:20:05,709 | risk           | INFO     | Funds v3 returned 423 (market closed) — falling back to v2 (no segment param)
+2026-04-30 01:21:05,813 | risk           | INFO     | Funds v3 returned 423 (market closed) — falling back to v2 (no segment param)
+2026-04-30 01:22:05,718 | risk           | INFO     | Funds v3 returned 423 (market closed) — falling back to v2 (no segment param)
+2026-04-30 01:23:05,694 | risk           | INFO     | Funds v3 returned 423 (market closed) — falling back to v2 (no segment param)
+2026-04-30 01:24:05,726 | risk           | INFO     | Funds v3 returned 423 (market closed) — falling back to v2 (no segment param)
+2026-04-30 01:25:05,690 | risk           | INFO     | Funds v3 returned 423 (market closed) — falling back to v2 (no segment param)
+2026-04-30 01:26:05,794 | risk           | INFO     | Funds v3 returned 423 (market closed) — falling back to v2 (no segment param)
+2026-04-30 01:26:38,666 | risk           | INFO     | Funds v3 returned 423 (market closed) — falling back to v2 (no segment param)
+2026-04-30 01:27:31,441 | main           | INFO     | ==============================================================
+2026-04-30 01:27:31,441 | main           | INFO     |          NIFTY EMA ALGO — Upstox  v3.0                        
+2026-04-30 01:27:31,442 | main           | INFO     | ==============================================================
+2026-04-30 01:27:31,442 | main           | INFO     | -----------------------------------------------------------------
+2026-04-30 01:27:31,442 | main           | INFO     |   MODE: DASHBOARD SERVER  (port 8080)
+2026-04-30 01:27:31,443 | main           | INFO     | -----------------------------------------------------------------
+2026-04-30 01:27:31,483 | orderbook      | INFO     | Order book DB initialised at D:\software\ALGO_SETUP\data\trades.db
+2026-04-30 01:28:05,752 | dashboard      | INFO     | NIFTY expiries — this-month weeklies: [] | nearest monthly: 2026-05-26
+2026-04-30 01:28:05,753 | dashboard      | INFO     | NIFTY expiries fetched from API: ['2026-05-26']
+2026-04-30 01:28:06,166 | dashboard      | INFO     | [WS-OC] WebSocket option chain thread started
+2026-04-30 01:28:06,166 | dashboard      | INFO     | [WS-OC] Thread started for expiry=2026-05-26
+2026-04-30 01:28:33,778 | numexpr.utils  | INFO     | NumExpr defaulting to 12 threads.
+2026-04-30 01:28:35,042 | paper          | INFO     | Auto-detected monthly expiry from Upstox API: 2026-05-26  (display: 26MAY2026)
+2026-04-30 01:28:35,047 | paper          | INFO     | [PAPER] DB initialised at D:\software\ALGO_SETUP\data\paper_trades.db
+2026-04-30 01:28:35,047 | paper          | INFO     | [PAPER] Starting capital: Rs 500,000
+2026-04-30 01:28:35,048 | paper          | INFO     | [PAPER] Expiry: 2026-05-26
+2026-04-30 01:28:35,048 | paper          | INFO     | [PAPER] Starting paper trading loop
+2026-04-30 01:28:35,049 | auth           | INFO     | [Scheduler] Automated re-login in 26485s (08:50)
+2026-04-30 01:28:35,049 | auth           | INFO     | [Scheduler] Daily automated re-login scheduled at 08:50
+2026-04-30 01:28:35,049 | paper          | INFO     | [PAPER] Instrument key format check — will resolve via /option/contract API (expiry=2026-05-26).  Sample will be logged on first entry signal.
+2026-04-30 01:28:35,472 | paper          | INFO     | [PAPER] Historical seed: 300 bars loaded (up to 2026-04-28 15:25:00)
+2026-04-30 06:49:29,104 | risk           | ERROR    | Funds API HTTP error 401: 401 Client Error: Unauthorized for url: https://api.upstox.com/v3/user/get-funds-and-margin
+2026-04-30 06:49:33,366 | auth           | INFO     | [TokenManager] Token cleared
+2026-04-30 06:50:04,741 | auth           | INFO     | [TokenManager] OK Token stored. Expires 23:45:00
+2026-04-30 06:50:04,742 | auth           | INFO     | Upstox OAuth2 login OK. Token expires ~23:45
+2026-04-30 06:51:00,987 | dashboard      | INFO     | NIFTY expiries — this-month weeklies: [] | nearest monthly: 2026-05-26
+2026-04-30 06:51:00,987 | dashboard      | INFO     | NIFTY expiries fetched from API: ['2026-05-26']
+2026-04-30 06:52:14,077 | paper          | INFO     | [PAPER] Stop: Engine stopped by dashboard
+2026-04-30 06:52:56,427 | paper          | INFO     | Auto-detected monthly expiry from Upstox API: 2026-05-26  (display: 26MAY2026)
+2026-04-30 06:52:56,432 | paper          | INFO     | [PAPER] DB initialised at D:\software\ALGO_SETUP\data\paper_trades.db
+2026-04-30 06:52:56,433 | paper          | INFO     | [PAPER] Starting capital: Rs 500,000
+2026-04-30 06:52:56,434 | paper          | INFO     | [PAPER] Expiry: 2026-05-26
+2026-04-30 06:52:56,435 | paper          | INFO     | [PAPER] Starting paper trading loop
+2026-04-30 06:52:56,437 | auth           | INFO     | [Scheduler] Automated re-login in 7024s (08:50)
+2026-04-30 06:52:56,437 | auth           | INFO     | [Scheduler] Daily automated re-login scheduled at 08:50
+2026-04-30 06:52:56,437 | paper          | INFO     | [PAPER] Instrument key format check — will resolve via /option/contract API (expiry=2026-05-26).  Sample will be logged on first entry signal.
+2026-04-30 06:52:57,074 | paper          | INFO     | [PAPER] Historical seed: 300 bars loaded (up to 2026-04-28 15:25:00)
+2026-04-30 06:55:30,997 | main           | INFO     | ==============================================================
+2026-04-30 06:55:30,998 | main           | INFO     |          NIFTY EMA ALGO — Upstox  v3.0                        
+2026-04-30 06:55:30,999 | main           | INFO     | ==============================================================
+2026-04-30 06:55:30,999 | main           | INFO     | -----------------------------------------------------------------
+2026-04-30 06:55:30,999 | main           | INFO     |   MODE: DASHBOARD SERVER  (port 8080)
+2026-04-30 06:55:31,000 | main           | INFO     | -----------------------------------------------------------------
+2026-04-30 06:55:31,073 | orderbook      | INFO     | Order book DB initialised at D:\software\ALGO_SETUP\data\trades.db
+2026-04-30 06:56:36,203 | dashboard      | INFO     | NIFTY expiries — this-month weeklies: [] | nearest monthly: 2026-05-26
+2026-04-30 06:56:36,204 | dashboard      | INFO     | NIFTY expiries fetched from API: ['2026-05-26']
+2026-04-30 06:56:36,833 | dashboard      | INFO     | [WS-OC] WebSocket option chain thread started
+2026-04-30 06:56:36,833 | dashboard      | INFO     | [WS-OC] Thread started for expiry=2026-05-26
+2026-04-30 07:37:55,184 | auth           | INFO     | [TokenManager] Token cleared
+2026-04-30 07:38:02,628 | auth           | INFO     | [TokenManager] OK Token stored. Expires 23:45:00
+2026-04-30 07:38:02,628 | auth           | INFO     | Upstox OAuth2 login OK. Token expires ~23:45
+2026-04-30 07:53:50,983 | risk           | ERROR    | Could not fetch funds/margin: HTTPSConnectionPool(host='api.upstox.com', port=443): Max retries exceeded with url: /v3/user/get-funds-and-margin (Caused by NameResolutionError("HTTPSConnection(host='api.upstox.com', port=443): Failed to resolve 'api.upstox.com' ([Errno 11001] getaddrinfo failed)"))
+2026-04-30 08:08:04,632 | main           | INFO     | ==============================================================
+2026-04-30 08:08:04,632 | main           | INFO     |          NIFTY EMA ALGO — Upstox  v3.0                        
+2026-04-30 08:08:04,632 | main           | INFO     | ==============================================================
+2026-04-30 08:08:04,633 | main           | INFO     | -----------------------------------------------------------------
+2026-04-30 08:08:04,633 | main           | INFO     |   MODE: DASHBOARD SERVER  (port 8080)
+2026-04-30 08:08:04,633 | main           | INFO     | -----------------------------------------------------------------
+2026-04-30 08:08:04,665 | orderbook      | INFO     | Order book DB initialised at D:\software\ALGO_SETUP\data\trades.db
+2026-04-30 08:08:29,925 | numexpr.utils  | INFO     | NumExpr defaulting to 12 threads.
+2026-04-30 08:08:31,296 | paper          | INFO     | Auto-detected monthly expiry from Upstox API: 2026-05-26  (display: 26MAY2026)
+2026-04-30 08:08:31,302 | paper          | INFO     | [PAPER] DB initialised at D:\software\ALGO_SETUP\data\paper_trades.db
+2026-04-30 08:08:31,302 | paper          | INFO     | [PAPER] Starting capital: Rs 500,000
+2026-04-30 08:08:31,302 | paper          | INFO     | [PAPER] Expiry: 2026-05-26
+2026-04-30 08:08:31,303 | paper          | INFO     | [PAPER] Starting paper trading loop
+2026-04-30 08:08:31,303 | auth           | INFO     | [Scheduler] Automated re-login in 2489s (08:50)
+2026-04-30 08:08:31,303 | auth           | INFO     | [Scheduler] Daily automated re-login scheduled at 08:50
+2026-04-30 08:08:31,304 | paper          | INFO     | [PAPER] Instrument key format check — will resolve via /option/contract API (expiry=2026-05-26).  Sample will be logged on first entry signal.
+2026-04-30 08:08:32,097 | paper          | INFO     | [PAPER] Historical seed: 375 bars loaded (up to 2026-04-29 15:25:00)

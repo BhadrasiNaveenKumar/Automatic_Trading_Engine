@@ -1,0 +1,134 @@
+2026-05-15 22:49:10,648 | main           | INFO     | ==============================================================
+2026-05-15 22:49:10,649 | main           | INFO     |          NIFTY EMA ALGO � Upstox  v3.0                        
+2026-05-15 22:49:10,649 | main           | INFO     | ==============================================================
+2026-05-15 22:49:10,649 | main           | INFO     | -----------------------------------------------------------------
+2026-05-15 22:49:10,650 | main           | INFO     |   MODE: DASHBOARD SERVER  (port 8080)
+2026-05-15 22:49:10,650 | main           | INFO     | -----------------------------------------------------------------
+2026-05-15 22:49:10,727 | orderbook      | INFO     | Order book DB initialised at D:\software\ALGO_SETUP\data\trades.db
+2026-05-15 22:49:10,857 | main           | INFO     | [Dashboard] No valid token — running automated login ...
+2026-05-15 22:49:10,864 | main           | INFO     | [Dashboard] Flask starting on port 8080 ...
+2026-05-15 22:49:11,659 | auth           | INFO     | [Auth] Secondary callback server listening on port 5001
+2026-05-15 22:49:11,659 | auth           | INFO     | [AutoLogin] Starting headless Selenium login
+2026-05-15 22:49:11,659 | auth           | INFO     | [AutoLogin] Auth URL: https://api.upstox.com/v2/login/authorization/dialog?response_type=code&client_id=df32cd53-b7bb-4537-96e5-bda6ac322aba&redirect_uri=http://localhost:8080/callback
+2026-05-15 22:49:11,660 | auth           | INFO     | [AutoLogin] Expecting redirect to: http://localhost:8080/callback
+2026-05-15 22:49:11,879 | WDM            | INFO     | ====== WebDriver manager ======
+2026-05-15 22:49:13,543 | WDM            | INFO     | Get LATEST chromedriver version for google-chrome
+2026-05-15 22:49:13,879 | auth           | CRITICAL | [TokenManager] [ALERT] AUTH FAILURE: [TokenManager] No valid token — cannot build auth headers
+2026-05-15 22:49:13,880 | auth           | CRITICAL | [FailSafe] TRIGGERED: [TokenManager] No valid token — cannot build auth headers
+2026-05-15 22:49:14,050 | WDM            | INFO     | Get LATEST chromedriver version for google-chrome
+2026-05-15 22:49:14,537 | WDM            | INFO     | There is no [win64] chromedriver "148.0.7778.167" for browser google-chrome "148.0.7778" in cache
+2026-05-15 22:49:14,538 | WDM            | INFO     | Get LATEST chromedriver version for google-chrome
+2026-05-15 22:49:15,127 | risk           | WARNING  | [Funds] Fetch error from /v3/user/get-funds-and-margin: [TokenManager] No valid token — cannot build auth headers
+2026-05-15 22:49:15,128 | auth           | CRITICAL | [TokenManager] [ALERT] AUTH FAILURE: [TokenManager] No valid token — cannot build auth headers
+2026-05-15 22:49:15,128 | risk           | WARNING  | [Funds] Fetch error from /user/get-funds-and-margin: [TokenManager] No valid token — cannot build auth headers
+2026-05-15 22:49:15,514 | WDM            | INFO     | WebDriver version 148.0.7778.167 selected
+2026-05-15 22:49:15,524 | WDM            | INFO     | Modern chrome version https://storage.googleapis.com/chrome-for-testing-public/148.0.7778.167/win32/chromedriver-win32.zip
+2026-05-15 22:49:15,525 | WDM            | INFO     | About to download new driver from https://storage.googleapis.com/chrome-for-testing-public/148.0.7778.167/win32/chromedriver-win32.zip
+2026-05-15 22:49:15,966 | WDM            | INFO     | Driver downloading response is 200
+2026-05-15 23:07:07,015 | main           | INFO     | ==============================================================
+2026-05-15 23:07:07,016 | main           | INFO     |          NIFTY EMA ALGO � Upstox  v3.0                        
+2026-05-15 23:07:07,016 | main           | INFO     | ==============================================================
+2026-05-15 23:07:07,017 | main           | INFO     | -----------------------------------------------------------------
+2026-05-15 23:07:07,018 | main           | INFO     |   MODE: DASHBOARD SERVER  (port 8080)
+2026-05-15 23:07:07,018 | main           | INFO     | -----------------------------------------------------------------
+2026-05-15 23:07:07,094 | orderbook      | INFO     | Order book DB initialised at D:\software\ALGO_SETUP\data\trades.db
+2026-05-15 23:07:07,302 | main           | INFO     | [Dashboard] No valid token — running automated login ...
+2026-05-15 23:07:07,310 | main           | INFO     | [Dashboard] Flask starting on port 8080 ...
+2026-05-15 23:07:08,104 | auth           | INFO     | [Auth] Secondary callback server listening on port 5001
+2026-05-15 23:07:08,105 | auth           | INFO     | [AutoLogin] Starting headless Selenium login
+2026-05-15 23:07:08,105 | auth           | INFO     | [AutoLogin] Auth URL: https://api.upstox.com/v2/login/authorization/dialog?response_type=code&client_id=df32cd53-b7bb-4537-96e5-bda6ac322aba&redirect_uri=http://localhost:8080/callback
+2026-05-15 23:07:08,106 | auth           | INFO     | [AutoLogin] Expecting redirect to: http://localhost:8080/callback
+2026-05-15 23:07:08,351 | WDM            | INFO     | ====== WebDriver manager ======
+2026-05-15 23:07:10,747 | auth           | CRITICAL | [TokenManager] [ALERT] AUTH FAILURE: [TokenManager] No valid token — cannot build auth headers
+2026-05-15 23:07:10,752 | auth           | CRITICAL | [FailSafe] TRIGGERED: [TokenManager] No valid token — cannot build auth headers
+2026-05-15 23:07:11,110 | WDM            | INFO     | Get LATEST chromedriver version for google-chrome
+2026-05-15 23:07:12,025 | WDM            | INFO     | Get LATEST chromedriver version for google-chrome
+2026-05-15 23:07:12,376 | risk           | WARNING  | [Funds] Fetch error from /v3/user/get-funds-and-margin: [TokenManager] No valid token — cannot build auth headers
+2026-05-15 23:07:12,377 | auth           | CRITICAL | [TokenManager] [ALERT] AUTH FAILURE: [TokenManager] No valid token — cannot build auth headers
+2026-05-15 23:07:12,377 | risk           | WARNING  | [Funds] Fetch error from /user/get-funds-and-margin: [TokenManager] No valid token — cannot build auth headers
+2026-05-15 23:07:12,827 | WDM            | INFO     | There is no [win64] chromedriver "148.0.7778.167" for browser google-chrome "148.0.7778" in cache
+2026-05-15 23:07:12,828 | WDM            | INFO     | Get LATEST chromedriver version for google-chrome
+2026-05-15 23:07:14,422 | WDM            | INFO     | WebDriver version 148.0.7778.167 selected
+2026-05-15 23:07:14,437 | WDM            | INFO     | Modern chrome version https://storage.googleapis.com/chrome-for-testing-public/148.0.7778.167/win32/chromedriver-win32.zip
+2026-05-15 23:07:14,437 | WDM            | INFO     | About to download new driver from https://storage.googleapis.com/chrome-for-testing-public/148.0.7778.167/win32/chromedriver-win32.zip
+2026-05-15 23:07:15,069 | WDM            | INFO     | Driver downloading response is 200
+2026-05-15 23:07:18,025 | WDM            | INFO     | Get LATEST chromedriver version for google-chrome
+2026-05-15 23:07:18,871 | WDM            | INFO     | Driver has been saved in cache [C:\Users\bhadr\.wdm\drivers\chromedriver\win64\148.0.7778.167]
+2026-05-15 23:07:21,761 | auth           | INFO     | [AutoLogin] Browser opened — navigating to Upstox login…
+2026-05-15 23:07:24,631 | auth           | INFO     | [AutoLogin] Step 1 — entering mobile number
+2026-05-15 23:07:25,218 | auth           | INFO     | [AutoLogin] Mobile entered
+2026-05-15 23:07:25,552 | auth           | INFO     | [AutoLogin] Clicked Get OTP button
+2026-05-15 23:07:27,053 | auth           | INFO     | [AutoLogin] Step 2 — waiting for TOTP field
+2026-05-15 23:07:27,072 | auth           | INFO     | [AutoLogin] TOTP window expires in 3s — waiting for fresh window
+2026-05-15 23:07:31,112 | auth           | INFO     | [AutoLogin] TOTP generated (29s remaining in window)
+2026-05-15 23:07:31,546 | auth           | INFO     | [AutoLogin] TOTP entered: 594858
+2026-05-15 23:07:32,218 | auth           | INFO     | [AutoLogin] TOTP submitted
+2026-05-15 23:07:33,719 | auth           | INFO     | [AutoLogin] Step 3 — entering PIN
+2026-05-15 23:07:34,194 | auth           | INFO     | [AutoLogin] PIN entered
+2026-05-15 23:08:40,274 | auth           | INFO     | [AutoLogin] PIN submitted — waiting for OAuth2 redirect…
+2026-05-15 23:08:41,991 | auth           | INFO     | [TokenManager] OK Token stored. Expires 23:45:00
+2026-05-15 23:08:41,992 | auth           | INFO     | [FailSafe] Reset OK
+2026-05-15 23:08:41,992 | auth           | INFO     | [Auth] RISK.halted cleared after successful re-login
+2026-05-15 23:08:41,993 | auth           | INFO     | Upstox OAuth2 login OK. Token expires ~23:45
+2026-05-15 23:08:44,345 | auth           | INFO     | [AutoLogin] Token already stored by dashboard /callback — login complete
+2026-05-15 23:08:47,486 | auth           | INFO     | [AutoLogin] OK Token was stored by /callback route — skipping exchange_code()
+2026-05-15 23:08:47,487 | auth           | INFO     | [AutoLogin] OK Automated login complete. Token expires ~23:45
+2026-05-15 23:08:49,049 | main           | INFO     | [Dashboard] Automated login OK
+2026-05-15 23:08:49,051 | auth           | INFO     | [Scheduler] Automated re-login in 34871s (08:50)
+2026-05-15 23:08:49,052 | auth           | INFO     | [Scheduler] Daily automated re-login scheduled at 08:50
+2026-05-15 23:08:49,053 | auth           | INFO     | [ProactiveRefresh] Started — refreshes at -15min before expiry
+2026-05-15 23:08:49,053 | auth           | INFO     | [ProactiveRefresh] Thread started
+2026-05-15 23:08:49,855 | risk           | INFO     | [Funds] Initial fetch: available_margin=Rs-708
+2026-05-15 23:08:49,856 | risk           | INFO     | [Funds] Background refresh thread started (every 30s)
+2026-05-15 23:08:49,857 | risk           | INFO     | [Funds] Background margin refresh thread started
+2026-05-15 23:08:50,814 | numexpr.utils  | INFO     | NumExpr defaulting to 12 threads.
+2026-05-15 23:08:51,504 | candle_engine  | INFO     | [CandleEngine] [Warmup] Historical seed: 375 prior-day 5-min bars
+2026-05-15 23:08:51,632 | candle_engine  | INFO     | [CandleEngine] [Warmup] Fetched 375 intraday 1-min bars (up to 15:29)
+2026-05-15 23:08:51,717 | candle_engine  | INFO     | [CandleEngine] [Warmup] Today completed 5-min bars: 75 | current window starts: N/A
+2026-05-15 23:08:51,718 | candle_engine  | INFO     | [CandleEngine] [Warmup] EMA buffer loaded: 200 5-min closes total
+2026-05-15 23:08:51,718 | candle_engine  | INFO     | [CandleEngine] [Warmup] Complete: 200 5-min closes | market=False | partial_bars=0
+2026-05-15 23:08:51,719 | main           | INFO     | CandleEngine warmup complete: 200 5-min closes loaded
+2026-05-15 23:08:51,720 | candle_engine  | INFO     | [CandleEngine] Boundary thread started
+2026-05-15 23:08:51,720 | candle_engine  | INFO     | [CandleEngine] Started (boundary thread running)
+2026-05-15 23:08:51,791 | live           | INFO     | [WS-Tick] Thread started (SDK mode)
+2026-05-15 23:08:51,791 | main           | INFO     | [Dashboard] WS tick thread started (SDK - MarketDataStreamerV3)
+2026-05-15 23:08:51,793 | main           | INFO     | [Dashboard] Full initialisation complete — algo is live
+2026-05-15 23:08:52,946 | websocket      | INFO     | Websocket connected
+2026-05-15 23:08:52,946 | websocket      | ERROR    | error from callback <bound method MarketDataStreamerV3.handle_open of <upstox_client.feeder.market_data_streamer_v3.MarketDataStreamerV3 object at 0x00000172A8A8C440>>: WebSocket is not open.
+2026-05-15 23:08:52,947 | websocket      | ERROR    | 'NoneType' object has no attribute 'sock' - goodbye
+2026-05-15 23:08:52,947 | live           | WARNING  | [WS-Tick] SDK connection closed (code=None)
+2026-05-15 23:08:57,847 | websocket      | INFO     | Websocket connected
+2026-05-15 23:08:57,848 | websocket      | ERROR    | error from callback <bound method MarketDataStreamerV3.handle_open of <upstox_client.feeder.market_data_streamer_v3.MarketDataStreamerV3 object at 0x00000172A8A5AE90>>: WebSocket is not open.
+2026-05-15 23:08:57,848 | websocket      | ERROR    | 'NoneType' object has no attribute 'sock' - goodbye
+2026-05-15 23:08:57,849 | live           | WARNING  | [WS-Tick] SDK connection closed (code=None)
+2026-05-15 23:09:02,852 | live           | WARNING  | [WS-Tick] SDK error: Handshake status 403 Forbidden -+-+- {'date': 'Fri, 15 May 2026 17:39:02 GMT', 'transfer-encoding': 'chunked', 'connecti
+2026-05-15 23:09:02,853 | websocket      | ERROR    | Handshake status 403 Forbidden -+-+- {'date': 'Fri, 15 May 2026 17:39:02 GMT', 'transfer-encoding': 'chunked', 'connection': 'keep-alive'} -+-+- None - goodbye
+2026-05-15 23:09:02,853 | live           | WARNING  | [WS-Tick] SDK connection closed (code=None)
+2026-05-15 23:09:07,571 | live           | WARNING  | [WS-Tick] 403 received (1 time(s)) — switching to REST LTP poll. Register a static IP in Upstox My Apps to restore WebSocket.
+2026-05-15 23:09:07,572 | live           | INFO     | [WS-Tick] Switching to REST LTP poll (1s interval) — WS blocked by 403. Register static IP in Upstox My Apps to enable WebSocket for live trading.
+2026-05-15 23:09:08,340 | websocket      | INFO     | Websocket connected
+2026-05-15 23:09:08,340 | websocket      | ERROR    | error from callback <bound method MarketDataStreamerV3.handle_open of <upstox_client.feeder.market_data_streamer_v3.MarketDataStreamerV3 object at 0x00000172A8A0F490>>: WebSocket is not open.
+2026-05-15 23:09:08,341 | websocket      | ERROR    | 'NoneType' object has no attribute 'sock' - goodbye
+2026-05-15 23:09:08,342 | live           | WARNING  | [WS-Tick] SDK connection closed (code=None)
+2026-05-15 23:10:00,029 | candle_engine  | INFO     | [5min] CLOSE 23:05 | O=23643.50 H=23643.50 L=23643.50 C=23643.50 | buf=200
+2026-05-15 23:11:06,464 | auth           | INFO     | [TokenManager] OK Token stored. Expires 23:45:00
+2026-05-15 23:11:06,464 | auth           | INFO     | Upstox OAuth2 login OK. Token expires ~23:45
+2026-05-15 23:14:27,573 | werkzeug       | ERROR    | 127.0.0.1 - - [15/May/2026 23:14:27] code 400, message Bad request version ("\x89@\x00'4i\x04BßUP¼\xadC)\x00\x17\x00\x00\x00")
+2026-05-15 23:14:27,578 | werkzeug       | ERROR    | 127.0.0.1 - - [15/May/2026 23:14:27] code 400, message Bad request syntax ('\x16\x03\x01\x06à\x01\x00\x06Ü\x03\x03Â\x16\\àJ')
+2026-05-15 23:14:27,599 | werkzeug       | ERROR    | 127.0.0.1 - - [15/May/2026 23:14:27] code 400, message Bad request version ('\x00\x02\x01\x00ÿ\x01\x00\x01\x00\x00')
+2026-05-15 23:14:27,603 | werkzeug       | ERROR    | 127.0.0.1 - - [15/May/2026 23:14:27] code 400, message Bad request version ('ºüÃ¼¬QVÌYÚj°ðµD\x8f0')
+2026-05-15 23:14:27,611 | werkzeug       | ERROR    | 127.0.0.1 - - [15/May/2026 23:14:27] code 400, message Bad request version ('\x02h2\x08http/1.1\x00\x12\x00\x00ÿ\x01\x00\x01\x00\x00\x17\x00\x00\x00#\x00\x00\x00')
+2026-05-15 23:14:27,613 | werkzeug       | ERROR    | 127.0.0.1 - - [15/May/2026 23:14:27] code 400, message Bad request version ('\x00\x02\x01\x00\x00-\x00\x02\x01\x01\x00\x17\x00\x00\x00')
+2026-05-15 23:14:27,616 | werkzeug       | ERROR    | 127.0.0.1 - - [15/May/2026 23:14:27] code 400, message Bad request version ('æ@4\x90Ò\x98ü&X¨Â\x8dxá\x91-P\x84CHPQ\x9bw¾á')
+2026-05-15 23:14:27,616 | werkzeug       | ERROR    | 127.0.0.1 - - [15/May/2026 23:14:27] code 400, message Bad HTTP/0.9 request type ('\x16\x03\x01\x06À\x01\x00\x06¼\x03\x03YÇ©/Èè69B"¦¯Ô_Ö§\xad÷èôc¨\x8fï4\'\x03cÚ')
+2026-05-15 23:14:31,318 | werkzeug       | ERROR    | 127.0.0.1 - - [15/May/2026 23:14:31] code 400, message Bad request version ('²ü')
+2026-05-15 23:14:31,342 | werkzeug       | ERROR    | 127.0.0.1 - - [15/May/2026 23:14:31] code 400, message Bad request version ('úÕ\x0e\x81')
+2026-05-15 23:14:31,360 | werkzeug       | ERROR    | 127.0.0.1 - - [15/May/2026 23:14:31] code 400, message Bad request version ('\x00\x02\x01\x00\x00\x17\x00\x00\x00')
+2026-05-15 23:14:31,362 | werkzeug       | ERROR    | 127.0.0.1 - - [15/May/2026 23:14:31] code 400, message Bad request version ('\x00\x02\x01\x00\x00-\x00\x02\x01\x01\x00')
+2026-05-15 23:14:31,366 | werkzeug       | ERROR    | 127.0.0.1 - - [15/May/2026 23:14:31] code 400, message Bad request version ('å\x02³\x97\x05Ü¸hÆÔp')
+2026-05-15 23:14:31,367 | werkzeug       | ERROR    | 127.0.0.1 - - [15/May/2026 23:14:31] code 400, message Bad request version ('\x9a\x9a\x13\x01\x13\x02\x13\x03À+À/À,À0Ì©Ì¨À\x13À\x14\x00\x9c\x00\x9d\x00/\x005\x01\x00\x063jj\x00\x00DÍ\x00\x05\x00\x03\x02h2\x00')
+2026-05-15 23:14:34,456 | werkzeug       | ERROR    | 127.0.0.1 - - [15/May/2026 23:14:34] code 400, message Bad HTTP/0.9 request type ('\x16\x03\x01\x06')
+2026-05-15 23:14:34,478 | werkzeug       | ERROR    | 127.0.0.1 - - [15/May/2026 23:14:34] code 400, message Bad request version ('\x8a')
+2026-05-15 23:14:34,490 | werkzeug       | ERROR    | 127.0.0.1 - - [15/May/2026 23:14:34] code 400, message Bad request version ('[\x00\x90v^Á&eP2©\x99ht(óÇö\x19zvÊ8ùó\x05^\x8a\x11\x1aØY%\x19.$p!ÇWqêá¹Ý±p\x02')
+2026-05-15 23:14:34,496 | werkzeug       | ERROR    | 127.0.0.1 - - [15/May/2026 23:14:34] code 400, message Bad request version ('?')
+2026-05-15 23:14:59,959 | candle_engine  | INFO     | [5min] CLOSE 23:10 | O=23643.50 H=23643.50 L=23643.50 C=23643.50 | buf=200

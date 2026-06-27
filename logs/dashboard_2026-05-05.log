@@ -1,0 +1,412 @@
+2026-05-05 09:04:25,921 | main           | INFO     | ==============================================================
+2026-05-05 09:04:25,922 | main           | INFO     |          NIFTY EMA ALGO — Upstox  v3.0                        
+2026-05-05 09:04:25,922 | main           | INFO     | ==============================================================
+2026-05-05 09:04:25,923 | main           | INFO     | -----------------------------------------------------------------
+2026-05-05 09:04:25,923 | main           | INFO     |   MODE: DASHBOARD SERVER  (port 8080)
+2026-05-05 09:04:25,924 | main           | INFO     | -----------------------------------------------------------------
+2026-05-05 09:04:25,977 | orderbook      | INFO     | Order book DB initialised at D:\software\ALGO_SETUP\data\trades.db
+2026-05-05 09:04:56,098 | auth           | INFO     | [TokenManager] OK Token stored. Expires 23:45:00
+2026-05-05 09:04:56,098 | auth           | INFO     | Upstox OAuth2 login OK. Token expires ~23:45
+2026-05-05 09:05:22,431 | dashboard      | INFO     | NIFTY expiries — this-month weeklies: ['2026-05-05', '2026-05-12', '2026-05-19'] | nearest monthly: 2026-05-26
+2026-05-05 09:05:22,432 | dashboard      | INFO     | NIFTY expiries fetched from API: ['2026-05-05', '2026-05-12', '2026-05-19', '2026-05-26']
+2026-05-05 09:05:23,039 | dashboard      | INFO     | [WS-OC] WebSocket option chain thread started
+2026-05-05 09:05:23,039 | dashboard      | INFO     | [WS-OC] Thread started for expiry=2026-05-05
+2026-05-05 09:36:40,941 | numexpr.utils  | INFO     | NumExpr defaulting to 12 threads.
+2026-05-05 09:36:42,879 | paper          | INFO     | Auto-detected monthly expiry from Upstox API: 2026-05-26  (display: 26MAY2026)
+2026-05-05 09:36:42,884 | paper          | INFO     | [PAPER] DB initialised at D:\software\ALGO_SETUP\data\paper_trades.db
+2026-05-05 09:36:42,884 | paper          | INFO     | [PAPER] Starting capital: Rs 5,000,000
+2026-05-05 09:36:42,885 | paper          | INFO     | [PAPER] Expiry: 2026-05-26
+2026-05-05 09:36:42,885 | paper          | INFO     | [PAPER] Starting paper trading loop
+2026-05-05 09:36:42,885 | auth           | INFO     | [Scheduler] Automated re-login in 83598s (08:50)
+2026-05-05 09:36:42,886 | auth           | INFO     | [Scheduler] Daily automated re-login scheduled at 08:50
+2026-05-05 09:36:42,886 | paper          | INFO     | [PAPER] Instrument key format check — will resolve via /option/contract API (expiry=2026-05-26).  Sample will be logged on first entry signal.
+2026-05-05 09:36:43,502 | paper          | INFO     | [PAPER] Historical seed: 300 bars loaded (up to 2026-05-04 15:25:00)
+2026-05-05 09:40:00,815 | paper          | INFO     | [PAPER] Candle fetch OK: 5 bars (intraday, IST=09:40)
+2026-05-05 09:40:00,818 | paper          | INFO     | [PAPER] Bar 09:30 (completed) | Close=24042.75 | EMA25=24089.16 EMA33=24099.15 | EMA21=24084.03 EMA39=24103.20 | Equity=Rs 5000000 | Free=Rs 5000000
+2026-05-05 09:45:01,406 | paper          | INFO     | [PAPER] Candle fetch OK: 6 bars (intraday, IST=09:45)
+2026-05-05 09:45:01,410 | paper          | INFO     | [PAPER] Bar 09:35 (completed) | Close=24022.15 | EMA25=24084.14 EMA33=24093.86 | EMA21=24078.34 EMA39=24098.16 | Equity=Rs 5000000 | Free=Rs 5000000
+2026-05-05 09:50:01,016 | paper          | INFO     | [PAPER] Candle fetch OK: 7 bars (intraday, IST=09:50)
+2026-05-05 09:50:01,019 | paper          | INFO     | [PAPER] Bar 09:40 (completed) | Close=24013.75 | EMA25=24078.73 EMA33=24088.07 | EMA21=24072.42 EMA39=24093.15 | Equity=Rs 5000000 | Free=Rs 5000000
+2026-05-05 09:55:00,719 | paper          | INFO     | [PAPER] Candle fetch OK: 8 bars (intraday, IST=09:55)
+2026-05-05 09:55:00,723 | paper          | INFO     | [PAPER] Bar 09:45 (completed) | Close=24036.05 | EMA25=24075.18 EMA33=24083.94 | EMA21=24069.08 EMA39=24089.10 | Equity=Rs 5000000 | Free=Rs 5000000
+2026-05-05 10:00:01,471 | paper          | INFO     | [PAPER] Candle fetch OK: 9 bars (intraday, IST=10:00)
+2026-05-05 10:00:01,477 | paper          | INFO     | [PAPER] Bar 09:50 (completed) | Close=24047.90 | EMA25=24072.77 EMA33=24080.80 | EMA21=24067.20 EMA39=24085.96 | Equity=Rs 5000000 | Free=Rs 5000000
+2026-05-05 10:05:01,170 | paper          | INFO     | [PAPER] Candle fetch OK: 10 bars (intraday, IST=10:05)
+2026-05-05 10:05:01,175 | paper          | INFO     | [PAPER] Bar 09:55 (completed) | Close=24043.05 | EMA25=24070.12 EMA33=24077.50 | EMA21=24064.99 EMA39=24082.42 | Equity=Rs 5000000 | Free=Rs 5000000
+2026-05-05 10:10:00,681 | paper          | INFO     | [PAPER] Candle fetch OK: 11 bars (intraday, IST=10:10)
+2026-05-05 10:10:00,684 | paper          | INFO     | [PAPER] Bar 10:00 (completed) | Close=24012.45 | EMA25=24065.39 EMA33=24072.67 | EMA21=24060.16 EMA39=24077.40 | Equity=Rs 5000000 | Free=Rs 5000000
+2026-05-05 10:15:01,563 | paper          | INFO     | [PAPER] Candle fetch OK: 12 bars (intraday, IST=10:15)
+2026-05-05 10:15:01,568 | paper          | INFO     | [PAPER] Bar 10:05 (completed) | Close=23994.60 | EMA25=24059.63 EMA33=24067.17 | EMA21=24054.01 EMA39=24071.63 | Equity=Rs 5000000 | Free=Rs 5000000
+2026-05-05 10:20:01,632 | paper          | INFO     | [PAPER] Candle fetch OK: 13 bars (intraday, IST=10:20)
+2026-05-05 10:20:01,636 | paper          | INFO     | [PAPER] Bar 10:10 (completed) | Close=23986.00 | EMA25=24053.61 EMA33=24061.65 | EMA21=24047.62 EMA39=24065.73 | Equity=Rs 5000000 | Free=Rs 5000000
+2026-05-05 10:25:02,251 | paper          | INFO     | [PAPER] Candle fetch OK: 14 bars (intraday, IST=10:25)
+2026-05-05 10:25:02,257 | paper          | INFO     | [PAPER] Bar 10:15 (completed) | Close=23986.95 | EMA25=24048.02 EMA33=24056.39 | EMA21=24041.91 EMA39=24060.45 | Equity=Rs 5000000 | Free=Rs 5000000
+2026-05-05 10:30:01,288 | paper          | INFO     | [PAPER] Candle fetch OK: 15 bars (intraday, IST=10:30)
+2026-05-05 10:30:01,294 | paper          | INFO     | [PAPER] Bar 10:20 (completed) | Close=23979.05 | EMA25=24042.44 EMA33=24051.74 | EMA21=24036.20 EMA39=24055.87 | Equity=Rs 5000000 | Free=Rs 5000000
+2026-05-05 10:35:01,251 | paper          | INFO     | [PAPER] Candle fetch OK: 16 bars (intraday, IST=10:35)
+2026-05-05 10:35:01,256 | paper          | INFO     | [PAPER] Bar 10:25 (completed) | Close=23954.40 | EMA25=24035.33 EMA33=24045.57 | EMA21=24028.70 EMA39=24050.67 | Equity=Rs 5000000 | Free=Rs 5000000
+2026-05-05 10:40:01,766 | paper          | INFO     | [PAPER] Candle fetch OK: 17 bars (intraday, IST=10:40)
+2026-05-05 10:40:01,771 | paper          | INFO     | [PAPER] Bar 10:30 (completed) | Close=23941.35 | EMA25=24027.80 EMA33=24038.89 | EMA21=24020.69 EMA39=24045.57 | Equity=Rs 5000000 | Free=Rs 5000000
+2026-05-05 11:11:28,926 | paper          | WARNING  | [PAPER] Intraday fetch exception (attempt 1/3): HTTPSConnectionPool(host='api.upstox.com', port=443): Max retries exceeded with url: /v2/historical-candle/intraday/NSE_INDEX%7CNifty%2050/1minute (Caused by NameResolutionError("HTTPSConnection(host='api.upstox.com', port=443): Failed to resolve 'api.upstox.com' ([Errno 11001] getaddrinfo failed)")) — retrying in 2s
+2026-05-05 11:11:35,490 | paper          | INFO     | [PAPER] Candle fetch OK: 24 bars (intraday, IST=11:11)
+2026-05-05 11:11:35,491 | paper          | INFO     | [PAPER] Bar 11:05 (completed) | Close=23926.80 | EMA25=23988.18 EMA33=24003.73 | EMA21=23979.21 EMA39=24015.21 | Equity=Rs 5000000 | Free=Rs 5000000
+2026-05-05 11:24:18,151 | main           | INFO     | ==============================================================
+2026-05-05 11:24:18,151 | main           | INFO     |          NIFTY EMA ALGO — Upstox  v3.0                        
+2026-05-05 11:24:18,152 | main           | INFO     | ==============================================================
+2026-05-05 11:24:18,152 | main           | INFO     | -----------------------------------------------------------------
+2026-05-05 11:24:18,152 | main           | INFO     |   MODE: DASHBOARD SERVER  (port 8080)
+2026-05-05 11:24:18,153 | main           | INFO     | -----------------------------------------------------------------
+2026-05-05 11:24:18,251 | orderbook      | INFO     | Order book DB initialised at D:\software\ALGO_SETUP\data\trades.db
+2026-05-05 11:24:22,629 | risk           | WARNING  | [Funds] HTTP 400 from https://api.upstox.com/v3/user/get-funds-and-margin
+2026-05-05 11:24:22,740 | risk           | WARNING  | [Funds] HTTP 400 from https://api.upstox.com/v2/user/get-funds-and-margin
+2026-05-05 11:24:23,967 | risk           | WARNING  | [Funds] HTTP 400 from https://api.upstox.com/v3/user/get-funds-and-margin
+2026-05-05 11:24:24,079 | risk           | WARNING  | [Funds] HTTP 400 from https://api.upstox.com/v2/user/get-funds-and-margin
+2026-05-05 11:24:37,484 | risk           | WARNING  | [Funds] HTTP 400 from https://api.upstox.com/v3/user/get-funds-and-margin
+2026-05-05 11:24:37,601 | risk           | WARNING  | [Funds] HTTP 400 from https://api.upstox.com/v2/user/get-funds-and-margin
+2026-05-05 11:24:52,462 | risk           | WARNING  | [Funds] HTTP 400 from https://api.upstox.com/v3/user/get-funds-and-margin
+2026-05-05 11:24:52,570 | risk           | WARNING  | [Funds] HTTP 400 from https://api.upstox.com/v2/user/get-funds-and-margin
+2026-05-05 11:24:56,281 | risk           | WARNING  | [Funds] HTTP 400 from https://api.upstox.com/v3/user/get-funds-and-margin
+2026-05-05 11:24:56,397 | risk           | WARNING  | [Funds] HTTP 400 from https://api.upstox.com/v2/user/get-funds-and-margin
+2026-05-05 11:24:56,639 | numexpr.utils  | INFO     | NumExpr defaulting to 12 threads.
+2026-05-05 11:24:57,396 | paper          | INFO     | [PAPER] DB ready: D:\software\ALGO_SETUP\data\paper_trades.db
+2026-05-05 11:24:57,404 | paper          | INFO     | [PAPER] Starting paper trading engine v4.0
+2026-05-05 11:24:57,405 | auth           | INFO     | [Scheduler] Automated re-login in 77103s (08:50)
+2026-05-05 11:24:57,405 | auth           | INFO     | [Scheduler] Daily automated re-login scheduled at 08:50
+2026-05-05 11:24:57,406 | auth           | INFO     | [ProactiveRefresh] Started — refreshes at -15min before expiry
+2026-05-05 11:24:57,407 | auth           | INFO     | [ProactiveRefresh] Thread started
+2026-05-05 11:24:57,674 | risk           | WARNING  | [Funds] HTTP 400 from https://api.upstox.com/v3/user/get-funds-and-margin
+2026-05-05 11:24:57,763 | risk           | WARNING  | [Funds] HTTP 400 from https://api.upstox.com/v2/user/get-funds-and-margin
+2026-05-05 11:24:57,765 | risk           | INFO     | [Funds] Background refresh thread started (every 30s)
+2026-05-05 11:24:57,765 | risk           | INFO     | [Funds] Background margin refresh thread started
+2026-05-05 11:24:58,853 | paper          | INFO     | [PAPER] Auto-detected expiry: 2026-05-26
+2026-05-05 11:24:59,323 | candle_engine  | INFO     | [CandleEngine] Historical seed: 300 prior-day 5-min bars
+2026-05-05 11:24:59,445 | candle_engine  | INFO     | [CandleEngine] Intraday warmup: 26 5-min bars
+2026-05-05 11:24:59,445 | candle_engine  | INFO     | [CandleEngine] 5-min agg seeded from warmup @ 09:15
+2026-05-05 11:24:59,446 | candle_engine  | INFO     | [CandleEngine] Warmup complete: 200 5-min closes loaded
+2026-05-05 11:24:59,447 | candle_engine  | INFO     | [CandleEngine] Boundary thread started
+2026-05-05 11:24:59,447 | candle_engine  | INFO     | [CandleEngine] Started (boundary thread running)
+2026-05-05 11:24:59,450 | paper          | INFO     | [PAPER] Running (event-driven). Waiting for 5-min candle closes…
+2026-05-05 11:25:07,505 | risk           | WARNING  | [Funds] HTTP 400 from https://api.upstox.com/v3/user/get-funds-and-margin
+2026-05-05 11:25:07,710 | risk           | WARNING  | [Funds] HTTP 400 from https://api.upstox.com/v2/user/get-funds-and-margin
+2026-05-05 11:25:15,648 | risk           | WARNING  | [Funds] HTTP 400 from https://api.upstox.com/v3/user/get-funds-and-margin
+2026-05-05 11:25:15,783 | risk           | WARNING  | [Funds] HTTP 400 from https://api.upstox.com/v2/user/get-funds-and-margin
+2026-05-05 11:25:19,453 | candle_engine  | INFO     | [CandleEngine] Stopped
+2026-05-05 11:25:19,454 | paper          | INFO     | [PAPER] Engine stopped
+2026-05-05 11:25:22,482 | risk           | WARNING  | [Funds] HTTP 400 from https://api.upstox.com/v3/user/get-funds-and-margin
+2026-05-05 11:25:22,590 | risk           | WARNING  | [Funds] HTTP 400 from https://api.upstox.com/v2/user/get-funds-and-margin
+2026-05-05 11:25:27,894 | risk           | WARNING  | [Funds] HTTP 400 from https://api.upstox.com/v3/user/get-funds-and-margin
+2026-05-05 11:25:28,002 | risk           | WARNING  | [Funds] HTTP 400 from https://api.upstox.com/v2/user/get-funds-and-margin
+2026-05-05 11:25:30,393 | paper          | INFO     | [PAPER] DB ready: D:\software\ALGO_SETUP\data\paper_trades.db
+2026-05-05 11:25:30,397 | paper          | INFO     | [PAPER] Starting paper trading engine v4.0
+2026-05-05 11:25:30,398 | auth           | INFO     | [Scheduler] Automated re-login in 77070s (08:50)
+2026-05-05 11:25:30,398 | auth           | INFO     | [Scheduler] Daily automated re-login scheduled at 08:50
+2026-05-05 11:25:30,400 | auth           | INFO     | [ProactiveRefresh] Started — refreshes at -15min before expiry
+2026-05-05 11:25:30,400 | auth           | INFO     | [ProactiveRefresh] Thread started
+2026-05-05 11:25:30,653 | risk           | WARNING  | [Funds] HTTP 400 from https://api.upstox.com/v3/user/get-funds-and-margin
+2026-05-05 11:25:31,057 | risk           | WARNING  | [Funds] HTTP 400 from https://api.upstox.com/v2/user/get-funds-and-margin
+2026-05-05 11:25:31,058 | risk           | INFO     | [Funds] Background refresh thread started (every 30s)
+2026-05-05 11:25:31,059 | risk           | INFO     | [Funds] Background margin refresh thread started
+2026-05-05 11:25:31,888 | risk           | WARNING  | [Funds] HTTP 400 from https://api.upstox.com/v3/user/get-funds-and-margin
+2026-05-05 11:25:32,066 | risk           | WARNING  | [Funds] HTTP 400 from https://api.upstox.com/v2/user/get-funds-and-margin
+2026-05-05 11:25:32,245 | paper          | INFO     | [PAPER] Auto-detected expiry: 2026-05-26
+2026-05-05 11:25:32,555 | risk           | WARNING  | [Funds] HTTP 400 from https://api.upstox.com/v3/user/get-funds-and-margin
+2026-05-05 11:25:32,571 | candle_engine  | INFO     | [CandleEngine] Historical seed: 300 prior-day 5-min bars
+2026-05-05 11:25:32,682 | risk           | WARNING  | [Funds] HTTP 400 from https://api.upstox.com/v2/user/get-funds-and-margin
+2026-05-05 11:25:32,714 | candle_engine  | INFO     | [CandleEngine] Intraday warmup: 26 5-min bars
+2026-05-05 11:25:32,714 | candle_engine  | INFO     | [CandleEngine] Warmup complete: 200 5-min closes loaded
+2026-05-05 11:25:32,717 | candle_engine  | INFO     | [CandleEngine] Boundary thread started
+2026-05-05 11:25:32,718 | candle_engine  | INFO     | [CandleEngine] Started (boundary thread running)
+2026-05-05 11:25:32,721 | paper          | INFO     | [PAPER] Running (event-driven). Waiting for 5-min candle closes…
+2026-05-05 11:25:32,722 | candle_engine  | INFO     | [CandleEngine] Stopped
+2026-05-05 11:25:32,724 | paper          | INFO     | [PAPER] Engine stopped
+2026-05-05 11:25:37,451 | risk           | WARNING  | [Funds] HTTP 400 from https://api.upstox.com/v3/user/get-funds-and-margin
+2026-05-05 11:25:37,586 | risk           | WARNING  | [Funds] HTTP 400 from https://api.upstox.com/v2/user/get-funds-and-margin
+2026-05-05 11:25:52,464 | risk           | WARNING  | [Funds] HTTP 400 from https://api.upstox.com/v3/user/get-funds-and-margin
+2026-05-05 11:25:52,571 | risk           | WARNING  | [Funds] HTTP 400 from https://api.upstox.com/v2/user/get-funds-and-margin
+2026-05-05 11:25:58,439 | risk           | WARNING  | [Funds] HTTP 400 from https://api.upstox.com/v3/user/get-funds-and-margin
+2026-05-05 11:25:58,872 | risk           | WARNING  | [Funds] HTTP 400 from https://api.upstox.com/v2/user/get-funds-and-margin
+2026-05-05 11:26:01,499 | risk           | WARNING  | [Funds] HTTP 400 from https://api.upstox.com/v3/user/get-funds-and-margin
+2026-05-05 11:26:01,937 | risk           | WARNING  | [Funds] HTTP 400 from https://api.upstox.com/v2/user/get-funds-and-margin
+2026-05-05 11:26:07,464 | risk           | WARNING  | [Funds] HTTP 400 from https://api.upstox.com/v3/user/get-funds-and-margin
+2026-05-05 11:26:07,573 | risk           | WARNING  | [Funds] HTTP 400 from https://api.upstox.com/v2/user/get-funds-and-margin
+2026-05-05 18:14:26,615 | main           | INFO     | ==============================================================
+2026-05-05 18:14:26,654 | main           | INFO     |          NIFTY EMA ALGO — Upstox  v3.0                        
+2026-05-05 18:14:26,654 | main           | INFO     | ==============================================================
+2026-05-05 18:14:26,655 | main           | INFO     | -----------------------------------------------------------------
+2026-05-05 18:14:26,655 | main           | INFO     |   MODE: DASHBOARD SERVER  (port 8080)
+2026-05-05 18:14:26,656 | main           | INFO     | -----------------------------------------------------------------
+2026-05-05 18:14:26,733 | orderbook      | INFO     | Order book DB initialised at D:\software\ALGO_SETUP\data\trades.db
+2026-05-05 18:14:30,988 | risk           | WARNING  | [Funds] HTTP 400 from https://api.upstox.com/v3/user/get-funds-and-margin
+2026-05-05 18:14:31,048 | risk           | WARNING  | [Funds] HTTP 400 from https://api.upstox.com/v2/user/get-funds-and-margin
+2026-05-05 18:14:45,446 | risk           | WARNING  | [Funds] HTTP 400 from https://api.upstox.com/v3/user/get-funds-and-margin
+2026-05-05 18:14:45,589 | risk           | WARNING  | [Funds] HTTP 400 from https://api.upstox.com/v2/user/get-funds-and-margin
+2026-05-05 18:14:54,611 | risk           | WARNING  | [Funds] HTTP 400 from https://api.upstox.com/v3/user/get-funds-and-margin
+2026-05-05 18:14:54,679 | risk           | WARNING  | [Funds] HTTP 400 from https://api.upstox.com/v2/user/get-funds-and-margin
+2026-05-05 18:14:54,731 | risk           | WARNING  | [Funds] HTTP 400 from https://api.upstox.com/v3/user/get-funds-and-margin
+2026-05-05 18:14:54,790 | risk           | WARNING  | [Funds] HTTP 400 from https://api.upstox.com/v2/user/get-funds-and-margin
+2026-05-05 18:14:54,791 | dashboard_server | ERROR    | Exception on /api/capital [GET]
+Traceback (most recent call last):
+  File "C:\Users\bhadr\AppData\Roaming\Python\Python313\site-packages\flask\app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+  File "C:\Users\bhadr\AppData\Roaming\Python\Python313\site-packages\flask\app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "C:\Users\bhadr\AppData\Roaming\Python\Python313\site-packages\flask_cors\extension.py", line 176, in wrapped_function
+    return cors_after_request(app.make_response(f(*args, **kwargs)))
+                                                ~^^^^^^^^^^^^^^^^^
+  File "C:\Users\bhadr\AppData\Roaming\Python\Python313\site-packages\flask\app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "C:\Users\bhadr\AppData\Roaming\Python\Python313\site-packages\flask\app.py", line 902, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "D:\software\ALGO_SETUP\dashboard_server.py", line 1444, in api_capital
+    "total_capital":    rs["total_capital"],
+                        ~~^^^^^^^^^^^^^^^^^
+KeyError: 'total_capital'
+2026-05-05 18:15:00,498 | risk           | WARNING  | [Funds] HTTP 400 from https://api.upstox.com/v3/user/get-funds-and-margin
+2026-05-05 18:15:00,576 | risk           | WARNING  | [Funds] HTTP 400 from https://api.upstox.com/v2/user/get-funds-and-margin
+2026-05-05 18:15:07,021 | auth           | INFO     | [TokenManager] Token cleared
+2026-05-05 18:15:20,359 | auth           | CRITICAL | [TokenManager] [ALERT] AUTH FAILURE: [TokenManager] No valid token — cannot build auth headers
+2026-05-05 18:15:20,359 | auth           | CRITICAL | [FailSafe] TRIGGERED: [TokenManager] No valid token — cannot build auth headers
+2026-05-05 18:15:20,360 | auth           | INFO     | [Telegram] *FAIL-SAFE TRIGGERED* | [TokenManager] No valid token — cannot build auth headers | All trading halted.
+2026-05-05 18:15:20,360 | risk           | WARNING  | [Funds] Fetch error from https://api.upstox.com/v3/user/get-funds-and-margin: [TokenManager] No valid token — cannot build auth headers
+2026-05-05 18:15:20,360 | auth           | CRITICAL | [TokenManager] [ALERT] AUTH FAILURE: [TokenManager] No valid token — cannot build auth headers
+2026-05-05 18:15:20,361 | risk           | WARNING  | [Funds] Fetch error from https://api.upstox.com/v2/user/get-funds-and-margin: [TokenManager] No valid token — cannot build auth headers
+2026-05-05 18:19:24,709 | main           | INFO     | ==============================================================
+2026-05-05 18:19:24,710 | main           | INFO     |          NIFTY EMA ALGO — Upstox  v3.0                        
+2026-05-05 18:19:24,710 | main           | INFO     | ==============================================================
+2026-05-05 18:19:24,710 | main           | INFO     | -----------------------------------------------------------------
+2026-05-05 18:19:24,710 | main           | INFO     |   MODE: DASHBOARD SERVER  (port 8080)
+2026-05-05 18:19:24,711 | main           | INFO     | -----------------------------------------------------------------
+2026-05-05 18:19:24,747 | orderbook      | INFO     | Order book DB initialised at D:\software\ALGO_SETUP\data\trades.db
+2026-05-05 18:19:28,047 | auth           | CRITICAL | [TokenManager] [ALERT] AUTH FAILURE: [TokenManager] No valid token — cannot build auth headers
+2026-05-05 18:19:28,050 | auth           | CRITICAL | [FailSafe] TRIGGERED: [TokenManager] No valid token — cannot build auth headers
+2026-05-05 18:19:28,052 | auth           | INFO     | [Telegram] *FAIL-SAFE TRIGGERED* | [TokenManager] No valid token — cannot build auth headers | All trading halted.
+2026-05-05 18:19:28,053 | risk           | WARNING  | [Funds] Fetch error from https://api.upstox.com/v3/user/get-funds-and-margin: [TokenManager] No valid token — cannot build auth headers
+2026-05-05 18:19:28,054 | auth           | CRITICAL | [TokenManager] [ALERT] AUTH FAILURE: [TokenManager] No valid token — cannot build auth headers
+2026-05-05 18:19:28,054 | risk           | WARNING  | [Funds] Fetch error from https://api.upstox.com/v2/user/get-funds-and-margin: [TokenManager] No valid token — cannot build auth headers
+2026-05-05 18:20:39,638 | auth           | INFO     | [TokenManager] OK Token stored. Expires 23:45:00
+2026-05-05 18:20:39,639 | auth           | INFO     | [FailSafe] Reset OK
+2026-05-05 18:20:39,639 | auth           | INFO     | [Auth] RISK.halted cleared after successful re-login
+2026-05-05 18:20:39,639 | auth           | INFO     | Upstox OAuth2 login OK. Token expires ~23:45
+2026-05-05 18:20:39,640 | auth           | INFO     | [Telegram] Login Successful | Token valid until ~23:45 IST | Algo is ready for trading
+2026-05-05 18:20:41,175 | risk           | WARNING  | [Funds] HTTP 400 from https://api.upstox.com/v3/user/get-funds-and-margin
+2026-05-05 18:20:41,233 | risk           | WARNING  | [Funds] HTTP 400 from https://api.upstox.com/v2/user/get-funds-and-margin
+2026-05-05 18:20:55,649 | risk           | WARNING  | [Funds] HTTP 400 from https://api.upstox.com/v3/user/get-funds-and-margin
+2026-05-05 18:20:55,718 | risk           | WARNING  | [Funds] HTTP 400 from https://api.upstox.com/v2/user/get-funds-and-margin
+2026-05-05 18:21:10,734 | risk           | WARNING  | [Funds] HTTP 400 from https://api.upstox.com/v3/user/get-funds-and-margin
+2026-05-05 18:21:10,794 | risk           | WARNING  | [Funds] HTTP 400 from https://api.upstox.com/v2/user/get-funds-and-margin
+2026-05-05 18:21:25,648 | risk           | WARNING  | [Funds] HTTP 400 from https://api.upstox.com/v3/user/get-funds-and-margin
+2026-05-05 18:21:25,708 | risk           | WARNING  | [Funds] HTTP 400 from https://api.upstox.com/v2/user/get-funds-and-margin
+2026-05-05 18:21:31,341 | risk           | WARNING  | [Funds] HTTP 400 from https://api.upstox.com/v3/user/get-funds-and-margin
+2026-05-05 18:21:31,410 | risk           | WARNING  | [Funds] HTTP 400 from https://api.upstox.com/v2/user/get-funds-and-margin
+2026-05-05 18:21:31,490 | risk           | WARNING  | [Funds] HTTP 400 from https://api.upstox.com/v3/user/get-funds-and-margin
+2026-05-05 18:21:31,698 | risk           | WARNING  | [Funds] HTTP 400 from https://api.upstox.com/v2/user/get-funds-and-margin
+2026-05-05 18:21:31,699 | dashboard_server | ERROR    | Exception on /api/capital [GET]
+Traceback (most recent call last):
+  File "C:\Users\bhadr\AppData\Roaming\Python\Python313\site-packages\flask\app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+  File "C:\Users\bhadr\AppData\Roaming\Python\Python313\site-packages\flask\app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "C:\Users\bhadr\AppData\Roaming\Python\Python313\site-packages\flask_cors\extension.py", line 176, in wrapped_function
+    return cors_after_request(app.make_response(f(*args, **kwargs)))
+                                                ~^^^^^^^^^^^^^^^^^
+  File "C:\Users\bhadr\AppData\Roaming\Python\Python313\site-packages\flask\app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "C:\Users\bhadr\AppData\Roaming\Python\Python313\site-packages\flask\app.py", line 902, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "D:\software\ALGO_SETUP\dashboard_server.py", line 1444, in api_capital
+    "total_capital":    rs["total_capital"],
+                        ~~^^^^^^^^^^^^^^^^^
+KeyError: 'total_capital'
+2026-05-05 18:21:40,573 | risk           | WARNING  | [Funds] HTTP 400 from https://api.upstox.com/v3/user/get-funds-and-margin
+2026-05-05 18:21:40,643 | risk           | WARNING  | [Funds] HTTP 400 from https://api.upstox.com/v2/user/get-funds-and-margin
+2026-05-05 18:21:55,488 | risk           | WARNING  | [Funds] HTTP 400 from https://api.upstox.com/v3/user/get-funds-and-margin
+2026-05-05 18:21:55,618 | risk           | WARNING  | [Funds] HTTP 400 from https://api.upstox.com/v2/user/get-funds-and-margin
+2026-05-05 18:21:56,198 | risk           | WARNING  | [Funds] HTTP 400 from https://api.upstox.com/v3/user/get-funds-and-margin
+2026-05-05 18:21:56,268 | risk           | WARNING  | [Funds] HTTP 400 from https://api.upstox.com/v2/user/get-funds-and-margin
+2026-05-05 18:21:56,338 | risk           | WARNING  | [Funds] HTTP 400 from https://api.upstox.com/v3/user/get-funds-and-margin
+2026-05-05 18:21:56,398 | risk           | WARNING  | [Funds] HTTP 400 from https://api.upstox.com/v2/user/get-funds-and-margin
+2026-05-05 18:21:56,399 | dashboard_server | ERROR    | Exception on /api/capital [GET]
+Traceback (most recent call last):
+  File "C:\Users\bhadr\AppData\Roaming\Python\Python313\site-packages\flask\app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+  File "C:\Users\bhadr\AppData\Roaming\Python\Python313\site-packages\flask\app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "C:\Users\bhadr\AppData\Roaming\Python\Python313\site-packages\flask_cors\extension.py", line 176, in wrapped_function
+    return cors_after_request(app.make_response(f(*args, **kwargs)))
+                                                ~^^^^^^^^^^^^^^^^^
+  File "C:\Users\bhadr\AppData\Roaming\Python\Python313\site-packages\flask\app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "C:\Users\bhadr\AppData\Roaming\Python\Python313\site-packages\flask\app.py", line 902, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "D:\software\ALGO_SETUP\dashboard_server.py", line 1444, in api_capital
+    "total_capital":    rs["total_capital"],
+                        ~~^^^^^^^^^^^^^^^^^
+KeyError: 'total_capital'
+2026-05-05 18:22:01,417 | dashboard      | INFO     | NIFTY expiries — this-month weeklies: ['2026-05-05', '2026-05-12', '2026-05-19'] | nearest monthly: 2026-05-26
+2026-05-05 18:22:01,418 | dashboard      | INFO     | NIFTY expiries fetched from API: ['2026-05-05', '2026-05-12', '2026-05-19', '2026-05-26']
+2026-05-05 18:22:02,035 | dashboard      | INFO     | [WS-OC] WebSocket option chain thread started
+2026-05-05 18:22:02,035 | dashboard      | INFO     | [WS-OC] Thread started for expiry=2026-05-05
+2026-05-05 18:22:10,514 | risk           | WARNING  | [Funds] HTTP 400 from https://api.upstox.com/v3/user/get-funds-and-margin
+2026-05-05 18:22:10,584 | risk           | WARNING  | [Funds] HTTP 400 from https://api.upstox.com/v2/user/get-funds-and-margin
+2026-05-05 18:22:25,509 | risk           | WARNING  | [Funds] HTTP 400 from https://api.upstox.com/v3/user/get-funds-and-margin
+2026-05-05 18:22:25,577 | risk           | WARNING  | [Funds] HTTP 400 from https://api.upstox.com/v2/user/get-funds-and-margin
+2026-05-05 18:22:40,663 | risk           | WARNING  | [Funds] HTTP 400 from https://api.upstox.com/v3/user/get-funds-and-margin
+2026-05-05 18:22:40,723 | risk           | WARNING  | [Funds] HTTP 400 from https://api.upstox.com/v2/user/get-funds-and-margin
+2026-05-05 18:22:55,857 | risk           | WARNING  | [Funds] HTTP 400 from https://api.upstox.com/v3/user/get-funds-and-margin
+2026-05-05 18:22:55,917 | risk           | WARNING  | [Funds] HTTP 400 from https://api.upstox.com/v2/user/get-funds-and-margin
+2026-05-05 18:23:10,693 | risk           | WARNING  | [Funds] HTTP 400 from https://api.upstox.com/v3/user/get-funds-and-margin
+2026-05-05 18:23:10,752 | risk           | WARNING  | [Funds] HTTP 400 from https://api.upstox.com/v2/user/get-funds-and-margin
+2026-05-05 18:23:25,819 | risk           | WARNING  | [Funds] HTTP 400 from https://api.upstox.com/v3/user/get-funds-and-margin
+2026-05-05 18:23:25,939 | risk           | WARNING  | [Funds] HTTP 400 from https://api.upstox.com/v2/user/get-funds-and-margin
+2026-05-05 18:24:18,208 | risk           | WARNING  | [Funds] HTTP 400 from https://api.upstox.com/v3/user/get-funds-and-margin
+2026-05-05 18:24:18,702 | risk           | WARNING  | [Funds] HTTP 400 from https://api.upstox.com/v2/user/get-funds-and-margin
+2026-05-05 18:25:17,725 | risk           | WARNING  | [Funds] HTTP 400 from https://api.upstox.com/v3/user/get-funds-and-margin
+2026-05-05 18:25:17,799 | risk           | WARNING  | [Funds] HTTP 400 from https://api.upstox.com/v2/user/get-funds-and-margin
+2026-05-05 18:26:17,734 | risk           | WARNING  | [Funds] HTTP 400 from https://api.upstox.com/v3/user/get-funds-and-margin
+2026-05-05 18:26:17,794 | risk           | WARNING  | [Funds] HTTP 400 from https://api.upstox.com/v2/user/get-funds-and-margin
+2026-05-05 18:27:17,764 | risk           | WARNING  | [Funds] HTTP 400 from https://api.upstox.com/v3/user/get-funds-and-margin
+2026-05-05 18:27:17,823 | risk           | WARNING  | [Funds] HTTP 400 from https://api.upstox.com/v2/user/get-funds-and-margin
+2026-05-05 18:28:17,773 | risk           | WARNING  | [Funds] HTTP 400 from https://api.upstox.com/v3/user/get-funds-and-margin
+2026-05-05 18:28:17,833 | risk           | WARNING  | [Funds] HTTP 400 from https://api.upstox.com/v2/user/get-funds-and-margin
+2026-05-05 18:29:17,812 | risk           | WARNING  | [Funds] HTTP 400 from https://api.upstox.com/v3/user/get-funds-and-margin
+2026-05-05 18:29:17,872 | risk           | WARNING  | [Funds] HTTP 400 from https://api.upstox.com/v2/user/get-funds-and-margin
+2026-05-05 18:30:05,337 | risk           | WARNING  | [Funds] HTTP 400 from https://api.upstox.com/v3/user/get-funds-and-margin
+2026-05-05 18:30:05,408 | risk           | WARNING  | [Funds] HTTP 400 from https://api.upstox.com/v2/user/get-funds-and-margin
+2026-05-05 18:30:10,810 | risk           | WARNING  | [Funds] HTTP 400 from https://api.upstox.com/v3/user/get-funds-and-margin
+2026-05-05 18:30:10,870 | risk           | WARNING  | [Funds] HTTP 400 from https://api.upstox.com/v2/user/get-funds-and-margin
+2026-05-05 18:33:44,986 | main           | INFO     | ==============================================================
+2026-05-05 18:33:44,986 | main           | INFO     |          NIFTY EMA ALGO — Upstox  v3.0                        
+2026-05-05 18:33:44,986 | main           | INFO     | ==============================================================
+2026-05-05 18:33:44,987 | main           | INFO     | -----------------------------------------------------------------
+2026-05-05 18:33:44,987 | main           | INFO     |   MODE: DASHBOARD SERVER  (port 8080)
+2026-05-05 18:33:44,987 | main           | INFO     | -----------------------------------------------------------------
+2026-05-05 18:33:45,044 | orderbook      | INFO     | Order book DB initialised at D:\software\ALGO_SETUP\data\trades.db
+2026-05-05 18:33:48,965 | risk           | WARNING  | [Funds] HTTP 400 from https://api.upstox.com/v3/user/get-funds-and-margin
+2026-05-05 18:33:49,035 | risk           | WARNING  | [Funds] HTTP 400 from https://api.upstox.com/v2/user/get-funds-and-margin
+2026-05-05 18:34:03,859 | risk           | WARNING  | [Funds] HTTP 400 from https://api.upstox.com/v3/user/get-funds-and-margin
+2026-05-05 18:34:03,919 | risk           | WARNING  | [Funds] HTTP 400 from https://api.upstox.com/v2/user/get-funds-and-margin
+2026-05-05 18:34:18,022 | risk           | WARNING  | [Funds] HTTP 400 from https://api.upstox.com/v3/user/get-funds-and-margin
+2026-05-05 18:34:18,261 | risk           | WARNING  | [Funds] HTTP 400 from https://api.upstox.com/v2/user/get-funds-and-margin
+2026-05-05 18:34:18,400 | risk           | WARNING  | [Funds] HTTP 400 from https://api.upstox.com/v3/user/get-funds-and-margin
+2026-05-05 18:34:18,503 | risk           | WARNING  | [Funds] HTTP 400 from https://api.upstox.com/v2/user/get-funds-and-margin
+2026-05-05 18:34:19,044 | risk           | WARNING  | [Funds] HTTP 400 from https://api.upstox.com/v3/user/get-funds-and-margin
+2026-05-05 18:34:19,116 | risk           | WARNING  | [Funds] HTTP 400 from https://api.upstox.com/v2/user/get-funds-and-margin
+2026-05-05 18:34:24,591 | dashboard      | INFO     | NIFTY expiries — this-month weeklies: ['2026-05-05', '2026-05-12', '2026-05-19'] | nearest monthly: 2026-05-26
+2026-05-05 18:34:24,592 | dashboard      | INFO     | NIFTY expiries fetched from API: ['2026-05-05', '2026-05-12', '2026-05-19', '2026-05-26']
+2026-05-05 18:34:25,190 | dashboard      | INFO     | [WS-OC] WebSocket option chain thread started
+2026-05-05 18:34:25,190 | dashboard      | INFO     | [WS-OC] Thread started for expiry=2026-05-05
+2026-05-05 18:34:33,409 | risk           | WARNING  | [Funds] HTTP 400 from https://api.upstox.com/v3/user/get-funds-and-margin
+2026-05-05 18:34:33,477 | risk           | WARNING  | [Funds] HTTP 400 from https://api.upstox.com/v2/user/get-funds-and-margin
+2026-05-05 18:34:39,548 | risk           | WARNING  | [Funds] HTTP 400 from https://api.upstox.com/v3/user/get-funds-and-margin
+2026-05-05 18:34:39,608 | risk           | WARNING  | [Funds] HTTP 400 from https://api.upstox.com/v2/user/get-funds-and-margin
+2026-05-05 18:34:39,682 | risk           | WARNING  | [Funds] HTTP 400 from https://api.upstox.com/v3/user/get-funds-and-margin
+2026-05-05 18:34:39,758 | risk           | WARNING  | [Funds] HTTP 400 from https://api.upstox.com/v2/user/get-funds-and-margin
+2026-05-05 18:34:48,871 | risk           | WARNING  | [Funds] HTTP 400 from https://api.upstox.com/v3/user/get-funds-and-margin
+2026-05-05 18:34:48,931 | risk           | WARNING  | [Funds] HTTP 400 from https://api.upstox.com/v2/user/get-funds-and-margin
+2026-05-05 18:35:03,855 | risk           | WARNING  | [Funds] HTTP 400 from https://api.upstox.com/v3/user/get-funds-and-margin
+2026-05-05 18:35:03,924 | risk           | WARNING  | [Funds] HTTP 400 from https://api.upstox.com/v2/user/get-funds-and-margin
+2026-05-05 18:35:18,888 | risk           | WARNING  | [Funds] HTTP 400 from https://api.upstox.com/v3/user/get-funds-and-margin
+2026-05-05 18:35:19,014 | risk           | WARNING  | [Funds] HTTP 400 from https://api.upstox.com/v2/user/get-funds-and-margin
+2026-05-05 18:35:33,856 | risk           | WARNING  | [Funds] HTTP 400 from https://api.upstox.com/v3/user/get-funds-and-margin
+2026-05-05 18:35:33,934 | risk           | WARNING  | [Funds] HTTP 400 from https://api.upstox.com/v2/user/get-funds-and-margin
+2026-05-05 18:36:17,883 | risk           | WARNING  | [Funds] HTTP 400 from https://api.upstox.com/v3/user/get-funds-and-margin
+2026-05-05 18:36:17,959 | risk           | WARNING  | [Funds] HTTP 400 from https://api.upstox.com/v2/user/get-funds-and-margin
+2026-05-05 18:37:17,902 | risk           | WARNING  | [Funds] HTTP 400 from https://api.upstox.com/v3/user/get-funds-and-margin
+2026-05-05 18:37:18,026 | risk           | WARNING  | [Funds] HTTP 400 from https://api.upstox.com/v2/user/get-funds-and-margin
+2026-05-05 18:38:17,914 | risk           | WARNING  | [Funds] HTTP 400 from https://api.upstox.com/v3/user/get-funds-and-margin
+2026-05-05 18:38:18,056 | risk           | WARNING  | [Funds] HTTP 400 from https://api.upstox.com/v2/user/get-funds-and-margin
+2026-05-05 18:39:17,919 | risk           | WARNING  | [Funds] HTTP 400 from https://api.upstox.com/v3/user/get-funds-and-margin
+2026-05-05 18:39:17,989 | risk           | WARNING  | [Funds] HTTP 400 from https://api.upstox.com/v2/user/get-funds-and-margin
+2026-05-05 18:40:18,512 | risk           | WARNING  | [Funds] HTTP 400 from https://api.upstox.com/v3/user/get-funds-and-margin
+2026-05-05 18:40:18,698 | risk           | WARNING  | [Funds] HTTP 400 from https://api.upstox.com/v2/user/get-funds-and-margin
+2026-05-05 18:40:55,303 | risk           | WARNING  | [Funds] HTTP 400 from https://api.upstox.com/v3/user/get-funds-and-margin
+2026-05-05 18:40:55,556 | risk           | WARNING  | [Funds] HTTP 400 from https://api.upstox.com/v2/user/get-funds-and-margin
+2026-05-05 19:15:17,518 | main           | INFO     | ==============================================================
+2026-05-05 19:15:17,519 | main           | INFO     |          NIFTY EMA ALGO — Upstox  v3.0                        
+2026-05-05 19:15:17,519 | main           | INFO     | ==============================================================
+2026-05-05 19:15:17,520 | main           | INFO     | -----------------------------------------------------------------
+2026-05-05 19:15:17,520 | main           | INFO     |   MODE: DASHBOARD SERVER  (port 8080)
+2026-05-05 19:15:17,520 | main           | INFO     | -----------------------------------------------------------------
+2026-05-05 19:15:17,559 | orderbook      | INFO     | Order book DB initialised at D:\software\ALGO_SETUP\data\trades.db
+2026-05-05 19:15:20,841 | auth           | CRITICAL | [TokenManager] [ALERT] AUTH FAILURE: [TokenManager] No valid token — cannot build auth headers
+2026-05-05 19:15:20,843 | auth           | CRITICAL | [FailSafe] TRIGGERED: [TokenManager] No valid token — cannot build auth headers
+2026-05-05 19:15:20,844 | auth           | INFO     | [Telegram] *FAIL-SAFE TRIGGERED* | [TokenManager] No valid token — cannot build auth headers | All trading halted.
+2026-05-05 19:15:20,846 | risk           | WARNING  | [Funds] Fetch error from /v3/user/get-funds-and-margin: [TokenManager] No valid token — cannot build auth headers
+2026-05-05 19:15:20,847 | auth           | CRITICAL | [TokenManager] [ALERT] AUTH FAILURE: [TokenManager] No valid token — cannot build auth headers
+2026-05-05 19:15:20,849 | risk           | WARNING  | [Funds] Fetch error from /user/get-funds-and-margin: [TokenManager] No valid token — cannot build auth headers
+2026-05-05 19:24:05,296 | main           | INFO     | ==============================================================
+2026-05-05 19:24:05,296 | main           | INFO     |          NIFTY EMA ALGO — Upstox  v3.0                        
+2026-05-05 19:24:05,296 | main           | INFO     | ==============================================================
+2026-05-05 19:24:05,297 | main           | INFO     | -----------------------------------------------------------------
+2026-05-05 19:24:05,297 | main           | INFO     |   MODE: DASHBOARD SERVER  (port 8080)
+2026-05-05 19:24:05,298 | main           | INFO     | -----------------------------------------------------------------
+2026-05-05 19:24:05,322 | orderbook      | INFO     | Order book DB initialised at D:\software\ALGO_SETUP\data\trades.db
+2026-05-05 19:24:08,594 | auth           | CRITICAL | [TokenManager] [ALERT] AUTH FAILURE: [TokenManager] No valid token — cannot build auth headers
+2026-05-05 19:24:08,597 | auth           | CRITICAL | [FailSafe] TRIGGERED: [TokenManager] No valid token — cannot build auth headers
+2026-05-05 19:24:08,599 | auth           | INFO     | [Telegram] *FAIL-SAFE TRIGGERED* | [TokenManager] No valid token — cannot build auth headers | All trading halted.
+2026-05-05 19:24:08,601 | risk           | WARNING  | [Funds] Fetch error from /v3/user/get-funds-and-margin: [TokenManager] No valid token — cannot build auth headers
+2026-05-05 19:24:08,601 | auth           | CRITICAL | [TokenManager] [ALERT] AUTH FAILURE: [TokenManager] No valid token — cannot build auth headers
+2026-05-05 19:24:08,603 | risk           | WARNING  | [Funds] Fetch error from /user/get-funds-and-margin: [TokenManager] No valid token — cannot build auth headers
+2026-05-05 19:24:19,434 | auth           | INFO     | [TokenManager] OK Token stored. Expires 23:45:00
+2026-05-05 19:24:19,434 | auth           | INFO     | [FailSafe] Reset OK
+2026-05-05 19:24:19,435 | auth           | INFO     | [Auth] RISK.halted cleared after successful re-login
+2026-05-05 19:24:19,435 | auth           | INFO     | Upstox OAuth2 login OK. Token expires ~23:45
+2026-05-05 19:24:19,436 | auth           | INFO     | [Telegram] Login Successful | Token valid until ~23:45 IST | Algo is ready for trading
+2026-05-05 19:24:46,995 | dashboard      | INFO     | NIFTY expiries — this-month weeklies: ['2026-05-05', '2026-05-12', '2026-05-19'] | nearest monthly: 2026-05-26
+2026-05-05 19:24:46,996 | dashboard      | INFO     | NIFTY expiries fetched from API: ['2026-05-05', '2026-05-12', '2026-05-19', '2026-05-26']
+2026-05-05 19:24:47,644 | dashboard      | INFO     | [WS-OC] WebSocket option chain thread started
+2026-05-05 19:24:47,644 | dashboard      | INFO     | [WS-OC] Thread started for expiry=2026-05-05
+2026-05-05 19:26:48,733 | numexpr.utils  | INFO     | NumExpr defaulting to 12 threads.
+2026-05-05 19:26:49,546 | paper          | INFO     | [PAPER] DB ready: D:\software\ALGO_SETUP\data\paper_trades.db
+2026-05-05 19:26:49,550 | paper          | INFO     | [PAPER] Starting paper trading engine v4.0
+2026-05-05 19:26:49,551 | auth           | INFO     | [Scheduler] Automated re-login in 48191s (08:50)
+2026-05-05 19:26:49,552 | auth           | INFO     | [Scheduler] Daily automated re-login scheduled at 08:50
+2026-05-05 19:26:49,553 | auth           | INFO     | [ProactiveRefresh] Started — refreshes at -15min before expiry
+2026-05-05 19:26:49,553 | auth           | INFO     | [ProactiveRefresh] Thread started
+2026-05-05 19:26:49,764 | risk           | INFO     | [Funds] Initial fetch: available_margin=Rs-708
+2026-05-05 19:26:49,765 | risk           | INFO     | [Funds] Background refresh thread started (every 30s)
+2026-05-05 19:26:49,765 | risk           | INFO     | [Funds] Background margin refresh thread started
+2026-05-05 19:26:50,581 | paper          | INFO     | [PAPER] Auto-detected expiry: 2026-05-26
+2026-05-05 19:26:50,587 | paper          | INFO     | [PAPER] Expiry=2026-05-26 | Capital=Rs5000000
+2026-05-05 19:26:50,722 | candle_engine  | INFO     | [CandleEngine] Historical seed: 300 prior-day 5-min bars
+2026-05-05 19:26:50,863 | candle_engine  | INFO     | [CandleEngine] Intraday warmup: 75 5-min bars
+2026-05-05 19:26:50,864 | candle_engine  | INFO     | [CandleEngine] Warmup complete: 200 5-min closes loaded
+2026-05-05 19:26:50,865 | candle_engine  | INFO     | [CandleEngine] Boundary thread started
+2026-05-05 19:26:50,866 | candle_engine  | INFO     | [CandleEngine] Started (boundary thread running)
+2026-05-05 19:26:50,867 | paper          | INFO     | [PAPER] Running (event-driven). Waiting for 5-min candle closes…
+2026-05-05 19:31:07,837 | main           | INFO     | ==============================================================
+2026-05-05 19:31:07,838 | main           | INFO     |          NIFTY EMA ALGO — Upstox  v3.0                        
+2026-05-05 19:31:07,839 | main           | INFO     | ==============================================================
+2026-05-05 19:31:07,839 | main           | INFO     | -----------------------------------------------------------------
+2026-05-05 19:31:07,839 | main           | INFO     |   MODE: DASHBOARD SERVER  (port 8080)
+2026-05-05 19:31:07,840 | main           | INFO     | -----------------------------------------------------------------
+2026-05-05 19:31:07,872 | orderbook      | INFO     | Order book DB initialised at D:\software\ALGO_SETUP\data\trades.db
+2026-05-05 19:31:26,106 | auth           | INFO     | [TokenManager] Token cleared
+2026-05-05 19:31:32,726 | auth           | INFO     | [TokenManager] OK Token stored. Expires 23:45:00
+2026-05-05 19:31:32,726 | auth           | INFO     | Upstox OAuth2 login OK. Token expires ~23:45
+2026-05-05 19:31:32,726 | auth           | INFO     | [Telegram] Login Successful | Token valid until ~23:45 IST | Algo is ready for trading
+2026-05-05 19:31:40,553 | dashboard      | INFO     | NIFTY expiries — this-month weeklies: ['2026-05-05', '2026-05-12', '2026-05-19'] | nearest monthly: 2026-05-26
+2026-05-05 19:31:40,554 | dashboard      | INFO     | NIFTY expiries fetched from API: ['2026-05-05', '2026-05-12', '2026-05-19', '2026-05-26']
+2026-05-05 19:31:41,264 | dashboard      | INFO     | [WS-OC] WebSocket option chain thread started
+2026-05-05 19:31:41,264 | dashboard      | INFO     | [WS-OC] Thread started for expiry=2026-05-05
+2026-05-05 19:32:25,971 | numexpr.utils  | INFO     | NumExpr defaulting to 12 threads.
+2026-05-05 19:32:26,575 | paper          | INFO     | [PAPER] DB ready: D:\software\ALGO_SETUP\data\paper_trades.db
+2026-05-05 19:32:26,580 | paper          | INFO     | [PAPER] Starting paper trading engine v4.0
+2026-05-05 19:32:26,581 | auth           | INFO     | [Scheduler] Automated re-login in 47854s (08:50)
+2026-05-05 19:32:26,581 | auth           | INFO     | [Scheduler] Daily automated re-login scheduled at 08:50
+2026-05-05 19:32:26,582 | auth           | INFO     | [ProactiveRefresh] Started — refreshes at -15min before expiry
+2026-05-05 19:32:26,582 | auth           | INFO     | [ProactiveRefresh] Thread started
+2026-05-05 19:32:28,259 | risk           | INFO     | [Funds] Initial fetch: available_margin=Rs-708
+2026-05-05 19:32:28,260 | risk           | INFO     | [Funds] Background refresh thread started (every 30s)
+2026-05-05 19:32:28,260 | risk           | INFO     | [Funds] Background margin refresh thread started
+2026-05-05 19:32:28,911 | paper          | INFO     | [PAPER] Auto-detected expiry: 2026-05-26
+2026-05-05 19:32:28,916 | paper          | INFO     | [PAPER] Expiry=2026-05-26 | Capital=Rs5000000
+2026-05-05 19:32:29,051 | candle_engine  | INFO     | [CandleEngine] Historical seed: 300 prior-day 5-min bars
+2026-05-05 19:32:29,309 | candle_engine  | INFO     | [CandleEngine] Intraday warmup: 75 5-min bars
+2026-05-05 19:32:29,310 | candle_engine  | INFO     | [CandleEngine] Warmup complete: 200 5-min closes loaded
+2026-05-05 19:32:29,311 | candle_engine  | INFO     | [CandleEngine] Boundary thread started
+2026-05-05 19:32:29,311 | candle_engine  | INFO     | [CandleEngine] Started (boundary thread running)
+2026-05-05 19:32:29,312 | paper          | INFO     | [PAPER] Running (event-driven). Waiting for 5-min candle closes…

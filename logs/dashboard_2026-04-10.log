@@ -1,0 +1,176 @@
+2026-04-10 20:04:29,070 | main           | INFO     | ==============================================================
+2026-04-10 20:04:29,071 | main           | INFO     |          NIFTY EMA ALGO — Upstox  v2.0                        
+2026-04-10 20:04:29,072 | main           | INFO     | ==============================================================
+2026-04-10 20:04:29,118 | main           | INFO     |   MODE: DASHBOARD SERVER  (port 8080)
+2026-04-10 20:04:29,759 | orderbook      | INFO     | Order book DB initialised at D:\software\ALGO_SETUP\data\trades.db
+2026-04-10 20:30:20,676 | main           | INFO     | ==============================================================
+2026-04-10 20:30:20,677 | main           | INFO     |          NIFTY EMA ALGO — Upstox  v2.0                        
+2026-04-10 20:30:20,716 | main           | INFO     | ==============================================================
+2026-04-10 20:30:20,746 | main           | INFO     |   MODE: DASHBOARD SERVER  (port 8080)
+2026-04-10 20:30:21,511 | orderbook      | INFO     | Order book DB initialised at D:\software\ALGO_SETUP\data\trades.db
+2026-04-10 20:41:15,055 | main           | INFO     | ==============================================================
+2026-04-10 20:41:15,056 | main           | INFO     |          NIFTY EMA ALGO — Upstox  v2.0                        
+2026-04-10 20:41:15,058 | main           | INFO     | ==============================================================
+2026-04-10 20:41:15,093 | main           | INFO     |   MODE: DASHBOARD SERVER  (port 8080)
+2026-04-10 20:41:15,845 | orderbook      | INFO     | Order book DB initialised at D:\software\ALGO_SETUP\data\trades.db
+2026-04-10 20:53:25,987 | main           | INFO     | ==============================================================
+2026-04-10 20:53:25,987 | main           | INFO     |          NIFTY EMA ALGO — Upstox  v2.0                        
+2026-04-10 20:53:25,988 | main           | INFO     | ==============================================================
+2026-04-10 20:53:26,021 | main           | INFO     |   MODE: DASHBOARD SERVER  (port 8080)
+2026-04-10 20:53:26,841 | orderbook      | INFO     | Order book DB initialised at D:\software\ALGO_SETUP\data\trades.db
+2026-04-10 21:04:04,899 | main           | INFO     | ==============================================================
+2026-04-10 21:04:04,900 | main           | INFO     |          NIFTY EMA ALGO — Upstox  v2.0                        
+2026-04-10 21:04:04,901 | main           | INFO     | ==============================================================
+2026-04-10 21:04:04,929 | main           | INFO     |   MODE: DASHBOARD SERVER  (port 8080)
+2026-04-10 21:04:05,679 | orderbook      | INFO     | Order book DB initialised at D:\software\ALGO_SETUP\data\trades.db
+2026-04-10 21:06:45,517 | main           | INFO     | ==============================================================
+2026-04-10 21:06:45,517 | main           | INFO     |          NIFTY EMA ALGO — Upstox  v2.0                        
+2026-04-10 21:06:45,517 | main           | INFO     | ==============================================================
+2026-04-10 21:06:45,547 | main           | INFO     |   MODE: DASHBOARD SERVER  (port 8080)
+2026-04-10 21:06:46,315 | orderbook      | INFO     | Order book DB initialised at D:\software\ALGO_SETUP\data\trades.db
+2026-04-10 21:18:38,662 | main           | INFO     | ==============================================================
+2026-04-10 21:18:38,662 | main           | INFO     |          NIFTY EMA ALGO — Upstox  v2.0                        
+2026-04-10 21:18:38,663 | main           | INFO     | ==============================================================
+2026-04-10 21:18:38,695 | main           | INFO     |   MODE: DASHBOARD SERVER  (port 8080)
+2026-04-10 21:18:39,656 | orderbook      | INFO     | Order book DB initialised at D:\software\ALGO_SETUP\data\trades.db
+2026-04-10 21:28:57,337 | main           | INFO     | ==============================================================
+2026-04-10 21:28:57,338 | main           | INFO     |          NIFTY EMA ALGO — Upstox  v2.0                        
+2026-04-10 21:28:57,338 | main           | INFO     | ==============================================================
+2026-04-10 21:28:57,368 | main           | INFO     |   MODE: DASHBOARD SERVER  (port 8080)
+2026-04-10 21:28:58,126 | orderbook      | INFO     | Order book DB initialised at D:\software\ALGO_SETUP\data\trades.db
+2026-04-10 21:29:29,428 | auth           | INFO     | Upstox OAuth2 login OK. Token expires ~21:24
+2026-04-10 21:30:01,074 | numexpr.utils  | INFO     | NumExpr defaulting to 12 threads.
+2026-04-10 21:30:01,877 | paper          | INFO     | [PAPER] DB initialised at D:\software\ALGO_SETUP\data\paper_trades.db
+2026-04-10 21:30:01,911 | paper          | INFO     | [PAPER] Starting paper trading loop
+2026-04-10 21:30:01,912 | auth           | INFO     | Scheduled re-login in 40799s at 08:50
+2026-04-10 21:55:54,525 | main           | INFO     | ==============================================================
+2026-04-10 21:55:54,526 | main           | INFO     |          NIFTY EMA ALGO — Upstox  v2.0                        
+2026-04-10 21:55:54,526 | main           | INFO     | ==============================================================
+2026-04-10 21:55:54,558 | main           | INFO     |   MODE: DASHBOARD SERVER  (port 8080)
+2026-04-10 21:55:55,306 | orderbook      | INFO     | Order book DB initialised at D:\software\ALGO_SETUP\data\trades.db
+2026-04-10 21:55:57,219 | dashboard_server | ERROR    | Exception on / [GET]
+Traceback (most recent call last):
+  File "C:\Users\bhadr\AppData\Roaming\Python\Python313\site-packages\flask\app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+  File "C:\Users\bhadr\AppData\Roaming\Python\Python313\site-packages\flask\app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "C:\Users\bhadr\AppData\Roaming\Python\Python313\site-packages\flask_cors\extension.py", line 176, in wrapped_function
+    return cors_after_request(app.make_response(f(*args, **kwargs)))
+                                                ~^^^^^^^^^^^^^^^^^
+  File "C:\Users\bhadr\AppData\Roaming\Python\Python313\site-packages\flask\app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "C:\Users\bhadr\AppData\Roaming\Python\Python313\site-packages\flask\app.py", line 902, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "D:\software\ALGO_SETUP\dashboard_server.py", line 163, in home
+    open(os.path.join(os.path.dirname(__file__), "templates", "index.html")).read()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "D:\anaconda\Lib\encodings\cp1252.py", line 23, in decode
+    return codecs.charmap_decode(input,self.errors,decoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeDecodeError: 'charmap' codec can't decode byte 0x90 in position 10772: character maps to <undefined>
+2026-04-10 21:58:38,671 | main           | INFO     | ==============================================================
+2026-04-10 21:58:38,672 | main           | INFO     |          NIFTY EMA ALGO — Upstox  v2.0                        
+2026-04-10 21:58:38,673 | main           | INFO     | ==============================================================
+2026-04-10 21:58:38,709 | main           | INFO     |   MODE: DASHBOARD SERVER  (port 8080)
+2026-04-10 21:58:39,511 | orderbook      | INFO     | Order book DB initialised at D:\software\ALGO_SETUP\data\trades.db
+2026-04-10 21:58:41,345 | dashboard_server | ERROR    | Exception on / [GET]
+Traceback (most recent call last):
+  File "C:\Users\bhadr\AppData\Roaming\Python\Python313\site-packages\flask\app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+  File "C:\Users\bhadr\AppData\Roaming\Python\Python313\site-packages\flask\app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "C:\Users\bhadr\AppData\Roaming\Python\Python313\site-packages\flask_cors\extension.py", line 176, in wrapped_function
+    return cors_after_request(app.make_response(f(*args, **kwargs)))
+                                                ~^^^^^^^^^^^^^^^^^
+  File "C:\Users\bhadr\AppData\Roaming\Python\Python313\site-packages\flask\app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "C:\Users\bhadr\AppData\Roaming\Python\Python313\site-packages\flask\app.py", line 902, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "D:\software\ALGO_SETUP\dashboard_server.py", line 163, in home
+    open(os.path.join(os.path.dirname(__file__), "templates", "index.html")).read()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "D:\anaconda\Lib\encodings\cp1252.py", line 23, in decode
+    return codecs.charmap_decode(input,self.errors,decoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeDecodeError: 'charmap' codec can't decode byte 0x90 in position 10772: character maps to <undefined>
+2026-04-10 22:01:55,805 | main           | INFO     | ==============================================================
+2026-04-10 22:01:55,806 | main           | INFO     |          NIFTY EMA ALGO — Upstox  v2.0                        
+2026-04-10 22:01:55,806 | main           | INFO     | ==============================================================
+2026-04-10 22:01:55,866 | main           | INFO     |   MODE: DASHBOARD SERVER  (port 8080)
+2026-04-10 22:01:56,684 | orderbook      | INFO     | Order book DB initialised at D:\software\ALGO_SETUP\data\trades.db
+2026-04-10 22:19:26,618 | main           | INFO     | ==============================================================
+2026-04-10 22:19:26,618 | main           | INFO     |          NIFTY EMA ALGO — Upstox  v2.0                        
+2026-04-10 22:19:26,619 | main           | INFO     | ==============================================================
+2026-04-10 22:19:26,646 | main           | INFO     |   MODE: DASHBOARD SERVER  (port 8080)
+2026-04-10 22:19:27,371 | orderbook      | INFO     | Order book DB initialised at D:\software\ALGO_SETUP\data\trades.db
+2026-04-10 22:19:34,148 | dashboard      | ERROR    | Chart candles error: 400 Client Error: Bad Request for url: https://api.upstox.com/v2/historical-candle/intraday/NSE_INDEX%7CNifty%2050/5minute
+2026-04-10 22:19:39,069 | dashboard      | ERROR    | Chart candles error: 400 Client Error: Bad Request for url: https://api.upstox.com/v2/historical-candle/intraday/NSE_INDEX%7CNifty%2050/5minute
+2026-04-10 22:20:06,028 | dashboard      | ERROR    | Chart candles error: 400 Client Error: Bad Request for url: https://api.upstox.com/v2/historical-candle/intraday/NSE_INDEX%7CNifty%2050/5minute
+2026-04-10 22:27:26,714 | main           | INFO     | ==============================================================
+2026-04-10 22:27:26,715 | main           | INFO     |          NIFTY EMA ALGO — Upstox  v2.0                        
+2026-04-10 22:27:26,716 | main           | INFO     | ==============================================================
+2026-04-10 22:27:26,757 | main           | INFO     |   MODE: DASHBOARD SERVER  (port 8080)
+2026-04-10 22:27:27,368 | orderbook      | INFO     | Order book DB initialised at D:\software\ALGO_SETUP\data\trades.db
+2026-04-10 22:27:35,309 | dashboard      | ERROR    | Chart candles error: 400 Client Error: Bad Request for url: https://api.upstox.com/v2/historical-candle/intraday/NSE_INDEX%7CNifty%2050/5minute
+2026-04-10 22:27:40,392 | dashboard      | ERROR    | Chart candles error: 400 Client Error: Bad Request for url: https://api.upstox.com/v2/historical-candle/intraday/NSE_INDEX%7CNifty%2050/5minute
+2026-04-10 22:27:42,244 | dashboard      | ERROR    | Option chain error: Expecting value: line 1 column 1 (char 0)
+2026-04-10 22:27:44,962 | dashboard      | ERROR    | Option chain error: Expecting value: line 1 column 1 (char 0)
+2026-04-10 22:34:02,194 | main           | INFO     | ==============================================================
+2026-04-10 22:34:02,195 | main           | INFO     |          NIFTY EMA ALGO — Upstox  v2.0                        
+2026-04-10 22:34:02,195 | main           | INFO     | ==============================================================
+2026-04-10 22:34:02,223 | main           | INFO     |   MODE: DASHBOARD SERVER  (port 8080)
+2026-04-10 22:34:02,912 | orderbook      | INFO     | Order book DB initialised at D:\software\ALGO_SETUP\data\trades.db
+2026-04-10 22:34:08,766 | dashboard      | ERROR    | Chart candles error: 400 Client Error: Bad Request for url: https://api.upstox.com/v2/historical-candle/intraday/NSE_INDEX%7CNifty%2050/5minute
+2026-04-10 22:34:10,161 | dashboard      | ERROR    | Option chain error: Expecting value: line 1 column 1 (char 0)
+2026-04-10 22:34:45,861 | dashboard      | ERROR    | Chart candles error: 400 Client Error: Bad Request for url: https://api.upstox.com/v2/historical-candle/intraday/NSE_INDEX%7CNifty%2050/5minute
+2026-04-10 22:50:59,780 | main           | INFO     | ==============================================================
+2026-04-10 22:50:59,780 | main           | INFO     |          NIFTY EMA ALGO — Upstox  v2.0                        
+2026-04-10 22:50:59,781 | main           | INFO     | ==============================================================
+2026-04-10 22:50:59,811 | main           | INFO     |   MODE: DASHBOARD SERVER  (port 8080)
+2026-04-10 22:51:00,598 | orderbook      | INFO     | Order book DB initialised at D:\software\ALGO_SETUP\data\trades.db
+2026-04-10 22:51:09,218 | dashboard      | ERROR    | Upstox chart API error 400: {"status":"error","errors":[{"errorCode":"UDAPI1020","message":"Interval accepts one of (1minute,30minute,day,week,month)","propertyPath":"getHistoricalCandleData.interval","invalidValue":"5minute","error_code":"UDAPI1020","property_path":"getHistoricalCandleData.interval","invalid_value":"5minute"}
+2026-04-10 22:51:12,958 | dashboard      | ERROR    | Option chain error: Expecting value: line 1 column 1 (char 0)
+2026-04-10 22:51:40,750 | dashboard      | ERROR    | Option chain error: Expecting value: line 1 column 1 (char 0)
+2026-04-10 22:51:47,704 | dashboard      | ERROR    | Upstox chart API error 400: {"status":"error","errors":[{"errorCode":"UDAPI1020","message":"Interval accepts one of (1minute,30minute,day,week,month)","propertyPath":"getHistoricalCandleData.interval","invalidValue":"5minute","error_code":"UDAPI1020","property_path":"getHistoricalCandleData.interval","invalid_value":"5minute"}
+2026-04-10 23:18:45,636 | main           | INFO     | ==============================================================
+2026-04-10 23:18:45,637 | main           | INFO     |          NIFTY EMA ALGO — Upstox  v2.0                        
+2026-04-10 23:18:45,637 | main           | INFO     | ==============================================================
+2026-04-10 23:18:45,668 | main           | INFO     |   MODE: DASHBOARD SERVER  (port 8080)
+2026-04-10 23:18:46,560 | orderbook      | INFO     | Order book DB initialised at D:\software\ALGO_SETUP\data\trades.db
+2026-04-10 23:19:02,673 | dashboard      | ERROR    | Option chain error: Expecting value: line 1 column 1 (char 0)
+2026-04-10 23:19:22,742 | dashboard      | ERROR    | Option chain error: Expecting value: line 1 column 1 (char 0)
+2026-04-10 23:25:11,560 | main           | INFO     | ==============================================================
+2026-04-10 23:25:11,561 | main           | INFO     |          NIFTY EMA ALGO — Upstox  v2.0                        
+2026-04-10 23:25:11,561 | main           | INFO     | ==============================================================
+2026-04-10 23:25:11,595 | main           | INFO     |   MODE: DASHBOARD SERVER  (port 8080)
+2026-04-10 23:25:12,429 | orderbook      | INFO     | Order book DB initialised at D:\software\ALGO_SETUP\data\trades.db
+2026-04-10 23:25:31,179 | dashboard      | ERROR    | Option chain error: Expecting value: line 1 column 1 (char 0)
+2026-04-10 23:25:34,569 | dashboard      | ERROR    | Option chain error: Expecting value: line 1 column 1 (char 0)
+2026-04-10 23:43:33,842 | main           | INFO     | ==============================================================
+2026-04-10 23:43:33,843 | main           | INFO     |          NIFTY EMA ALGO — Upstox  v2.0                        
+2026-04-10 23:43:33,843 | main           | INFO     | ==============================================================
+2026-04-10 23:43:33,872 | main           | INFO     |   MODE: DASHBOARD SERVER  (port 8080)
+2026-04-10 23:43:34,698 | orderbook      | INFO     | Order book DB initialised at D:\software\ALGO_SETUP\data\trades.db
+2026-04-10 23:43:41,021 | dashboard      | ERROR    | Upstox chart API error 400: {"status":"error","errors":[{"errorCode":"UDAPI100011","message":"Invalid Instrument key","propertyPath":null,"invalidValue":null,"error_code":"UDAPI100011","property_path":null,"invalid_value":null}]}
+2026-04-10 23:43:46,414 | dashboard      | ERROR    | Upstox chart API error 400: {"status":"error","errors":[{"errorCode":"UDAPI100011","message":"Invalid Instrument key","propertyPath":null,"invalidValue":null,"error_code":"UDAPI100011","property_path":null,"invalid_value":null}]}
+2026-04-10 23:43:48,894 | dashboard      | ERROR    | Option chain error: Expecting value: line 1 column 1 (char 0)
+2026-04-10 23:43:52,095 | dashboard      | ERROR    | Option chain error: Expecting value: line 1 column 1 (char 0)
+2026-04-10 23:43:53,624 | dashboard      | ERROR    | Upstox chart API error 400: {"status":"error","errors":[{"errorCode":"UDAPI100011","message":"Invalid Instrument key","propertyPath":null,"invalidValue":null,"error_code":"UDAPI100011","property_path":null,"invalid_value":null}]}
+2026-04-10 23:57:15,099 | main           | INFO     | ==============================================================
+2026-04-10 23:57:15,100 | main           | INFO     |          NIFTY EMA ALGO — Upstox  v2.0                        
+2026-04-10 23:57:15,100 | main           | INFO     | ==============================================================
+2026-04-10 23:57:15,127 | main           | INFO     |   MODE: DASHBOARD SERVER  (port 8080)
+2026-04-10 23:57:15,907 | orderbook      | INFO     | Order book DB initialised at D:\software\ALGO_SETUP\data\trades.db
+2026-04-10 23:57:22,591 | dashboard      | ERROR    | Instrument fetch failed: <?xml version="1.0" encoding="UTF-8"?>
+<Error><Code>AccessDenied</Code><Message>Access Denied</Message></Error>
+2026-04-10 23:57:23,311 | dashboard      | WARNING  | get_spot_ltp() failed (option chain): list index out of range — LTP unavailable
+2026-04-10 23:57:25,224 | dashboard      | ERROR    | Upstox chart API error 400: {"status":"error","errors":[{"errorCode":"UDAPI100011","message":"Invalid Instrument key","propertyPath":null,"invalidValue":null,"error_code":"UDAPI100011","property_path":null,"invalid_value":null}]}
+2026-04-10 23:57:37,711 | dashboard      | ERROR    | Upstox chart API error 400: {"status":"error","errors":[{"errorCode":"UDAPI100011","message":"Invalid Instrument key","propertyPath":null,"invalidValue":null,"error_code":"UDAPI100011","property_path":null,"invalid_value":null}]}
+2026-04-10 23:58:28,289 | dashboard      | INFO     | Backtest using strategy from mode: live
+2026-04-10 23:58:47,835 | dashboard      | ERROR    | Instrument fetch failed: <?xml version="1.0" encoding="UTF-8"?>
+<Error><Code>AccessDenied</Code><Message>Access Denied</Message></Error>
+2026-04-10 23:58:48,416 | dashboard      | WARNING  | get_spot_ltp() failed (option chain): list index out of range — LTP unavailable
+2026-04-10 23:58:50,572 | dashboard      | ERROR    | Upstox chart API error 400: {"status":"error","errors":[{"errorCode":"UDAPI100011","message":"Invalid Instrument key","propertyPath":null,"invalidValue":null,"error_code":"UDAPI100011","property_path":null,"invalid_value":null}]}
+2026-04-11 00:00:04,028 | risk           | INFO     | New trading day — resetting risk state

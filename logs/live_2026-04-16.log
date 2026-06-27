@@ -1,0 +1,261 @@
+# -*- coding: utf-8 -*-
+"""
+EXECUTION MODULE v2.0 — Upstox Order Placement via API Wrapper
+==============================================================
+Changes from v1:
+  - All HTTP calls go through API wrapper (auth.API) — auto-retries on 401
+  - auth_headers() still imported for backward compat but API wrapper is used
+  - Strategy logic UNCHANGED, order structure UNCHANGED
+
+Original features preserved:
+  - Market orders only
+  - Builds Upstox instrument keys for NFO options
+  - Places CE + PE legs, logs to order book
+  - LTP fetch for live prices
+  - Telegram notifications
+"""
+
+import logging, time, uuid, requests
+from datetime import datetime
+
+from config import (
+    UPSTOX_BASE, EXCHANGE, OPTION_EXCHANGE,
+    LOT_SIZE, ORDER_TYPE, ORDER_PRODUCT, ORDER_VALIDITY, ORDER_TAG,
+    UNDERLYING, TELEGRAM_BOT_TOKEN, TELEGRAM_CHAT_ID,
+)
+from auth import auth_headers, API          # ← API is the new wrapper
+from order_book import insert_order, update_order_status, open_trade, close_trade
+
+log = logging.getLogger("execution")
+
+# ─── Instrument key builder ───────────────────────────────────────────────────
+def nfo_instrument_key(strike: int, option_type: str, expiry_str: str) -> str:
+    """
+    Build Upstox NFO instrument key.
+    Format: NFO_OPT|NIFTY|DDMMMYYYY|STRIKE|CE/PE
+    Example: NFO_OPT|NIFTY|27MAR2025|22000|CE
+    """
+    return f"NFO_OPT|{UNDERLYING}|{expiry_str.upper()}|{strike}|{option_type}"
+
+def trading_symbol(strike: int, option_type: str, expiry_str: str) -> str:
+    """Human-readable symbol for display."""
+    return f"{UNDERLYING}{expiry_str.upper()}{strike}{option_type}"
+
+# ─── LTP fetch (via API wrapper — auto-retries on 401) ───────────────────────
+def get_ltp(instrument_key: str) -> float:
+    """Fetch last traded price from Upstox market quotes API."""
+    data = API.get("/market-quote/ltp", params={"instrument_key": instrument_key})
+    quotes = data.get("data", {})
+    key    = list(quotes.keys())[0]
+    return float(quotes[key]["last_price"])
+
+def get_spot_ltp() -> float:
+    """Fetch NIFTY spot LTP."""
+    from config import INDEX_TOKEN
+    data   = API.get("/market-quote/ltp", params={"instrument_key": INDEX_TOKEN})
+    quotes = data.get("data", {})
+    key    = list(quotes.keys())[0]
+    return float(quotes[key]["last_price"])
+
+# ─── Single order ─────────────────────────────────────────────────────────────
+def place_single_order(
+    instrument_key: str,
+    symbol:         str,
+    strike:         int,
+    option_type:    str,
+    transaction:    str,   # BUY / SELL
+    quantity:       int,
+    trade_ref:      str,
+) -> dict:
+    """Place one market order on Upstox via API wrapper. Returns broker response."""
+    payload = {
+        "quantity":           quantity,
+        "product":            ORDER_PRODUCT,
+        "validity":           ORDER_VALIDITY,
+        "price":              0,
+        "tag":                ORDER_TAG,
+        "instrument_token":   instrument_key,
+        "order_type":         ORDER_TYPE,
+        "transaction_type":   transaction,
+        "disclosed_quantity": 0,
+        "trigger_price":      0,
+        "is_amo":             False,
+    }
+
+    data     = API.post("/order/place", json=payload)
+    order_id = data.get("data", {}).get("order_id", str(uuid.uuid4()))
+
+    insert_order(
+        order_id=order_id, trade_ref=trade_ref,
+        symbol=symbol, exchange=OPTION_EXCHANGE,
+        strike=strike, option_type=option_type,
+        transaction=transaction, quantity=quantity,
+        order_type=ORDER_TYPE, price=0,
+        status="OPEN", tag=ORDER_TAG, raw=data,
+    )
+
+    log.info("Order placed: %s %s %s × %d | order_id=%s",
+             transaction, option_type, symbol, quantity, order_id)
+    return {"order_id": order_id, "symbol": symbol,
+            "instrument_key": instrument_key, "raw": data}
+
+# ─── Order status poll ────────────────────────────────────────────────────────
+def poll_order_status(order_id: str, max_wait: int = 30) -> str:
+    """Poll Upstox order history until COMPLETE / REJECTED."""
+    start = time.time()
+    while time.time() - start < max_wait:
+        try:
+            data   = API.get("/order/history", params={"order_id": order_id})
+            orders = data.get("data", [])
+            if orders:
+                status    = orders[-1].get("status", "UNKNOWN").upper()
+                avg_price = float(orders[-1].get("average_price", 0))
+                if status in ("COMPLETE", "REJECTED", "CANCELLED"):
+                    update_order_status(order_id, status, avg_price)
+                    return status
+        except Exception as e:
+            log.warning("Poll error for %s: %s", order_id, e)
+        time.sleep(1)
+    update_order_status(order_id, "TIMEOUT")
+    return "TIMEOUT"
+
+# ─── Entry ────────────────────────────────────────────────────────────────────
+def enter_trade(
+    trade_type:  str,     # "BUY" or "SELL"
+    strike:      int,
+    expiry_str:  str,     # e.g. "27MAR2025"
+    ce_ltp:      float,
+    pe_ltp:      float,
+    margin:      float,
+    ema_signal:  str,
+) -> dict:
+    """
+    Place CE+PE legs for a straddle entry.
+    BUY  → long CE  + short PE
+    SELL → short CE + long PE
+    """
+    if trade_type == "BUY":
+        ce_side, pe_side = "BUY", "SELL"
+    else:
+        ce_side, pe_side = "SELL", "BUY"
+
+    trade_ref   = f"T{datetime.now().strftime('%Y%m%d%H%M%S')}"
+    ce_key      = nfo_instrument_key(strike, "CE", expiry_str)
+    pe_key      = nfo_instrument_key(strike, "PE", expiry_str)
+    ce_sym      = trading_symbol(strike, "CE", expiry_str)
+    pe_sym      = trading_symbol(strike, "PE", expiry_str)
+
+    ce_order = place_single_order(ce_key, ce_sym, strike, "CE", ce_side, LOT_SIZE, trade_ref)
+    pe_order = place_single_order(pe_key, pe_sym, strike, "PE", pe_side, LOT_SIZE, trade_ref)
+
+    # Poll both legs
+    ce_status = poll_order_status(ce_order["order_id"])
+    pe_status = poll_order_status(pe_order["order_id"])
+
+    if ce_status != "COMPLETE" or pe_status != "COMPLETE":
+        log.error("Entry leg(s) not completed: CE=%s PE=%s", ce_status, pe_status)
+        notify(f"⚠️ Entry order issue: CE={ce_status} PE={pe_status}")
+
+    open_trade(
+        trade_ref=trade_ref, trade_type=trade_type,
+        entry_time=datetime.now(), expiry=expiry_str,
+        strike=strike, ce_entry=ce_ltp, pe_entry=pe_ltp,
+        lots=1, lot_size=LOT_SIZE, margin=margin, ema_signal=ema_signal,
+    )
+
+    notify(
+        f"📥 *{trade_type} ENTRY*\n"
+        f"Ref: `{trade_ref}`\n"
+        f"Strike: {strike} | Expiry: {expiry_str}\n"
+        f"CE: {ce_sym} @ ₹{ce_ltp:.2f}\n"
+        f"PE: {pe_sym} @ ₹{pe_ltp:.2f}\n"
+        f"Margin: ₹{margin:,.0f}"
+    )
+
+    return {
+        "trade_ref":   trade_ref,
+        "trade_type":  trade_type,
+        "strike":      strike,
+        "expiry_str":  expiry_str,
+        "ce_key":      ce_key,
+        "pe_key":      pe_key,
+        "ce_symbol":   ce_sym,
+        "pe_symbol":   pe_sym,
+        "ce_entry":    ce_ltp,
+        "pe_entry":    pe_ltp,
+        "margin":      margin,
+        "ema_signal":  ema_signal,
+    }
+
+# ─── Exit ─────────────────────────────────────────────────────────────────────
+def exit_trade_orders(
+    open_position: dict,
+    reason:        str,
+) -> dict:
+    """Square off all legs of an open straddle position."""
+    trade_type = open_position["trade_type"]
+    if trade_type == "BUY":
+        ce_side, pe_side = "SELL", "BUY"
+    else:
+        ce_side, pe_side = "BUY", "SELL"
+
+    trade_ref = open_position["trade_ref"]
+
+    # Fetch exit LTPs
+    ce_ltp = get_ltp(open_position["ce_key"])
+    pe_ltp = get_ltp(open_position["pe_key"])
+
+    ce_order = place_single_order(
+        open_position["ce_key"], open_position["ce_symbol"],
+        open_position["strike"], "CE", ce_side, LOT_SIZE, trade_ref + "_EXIT"
+    )
+    pe_order = place_single_order(
+        open_position["pe_key"], open_position["pe_symbol"],
+        open_position["strike"], "PE", pe_side, LOT_SIZE, trade_ref + "_EXIT"
+    )
+
+    poll_order_status(ce_order["order_id"])
+    poll_order_status(pe_order["order_id"])
+
+    # PnL
+    if trade_type == "BUY":
+        pnl_pts = (ce_ltp - open_position["ce_entry"]) - (pe_ltp - open_position["pe_entry"])
+    else:
+        pnl_pts = -(ce_ltp - open_position["ce_entry"]) + (pe_ltp - open_position["pe_entry"])
+
+    pnl_inr = pnl_pts * LOT_SIZE
+    pnl_pct = pnl_pts / (open_position["ce_entry"] + open_position["pe_entry"]) * 100
+    rom_pct = (pnl_inr / open_position["margin"]) * 100
+
+    close_trade(
+        trade_ref=trade_ref, exit_time=datetime.now(),
+        ce_exit=ce_ltp, pe_exit=pe_ltp,
+        pnl_points=pnl_pts, pnl_inr=pnl_inr,
+        pnl_pct=pnl_pct, rom_pct=rom_pct, exit_reason=reason,
+    )
+
+    notify(
+        f"📤 *{trade_type} EXIT* — _{reason}_\n"
+        f"Ref: `{trade_ref}`\n"
+        f"CE exit: ₹{ce_ltp:.2f} | PE exit: ₹{pe_ltp:.2f}\n"
+        f"PnL: ₹{pnl_inr:+.2f} ({pnl_pct:+.2f}%)"
+    )
+
+    return {
+        "ce_exit": ce_ltp, "pe_exit": pe_ltp,
+        "pnl_inr": pnl_inr, "pnl_pct": pnl_pct,
+        "rom_pct": rom_pct,
+    }
+
+# ─── Telegram ─────────────────────────────────────────────────────────────────
+def notify(msg: str):
+    if not TELEGRAM_BOT_TOKEN or not TELEGRAM_CHAT_ID:
+        return
+    try:
+        requests.post(
+            f"https://api.telegram.org/bot{TELEGRAM_BOT_TOKEN}/sendMessage",
+            json={"chat_id": TELEGRAM_CHAT_ID, "text": msg, "parse_mode": "Markdown"},
+            timeout=5,
+        )
+    except Exception as e:
+        log.debug("Telegram error: %s", e)

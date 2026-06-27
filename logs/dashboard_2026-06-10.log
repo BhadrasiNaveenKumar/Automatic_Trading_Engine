@@ -1,0 +1,84 @@
+2026-06-10 22:38:05,451 | main           | INFO     | ==============================================================
+2026-06-10 22:38:05,452 | main           | INFO     |          NIFTY EMA ALGO � Upstox  v3.0                        
+2026-06-10 22:38:05,452 | main           | INFO     | ==============================================================
+2026-06-10 22:38:05,453 | main           | INFO     | -----------------------------------------------------------------
+2026-06-10 22:38:05,454 | main           | INFO     |   MODE: DASHBOARD SERVER  (port 8080)
+2026-06-10 22:38:05,454 | main           | INFO     | -----------------------------------------------------------------
+2026-06-10 22:38:05,739 | orderbook      | INFO     | Order book DB initialised at D:\software\ALGO_SETUP\data\trades.db
+2026-06-10 22:38:06,049 | main           | INFO     | [Dashboard] No valid token — running automated login ...
+2026-06-10 22:38:06,055 | main           | INFO     | [Dashboard] Flask starting on port 8080 ...
+2026-06-10 22:38:06,852 | auth           | INFO     | [Auth] Secondary callback server listening on port 5001
+2026-06-10 22:38:06,852 | auth           | INFO     | [AutoLogin] Starting headless Selenium login
+2026-06-10 22:38:06,853 | auth           | INFO     | [AutoLogin] Auth URL: https://api.upstox.com/v2/login/authorization/dialog?response_type=code&client_id=df32cd53-b7bb-4537-96e5-bda6ac322aba&redirect_uri=http://localhost:8080/callback
+2026-06-10 22:38:06,853 | auth           | INFO     | [AutoLogin] Expecting redirect to: http://localhost:8080/callback
+2026-06-10 22:38:07,214 | WDM            | INFO     | ====== WebDriver manager ======
+2026-06-10 22:38:10,577 | WDM            | INFO     | Get LATEST chromedriver version for google-chrome
+2026-06-10 22:38:11,466 | WDM            | INFO     | Get LATEST chromedriver version for google-chrome
+2026-06-10 22:38:12,186 | WDM            | INFO     | Get LATEST chromedriver version for google-chrome
+2026-06-10 22:38:13,874 | WDM            | INFO     | WebDriver version 149.0.7827.55 selected
+2026-06-10 22:38:13,892 | WDM            | INFO     | Modern chrome version https://storage.googleapis.com/chrome-for-testing-public/149.0.7827.55/win32/chromedriver-win32.zip
+2026-06-10 22:38:13,893 | WDM            | INFO     | About to download new driver from https://storage.googleapis.com/chrome-for-testing-public/149.0.7827.55/win32/chromedriver-win32.zip
+2026-06-10 22:38:14,727 | WDM            | INFO     | Driver downloading response is 200
+2026-06-10 22:38:17,631 | WDM            | INFO     | Get LATEST chromedriver version for google-chrome
+2026-06-10 22:38:18,602 | WDM            | INFO     | Driver has been saved in cache [C:\Users\bhadr\.wdm\drivers\chromedriver\win64\149.0.7827.55]
+2026-06-10 22:38:21,401 | auth           | INFO     | [AutoLogin] Browser opened — navigating to Upstox login…
+2026-06-10 22:38:24,180 | dashboard      | INFO     | [Strategy] ema_straddle active=False
+2026-06-10 22:38:24,840 | auth           | INFO     | [AutoLogin] Step 1 — entering mobile number
+2026-06-10 22:38:25,451 | auth           | INFO     | [AutoLogin] Mobile entered
+2026-06-10 22:38:25,824 | auth           | INFO     | [AutoLogin] Clicked Get OTP button
+2026-06-10 22:38:27,326 | auth           | INFO     | [AutoLogin] Step 2 — waiting for TOTP field
+2026-06-10 22:38:27,345 | auth           | INFO     | [AutoLogin] TOTP window expires in 3s — waiting for fresh window
+2026-06-10 22:38:31,347 | auth           | INFO     | [AutoLogin] TOTP generated (29s remaining in window)
+2026-06-10 22:38:31,779 | auth           | INFO     | [AutoLogin] TOTP entered: 294081
+2026-06-10 22:38:31,863 | dashboard      | INFO     | [Strategy] st_ema active=True
+2026-06-10 22:38:32,481 | auth           | INFO     | [AutoLogin] TOTP submitted
+2026-06-10 22:38:33,982 | auth           | INFO     | [AutoLogin] Step 3 — entering PIN
+2026-06-10 22:38:34,024 | dashboard      | INFO     | [Strategy] st_ema active=False
+2026-06-10 22:38:34,445 | auth           | INFO     | [AutoLogin] PIN entered
+2026-06-10 22:38:39,179 | auth           | CRITICAL | [TokenManager] [ALERT] AUTH FAILURE: [TokenManager] No valid token — cannot build auth headers
+2026-06-10 22:38:39,180 | auth           | CRITICAL | [FailSafe] TRIGGERED: [TokenManager] No valid token — cannot build auth headers
+2026-06-10 22:38:41,230 | risk           | WARNING  | [Funds] Fetch error from /v3/user/get-funds-and-margin: [TokenManager] No valid token — cannot build auth headers
+2026-06-10 22:38:41,231 | auth           | CRITICAL | [TokenManager] [ALERT] AUTH FAILURE: [TokenManager] No valid token — cannot build auth headers
+2026-06-10 22:38:41,231 | risk           | WARNING  | [Funds] Fetch error from /user/get-funds-and-margin: [TokenManager] No valid token — cannot build auth headers
+2026-06-10 22:38:41,232 | auth           | CRITICAL | [TokenManager] [ALERT] AUTH FAILURE: [TokenManager] No valid token — cannot build auth headers
+2026-06-10 22:38:41,232 | risk           | WARNING  | [Funds] Fetch error from /v3/user/get-funds-and-margin: [TokenManager] No valid token — cannot build auth headers
+2026-06-10 22:38:41,233 | auth           | CRITICAL | [TokenManager] [ALERT] AUTH FAILURE: [TokenManager] No valid token — cannot build auth headers
+2026-06-10 22:38:41,233 | risk           | WARNING  | [Funds] Fetch error from /user/get-funds-and-margin: [TokenManager] No valid token — cannot build auth headers
+2026-06-10 22:38:55,901 | auth           | CRITICAL | [TokenManager] [ALERT] AUTH FAILURE: [TokenManager] No valid token — cannot build auth headers
+2026-06-10 22:38:55,902 | risk           | WARNING  | [Funds] Fetch error from /v3/user/get-funds-and-margin: [TokenManager] No valid token — cannot build auth headers
+2026-06-10 22:38:55,903 | auth           | CRITICAL | [TokenManager] [ALERT] AUTH FAILURE: [TokenManager] No valid token — cannot build auth headers
+2026-06-10 22:38:55,904 | risk           | WARNING  | [Funds] Fetch error from /user/get-funds-and-margin: [TokenManager] No valid token — cannot build auth headers
+2026-06-10 22:38:55,905 | auth           | CRITICAL | [TokenManager] [ALERT] AUTH FAILURE: [TokenManager] No valid token — cannot build auth headers
+2026-06-10 22:38:55,906 | risk           | WARNING  | [Funds] Fetch error from /v3/user/get-funds-and-margin: [TokenManager] No valid token — cannot build auth headers
+2026-06-10 22:38:55,907 | auth           | CRITICAL | [TokenManager] [ALERT] AUTH FAILURE: [TokenManager] No valid token — cannot build auth headers
+2026-06-10 22:38:55,907 | risk           | WARNING  | [Funds] Fetch error from /user/get-funds-and-margin: [TokenManager] No valid token — cannot build auth headers
+2026-06-10 22:39:40,341 | auth           | INFO     | [AutoLogin] PIN submitted — waiting for OAuth2 redirect…
+2026-06-10 22:39:42,749 | auth           | INFO     | [TokenManager] OK Token stored. Expires 23:45:00
+2026-06-10 22:39:42,749 | auth           | INFO     | [FailSafe] Reset OK
+2026-06-10 22:39:42,749 | auth           | INFO     | [Auth] RISK.halted cleared after successful re-login
+2026-06-10 22:39:42,752 | auth           | INFO     | Upstox OAuth2 login OK. Token expires ~23:45
+2026-06-10 22:39:44,991 | auth           | INFO     | [AutoLogin] Token already stored by dashboard /callback — login complete
+2026-06-10 22:39:48,207 | auth           | INFO     | [AutoLogin] OK Token was stored by /callback route — skipping exchange_code()
+2026-06-10 22:39:48,208 | auth           | INFO     | [AutoLogin] OK Automated login complete. Token expires ~23:45
+2026-06-10 22:39:48,554 | numexpr.utils  | INFO     | NumExpr defaulting to 12 threads.
+2026-06-10 22:39:52,262 | all_charts     | INFO     | [charts] historical: 1875 raw 1-min candles
+2026-06-10 22:39:52,270 | all_charts     | INFO     | [charts] using 2026-06-09 — 375 candles
+2026-06-10 22:39:58,102 | main           | INFO     | [Dashboard] Automated login OK
+2026-06-10 22:39:58,104 | auth           | INFO     | [Scheduler] Automated re-login in 36602s (08:50)
+2026-06-10 22:39:58,104 | auth           | INFO     | [Scheduler] Daily automated re-login scheduled at 08:50
+2026-06-10 22:39:58,106 | auth           | INFO     | [ProactiveRefresh] Started — refreshes at -15min before expiry
+2026-06-10 22:39:58,106 | auth           | INFO     | [ProactiveRefresh] Thread started
+2026-06-10 22:39:58,315 | risk           | INFO     | [Funds] Initial fetch: available_margin=Rs-708
+2026-06-10 22:39:58,316 | risk           | INFO     | [Funds] Background refresh thread started (every 30s)
+2026-06-10 22:39:58,317 | risk           | INFO     | [Funds] Background margin refresh thread started
+2026-06-10 22:39:58,545 | candle_engine  | INFO     | [CandleEngine] [Warmup] Historical seed: 375 prior-day 5-min bars
+2026-06-10 22:39:58,748 | candle_engine  | INFO     | [CandleEngine] [Warmup] Fetched 375 intraday 1-min bars (up to 15:29)
+2026-06-10 22:39:58,791 | candle_engine  | INFO     | [CandleEngine] [Warmup] Today completed 5-min bars: 75 | current window starts: N/A
+2026-06-10 22:39:58,791 | candle_engine  | INFO     | [CandleEngine] [Warmup] EMA buffer loaded: 200 5-min closes total
+2026-06-10 22:39:58,792 | candle_engine  | INFO     | [CandleEngine] [Warmup] Complete: 200 5-min closes | market=False | partial_bars=0
+2026-06-10 22:39:58,793 | main           | INFO     | CandleEngine warmup complete: 200 5-min closes loaded
+2026-06-10 22:39:58,794 | candle_engine  | INFO     | [CandleEngine] Boundary thread started
+2026-06-10 22:39:58,794 | candle_engine  | INFO     | [CandleEngine] Started (boundary thread running)
+2026-06-10 22:39:58,795 | live           | INFO     | [WS-Tick] Thread started (SDK mode)
+2026-06-10 22:39:58,795 | main           | INFO     | [Dashboard] WS tick thread started (SDK - MarketDataStreamerV3)
+2026-06-10 22:39:58,797 | main           | INFO     | [Dashboard] Full initialisation complete — algo is live

@@ -1,0 +1,121 @@
+2026-05-06 08:08:17,171 | main           | INFO     | ==============================================================
+2026-05-06 08:08:17,172 | main           | INFO     |          NIFTY EMA ALGO — Upstox  v3.0                        
+2026-05-06 08:08:17,172 | main           | INFO     | ==============================================================
+2026-05-06 08:08:17,173 | main           | INFO     | -----------------------------------------------------------------
+2026-05-06 08:08:17,173 | main           | INFO     |   MODE: DASHBOARD SERVER  (port 8080)
+2026-05-06 08:08:17,174 | main           | INFO     | -----------------------------------------------------------------
+2026-05-06 08:08:17,333 | orderbook      | INFO     | Order book DB initialised at D:\software\ALGO_SETUP\data\trades.db
+2026-05-06 08:08:20,672 | auth           | CRITICAL | [TokenManager] [ALERT] AUTH FAILURE: [TokenManager] No valid token — cannot build auth headers
+2026-05-06 08:08:20,673 | auth           | CRITICAL | [FailSafe] TRIGGERED: [TokenManager] No valid token — cannot build auth headers
+2026-05-06 08:08:22,065 | risk           | WARNING  | [Funds] Fetch error from /v3/user/get-funds-and-margin: [TokenManager] No valid token — cannot build auth headers
+2026-05-06 08:08:22,066 | auth           | CRITICAL | [TokenManager] [ALERT] AUTH FAILURE: [TokenManager] No valid token — cannot build auth headers
+2026-05-06 08:08:22,066 | risk           | WARNING  | [Funds] Fetch error from /user/get-funds-and-margin: [TokenManager] No valid token — cannot build auth headers
+2026-05-06 08:08:55,667 | auth           | INFO     | [TokenManager] OK Token stored. Expires 23:45:00
+2026-05-06 08:08:55,695 | auth           | INFO     | [FailSafe] Reset OK
+2026-05-06 08:08:55,698 | auth           | INFO     | [Auth] RISK.halted cleared after successful re-login
+2026-05-06 08:08:55,699 | auth           | INFO     | Upstox OAuth2 login OK. Token expires ~23:45
+2026-05-06 08:09:14,349 | dashboard      | INFO     | NIFTY expiries — this-month weeklies: ['2026-05-12', '2026-05-19'] | nearest monthly: 2026-05-26
+2026-05-06 08:09:14,349 | dashboard      | INFO     | NIFTY expiries fetched from API: ['2026-05-12', '2026-05-19', '2026-05-26']
+2026-05-06 08:09:15,581 | dashboard      | INFO     | [WS-OC] WebSocket option chain thread started
+2026-05-06 08:09:15,581 | dashboard      | INFO     | [WS-OC] Thread started for expiry=2026-05-12
+2026-05-06 18:53:33,093 | main           | INFO     | ==============================================================
+2026-05-06 18:53:33,094 | main           | INFO     |          NIFTY EMA ALGO — Upstox  v3.0                        
+2026-05-06 18:53:33,094 | main           | INFO     | ==============================================================
+2026-05-06 18:53:33,095 | main           | INFO     | -----------------------------------------------------------------
+2026-05-06 18:53:33,095 | main           | INFO     |   MODE: DASHBOARD SERVER  (port 8080)
+2026-05-06 18:53:33,096 | main           | INFO     | -----------------------------------------------------------------
+2026-05-06 18:53:33,157 | orderbook      | INFO     | Order book DB initialised at D:\software\ALGO_SETUP\data\trades.db
+2026-05-06 18:53:37,321 | auth           | WARNING  | [APIWrapper] 401 received — attempting token refresh
+2026-05-06 18:53:37,391 | risk           | WARNING  | [Funds] HTTP 401 from /v3/user/get-funds-and-margin
+2026-05-06 18:53:37,529 | auth           | WARNING  | [APIWrapper] 401 received — attempting token refresh
+2026-05-06 18:53:37,616 | risk           | WARNING  | [Funds] HTTP 401 from /user/get-funds-and-margin
+2026-05-06 18:53:52,229 | auth           | WARNING  | [APIWrapper] 401 received — attempting token refresh
+2026-05-06 18:53:52,355 | risk           | WARNING  | [Funds] HTTP 401 from /v3/user/get-funds-and-margin
+2026-05-06 18:53:53,742 | auth           | WARNING  | [APIWrapper] 401 received — attempting token refresh
+2026-05-06 18:53:53,903 | risk           | WARNING  | [Funds] HTTP 401 from /user/get-funds-and-margin
+2026-05-06 18:53:58,680 | auth           | WARNING  | [APIWrapper] 401 received — attempting token refresh
+2026-05-06 18:53:58,851 | risk           | WARNING  | [Funds] HTTP 401 from /v3/user/get-funds-and-margin
+2026-05-06 18:53:59,032 | auth           | WARNING  | [APIWrapper] 401 received — attempting token refresh
+2026-05-06 18:53:59,105 | risk           | WARNING  | [Funds] HTTP 401 from /user/get-funds-and-margin
+2026-05-06 18:53:59,182 | auth           | WARNING  | [APIWrapper] 401 received — attempting token refresh
+2026-05-06 18:53:59,395 | risk           | WARNING  | [Funds] HTTP 401 from /v3/user/get-funds-and-margin
+2026-05-06 18:53:59,608 | auth           | WARNING  | [APIWrapper] 401 received — attempting token refresh
+2026-05-06 18:53:59,845 | risk           | WARNING  | [Funds] HTTP 401 from /user/get-funds-and-margin
+2026-05-06 18:54:06,780 | auth           | WARNING  | [APIWrapper] 401 received — attempting token refresh
+2026-05-06 18:54:07,007 | risk           | WARNING  | [Funds] HTTP 401 from /v3/user/get-funds-and-margin
+2026-05-06 18:54:07,083 | auth           | WARNING  | [APIWrapper] 401 received — attempting token refresh
+2026-05-06 18:54:07,192 | risk           | WARNING  | [Funds] HTTP 401 from /user/get-funds-and-margin
+2026-05-06 18:54:15,941 | auth           | INFO     | [TokenManager] Token cleared
+2026-05-06 18:57:03,849 | main           | INFO     | ==============================================================
+2026-05-06 18:57:03,850 | main           | INFO     |          NIFTY EMA ALGO — Upstox  v3.0                        
+2026-05-06 18:57:03,850 | main           | INFO     | ==============================================================
+2026-05-06 18:57:03,850 | main           | INFO     | -----------------------------------------------------------------
+2026-05-06 18:57:03,851 | main           | INFO     |   MODE: DASHBOARD SERVER  (port 8080)
+2026-05-06 18:57:03,851 | main           | INFO     | -----------------------------------------------------------------
+2026-05-06 18:57:03,880 | orderbook      | INFO     | Order book DB initialised at D:\software\ALGO_SETUP\data\trades.db
+2026-05-06 18:57:07,122 | auth           | CRITICAL | [TokenManager] [ALERT] AUTH FAILURE: [TokenManager] No valid token — cannot build auth headers
+2026-05-06 18:57:07,122 | auth           | CRITICAL | [FailSafe] TRIGGERED: [TokenManager] No valid token — cannot build auth headers
+2026-05-06 18:57:08,479 | risk           | WARNING  | [Funds] Fetch error from /v3/user/get-funds-and-margin: [TokenManager] No valid token — cannot build auth headers
+2026-05-06 18:57:08,479 | auth           | CRITICAL | [TokenManager] [ALERT] AUTH FAILURE: [TokenManager] No valid token — cannot build auth headers
+2026-05-06 18:57:08,479 | risk           | WARNING  | [Funds] Fetch error from /user/get-funds-and-margin: [TokenManager] No valid token — cannot build auth headers
+2026-05-06 18:57:45,721 | auth           | INFO     | [TokenManager] OK Token stored. Expires 23:45:00
+2026-05-06 18:57:45,721 | auth           | INFO     | [FailSafe] Reset OK
+2026-05-06 18:57:45,722 | auth           | INFO     | [Auth] RISK.halted cleared after successful re-login
+2026-05-06 18:57:45,722 | auth           | INFO     | Upstox OAuth2 login OK. Token expires ~23:45
+2026-05-06 19:31:07,172 | numexpr.utils  | INFO     | NumExpr defaulting to 12 threads.
+2026-05-06 19:31:08,516 | paper          | INFO     | [PAPER] DB ready: D:\software\ALGO_SETUP\data\paper_trades.db
+2026-05-06 19:31:08,519 | paper          | INFO     | [PAPER] Starting paper trading engine v4.0
+2026-05-06 19:31:08,520 | auth           | INFO     | [Scheduler] Automated re-login in 47932s (08:50)
+2026-05-06 19:31:08,520 | auth           | INFO     | [Scheduler] Daily automated re-login scheduled at 08:50
+2026-05-06 19:31:08,521 | auth           | INFO     | [ProactiveRefresh] Started — refreshes at -15min before expiry
+2026-05-06 19:31:08,522 | auth           | INFO     | [ProactiveRefresh] Thread started
+2026-05-06 19:31:09,402 | risk           | INFO     | [Funds] Initial fetch: available_margin=Rs-708
+2026-05-06 19:31:09,404 | risk           | INFO     | [Funds] Background refresh thread started (every 30s)
+2026-05-06 19:31:09,404 | risk           | INFO     | [Funds] Background margin refresh thread started
+2026-05-06 19:31:10,129 | paper          | INFO     | [PAPER] Auto-detected expiry: 2026-05-26
+2026-05-06 19:31:10,137 | paper          | INFO     | [PAPER] Expiry=2026-05-26 | Capital=Rs5000000
+2026-05-06 19:31:10,280 | candle_engine  | INFO     | [CandleEngine] Historical seed: 300 prior-day 5-min bars
+2026-05-06 19:31:10,561 | candle_engine  | INFO     | [CandleEngine] Intraday warmup: 75 5-min bars
+2026-05-06 19:31:10,562 | candle_engine  | INFO     | [CandleEngine] Warmup complete: 200 5-min closes loaded
+2026-05-06 19:31:10,563 | candle_engine  | INFO     | [CandleEngine] Boundary thread started
+2026-05-06 19:31:10,563 | candle_engine  | INFO     | [CandleEngine] Started (boundary thread running)
+2026-05-06 19:31:10,565 | paper          | INFO     | [PAPER] Running (event-driven). Waiting for 5-min candle closes…
+2026-05-06 19:31:40,569 | candle_engine  | INFO     | [CandleEngine] Stopped
+2026-05-06 19:31:40,569 | paper          | INFO     | [PAPER] Engine stopped
+2026-05-06 19:31:40,570 | candle_engine  | INFO     | [CandleEngine] Boundary thread stopped
+2026-05-06 19:32:48,792 | dashboard      | INFO     | NIFTY expiries — this-month weeklies: ['2026-05-12', '2026-05-19'] | nearest monthly: 2026-05-26
+2026-05-06 19:32:48,792 | dashboard      | INFO     | NIFTY expiries fetched from API: ['2026-05-12', '2026-05-19', '2026-05-26']
+2026-05-06 19:32:49,533 | dashboard      | INFO     | [WS-OC] WebSocket option chain thread started
+2026-05-06 19:32:49,533 | dashboard      | INFO     | [WS-OC] Thread started for expiry=2026-05-12
+2026-05-06 20:30:21,099 | main           | INFO     | ==============================================================
+2026-05-06 20:30:21,100 | main           | INFO     |          NIFTY EMA ALGO — Upstox  v3.0                        
+2026-05-06 20:30:21,101 | main           | INFO     | ==============================================================
+2026-05-06 20:30:21,101 | main           | INFO     | -----------------------------------------------------------------
+2026-05-06 20:30:21,101 | main           | INFO     |   MODE: DASHBOARD SERVER  (port 8080)
+2026-05-06 20:30:21,101 | main           | INFO     | -----------------------------------------------------------------
+2026-05-06 20:30:21,741 | auth           | INFO     | [TokenManager] Loaded valid token from disk (expires 23:45:00)
+2026-05-06 20:30:21,890 | orderbook      | INFO     | Order book DB initialised at D:\software\ALGO_SETUP\data\trades.db
+2026-05-06 20:31:14,946 | dashboard      | INFO     | NIFTY expiries â€” this-month weeklies: ['2026-05-12', '2026-05-19'] | nearest monthly: 2026-05-26
+2026-05-06 20:31:14,947 | dashboard      | INFO     | NIFTY expiries fetched from API: ['2026-05-12', '2026-05-19', '2026-05-26']
+2026-05-06 20:31:15,891 | dashboard      | INFO     | [WS-OC] WebSocket option chain thread started
+2026-05-06 20:31:15,892 | dashboard      | INFO     | [WS-OC] Thread started for expiry=2026-05-12
+2026-05-06 20:43:55,384 | main           | INFO     | ==============================================================
+2026-05-06 20:43:55,385 | main           | INFO     |          NIFTY EMA ALGO — Upstox  v3.0                        
+2026-05-06 20:43:55,385 | main           | INFO     | ==============================================================
+2026-05-06 20:43:55,386 | main           | INFO     | -----------------------------------------------------------------
+2026-05-06 20:43:55,386 | main           | INFO     |   MODE: DASHBOARD SERVER  (port 8080)
+2026-05-06 20:43:55,387 | main           | INFO     | -----------------------------------------------------------------
+2026-05-06 20:43:55,419 | auth           | INFO     | [TokenManager] Loaded valid token from disk (expires 23:45:00)
+2026-05-06 20:43:55,441 | orderbook      | INFO     | Order book DB initialised at D:\software\ALGO_SETUP\data\trades.db
+2026-05-06 20:44:34,947 | dashboard      | INFO     | NIFTY expiries â€” this-month weeklies: ['2026-05-12', '2026-05-19'] | nearest monthly: 2026-05-26
+2026-05-06 20:44:34,948 | dashboard      | INFO     | NIFTY expiries fetched from API: ['2026-05-12', '2026-05-19', '2026-05-26']
+2026-05-06 20:44:35,716 | dashboard      | INFO     | [WS-OC] WebSocket option chain thread started
+2026-05-06 20:44:35,716 | dashboard      | INFO     | [WS-OC] Thread started for expiry=2026-05-12
+2026-05-06 21:14:41,794 | main           | INFO     | ==============================================================
+2026-05-06 21:14:41,795 | main           | INFO     |          NIFTY EMA ALGO — Upstox  v3.0                        
+2026-05-06 21:14:41,796 | main           | INFO     | ==============================================================
+2026-05-06 21:14:41,796 | main           | INFO     | -----------------------------------------------------------------
+2026-05-06 21:14:41,797 | main           | INFO     |   MODE: DASHBOARD SERVER  (port 8080)
+2026-05-06 21:14:41,797 | main           | INFO     | -----------------------------------------------------------------
+2026-05-06 21:14:41,919 | auth           | INFO     | [TokenManager] Loaded valid token from disk (expires 23:45:00)
+2026-05-06 21:14:41,941 | orderbook      | INFO     | Order book DB initialised at D:\software\ALGO_SETUP\data\trades.db

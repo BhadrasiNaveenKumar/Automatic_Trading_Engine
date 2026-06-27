@@ -1,0 +1,1129 @@
+2026-04-11 00:07:43,026 | main           | INFO     | ==============================================================
+2026-04-11 00:07:43,027 | main           | INFO     |          NIFTY EMA ALGO — Upstox  v2.0                        
+2026-04-11 00:07:43,027 | main           | INFO     | ==============================================================
+2026-04-11 00:07:43,053 | main           | INFO     |   MODE: DASHBOARD SERVER  (port 8080)
+2026-04-11 00:07:43,718 | orderbook      | INFO     | Order book DB initialised at D:\software\ALGO_SETUP\data\trades.db
+2026-04-11 00:07:50,723 | dashboard      | ERROR    | Instrument fetch failed: <?xml version="1.0" encoding="UTF-8"?>
+<Error><Code>AccessDenied</Code><Message>Access Denied</Message></Error>
+2026-04-11 00:07:51,510 | dashboard      | WARNING  | get_spot_ltp() failed (option chain): list index out of range — LTP unavailable
+2026-04-11 00:07:54,498 | dashboard      | ERROR    | Upstox chart API error 400: {"status":"error","errors":[{"errorCode":"UDAPI100011","message":"Invalid Instrument key","propertyPath":null,"invalidValue":null,"error_code":"UDAPI100011","property_path":null,"invalid_value":null}]}
+2026-04-11 00:18:44,337 | main           | INFO     | ==============================================================
+2026-04-11 00:18:44,337 | main           | INFO     |          NIFTY EMA ALGO — Upstox  v2.0                        
+2026-04-11 00:18:44,338 | main           | INFO     | ==============================================================
+2026-04-11 00:18:44,368 | main           | INFO     |   MODE: DASHBOARD SERVER  (port 8080)
+2026-04-11 00:18:45,140 | orderbook      | INFO     | Order book DB initialised at D:\software\ALGO_SETUP\data\trades.db
+2026-04-11 00:19:03,593 | dashboard      | ERROR    | Instrument fetch failed: <?xml version="1.0" encoding="UTF-8"?>
+<Error><Code>AccessDenied</Code><Message>Access Denied</Message></Error>
+2026-04-11 00:19:04,879 | dashboard      | WARNING  | RAW CANDLES COUNT: 0
+2026-04-11 00:19:12,401 | dashboard      | WARNING  | RAW CANDLES COUNT: 0
+2026-04-11 00:26:09,689 | dashboard      | ERROR    | Instrument fetch failed: <?xml version="1.0" encoding="UTF-8"?>
+<Error><Code>AccessDenied</Code><Message>Access Denied</Message></Error>
+2026-04-11 00:26:35,150 | dashboard      | ERROR    | Instrument fetch failed: <?xml version="1.0" encoding="UTF-8"?>
+<Error><Code>AccessDenied</Code><Message>Access Denied</Message></Error>
+2026-04-11 00:26:39,009 | dashboard      | WARNING  | RAW CANDLES COUNT: 0
+2026-04-11 00:26:51,080 | dashboard      | ERROR    | Instrument fetch failed: <?xml version="1.0" encoding="UTF-8"?>
+<Error><Code>AccessDenied</Code><Message>Access Denied</Message></Error>
+2026-04-11 00:31:55,141 | dashboard      | ERROR    | Instrument fetch failed: <?xml version="1.0" encoding="UTF-8"?>
+<Error><Code>AccessDenied</Code><Message>Access Denied</Message></Error>
+2026-04-11 00:32:03,522 | dashboard      | WARNING  | RAW CANDLES COUNT: 0
+2026-04-11 00:41:46,771 | dashboard      | ERROR    | Instrument fetch failed: <?xml version="1.0" encoding="UTF-8"?>
+<Error><Code>AccessDenied</Code><Message>Access Denied</Message></Error>
+2026-04-11 00:42:22,411 | main           | INFO     | ==============================================================
+2026-04-11 00:42:22,411 | main           | INFO     |          NIFTY EMA ALGO — Upstox  v2.0                        
+2026-04-11 00:42:22,412 | main           | INFO     | ==============================================================
+2026-04-11 00:42:22,443 | main           | INFO     |   MODE: DASHBOARD SERVER  (port 8080)
+2026-04-11 00:42:23,290 | orderbook      | INFO     | Order book DB initialised at D:\software\ALGO_SETUP\data\trades.db
+2026-04-11 00:42:31,135 | dashboard      | ERROR    | Instrument fetch failed: <?xml version="1.0" encoding="UTF-8"?>
+<Error><Code>AccessDenied</Code><Message>Access Denied</Message></Error>
+2026-04-11 00:42:35,414 | dashboard      | INFO     | Chart candles fetched: 0 (market_open=False)
+2026-04-11 00:42:47,768 | dashboard      | INFO     | Chart candles fetched: 0 (market_open=False)
+2026-04-11 00:43:18,628 | dashboard      | ERROR    | Instrument fetch failed: <?xml version="1.0" encoding="UTF-8"?>
+<Error><Code>AccessDenied</Code><Message>Access Denied</Message></Error>
+2026-04-11 00:48:54,119 | main           | INFO     | ==============================================================
+2026-04-11 00:48:54,120 | main           | INFO     |          NIFTY EMA ALGO — Upstox  v2.0                        
+2026-04-11 00:48:54,120 | main           | INFO     | ==============================================================
+2026-04-11 00:48:54,139 | main           | INFO     |   MODE: DASHBOARD SERVER  (port 8080)
+2026-04-11 00:48:54,674 | orderbook      | INFO     | Order book DB initialised at D:\software\ALGO_SETUP\data\trades.db
+2026-04-11 00:49:04,658 | dashboard      | INFO     | Chart candles fetched: 0 (market_open=False)
+2026-04-11 00:49:09,885 | dashboard      | INFO     | Chart candles fetched: 0 (market_open=False)
+2026-04-11 00:49:12,952 | dashboard      | WARNING  | Instrument URL https://assets.upstox.com/market-quote/instruments/exchange/NSE_FO.json returned 403
+2026-04-11 00:49:13,733 | dashboard      | WARNING  | Instrument URL https://assets.upstox.com/market-quote/instruments/exchange/complete.json returned 403
+2026-04-11 00:49:13,734 | dashboard      | ERROR    | All instrument URLs failed — option chain will be empty
+2026-04-11 00:49:13,737 | dashboard      | WARNING  | load_instruments() returned empty — will retry on next call
+2026-04-11 00:49:16,262 | dashboard      | WARNING  | Instrument URL https://assets.upstox.com/market-quote/instruments/exchange/NSE_FO.json returned 403
+2026-04-11 00:49:16,936 | dashboard      | WARNING  | Instrument URL https://assets.upstox.com/market-quote/instruments/exchange/complete.json returned 403
+2026-04-11 00:49:16,937 | dashboard      | ERROR    | All instrument URLs failed — option chain will be empty
+2026-04-11 00:49:16,941 | dashboard      | WARNING  | load_instruments() returned empty — will retry on next call
+2026-04-11 00:53:18,495 | main           | INFO     | ==============================================================
+2026-04-11 00:53:18,496 | main           | INFO     |          NIFTY EMA ALGO — Upstox  v2.0                        
+2026-04-11 00:53:18,496 | main           | INFO     | ==============================================================
+2026-04-11 00:53:18,514 | main           | INFO     |   MODE: DASHBOARD SERVER  (port 8080)
+2026-04-11 00:53:19,001 | orderbook      | INFO     | Order book DB initialised at D:\software\ALGO_SETUP\data\trades.db
+2026-04-11 00:53:24,896 | dashboard      | INFO     | NIFTY expiries fetched: ['2026-04-13', '2026-04-21', '2026-04-28', '2026-05-05', '2026-05-12', '2026-05-26']
+2026-04-11 00:54:08,406 | dashboard      | INFO     | Chart raw candles: 0  chart_date=2026-04-10  market_open=False
+2026-04-11 00:54:11,954 | dashboard      | INFO     | Chart raw candles: 0  chart_date=2026-04-10  market_open=False
+2026-04-11 00:55:32,737 | dashboard      | INFO     | Chart raw candles: 0  chart_date=2026-04-10  market_open=False
+2026-04-11 00:56:35,222 | dashboard      | INFO     | Chart raw candles: 0  chart_date=2026-04-10  market_open=False
+2026-04-11 01:03:18,237 | main           | INFO     | ==============================================================
+2026-04-11 01:03:18,237 | main           | INFO     |          NIFTY EMA ALGO — Upstox  v2.0                        
+2026-04-11 01:03:18,238 | main           | INFO     | ==============================================================
+2026-04-11 01:03:18,256 | main           | INFO     |   MODE: DASHBOARD SERVER  (port 8080)
+2026-04-11 01:03:18,728 | orderbook      | INFO     | Order book DB initialised at D:\software\ALGO_SETUP\data\trades.db
+2026-04-11 01:03:27,215 | dashboard      | INFO     | Sample timestamps: first=2026-04-09T15:29:00+05:30  last=2026-04-06T09:15:00+05:30
+2026-04-11 01:03:27,217 | dashboard      | INFO     | Using chart_date=2026-04-09  candles=375
+2026-04-11 01:03:30,518 | dashboard      | INFO     | NIFTY expiries fetched: ['2026-04-13', '2026-04-21', '2026-04-28', '2026-05-05', '2026-05-12', '2026-05-26']
+2026-04-11 01:03:37,371 | dashboard      | INFO     | Sample timestamps: first=2026-04-09T15:29:00+05:30  last=2026-04-06T09:15:00+05:30
+2026-04-11 01:03:37,373 | dashboard      | INFO     | Using chart_date=2026-04-09  candles=375
+2026-04-11 01:48:00,511 | main           | INFO     | ==============================================================
+2026-04-11 01:48:00,511 | main           | INFO     |          NIFTY EMA ALGO — Upstox  v2.0                        
+2026-04-11 01:48:00,512 | main           | INFO     | ==============================================================
+2026-04-11 01:48:00,543 | main           | INFO     |   MODE: DASHBOARD SERVER  (port 8080)
+2026-04-11 01:48:01,418 | orderbook      | INFO     | Order book DB initialised at D:\software\ALGO_SETUP\data\trades.db
+2026-04-11 01:48:07,189 | dashboard      | INFO     | Sample timestamps: first=2026-04-09T15:29:00+05:30  last=2026-04-06T09:15:00+05:30
+2026-04-11 01:48:07,192 | dashboard      | INFO     | Using chart_date=2026-04-09  candles=375
+2026-04-11 01:48:16,444 | dashboard      | INFO     | NIFTY expiries fetched: ['2026-04-13', '2026-04-21', '2026-04-28', '2026-05-05', '2026-05-12', '2026-05-26']
+2026-04-11 01:48:21,378 | dashboard      | INFO     | Sample timestamps: first=2026-04-09T15:29:00+05:30  last=2026-04-06T09:15:00+05:30
+2026-04-11 01:48:21,381 | dashboard      | INFO     | Using chart_date=2026-04-09  candles=375
+2026-04-11 01:48:25,281 | dashboard      | INFO     | Sample timestamps: first=2026-04-09T15:29:00+05:30  last=2026-04-06T09:15:00+05:30
+2026-04-11 01:48:25,284 | dashboard      | INFO     | Using chart_date=2026-04-09  candles=375
+2026-04-11 10:29:38,696 | main           | INFO     | ==============================================================
+2026-04-11 10:29:38,697 | main           | INFO     |          NIFTY EMA ALGO — Upstox  v2.0                        
+2026-04-11 10:29:38,698 | main           | INFO     | ==============================================================
+2026-04-11 10:29:38,719 | main           | INFO     |   MODE: DASHBOARD SERVER  (port 8080)
+2026-04-11 10:29:39,289 | orderbook      | INFO     | Order book DB initialised at D:\software\ALGO_SETUP\data\trades.db
+2026-04-11 10:29:53,974 | dashboard      | INFO     | Sample timestamps: first=2026-04-10T15:29:00+05:30  last=2026-04-06T09:15:00+05:30
+2026-04-11 10:29:53,976 | dashboard      | INFO     | Using chart_date=2026-04-10  candles=375
+2026-04-11 10:29:58,888 | dashboard      | INFO     | Sample timestamps: first=2026-04-10T15:29:00+05:30  last=2026-04-06T09:15:00+05:30
+2026-04-11 10:29:58,889 | dashboard      | INFO     | Using chart_date=2026-04-10  candles=375
+2026-04-11 10:30:00,598 | dashboard      | INFO     | Sample timestamps: first=2026-04-10T15:29:00+05:30  last=2026-04-06T09:15:00+05:30
+2026-04-11 10:30:00,600 | dashboard      | INFO     | Using chart_date=2026-04-10  candles=375
+2026-04-11 10:30:06,839 | dashboard      | INFO     | Last NIFTY close price: 24050.50 (date=2026-04-10)
+2026-04-11 10:30:07,399 | dashboard      | WARNING  | Expiry fetch failed 401: {"status":"error","errors":[{"errorCode":"UDAPI100050","message":"Invalid token used to access API","propertyPath":null,"invalidValue":null,"error_code":"UDAPI100050","property_path":null,"invalid_val
+2026-04-11 10:30:16,740 | dashboard      | WARNING  | Expiry fetch failed 401: {"status":"error","errors":[{"errorCode":"UDAPI100050","message":"Invalid token used to access API","propertyPath":null,"invalidValue":null,"error_code":"UDAPI100050","property_path":null,"invalid_val
+2026-04-11 10:30:29,183 | dashboard      | INFO     | Sample timestamps: first=2026-04-10T15:29:00+05:30  last=2026-04-06T09:15:00+05:30
+2026-04-11 10:30:29,185 | dashboard      | INFO     | Using chart_date=2026-04-10  candles=375
+2026-04-11 10:30:34,146 | dashboard      | INFO     | Sample timestamps: first=2026-04-10T15:29:00+05:30  last=2026-04-06T09:15:00+05:30
+2026-04-11 10:30:34,149 | dashboard      | INFO     | Using chart_date=2026-04-10  candles=375
+2026-04-11 10:33:15,172 | dashboard      | WARNING  | Expiry fetch failed 401: {"status":"error","errors":[{"errorCode":"UDAPI100050","message":"Invalid token used to access API","propertyPath":null,"invalidValue":null,"error_code":"UDAPI100050","property_path":null,"invalid_val
+2026-04-11 10:41:47,827 | dashboard      | INFO     | Sample timestamps: first=2026-04-10T15:29:00+05:30  last=2026-04-06T09:15:00+05:30
+2026-04-11 10:41:47,829 | dashboard      | INFO     | Using chart_date=2026-04-10  candles=375
+2026-04-11 10:42:53,758 | main           | INFO     | ==============================================================
+2026-04-11 10:42:53,759 | main           | INFO     |          NIFTY EMA ALGO — Upstox  v2.0                        
+2026-04-11 10:42:53,759 | main           | INFO     | ==============================================================
+2026-04-11 10:42:53,777 | main           | INFO     |   MODE: DASHBOARD SERVER  (port 8080)
+2026-04-11 10:42:54,221 | orderbook      | INFO     | Order book DB initialised at D:\software\ALGO_SETUP\data\trades.db
+2026-04-11 10:43:28,936 | numexpr.utils  | INFO     | NumExpr defaulting to 12 threads.
+2026-04-11 10:43:30,067 | paper          | INFO     | [PAPER] DB initialised at D:\software\ALGO_SETUP\data\paper_trades.db
+2026-04-11 10:43:30,117 | paper          | INFO     | [PAPER] Starting paper trading loop
+2026-04-11 10:43:30,127 | auth           | INFO     | Scheduled re-login in 79590s at 08:50
+2026-04-11 10:43:30,634 | paper          | WARNING  | [PAPER] Candle fetch error: 400 Client Error: Bad Request for url: https://api.upstox.com/v2/historical-candle/intraday/NSE_INDEX%7CNifty%2050/5minute
+2026-04-11 10:43:30,636 | paper          | INFO     | [PAPER] Warmup: 0 / 92 bars
+2026-04-11 10:44:16,370 | dashboard      | INFO     | Last NIFTY close price: 24050.50 (date=2026-04-10)
+2026-04-11 10:44:16,826 | dashboard      | WARNING  | Expiry fetch failed 401: {"status":"error","errors":[{"errorCode":"UDAPI100050","message":"Invalid token used to access API","propertyPath":null,"invalidValue":null,"error_code":"UDAPI100050","property_path":null,"invalid_val
+2026-04-11 10:45:00,759 | dashboard      | WARNING  | Expiry fetch failed 401: {"status":"error","errors":[{"errorCode":"UDAPI100050","message":"Invalid token used to access API","propertyPath":null,"invalidValue":null,"error_code":"UDAPI100050","property_path":null,"invalid_val
+2026-04-11 10:48:31,304 | paper          | WARNING  | [PAPER] Candle fetch error: 400 Client Error: Bad Request for url: https://api.upstox.com/v2/historical-candle/intraday/NSE_INDEX%7CNifty%2050/5minute
+2026-04-11 10:48:31,308 | paper          | INFO     | [PAPER] Warmup: 0 / 92 bars
+2026-04-11 10:49:00,895 | dashboard      | INFO     | Sample timestamps: first=2026-04-10T15:29:00+05:30  last=2026-04-06T09:15:00+05:30
+2026-04-11 10:49:00,899 | dashboard      | INFO     | Using chart_date=2026-04-10  candles=375
+2026-04-11 10:52:48,857 | dashboard      | WARNING  | Expiry fetch failed 401: {"status":"error","errors":[{"errorCode":"UDAPI100050","message":"Invalid token used to access API","propertyPath":null,"invalidValue":null,"error_code":"UDAPI100050","property_path":null,"invalid_val
+2026-04-11 10:53:31,987 | paper          | WARNING  | [PAPER] Candle fetch error: 400 Client Error: Bad Request for url: https://api.upstox.com/v2/historical-candle/intraday/NSE_INDEX%7CNifty%2050/5minute
+2026-04-11 10:53:31,990 | paper          | INFO     | [PAPER] Warmup: 0 / 92 bars
+2026-04-11 10:58:32,708 | paper          | WARNING  | [PAPER] Candle fetch error: 400 Client Error: Bad Request for url: https://api.upstox.com/v2/historical-candle/intraday/NSE_INDEX%7CNifty%2050/5minute
+2026-04-11 10:58:32,711 | paper          | INFO     | [PAPER] Warmup: 0 / 92 bars
+2026-04-11 11:03:33,415 | paper          | WARNING  | [PAPER] Candle fetch error: 400 Client Error: Bad Request for url: https://api.upstox.com/v2/historical-candle/intraday/NSE_INDEX%7CNifty%2050/5minute
+2026-04-11 11:03:33,419 | paper          | INFO     | [PAPER] Warmup: 0 / 92 bars
+2026-04-11 11:07:00,871 | dashboard      | WARNING  | Expiry fetch failed 401: {"status":"error","errors":[{"errorCode":"UDAPI100050","message":"Invalid token used to access API","propertyPath":null,"invalidValue":null,"error_code":"UDAPI100050","property_path":null,"invalid_val
+2026-04-11 11:08:34,149 | paper          | WARNING  | [PAPER] Candle fetch error: 400 Client Error: Bad Request for url: https://api.upstox.com/v2/historical-candle/intraday/NSE_INDEX%7CNifty%2050/5minute
+2026-04-11 11:08:34,151 | paper          | INFO     | [PAPER] Warmup: 0 / 92 bars
+2026-04-11 11:14:00,785 | dashboard      | INFO     | Sample timestamps: first=2026-04-10T15:29:00+05:30  last=2026-04-06T09:15:00+05:30
+2026-04-11 11:14:00,789 | dashboard      | INFO     | Using chart_date=2026-04-10  candles=375
+2026-04-11 11:14:06,040 | paper          | INFO     | [PAPER] DB initialised at D:\software\ALGO_SETUP\data\paper_trades.db
+2026-04-11 11:14:06,046 | paper          | INFO     | [PAPER] Starting paper trading loop
+2026-04-11 11:14:06,047 | auth           | INFO     | Scheduled re-login in 77754s at 08:50
+2026-04-11 11:14:06,751 | paper          | WARNING  | [PAPER] Candle fetch error: 400 Client Error: Bad Request for url: https://api.upstox.com/v2/historical-candle/intraday/NSE_INDEX%7CNifty%2050/5minute
+2026-04-11 11:14:06,754 | paper          | INFO     | [PAPER] Warmup: 0 / 92 bars
+2026-04-11 11:16:30,181 | dashboard      | WARNING  | Expiry fetch failed 401: {"status":"error","errors":[{"errorCode":"UDAPI100050","message":"Invalid token used to access API","propertyPath":null,"invalidValue":null,"error_code":"UDAPI100050","property_path":null,"invalid_val
+2026-04-11 11:16:30,477 | dashboard      | INFO     | Sample timestamps: first=2026-04-10T15:29:00+05:30  last=2026-04-06T09:15:00+05:30
+2026-04-11 11:16:30,481 | dashboard      | INFO     | Using chart_date=2026-04-10  candles=375
+2026-04-11 11:19:58,809 | main           | INFO     | ==============================================================
+2026-04-11 11:19:58,810 | main           | INFO     |          NIFTY EMA ALGO — Upstox  v2.0                        
+2026-04-11 11:19:58,810 | main           | INFO     | ==============================================================
+2026-04-11 11:19:58,945 | main           | INFO     |   MODE: DASHBOARD SERVER  (port 8080)
+2026-04-11 11:20:00,906 | orderbook      | INFO     | Order book DB initialised at D:\software\ALGO_SETUP\data\trades.db
+2026-04-11 11:20:07,639 | dashboard      | INFO     | Last NIFTY close price: 24050.50 (date=2026-04-10)
+2026-04-11 11:20:08,321 | dashboard      | WARNING  | Expiry fetch failed 401: {"status":"error","errors":[{"errorCode":"UDAPI100050","message":"Invalid token used to access API","propertyPath":null,"invalidValue":null,"error_code":"UDAPI100050","property_path":null,"invalid_val
+2026-04-11 11:20:08,915 | dashboard      | WARNING  | Option chain fetch 2026-04-16 failed 401: {"status":"error","errors":[{"errorCode":"UDAPI100050","message":"Invalid token used to access API","propertyPath":null,"invalidValue":null,"error_code":"UDAPI100050","property_path":null,"invalid_val
+2026-04-11 11:20:09,571 | dashboard      | WARNING  | Option chain fetch 2026-04-23 failed 401: {"status":"error","errors":[{"errorCode":"UDAPI100050","message":"Invalid token used to access API","propertyPath":null,"invalidValue":null,"error_code":"UDAPI100050","property_path":null,"invalid_val
+2026-04-11 11:20:10,181 | dashboard      | WARNING  | Option chain fetch 2026-04-30 failed 401: {"status":"error","errors":[{"errorCode":"UDAPI100050","message":"Invalid token used to access API","propertyPath":null,"invalidValue":null,"error_code":"UDAPI100050","property_path":null,"invalid_val
+2026-04-11 11:22:50,299 | dashboard      | WARNING  | Expiry fetch failed 401: {"status":"error","errors":[{"errorCode":"UDAPI100050","message":"Invalid token used to access API","propertyPath":null,"invalidValue":null,"error_code":"UDAPI100050","property_path":null,"invalid_val
+2026-04-11 11:22:51,083 | dashboard      | WARNING  | Option chain fetch 2026-04-16 failed 401: {"status":"error","errors":[{"errorCode":"UDAPI100050","message":"Invalid token used to access API","propertyPath":null,"invalidValue":null,"error_code":"UDAPI100050","property_path":null,"invalid_val
+2026-04-11 11:22:51,685 | dashboard      | WARNING  | Option chain fetch 2026-04-23 failed 401: {"status":"error","errors":[{"errorCode":"UDAPI100050","message":"Invalid token used to access API","propertyPath":null,"invalidValue":null,"error_code":"UDAPI100050","property_path":null,"invalid_val
+2026-04-11 11:22:52,330 | dashboard      | WARNING  | Option chain fetch 2026-04-30 failed 401: {"status":"error","errors":[{"errorCode":"UDAPI100050","message":"Invalid token used to access API","propertyPath":null,"invalidValue":null,"error_code":"UDAPI100050","property_path":null,"invalid_val
+2026-04-11 11:23:13,643 | main           | INFO     | ==============================================================
+2026-04-11 11:23:13,644 | main           | INFO     |          NIFTY EMA ALGO — Upstox  v2.0                        
+2026-04-11 11:23:13,644 | main           | INFO     | ==============================================================
+2026-04-11 11:23:13,676 | main           | INFO     |   MODE: DASHBOARD SERVER  (port 8080)
+2026-04-11 11:23:14,481 | orderbook      | INFO     | Order book DB initialised at D:\software\ALGO_SETUP\data\trades.db
+2026-04-11 11:23:21,297 | numexpr.utils  | INFO     | NumExpr defaulting to 12 threads.
+2026-04-11 11:23:22,115 | live           | INFO     | =================================================================
+2026-04-11 11:23:22,116 | live           | INFO     |   UPSTOX EMA ALGO — LIVE TRADING  v2.0
+2026-04-11 11:23:22,124 | live           | INFO     | =================================================================
+2026-04-11 11:23:22,126 | orderbook      | INFO     | Order book DB initialised at D:\software\ALGO_SETUP\data\trades.db
+2026-04-11 11:23:22,128 | auth           | INFO     | Scheduled re-login in 77198s at 08:50
+2026-04-11 11:23:22,129 | reminders      | INFO     | [REMINDER] Scheduled 'relogin' daily at 08:50
+2026-04-11 11:23:22,131 | reminders      | INFO     | [REMINDER] Scheduled 'market_open' daily at 09:10
+2026-04-11 11:23:22,134 | reminders      | INFO     | [REMINDER] Scheduled 'eod_summary' daily at 15:20
+2026-04-11 11:23:22,136 | reminders      | INFO     | [REMINDER] Scheduled 'expiry_check' daily at 09:10
+2026-04-11 11:23:22,138 | reminders      | INFO     | [REMINDER] Scheduled weekly 'weekly_summary' on weekday=6 at 20:00
+2026-04-11 11:23:22,829 | live           | ERROR    | Bar fetch error: 400 Client Error: Bad Request for url: https://api.upstox.com/v2/historical-candle/intraday/NSE_INDEX%7CNifty%2050/5minute
+2026-04-11 11:23:48,969 | dashboard      | INFO     | Last NIFTY close price: 24050.50 (date=2026-04-10)
+2026-04-11 11:23:49,587 | dashboard      | WARNING  | Expiry fetch failed 401: {"status":"error","errors":[{"errorCode":"UDAPI100050","message":"Invalid token used to access API","propertyPath":null,"invalidValue":null,"error_code":"UDAPI100050","property_path":null,"invalid_val
+2026-04-11 11:23:52,938 | dashboard      | WARNING  | Expiry fetch failed 401: {"status":"error","errors":[{"errorCode":"UDAPI100050","message":"Invalid token used to access API","propertyPath":null,"invalidValue":null,"error_code":"UDAPI100050","property_path":null,"invalid_val
+2026-04-11 11:23:58,005 | dashboard      | INFO     | Sample timestamps: first=2026-04-10T15:29:00+05:30  last=2026-04-06T09:15:00+05:30
+2026-04-11 11:23:58,008 | dashboard      | INFO     | Using chart_date=2026-04-10  candles=375
+2026-04-11 11:24:03,928 | dashboard      | WARNING  | Expiry fetch failed 401: {"status":"error","errors":[{"errorCode":"UDAPI100050","message":"Invalid token used to access API","propertyPath":null,"invalidValue":null,"error_code":"UDAPI100050","property_path":null,"invalid_val
+2026-04-11 11:30:58,223 | main           | INFO     | ==============================================================
+2026-04-11 11:30:58,224 | main           | INFO     |          NIFTY EMA ALGO — Upstox  v2.0                        
+2026-04-11 11:30:58,224 | main           | INFO     | ==============================================================
+2026-04-11 11:30:58,255 | main           | INFO     |   MODE: DASHBOARD SERVER  (port 8080)
+2026-04-11 11:30:59,088 | orderbook      | INFO     | Order book DB initialised at D:\software\ALGO_SETUP\data\trades.db
+2026-04-11 11:31:07,055 | dashboard      | INFO     | Last NIFTY close price: 24050.50 (date=2026-04-10)
+2026-04-11 11:31:07,679 | dashboard      | WARNING  | Expiry fetch 401 — token expired. Marking invalid.
+2026-04-11 11:31:07,680 | dashboard      | WARNING  | Upstox token marked invalid (401 received). Re-login required.
+2026-04-11 11:31:08,328 | dashboard      | WARNING  | Option chain fetch 401 for 2026-04-16 — token expired.
+2026-04-11 11:31:08,329 | dashboard      | WARNING  | Upstox token marked invalid (401 received). Re-login required.
+2026-04-11 11:31:09,179 | dashboard      | WARNING  | Option chain fetch 401 for 2026-04-23 — token expired.
+2026-04-11 11:31:09,180 | dashboard      | WARNING  | Upstox token marked invalid (401 received). Re-login required.
+2026-04-11 11:31:09,799 | dashboard      | WARNING  | Option chain fetch 401 for 2026-04-30 — token expired.
+2026-04-11 11:31:09,800 | dashboard      | WARNING  | Upstox token marked invalid (401 received). Re-login required.
+2026-04-11 11:31:17,579 | dashboard      | INFO     | Sample timestamps: first=2026-04-10T15:29:00+05:30  last=2026-04-06T09:15:00+05:30
+2026-04-11 11:31:17,582 | dashboard      | INFO     | Using chart_date=2026-04-10  candles=375
+2026-04-11 11:48:27,998 | main           | INFO     | ==============================================================
+2026-04-11 11:48:27,998 | main           | INFO     |          NIFTY EMA ALGO — Upstox  v2.0                        
+2026-04-11 11:48:27,998 | main           | INFO     | ==============================================================
+2026-04-11 11:48:28,030 | main           | INFO     |   MODE: DASHBOARD SERVER  (port 8080)
+2026-04-11 11:48:28,795 | orderbook      | INFO     | Order book DB initialised at D:\software\ALGO_SETUP\data\trades.db
+2026-04-11 11:48:34,206 | numexpr.utils  | INFO     | NumExpr defaulting to 12 threads.
+2026-04-11 11:48:34,821 | live           | INFO     | =================================================================
+2026-04-11 11:48:34,821 | live           | INFO     |   UPSTOX EMA ALGO — LIVE TRADING  v2.0
+2026-04-11 11:48:34,827 | live           | INFO     | =================================================================
+2026-04-11 11:48:34,829 | orderbook      | INFO     | Order book DB initialised at D:\software\ALGO_SETUP\data\trades.db
+2026-04-11 11:48:34,830 | auth           | INFO     | Scheduled re-login in 75686s at 08:50
+2026-04-11 11:48:34,831 | reminders      | INFO     | [REMINDER] Scheduled 'relogin' daily at 08:50
+2026-04-11 11:48:34,832 | reminders      | INFO     | [REMINDER] Scheduled 'market_open' daily at 09:10
+2026-04-11 11:48:34,833 | reminders      | INFO     | [REMINDER] Scheduled 'eod_summary' daily at 15:20
+2026-04-11 11:48:34,834 | reminders      | INFO     | [REMINDER] Scheduled 'expiry_check' daily at 09:10
+2026-04-11 11:48:34,834 | reminders      | INFO     | [REMINDER] Scheduled weekly 'weekly_summary' on weekday=6 at 20:00
+2026-04-11 11:48:35,635 | live           | ERROR    | Bar fetch error: 400 Client Error: Bad Request for url: https://api.upstox.com/v2/historical-candle/intraday/NSE_INDEX%7CNifty%2050/5minute
+2026-04-11 11:50:07,615 | live           | INFO     | =================================================================
+2026-04-11 11:50:07,617 | live           | INFO     |   UPSTOX EMA ALGO — LIVE TRADING  v2.0
+2026-04-11 11:50:07,627 | live           | INFO     | =================================================================
+2026-04-11 11:50:07,630 | orderbook      | INFO     | Order book DB initialised at D:\software\ALGO_SETUP\data\trades.db
+2026-04-11 11:50:07,631 | auth           | INFO     | Scheduled re-login in 75593s at 08:50
+2026-04-11 11:50:07,632 | reminders      | INFO     | [REMINDER] Scheduled 'relogin' daily at 08:50
+2026-04-11 11:50:07,633 | reminders      | INFO     | [REMINDER] Scheduled 'market_open' daily at 09:10
+2026-04-11 11:50:07,634 | reminders      | INFO     | [REMINDER] Scheduled 'eod_summary' daily at 15:20
+2026-04-11 11:50:07,635 | reminders      | INFO     | [REMINDER] Scheduled 'expiry_check' daily at 09:10
+2026-04-11 11:50:07,636 | reminders      | INFO     | [REMINDER] Scheduled weekly 'weekly_summary' on weekday=6 at 20:00
+2026-04-11 11:50:09,821 | live           | ERROR    | Bar fetch error: 400 Client Error: Bad Request for url: https://api.upstox.com/v2/historical-candle/intraday/NSE_INDEX%7CNifty%2050/5minute
+2026-04-11 11:50:41,208 | live           | ERROR    | Bar fetch error: 400 Client Error: Bad Request for url: https://api.upstox.com/v2/historical-candle/intraday/NSE_INDEX%7CNifty%2050/5minute
+2026-04-11 11:51:32,254 | paper          | INFO     | [PAPER] DB initialised at D:\software\ALGO_SETUP\data\paper_trades.db
+2026-04-11 11:51:32,259 | paper          | INFO     | [PAPER] Starting paper trading loop
+2026-04-11 11:51:32,260 | auth           | INFO     | Scheduled re-login in 75508s at 08:50
+2026-04-11 11:51:32,917 | paper          | WARNING  | [PAPER] Candle fetch error: 400 Client Error: Bad Request for url: https://api.upstox.com/v2/historical-candle/intraday/NSE_INDEX%7CNifty%2050/5minute
+2026-04-11 11:51:32,919 | paper          | INFO     | [PAPER] Warmup: 0 / 92 bars
+2026-04-11 12:01:04,014 | main           | INFO     | ==============================================================
+2026-04-11 12:01:04,015 | main           | INFO     |          NIFTY EMA ALGO — Upstox  v2.0                        
+2026-04-11 12:01:04,015 | main           | INFO     | ==============================================================
+2026-04-11 12:01:04,040 | main           | INFO     |   MODE: DASHBOARD SERVER  (port 8080)
+2026-04-11 12:01:04,704 | orderbook      | INFO     | Order book DB initialised at D:\software\ALGO_SETUP\data\trades.db
+2026-04-11 12:01:12,852 | dashboard      | INFO     | Sample timestamps: first=2026-04-10T15:29:00+05:30  last=2026-04-06T09:15:00+05:30
+2026-04-11 12:01:12,855 | dashboard      | INFO     | Using chart_date=2026-04-10  candles=375
+2026-04-11 12:01:15,901 | dashboard      | INFO     | Sample timestamps: first=2026-04-10T15:29:00+05:30  last=2026-04-06T09:15:00+05:30
+2026-04-11 12:01:15,904 | dashboard      | INFO     | Using chart_date=2026-04-10  candles=375
+2026-04-11 12:01:20,654 | dashboard      | INFO     | Last NIFTY close price: 24050.50 (date=2026-04-10)
+2026-04-11 12:01:21,423 | dashboard      | WARNING  | Expiry fetch 401 — token expired. Marking invalid.
+2026-04-11 12:01:21,423 | dashboard      | WARNING  | Upstox token marked invalid (401 received). Re-login required.
+2026-04-11 12:01:22,271 | dashboard      | WARNING  | Option chain fetch 401 for 2026-04-16 — token expired.
+2026-04-11 12:01:22,272 | dashboard      | WARNING  | Upstox token marked invalid (401 received). Re-login required.
+2026-04-11 12:01:22,910 | dashboard      | WARNING  | Option chain fetch 401 for 2026-04-23 — token expired.
+2026-04-11 12:01:22,911 | dashboard      | WARNING  | Upstox token marked invalid (401 received). Re-login required.
+2026-04-11 12:01:23,653 | dashboard      | WARNING  | Option chain fetch 401 for 2026-04-30 — token expired.
+2026-04-11 12:01:23,653 | dashboard      | WARNING  | Upstox token marked invalid (401 received). Re-login required.
+2026-04-11 12:01:34,543 | dashboard      | INFO     | Sample timestamps: first=2026-04-10T15:29:00+05:30  last=2026-04-06T09:15:00+05:30
+2026-04-11 12:01:34,545 | dashboard      | INFO     | Using chart_date=2026-04-10  candles=375
+2026-04-11 12:01:38,677 | numexpr.utils  | INFO     | NumExpr defaulting to 12 threads.
+2026-04-11 12:01:39,289 | live           | INFO     | =================================================================
+2026-04-11 12:01:39,289 | live           | INFO     |   UPSTOX EMA ALGO — LIVE TRADING  v2.0
+2026-04-11 12:01:39,294 | live           | INFO     | =================================================================
+2026-04-11 12:01:39,296 | orderbook      | INFO     | Order book DB initialised at D:\software\ALGO_SETUP\data\trades.db
+2026-04-11 12:01:39,297 | auth           | INFO     | Scheduled re-login in 74901s at 08:50
+2026-04-11 12:01:39,298 | reminders      | INFO     | [REMINDER] Scheduled 'relogin' daily at 08:50
+2026-04-11 12:01:39,300 | reminders      | INFO     | [REMINDER] Scheduled 'market_open' daily at 09:10
+2026-04-11 12:01:39,301 | reminders      | INFO     | [REMINDER] Scheduled 'eod_summary' daily at 15:20
+2026-04-11 12:01:39,303 | reminders      | INFO     | [REMINDER] Scheduled 'expiry_check' daily at 09:10
+2026-04-11 12:01:39,304 | reminders      | INFO     | [REMINDER] Scheduled weekly 'weekly_summary' on weekday=6 at 20:00
+2026-04-11 12:01:40,651 | live           | ERROR    | Bar fetch error: 400 Client Error: Bad Request for url: https://api.upstox.com/v2/historical-candle/intraday/NSE_INDEX%7CNifty%2050/5minute
+2026-04-11 12:02:10,945 | paper          | INFO     | [PAPER] DB initialised at D:\software\ALGO_SETUP\data\paper_trades.db
+2026-04-11 12:02:10,949 | paper          | INFO     | [PAPER] Starting paper trading loop
+2026-04-11 12:02:10,950 | auth           | INFO     | Scheduled re-login in 74870s at 08:50
+2026-04-11 12:02:11,767 | paper          | WARNING  | [PAPER] Candle fetch error: 400 Client Error: Bad Request for url: https://api.upstox.com/v2/historical-candle/intraday/NSE_INDEX%7CNifty%2050/5minute
+2026-04-11 12:02:11,770 | paper          | INFO     | [PAPER] Warmup: 0 / 92 bars
+2026-04-11 12:09:54,293 | main           | INFO     | ==============================================================
+2026-04-11 12:09:54,294 | main           | INFO     |          NIFTY EMA ALGO — Upstox  v2.0                        
+2026-04-11 12:09:54,294 | main           | INFO     | ==============================================================
+2026-04-11 12:09:54,329 | main           | INFO     |   MODE: DASHBOARD SERVER  (port 8080)
+2026-04-11 12:09:55,187 | orderbook      | INFO     | Order book DB initialised at D:\software\ALGO_SETUP\data\trades.db
+2026-04-11 12:10:05,142 | dashboard      | INFO     | Last NIFTY close price: 24050.50 (date=2026-04-10)
+2026-04-11 12:10:08,493 | dashboard      | WARNING  | Expiry fetch failed 401: {"status":"error","errors":[{"errorCode":"UDAPI100050","message":"Invalid token used to access API","propertyPath":null,"invalidValue":null,"error_code":"UDAPI100050","property_path":null,"invalid_val
+2026-04-11 12:10:13,907 | dashboard      | WARNING  | Expiry fetch failed 401: {"status":"error","errors":[{"errorCode":"UDAPI100050","message":"Invalid token used to access API","propertyPath":null,"invalidValue":null,"error_code":"UDAPI100050","property_path":null,"invalid_val
+2026-04-11 12:10:20,350 | dashboard      | INFO     | Sample timestamps: first=2026-04-10T15:29:00+05:30  last=2026-04-06T09:15:00+05:30
+2026-04-11 12:10:20,356 | dashboard      | INFO     | Using chart_date=2026-04-10  candles=375
+2026-04-11 12:10:25,433 | dashboard      | WARNING  | Expiry fetch failed 401: {"status":"error","errors":[{"errorCode":"UDAPI100050","message":"Invalid token used to access API","propertyPath":null,"invalidValue":null,"error_code":"UDAPI100050","property_path":null,"invalid_val
+2026-04-11 12:10:27,294 | dashboard      | WARNING  | Expiry fetch failed 401: {"status":"error","errors":[{"errorCode":"UDAPI100050","message":"Invalid token used to access API","propertyPath":null,"invalidValue":null,"error_code":"UDAPI100050","property_path":null,"invalid_val
+2026-04-11 12:10:39,506 | numexpr.utils  | INFO     | NumExpr defaulting to 12 threads.
+2026-04-11 12:10:40,114 | live           | INFO     | =================================================================
+2026-04-11 12:10:40,115 | live           | INFO     |   UPSTOX EMA ALGO — LIVE TRADING  v2.0
+2026-04-11 12:10:40,121 | live           | INFO     | =================================================================
+2026-04-11 12:10:40,123 | orderbook      | INFO     | Order book DB initialised at D:\software\ALGO_SETUP\data\trades.db
+2026-04-11 12:10:40,125 | auth           | INFO     | Scheduled re-login in 74360s at 08:50
+2026-04-11 12:10:40,126 | reminders      | INFO     | [REMINDER] Scheduled 'relogin' daily at 08:50
+2026-04-11 12:10:40,127 | reminders      | INFO     | [REMINDER] Scheduled 'market_open' daily at 09:10
+2026-04-11 12:10:40,128 | reminders      | INFO     | [REMINDER] Scheduled 'eod_summary' daily at 15:20
+2026-04-11 12:10:40,129 | reminders      | INFO     | [REMINDER] Scheduled 'expiry_check' daily at 09:10
+2026-04-11 12:10:40,131 | reminders      | INFO     | [REMINDER] Scheduled weekly 'weekly_summary' on weekday=6 at 20:00
+2026-04-11 12:10:40,810 | live           | ERROR    | Bar fetch error: 400 Client Error: Bad Request for url: https://api.upstox.com/v2/historical-candle/intraday/NSE_INDEX%7CNifty%2050/5minute
+2026-04-11 12:10:51,657 | live           | INFO     | =================================================================
+2026-04-11 12:10:51,663 | live           | INFO     |   UPSTOX EMA ALGO — LIVE TRADING  v2.0
+2026-04-11 12:10:51,667 | live           | INFO     | =================================================================
+2026-04-11 12:10:51,671 | orderbook      | INFO     | Order book DB initialised at D:\software\ALGO_SETUP\data\trades.db
+2026-04-11 12:10:51,672 | auth           | INFO     | Scheduled re-login in 74349s at 08:50
+2026-04-11 12:10:51,675 | reminders      | INFO     | [REMINDER] Scheduled 'relogin' daily at 08:50
+2026-04-11 12:10:51,676 | reminders      | INFO     | [REMINDER] Scheduled 'market_open' daily at 09:10
+2026-04-11 12:10:51,677 | reminders      | INFO     | [REMINDER] Scheduled 'eod_summary' daily at 15:20
+2026-04-11 12:10:51,678 | reminders      | INFO     | [REMINDER] Scheduled 'expiry_check' daily at 09:10
+2026-04-11 12:10:51,679 | reminders      | INFO     | [REMINDER] Scheduled weekly 'weekly_summary' on weekday=6 at 20:00
+2026-04-11 12:10:52,432 | live           | ERROR    | Bar fetch error: 400 Client Error: Bad Request for url: https://api.upstox.com/v2/historical-candle/intraday/NSE_INDEX%7CNifty%2050/5minute
+2026-04-11 12:11:02,776 | paper          | INFO     | [PAPER] DB initialised at D:\software\ALGO_SETUP\data\paper_trades.db
+2026-04-11 12:11:02,781 | paper          | INFO     | [PAPER] Starting paper trading loop
+2026-04-11 12:11:02,782 | auth           | INFO     | Scheduled re-login in 74338s at 08:50
+2026-04-11 12:11:03,491 | paper          | WARNING  | [PAPER] Candle fetch error: 400 Client Error: Bad Request for url: https://api.upstox.com/v2/historical-candle/intraday/NSE_INDEX%7CNifty%2050/5minute
+2026-04-11 12:11:03,495 | paper          | INFO     | [PAPER] Warmup: 0 / 92 bars
+2026-04-11 12:11:11,552 | live           | ERROR    | Bar fetch error: 400 Client Error: Bad Request for url: https://api.upstox.com/v2/historical-candle/intraday/NSE_INDEX%7CNifty%2050/5minute
+2026-04-11 12:11:17,561 | live           | INFO     | =================================================================
+2026-04-11 12:11:17,563 | live           | INFO     |   UPSTOX EMA ALGO — LIVE TRADING  v2.0
+2026-04-11 12:11:17,570 | live           | INFO     | =================================================================
+2026-04-11 12:11:17,571 | orderbook      | INFO     | Order book DB initialised at D:\software\ALGO_SETUP\data\trades.db
+2026-04-11 12:11:17,573 | auth           | INFO     | Scheduled re-login in 74323s at 08:50
+2026-04-11 12:11:17,573 | reminders      | INFO     | [REMINDER] Scheduled 'relogin' daily at 08:50
+2026-04-11 12:11:17,574 | reminders      | INFO     | [REMINDER] Scheduled 'market_open' daily at 09:10
+2026-04-11 12:11:17,576 | reminders      | INFO     | [REMINDER] Scheduled 'eod_summary' daily at 15:20
+2026-04-11 12:11:17,577 | reminders      | INFO     | [REMINDER] Scheduled 'expiry_check' daily at 09:10
+2026-04-11 12:11:17,578 | reminders      | INFO     | [REMINDER] Scheduled weekly 'weekly_summary' on weekday=6 at 20:00
+2026-04-11 12:11:18,262 | live           | ERROR    | Bar fetch error: 400 Client Error: Bad Request for url: https://api.upstox.com/v2/historical-candle/intraday/NSE_INDEX%7CNifty%2050/5minute
+2026-04-11 12:11:27,285 | paper          | INFO     | [PAPER] DB initialised at D:\software\ALGO_SETUP\data\paper_trades.db
+2026-04-11 12:11:27,290 | paper          | INFO     | [PAPER] Starting paper trading loop
+2026-04-11 12:11:27,291 | auth           | INFO     | Scheduled re-login in 74313s at 08:50
+2026-04-11 12:11:27,943 | paper          | WARNING  | [PAPER] Candle fetch error: 400 Client Error: Bad Request for url: https://api.upstox.com/v2/historical-candle/intraday/NSE_INDEX%7CNifty%2050/5minute
+2026-04-11 12:11:27,947 | paper          | INFO     | [PAPER] Warmup: 0 / 92 bars
+2026-04-11 12:11:32,941 | dashboard      | WARNING  | Expiry fetch failed 401: {"status":"error","errors":[{"errorCode":"UDAPI100050","message":"Invalid token used to access API","propertyPath":null,"invalidValue":null,"error_code":"UDAPI100050","property_path":null,"invalid_val
+2026-04-11 12:11:36,287 | dashboard      | INFO     | Sample timestamps: first=2026-04-10T15:29:00+05:30  last=2026-04-06T09:15:00+05:30
+2026-04-11 12:11:36,290 | dashboard      | INFO     | Using chart_date=2026-04-10  candles=375
+2026-04-11 12:11:42,196 | live           | ERROR    | Bar fetch error: 400 Client Error: Bad Request for url: https://api.upstox.com/v2/historical-candle/intraday/NSE_INDEX%7CNifty%2050/5minute
+2026-04-11 12:11:49,133 | live           | ERROR    | Bar fetch error: 400 Client Error: Bad Request for url: https://api.upstox.com/v2/historical-candle/intraday/NSE_INDEX%7CNifty%2050/5minute
+2026-04-11 12:11:57,036 | live           | INFO     | =================================================================
+2026-04-11 12:11:57,038 | live           | INFO     |   UPSTOX EMA ALGO — LIVE TRADING  v2.0
+2026-04-11 12:11:57,045 | live           | INFO     | =================================================================
+2026-04-11 12:11:57,046 | orderbook      | INFO     | Order book DB initialised at D:\software\ALGO_SETUP\data\trades.db
+2026-04-11 12:11:57,047 | auth           | INFO     | Scheduled re-login in 74283s at 08:50
+2026-04-11 12:11:57,048 | reminders      | INFO     | [REMINDER] Scheduled 'relogin' daily at 08:50
+2026-04-11 12:11:57,049 | reminders      | INFO     | [REMINDER] Scheduled 'market_open' daily at 09:10
+2026-04-11 12:11:57,050 | reminders      | INFO     | [REMINDER] Scheduled 'eod_summary' daily at 15:20
+2026-04-11 12:11:57,051 | reminders      | INFO     | [REMINDER] Scheduled 'expiry_check' daily at 09:10
+2026-04-11 12:11:57,052 | reminders      | INFO     | [REMINDER] Scheduled weekly 'weekly_summary' on weekday=6 at 20:00
+2026-04-11 12:11:57,745 | live           | ERROR    | Bar fetch error: 400 Client Error: Bad Request for url: https://api.upstox.com/v2/historical-candle/intraday/NSE_INDEX%7CNifty%2050/5minute
+2026-04-11 12:12:02,459 | paper          | INFO     | [PAPER] DB initialised at D:\software\ALGO_SETUP\data\paper_trades.db
+2026-04-11 12:12:02,463 | paper          | INFO     | [PAPER] Starting paper trading loop
+2026-04-11 12:12:02,464 | auth           | INFO     | Scheduled re-login in 74278s at 08:50
+2026-04-11 12:12:03,176 | paper          | WARNING  | [PAPER] Candle fetch error: 400 Client Error: Bad Request for url: https://api.upstox.com/v2/historical-candle/intraday/NSE_INDEX%7CNifty%2050/5minute
+2026-04-11 12:12:03,178 | paper          | INFO     | [PAPER] Warmup: 0 / 92 bars
+2026-04-11 12:12:12,896 | live           | ERROR    | Bar fetch error: 400 Client Error: Bad Request for url: https://api.upstox.com/v2/historical-candle/intraday/NSE_INDEX%7CNifty%2050/5minute
+2026-04-11 12:12:20,297 | live           | ERROR    | Bar fetch error: 400 Client Error: Bad Request for url: https://api.upstox.com/v2/historical-candle/intraday/NSE_INDEX%7CNifty%2050/5minute
+2026-04-11 12:12:28,417 | live           | ERROR    | Bar fetch error: 400 Client Error: Bad Request for url: https://api.upstox.com/v2/historical-candle/intraday/NSE_INDEX%7CNifty%2050/5minute
+2026-04-11 12:12:43,566 | live           | ERROR    | Bar fetch error: 400 Client Error: Bad Request for url: https://api.upstox.com/v2/historical-candle/intraday/NSE_INDEX%7CNifty%2050/5minute
+2026-04-11 12:12:49,371 | dashboard      | INFO     | Sample timestamps: first=2026-04-10T15:29:00+05:30  last=2026-04-06T09:15:00+05:30
+2026-04-11 12:12:49,374 | dashboard      | INFO     | Using chart_date=2026-04-10  candles=375
+2026-04-11 12:12:51,124 | live           | ERROR    | Bar fetch error: 400 Client Error: Bad Request for url: https://api.upstox.com/v2/historical-candle/intraday/NSE_INDEX%7CNifty%2050/5minute
+2026-04-11 12:12:59,203 | live           | ERROR    | Bar fetch error: 400 Client Error: Bad Request for url: https://api.upstox.com/v2/historical-candle/intraday/NSE_INDEX%7CNifty%2050/5minute
+2026-04-11 12:13:03,924 | dashboard      | WARNING  | Expiry fetch failed 401: {"status":"error","errors":[{"errorCode":"UDAPI100050","message":"Invalid token used to access API","propertyPath":null,"invalidValue":null,"error_code":"UDAPI100050","property_path":null,"invalid_val
+2026-04-11 12:13:15,163 | live           | ERROR    | Bar fetch error: 400 Client Error: Bad Request for url: https://api.upstox.com/v2/historical-candle/intraday/NSE_INDEX%7CNifty%2050/5minute
+2026-04-11 12:13:22,134 | live           | ERROR    | Bar fetch error: 400 Client Error: Bad Request for url: https://api.upstox.com/v2/historical-candle/intraday/NSE_INDEX%7CNifty%2050/5minute
+2026-04-11 12:13:30,306 | live           | ERROR    | Bar fetch error: 400 Client Error: Bad Request for url: https://api.upstox.com/v2/historical-candle/intraday/NSE_INDEX%7CNifty%2050/5minute
+2026-04-11 12:13:46,606 | live           | ERROR    | Bar fetch error: 400 Client Error: Bad Request for url: https://api.upstox.com/v2/historical-candle/intraday/NSE_INDEX%7CNifty%2050/5minute
+2026-04-11 12:13:53,701 | live           | ERROR    | Bar fetch error: 400 Client Error: Bad Request for url: https://api.upstox.com/v2/historical-candle/intraday/NSE_INDEX%7CNifty%2050/5minute
+2026-04-11 12:14:00,337 | dashboard      | WARNING  | Expiry fetch failed 401: {"status":"error","errors":[{"errorCode":"UDAPI100050","message":"Invalid token used to access API","propertyPath":null,"invalidValue":null,"error_code":"UDAPI100050","property_path":null,"invalid_val
+2026-04-11 12:14:01,054 | live           | ERROR    | Bar fetch error: 400 Client Error: Bad Request for url: https://api.upstox.com/v2/historical-candle/intraday/NSE_INDEX%7CNifty%2050/5minute
+2026-04-11 12:14:03,264 | dashboard      | WARNING  | Expiry fetch failed 401: {"status":"error","errors":[{"errorCode":"UDAPI100050","message":"Invalid token used to access API","propertyPath":null,"invalidValue":null,"error_code":"UDAPI100050","property_path":null,"invalid_val
+2026-04-11 12:14:17,462 | live           | ERROR    | Bar fetch error: 400 Client Error: Bad Request for url: https://api.upstox.com/v2/historical-candle/intraday/NSE_INDEX%7CNifty%2050/5minute
+2026-04-11 12:14:24,590 | live           | ERROR    | Bar fetch error: 400 Client Error: Bad Request for url: https://api.upstox.com/v2/historical-candle/intraday/NSE_INDEX%7CNifty%2050/5minute
+2026-04-11 12:14:31,878 | live           | ERROR    | Bar fetch error: 400 Client Error: Bad Request for url: https://api.upstox.com/v2/historical-candle/intraday/NSE_INDEX%7CNifty%2050/5minute
+2026-04-11 12:14:48,105 | live           | ERROR    | Bar fetch error: 400 Client Error: Bad Request for url: https://api.upstox.com/v2/historical-candle/intraday/NSE_INDEX%7CNifty%2050/5minute
+2026-04-11 12:14:55,185 | live           | ERROR    | Bar fetch error: 400 Client Error: Bad Request for url: https://api.upstox.com/v2/historical-candle/intraday/NSE_INDEX%7CNifty%2050/5minute
+2026-04-11 12:15:03,902 | live           | ERROR    | Bar fetch error: 400 Client Error: Bad Request for url: https://api.upstox.com/v2/historical-candle/intraday/NSE_INDEX%7CNifty%2050/5minute
+2026-04-11 12:15:18,980 | live           | ERROR    | Bar fetch error: 400 Client Error: Bad Request for url: https://api.upstox.com/v2/historical-candle/intraday/NSE_INDEX%7CNifty%2050/5minute
+2026-04-11 12:15:26,125 | live           | ERROR    | Bar fetch error: 400 Client Error: Bad Request for url: https://api.upstox.com/v2/historical-candle/intraday/NSE_INDEX%7CNifty%2050/5minute
+2026-04-11 12:15:34,361 | live           | ERROR    | Bar fetch error: 400 Client Error: Bad Request for url: https://api.upstox.com/v2/historical-candle/intraday/NSE_INDEX%7CNifty%2050/5minute
+2026-04-11 12:15:49,494 | live           | ERROR    | Bar fetch error: 400 Client Error: Bad Request for url: https://api.upstox.com/v2/historical-candle/intraday/NSE_INDEX%7CNifty%2050/5minute
+2026-04-11 12:15:56,582 | live           | ERROR    | Bar fetch error: 400 Client Error: Bad Request for url: https://api.upstox.com/v2/historical-candle/intraday/NSE_INDEX%7CNifty%2050/5minute
+2026-04-11 12:16:03,973 | paper          | WARNING  | [PAPER] Candle fetch error: 400 Client Error: Bad Request for url: https://api.upstox.com/v2/historical-candle/intraday/NSE_INDEX%7CNifty%2050/5minute
+2026-04-11 12:16:03,975 | paper          | INFO     | [PAPER] Warmup: 0 / 92 bars
+2026-04-11 12:16:04,997 | live           | ERROR    | Bar fetch error: 400 Client Error: Bad Request for url: https://api.upstox.com/v2/historical-candle/intraday/NSE_INDEX%7CNifty%2050/5minute
+2026-04-11 12:16:22,396 | live           | ERROR    | Bar fetch error: 400 Client Error: Bad Request for url: https://api.upstox.com/v2/historical-candle/intraday/NSE_INDEX%7CNifty%2050/5minute
+2026-04-11 12:16:26,994 | live           | ERROR    | Bar fetch error: 400 Client Error: Bad Request for url: https://api.upstox.com/v2/historical-candle/intraday/NSE_INDEX%7CNifty%2050/5minute
+2026-04-11 12:16:28,508 | paper          | WARNING  | [PAPER] Candle fetch error: 400 Client Error: Bad Request for url: https://api.upstox.com/v2/historical-candle/intraday/NSE_INDEX%7CNifty%2050/5minute
+2026-04-11 12:16:28,510 | paper          | INFO     | [PAPER] Warmup: 0 / 92 bars
+2026-04-11 12:16:31,182 | dashboard      | INFO     | Sample timestamps: first=2026-04-10T15:29:00+05:30  last=2026-04-06T09:15:00+05:30
+2026-04-11 12:16:31,184 | dashboard      | INFO     | Using chart_date=2026-04-10  candles=375
+2026-04-11 12:16:35,443 | live           | ERROR    | Bar fetch error: 400 Client Error: Bad Request for url: https://api.upstox.com/v2/historical-candle/intraday/NSE_INDEX%7CNifty%2050/5minute
+2026-04-11 12:16:52,896 | live           | ERROR    | Bar fetch error: 400 Client Error: Bad Request for url: https://api.upstox.com/v2/historical-candle/intraday/NSE_INDEX%7CNifty%2050/5minute
+2026-04-11 12:16:57,448 | live           | ERROR    | Bar fetch error: 400 Client Error: Bad Request for url: https://api.upstox.com/v2/historical-candle/intraday/NSE_INDEX%7CNifty%2050/5minute
+2026-04-11 12:17:03,707 | paper          | WARNING  | [PAPER] Candle fetch error: 400 Client Error: Bad Request for url: https://api.upstox.com/v2/historical-candle/intraday/NSE_INDEX%7CNifty%2050/5minute
+2026-04-11 12:17:03,710 | paper          | INFO     | [PAPER] Warmup: 0 / 92 bars
+2026-04-11 12:17:05,889 | live           | ERROR    | Bar fetch error: 400 Client Error: Bad Request for url: https://api.upstox.com/v2/historical-candle/intraday/NSE_INDEX%7CNifty%2050/5minute
+2026-04-11 12:17:23,448 | live           | ERROR    | Bar fetch error: 400 Client Error: Bad Request for url: https://api.upstox.com/v2/historical-candle/intraday/NSE_INDEX%7CNifty%2050/5minute
+2026-04-11 12:17:27,909 | live           | ERROR    | Bar fetch error: 400 Client Error: Bad Request for url: https://api.upstox.com/v2/historical-candle/intraday/NSE_INDEX%7CNifty%2050/5minute
+2026-04-11 12:17:36,379 | live           | ERROR    | Bar fetch error: 400 Client Error: Bad Request for url: https://api.upstox.com/v2/historical-candle/intraday/NSE_INDEX%7CNifty%2050/5minute
+2026-04-11 12:17:43,263 | dashboard      | WARNING  | Expiry fetch failed 401: {"status":"error","errors":[{"errorCode":"UDAPI100050","message":"Invalid token used to access API","propertyPath":null,"invalidValue":null,"error_code":"UDAPI100050","property_path":null,"invalid_val
+2026-04-11 12:17:43,942 | dashboard      | INFO     | Sample timestamps: first=2026-04-10T15:29:00+05:30  last=2026-04-06T09:15:00+05:30
+2026-04-11 12:17:43,944 | dashboard      | INFO     | Using chart_date=2026-04-10  candles=375
+2026-04-11 12:17:49,487 | live           | INFO     | =================================================================
+2026-04-11 12:17:49,488 | live           | INFO     |   UPSTOX EMA ALGO — LIVE TRADING  v2.0
+2026-04-11 12:17:49,492 | live           | INFO     | =================================================================
+2026-04-11 12:17:49,493 | orderbook      | INFO     | Order book DB initialised at D:\software\ALGO_SETUP\data\trades.db
+2026-04-11 12:17:49,494 | auth           | INFO     | Scheduled re-login in 73931s at 08:50
+2026-04-11 12:17:49,494 | reminders      | INFO     | [REMINDER] Scheduled 'relogin' daily at 08:50
+2026-04-11 12:17:49,495 | reminders      | INFO     | [REMINDER] Scheduled 'market_open' daily at 09:10
+2026-04-11 12:17:49,495 | reminders      | INFO     | [REMINDER] Scheduled 'eod_summary' daily at 15:20
+2026-04-11 12:17:49,496 | reminders      | INFO     | [REMINDER] Scheduled 'expiry_check' daily at 09:10
+2026-04-11 12:17:49,496 | reminders      | INFO     | [REMINDER] Scheduled weekly 'weekly_summary' on weekday=6 at 20:00
+2026-04-11 12:17:52,092 | live           | ERROR    | Bar fetch error: 400 Client Error: Bad Request for url: https://api.upstox.com/v2/historical-candle/intraday/NSE_INDEX%7CNifty%2050/5minute
+2026-04-11 12:17:54,153 | paper          | INFO     | [PAPER] DB initialised at D:\software\ALGO_SETUP\data\paper_trades.db
+2026-04-11 12:17:54,157 | paper          | INFO     | [PAPER] Starting paper trading loop
+2026-04-11 12:17:54,157 | auth           | INFO     | Scheduled re-login in 73926s at 08:50
+2026-04-11 12:17:54,972 | live           | ERROR    | Bar fetch error: 400 Client Error: Bad Request for url: https://api.upstox.com/v2/historical-candle/intraday/NSE_INDEX%7CNifty%2050/5minute
+2026-04-11 12:17:55,193 | paper          | WARNING  | [PAPER] Candle fetch error: 400 Client Error: Bad Request for url: https://api.upstox.com/v2/historical-candle/intraday/NSE_INDEX%7CNifty%2050/5minute
+2026-04-11 12:17:55,195 | paper          | INFO     | [PAPER] Warmup: 0 / 92 bars
+2026-04-11 12:17:58,851 | live           | ERROR    | Bar fetch error: 400 Client Error: Bad Request for url: https://api.upstox.com/v2/historical-candle/intraday/NSE_INDEX%7CNifty%2050/5minute
+2026-04-11 12:18:06,834 | live           | ERROR    | Bar fetch error: 400 Client Error: Bad Request for url: https://api.upstox.com/v2/historical-candle/intraday/NSE_INDEX%7CNifty%2050/5minute
+2026-04-11 12:18:22,546 | live           | ERROR    | Bar fetch error: 400 Client Error: Bad Request for url: https://api.upstox.com/v2/historical-candle/intraday/NSE_INDEX%7CNifty%2050/5minute
+2026-04-11 12:18:25,432 | live           | ERROR    | Bar fetch error: 400 Client Error: Bad Request for url: https://api.upstox.com/v2/historical-candle/intraday/NSE_INDEX%7CNifty%2050/5minute
+2026-04-11 12:18:29,303 | live           | ERROR    | Bar fetch error: 400 Client Error: Bad Request for url: https://api.upstox.com/v2/historical-candle/intraday/NSE_INDEX%7CNifty%2050/5minute
+2026-04-11 12:18:37,347 | live           | ERROR    | Bar fetch error: 400 Client Error: Bad Request for url: https://api.upstox.com/v2/historical-candle/intraday/NSE_INDEX%7CNifty%2050/5minute
+2026-04-11 12:18:53,361 | live           | ERROR    | Bar fetch error: 400 Client Error: Bad Request for url: https://api.upstox.com/v2/historical-candle/intraday/NSE_INDEX%7CNifty%2050/5minute
+2026-04-11 12:18:55,958 | live           | ERROR    | Bar fetch error: 400 Client Error: Bad Request for url: https://api.upstox.com/v2/historical-candle/intraday/NSE_INDEX%7CNifty%2050/5minute
+2026-04-11 12:19:00,806 | live           | ERROR    | Bar fetch error: 400 Client Error: Bad Request for url: https://api.upstox.com/v2/historical-candle/intraday/NSE_INDEX%7CNifty%2050/5minute
+2026-04-11 12:19:07,776 | live           | ERROR    | Bar fetch error: 400 Client Error: Bad Request for url: https://api.upstox.com/v2/historical-candle/intraday/NSE_INDEX%7CNifty%2050/5minute
+2026-04-11 12:19:23,827 | live           | ERROR    | Bar fetch error: 400 Client Error: Bad Request for url: https://api.upstox.com/v2/historical-candle/intraday/NSE_INDEX%7CNifty%2050/5minute
+2026-04-11 12:19:26,407 | live           | ERROR    | Bar fetch error: 400 Client Error: Bad Request for url: https://api.upstox.com/v2/historical-candle/intraday/NSE_INDEX%7CNifty%2050/5minute
+2026-04-11 12:19:31,252 | live           | ERROR    | Bar fetch error: 400 Client Error: Bad Request for url: https://api.upstox.com/v2/historical-candle/intraday/NSE_INDEX%7CNifty%2050/5minute
+2026-04-11 12:19:38,268 | live           | ERROR    | Bar fetch error: 400 Client Error: Bad Request for url: https://api.upstox.com/v2/historical-candle/intraday/NSE_INDEX%7CNifty%2050/5minute
+2026-04-11 12:19:54,329 | live           | ERROR    | Bar fetch error: 400 Client Error: Bad Request for url: https://api.upstox.com/v2/historical-candle/intraday/NSE_INDEX%7CNifty%2050/5minute
+2026-04-11 12:19:56,871 | live           | ERROR    | Bar fetch error: 400 Client Error: Bad Request for url: https://api.upstox.com/v2/historical-candle/intraday/NSE_INDEX%7CNifty%2050/5minute
+2026-04-11 12:20:01,682 | live           | ERROR    | Bar fetch error: 400 Client Error: Bad Request for url: https://api.upstox.com/v2/historical-candle/intraday/NSE_INDEX%7CNifty%2050/5minute
+2026-04-11 12:20:08,780 | live           | ERROR    | Bar fetch error: 400 Client Error: Bad Request for url: https://api.upstox.com/v2/historical-candle/intraday/NSE_INDEX%7CNifty%2050/5minute
+2026-04-11 12:20:25,181 | live           | ERROR    | Bar fetch error: 400 Client Error: Bad Request for url: https://api.upstox.com/v2/historical-candle/intraday/NSE_INDEX%7CNifty%2050/5minute
+2026-04-11 12:20:27,321 | live           | ERROR    | Bar fetch error: 400 Client Error: Bad Request for url: https://api.upstox.com/v2/historical-candle/intraday/NSE_INDEX%7CNifty%2050/5minute
+2026-04-11 12:20:32,132 | live           | ERROR    | Bar fetch error: 400 Client Error: Bad Request for url: https://api.upstox.com/v2/historical-candle/intraday/NSE_INDEX%7CNifty%2050/5minute
+2026-04-11 12:20:39,234 | live           | ERROR    | Bar fetch error: 400 Client Error: Bad Request for url: https://api.upstox.com/v2/historical-candle/intraday/NSE_INDEX%7CNifty%2050/5minute
+2026-04-11 12:20:55,821 | live           | ERROR    | Bar fetch error: 400 Client Error: Bad Request for url: https://api.upstox.com/v2/historical-candle/intraday/NSE_INDEX%7CNifty%2050/5minute
+2026-04-11 12:20:57,987 | live           | ERROR    | Bar fetch error: 400 Client Error: Bad Request for url: https://api.upstox.com/v2/historical-candle/intraday/NSE_INDEX%7CNifty%2050/5minute
+2026-04-11 12:21:02,649 | live           | ERROR    | Bar fetch error: 400 Client Error: Bad Request for url: https://api.upstox.com/v2/historical-candle/intraday/NSE_INDEX%7CNifty%2050/5minute
+2026-04-11 12:21:04,556 | paper          | WARNING  | [PAPER] Candle fetch error: 400 Client Error: Bad Request for url: https://api.upstox.com/v2/historical-candle/intraday/NSE_INDEX%7CNifty%2050/5minute
+2026-04-11 12:21:04,558 | paper          | INFO     | [PAPER] Warmup: 0 / 92 bars
+2026-04-11 12:21:09,740 | live           | ERROR    | Bar fetch error: 400 Client Error: Bad Request for url: https://api.upstox.com/v2/historical-candle/intraday/NSE_INDEX%7CNifty%2050/5minute
+2026-04-11 12:21:26,246 | live           | ERROR    | Bar fetch error: 400 Client Error: Bad Request for url: https://api.upstox.com/v2/historical-candle/intraday/NSE_INDEX%7CNifty%2050/5minute
+2026-04-11 12:21:28,435 | live           | ERROR    | Bar fetch error: 400 Client Error: Bad Request for url: https://api.upstox.com/v2/historical-candle/intraday/NSE_INDEX%7CNifty%2050/5minute
+2026-04-11 12:21:28,946 | paper          | WARNING  | [PAPER] Candle fetch error: 400 Client Error: Bad Request for url: https://api.upstox.com/v2/historical-candle/intraday/NSE_INDEX%7CNifty%2050/5minute
+2026-04-11 12:21:28,948 | paper          | INFO     | [PAPER] Warmup: 0 / 92 bars
+2026-04-11 12:21:33,075 | live           | ERROR    | Bar fetch error: 400 Client Error: Bad Request for url: https://api.upstox.com/v2/historical-candle/intraday/NSE_INDEX%7CNifty%2050/5minute
+2026-04-11 12:21:40,206 | live           | ERROR    | Bar fetch error: 400 Client Error: Bad Request for url: https://api.upstox.com/v2/historical-candle/intraday/NSE_INDEX%7CNifty%2050/5minute
+2026-04-11 12:21:56,662 | live           | ERROR    | Bar fetch error: 400 Client Error: Bad Request for url: https://api.upstox.com/v2/historical-candle/intraday/NSE_INDEX%7CNifty%2050/5minute
+2026-04-11 12:22:10,205 | main           | INFO     | ==============================================================
+2026-04-11 12:22:10,206 | main           | INFO     |          NIFTY EMA ALGO — Upstox  v2.0                        
+2026-04-11 12:22:10,206 | main           | INFO     | ==============================================================
+2026-04-11 12:22:10,224 | main           | INFO     |   MODE: DASHBOARD SERVER  (port 8080)
+2026-04-11 12:22:10,724 | orderbook      | INFO     | Order book DB initialised at D:\software\ALGO_SETUP\data\trades.db
+2026-04-11 12:22:24,131 | dashboard      | INFO     | Last NIFTY close price: 24050.50 (date=2026-04-10)
+2026-04-11 12:22:24,570 | dashboard      | WARNING  | Expiry fetch failed 401 — using synthetic expiries: {"status":"error","errors":[{"errorCode":"UDAPI100050","message":"Invalid token used to access API","propertyPath":null,
+2026-04-11 12:22:25,019 | dashboard      | WARNING  | Option chain fetch 2026-04-16 failed 401 — using synthetic strikes: {"status":"error","errors":[{"errorCode":"UDAPI100050","message":"Invalid token used to access API","propertyPath":null,
+2026-04-11 12:22:25,490 | dashboard      | WARNING  | Option chain fetch 2026-04-23 failed 401 — using synthetic strikes: {"status":"error","errors":[{"errorCode":"UDAPI100050","message":"Invalid token used to access API","propertyPath":null,
+2026-04-11 12:22:25,910 | dashboard      | WARNING  | Option chain fetch 2026-04-30 failed 401 — using synthetic strikes: {"status":"error","errors":[{"errorCode":"UDAPI100050","message":"Invalid token used to access API","propertyPath":null,
+2026-04-11 12:33:14,854 | dashboard      | INFO     | Sample timestamps: first=2026-04-10T15:29:00+05:30  last=2026-04-06T09:15:00+05:30
+2026-04-11 12:33:14,856 | dashboard      | INFO     | Using chart_date=2026-04-10  candles=375
+2026-04-11 12:33:17,435 | dashboard      | INFO     | Sample timestamps: first=2026-04-10T15:29:00+05:30  last=2026-04-06T09:15:00+05:30
+2026-04-11 12:33:17,437 | dashboard      | INFO     | Using chart_date=2026-04-10  candles=375
+2026-04-11 12:33:31,932 | dashboard      | WARNING  | Expiry fetch failed 401 — using synthetic expiries: {"status":"error","errors":[{"errorCode":"UDAPI100050","message":"Invalid token used to access API","propertyPath":null,
+2026-04-11 12:33:32,763 | dashboard      | WARNING  | Option chain fetch 2026-04-16 failed 401 — using synthetic strikes: {"status":"error","errors":[{"errorCode":"UDAPI100050","message":"Invalid token used to access API","propertyPath":null,
+2026-04-11 12:33:33,199 | dashboard      | WARNING  | Option chain fetch 2026-04-23 failed 401 — using synthetic strikes: {"status":"error","errors":[{"errorCode":"UDAPI100050","message":"Invalid token used to access API","propertyPath":null,
+2026-04-11 12:33:33,626 | dashboard      | WARNING  | Option chain fetch 2026-04-30 failed 401 — using synthetic strikes: {"status":"error","errors":[{"errorCode":"UDAPI100050","message":"Invalid token used to access API","propertyPath":null,
+2026-04-11 12:33:57,893 | dashboard      | INFO     | Sample timestamps: first=2026-04-10T15:29:00+05:30  last=2026-04-06T09:15:00+05:30
+2026-04-11 12:33:57,895 | dashboard      | INFO     | Using chart_date=2026-04-10  candles=375
+2026-04-11 12:38:37,078 | main           | INFO     | ==============================================================
+2026-04-11 12:38:37,078 | main           | INFO     |          NIFTY EMA ALGO — Upstox  v2.0                        
+2026-04-11 12:38:37,078 | main           | INFO     | ==============================================================
+2026-04-11 12:38:37,100 | main           | INFO     |   MODE: DASHBOARD SERVER  (port 8080)
+2026-04-11 12:38:37,630 | orderbook      | INFO     | Order book DB initialised at D:\software\ALGO_SETUP\data\trades.db
+2026-04-11 12:38:45,718 | dashboard      | INFO     | Last NIFTY close price: 24050.50 (date=2026-04-10)
+2026-04-11 12:38:46,157 | dashboard      | WARNING  | Expiry fetch via /option/chain failed 401: {"status":"error","errors":[{"errorCode":"UDAPI100050","message":"Invalid token used to access API","propertyPath":null,"invalidValue":null,"error_code":"UDAPI100050","property_path":null,"invalid_val
+2026-04-11 12:38:53,010 | dashboard      | WARNING  | Expiry fetch via /option/chain failed 401: {"status":"error","errors":[{"errorCode":"UDAPI100050","message":"Invalid token used to access API","propertyPath":null,"invalidValue":null,"error_code":"UDAPI100050","property_path":null,"invalid_val
+2026-04-11 12:38:55,764 | dashboard      | INFO     | Sample timestamps: first=2026-04-10T15:29:00+05:30  last=2026-04-06T09:15:00+05:30
+2026-04-11 12:38:55,765 | dashboard      | INFO     | Using chart_date=2026-04-10  candles=375
+2026-04-11 12:39:11,776 | numexpr.utils  | INFO     | NumExpr defaulting to 12 threads.
+2026-04-11 12:39:12,152 | live           | INFO     | =================================================================
+2026-04-11 12:39:12,152 | live           | INFO     |   UPSTOX EMA ALGO — LIVE TRADING  v2.0
+2026-04-11 12:39:12,155 | live           | INFO     | =================================================================
+2026-04-11 12:39:12,157 | orderbook      | INFO     | Order book DB initialised at D:\software\ALGO_SETUP\data\trades.db
+2026-04-11 12:39:12,157 | auth           | INFO     | Scheduled re-login in 72648s at 08:50
+2026-04-11 12:39:12,158 | reminders      | INFO     | [REMINDER] Scheduled 'relogin' daily at 08:50
+2026-04-11 12:39:12,159 | reminders      | INFO     | [REMINDER] Scheduled 'market_open' daily at 09:10
+2026-04-11 12:39:12,159 | reminders      | INFO     | [REMINDER] Scheduled 'eod_summary' daily at 15:20
+2026-04-11 12:39:12,160 | reminders      | INFO     | [REMINDER] Scheduled 'expiry_check' daily at 09:10
+2026-04-11 12:39:12,162 | reminders      | INFO     | [REMINDER] Scheduled weekly 'weekly_summary' on weekday=6 at 20:00
+2026-04-11 12:39:12,584 | live           | ERROR    | Bar fetch error: 400 Client Error: Bad Request for url: https://api.upstox.com/v2/historical-candle/intraday/NSE_INDEX%7CNifty%2050/5minute
+2026-04-11 12:42:09,402 | main           | INFO     | ==============================================================
+2026-04-11 12:42:09,402 | main           | INFO     |          NIFTY EMA ALGO — Upstox  v2.0                        
+2026-04-11 12:42:09,402 | main           | INFO     | ==============================================================
+2026-04-11 12:42:09,419 | main           | INFO     |   MODE: DASHBOARD SERVER  (port 8080)
+2026-04-11 12:42:09,906 | orderbook      | INFO     | Order book DB initialised at D:\software\ALGO_SETUP\data\trades.db
+2026-04-11 12:42:15,972 | numexpr.utils  | INFO     | NumExpr defaulting to 12 threads.
+2026-04-11 12:42:16,335 | live           | INFO     | =================================================================
+2026-04-11 12:42:16,335 | live           | INFO     |   UPSTOX EMA ALGO — LIVE TRADING  v2.0
+2026-04-11 12:42:16,339 | live           | INFO     | =================================================================
+2026-04-11 12:42:16,340 | orderbook      | INFO     | Order book DB initialised at D:\software\ALGO_SETUP\data\trades.db
+2026-04-11 12:42:16,341 | auth           | INFO     | Scheduled re-login in 72464s at 08:50
+2026-04-11 12:42:16,342 | reminders      | INFO     | [REMINDER] Scheduled 'relogin' daily at 08:50
+2026-04-11 12:42:16,342 | reminders      | INFO     | [REMINDER] Scheduled 'market_open' daily at 09:10
+2026-04-11 12:42:16,344 | reminders      | INFO     | [REMINDER] Scheduled 'eod_summary' daily at 15:20
+2026-04-11 12:42:16,344 | reminders      | INFO     | [REMINDER] Scheduled 'expiry_check' daily at 09:10
+2026-04-11 12:42:16,345 | reminders      | INFO     | [REMINDER] Scheduled weekly 'weekly_summary' on weekday=6 at 20:00
+2026-04-11 12:42:16,782 | live           | ERROR    | Bar fetch error: 400 Client Error: Bad Request for url: https://api.upstox.com/v2/historical-candle/intraday/NSE_INDEX%7CNifty%2050/5minute
+2026-04-11 12:43:11,391 | main           | INFO     | ==============================================================
+2026-04-11 12:43:11,392 | main           | INFO     |          NIFTY EMA ALGO — Upstox  v2.0                        
+2026-04-11 12:43:11,392 | main           | INFO     | ==============================================================
+2026-04-11 12:43:11,410 | main           | INFO     |   MODE: DASHBOARD SERVER  (port 8080)
+2026-04-11 12:43:11,827 | orderbook      | INFO     | Order book DB initialised at D:\software\ALGO_SETUP\data\trades.db
+2026-04-11 12:43:17,078 | numexpr.utils  | INFO     | NumExpr defaulting to 12 threads.
+2026-04-11 12:43:17,415 | live           | INFO     | =================================================================
+2026-04-11 12:43:17,416 | live           | INFO     |   UPSTOX EMA ALGO — LIVE TRADING  v2.0
+2026-04-11 12:43:17,421 | live           | INFO     | =================================================================
+2026-04-11 12:43:17,422 | orderbook      | INFO     | Order book DB initialised at D:\software\ALGO_SETUP\data\trades.db
+2026-04-11 12:43:17,423 | auth           | INFO     | Scheduled re-login in 72403s at 08:50
+2026-04-11 12:43:17,423 | reminders      | INFO     | [REMINDER] Scheduled 'relogin' daily at 08:50
+2026-04-11 12:43:17,423 | reminders      | INFO     | [REMINDER] Scheduled 'market_open' daily at 09:10
+2026-04-11 12:43:17,424 | reminders      | INFO     | [REMINDER] Scheduled 'eod_summary' daily at 15:20
+2026-04-11 12:43:17,424 | reminders      | INFO     | [REMINDER] Scheduled 'expiry_check' daily at 09:10
+2026-04-11 12:43:17,425 | reminders      | INFO     | [REMINDER] Scheduled weekly 'weekly_summary' on weekday=6 at 20:00
+2026-04-11 12:43:17,936 | live           | ERROR    | Bar fetch error: 400 Client Error: Bad Request for url: https://api.upstox.com/v2/historical-candle/intraday/NSE_INDEX%7CNifty%2050/5minute
+2026-04-11 12:43:48,888 | paper          | INFO     | [PAPER] DB initialised at D:\software\ALGO_SETUP\data\paper_trades.db
+2026-04-11 12:43:48,892 | paper          | INFO     | [PAPER] Starting paper trading loop
+2026-04-11 12:43:48,892 | auth           | INFO     | Scheduled re-login in 72372s at 08:50
+2026-04-11 12:43:49,339 | paper          | WARNING  | [PAPER] Candle fetch error: 400 Client Error: Bad Request for url: https://api.upstox.com/v2/historical-candle/intraday/NSE_INDEX%7CNifty%2050/5minute
+2026-04-11 12:43:49,341 | paper          | INFO     | [PAPER] Warmup: 0 / 92 bars
+2026-04-11 12:49:33,432 | main           | INFO     | ==============================================================
+2026-04-11 12:49:33,433 | main           | INFO     |          NIFTY EMA ALGO — Upstox  v2.0                        
+2026-04-11 12:49:33,433 | main           | INFO     | ==============================================================
+2026-04-11 12:49:33,450 | main           | INFO     |   MODE: DASHBOARD SERVER  (port 8080)
+2026-04-11 12:49:33,979 | orderbook      | INFO     | Order book DB initialised at D:\software\ALGO_SETUP\data\trades.db
+2026-04-11 12:49:41,657 | dashboard      | INFO     | Sample timestamps: first=2026-04-10T15:29:00+05:30  last=2026-04-06T09:15:00+05:30
+2026-04-11 12:49:41,661 | dashboard      | INFO     | Using chart_date=2026-04-10  candles=375
+2026-04-11 12:49:44,420 | dashboard      | INFO     | Last NIFTY close price: 24050.50 (date=2026-04-10)
+2026-04-11 12:49:44,853 | dashboard      | WARNING  | Expiry fetch failed 401 — using synthetic expiries: {"status":"error","errors":[{"errorCode":"UDAPI100050","message":"Invalid token used to access API","propertyPath":null,
+2026-04-11 12:49:45,316 | dashboard      | WARNING  | Option chain fetch 2026-04-16 failed 401 — using synthetic strikes: {"status":"error","errors":[{"errorCode":"UDAPI100050","message":"Invalid token used to access API","propertyPath":null,
+2026-04-11 12:49:45,753 | dashboard      | WARNING  | Option chain fetch 2026-04-23 failed 401 — using synthetic strikes: {"status":"error","errors":[{"errorCode":"UDAPI100050","message":"Invalid token used to access API","propertyPath":null,
+2026-04-11 12:49:46,223 | dashboard      | WARNING  | Option chain fetch 2026-04-30 failed 401 — using synthetic strikes: {"status":"error","errors":[{"errorCode":"UDAPI100050","message":"Invalid token used to access API","propertyPath":null,
+2026-04-11 12:49:57,074 | numexpr.utils  | INFO     | NumExpr defaulting to 12 threads.
+2026-04-11 12:49:57,462 | live           | INFO     | =================================================================
+2026-04-11 12:49:57,462 | live           | INFO     |   UPSTOX EMA ALGO — LIVE TRADING  v2.0
+2026-04-11 12:49:57,466 | live           | INFO     | =================================================================
+2026-04-11 12:49:57,467 | orderbook      | INFO     | Order book DB initialised at D:\software\ALGO_SETUP\data\trades.db
+2026-04-11 12:49:57,469 | auth           | INFO     | Scheduled re-login in 72003s at 08:50
+2026-04-11 12:49:57,469 | reminders      | INFO     | [REMINDER] Scheduled 'relogin' daily at 08:50
+2026-04-11 12:49:57,470 | reminders      | INFO     | [REMINDER] Scheduled 'market_open' daily at 09:10
+2026-04-11 12:49:57,471 | reminders      | INFO     | [REMINDER] Scheduled 'eod_summary' daily at 15:20
+2026-04-11 12:49:57,472 | reminders      | INFO     | [REMINDER] Scheduled 'expiry_check' daily at 09:10
+2026-04-11 12:49:57,473 | reminders      | INFO     | [REMINDER] Scheduled weekly 'weekly_summary' on weekday=6 at 20:00
+2026-04-11 12:49:57,978 | live           | ERROR    | Bar fetch error: 400 Client Error: Bad Request for url: https://api.upstox.com/v2/historical-candle/intraday/NSE_INDEX%7CNifty%2050/5minute
+2026-04-11 12:50:30,690 | paper          | INFO     | [PAPER] DB initialised at D:\software\ALGO_SETUP\data\paper_trades.db
+2026-04-11 12:50:30,695 | paper          | INFO     | [PAPER] Starting paper trading loop
+2026-04-11 12:50:30,695 | auth           | INFO     | Scheduled re-login in 71970s at 08:50
+2026-04-11 12:50:31,175 | paper          | WARNING  | [PAPER] Candle fetch error: 400 Client Error: Bad Request for url: https://api.upstox.com/v2/historical-candle/intraday/NSE_INDEX%7CNifty%2050/5minute
+2026-04-11 12:50:31,178 | paper          | INFO     | [PAPER] Warmup: 0 / 92 bars
+2026-04-11 12:58:12,514 | main           | INFO     | ==============================================================
+2026-04-11 12:58:12,515 | main           | INFO     |          NIFTY EMA ALGO — Upstox  v2.0                        
+2026-04-11 12:58:12,515 | main           | INFO     | ==============================================================
+2026-04-11 12:58:12,532 | main           | INFO     |   MODE: DASHBOARD SERVER  (port 8080)
+2026-04-11 12:58:12,988 | orderbook      | INFO     | Order book DB initialised at D:\software\ALGO_SETUP\data\trades.db
+2026-04-11 12:58:19,178 | dashboard      | INFO     | Sample timestamps: first=2026-04-10T15:29:00+05:30  last=2026-04-06T09:15:00+05:30
+2026-04-11 12:58:19,181 | dashboard      | INFO     | Using chart_date=2026-04-10  candles=375
+2026-04-11 12:58:24,383 | dashboard      | INFO     | Last NIFTY close price: 24050.50 (date=2026-04-10)
+2026-04-11 12:58:24,786 | dashboard      | WARNING  | Expiry fetch failed 401 — using synthetic expiries: {"status":"error","errors":[{"errorCode":"UDAPI100050","message":"Invalid token used to access API","propertyPath":null,
+2026-04-11 12:58:25,219 | dashboard      | WARNING  | Option chain fetch 2026-04-16 failed 401 — using synthetic strikes: {"status":"error","errors":[{"errorCode":"UDAPI100050","message":"Invalid token used to access API","propertyPath":null,
+2026-04-11 12:58:25,660 | dashboard      | WARNING  | Option chain fetch 2026-04-23 failed 401 — using synthetic strikes: {"status":"error","errors":[{"errorCode":"UDAPI100050","message":"Invalid token used to access API","propertyPath":null,
+2026-04-11 12:58:26,184 | dashboard      | WARNING  | Option chain fetch 2026-04-30 failed 401 — using synthetic strikes: {"status":"error","errors":[{"errorCode":"UDAPI100050","message":"Invalid token used to access API","propertyPath":null,
+2026-04-11 12:58:34,822 | numexpr.utils  | INFO     | NumExpr defaulting to 12 threads.
+2026-04-11 12:58:35,191 | live           | INFO     | =================================================================
+2026-04-11 12:58:35,191 | live           | INFO     |   UPSTOX EMA ALGO — LIVE TRADING  v2.0
+2026-04-11 12:58:35,194 | live           | INFO     | =================================================================
+2026-04-11 12:58:35,195 | orderbook      | INFO     | Order book DB initialised at D:\software\ALGO_SETUP\data\trades.db
+2026-04-11 12:58:35,196 | auth           | INFO     | Scheduled re-login in 71485s at 08:50
+2026-04-11 12:58:35,196 | reminders      | INFO     | [REMINDER] Scheduled 'relogin' daily at 08:50
+2026-04-11 12:58:35,197 | reminders      | INFO     | [REMINDER] Scheduled 'market_open' daily at 09:10
+2026-04-11 12:58:35,198 | reminders      | INFO     | [REMINDER] Scheduled 'eod_summary' daily at 15:20
+2026-04-11 12:58:35,198 | reminders      | INFO     | [REMINDER] Scheduled 'expiry_check' daily at 09:10
+2026-04-11 12:58:35,199 | reminders      | INFO     | [REMINDER] Scheduled weekly 'weekly_summary' on weekday=6 at 20:00
+2026-04-11 12:58:36,606 | live           | ERROR    | Bar fetch error: 400 Client Error: Bad Request for url: https://api.upstox.com/v2/historical-candle/intraday/NSE_INDEX%7CNifty%2050/5minute
+2026-04-11 12:58:45,816 | paper          | INFO     | [PAPER] DB initialised at D:\software\ALGO_SETUP\data\paper_trades.db
+2026-04-11 12:58:45,820 | paper          | INFO     | [PAPER] Starting paper trading loop
+2026-04-11 12:58:45,820 | auth           | INFO     | Scheduled re-login in 71475s at 08:50
+2026-04-11 12:58:46,251 | paper          | WARNING  | [PAPER] Candle fetch error: 400 Client Error: Bad Request for url: https://api.upstox.com/v2/historical-candle/intraday/NSE_INDEX%7CNifty%2050/5minute
+2026-04-11 12:58:46,253 | paper          | INFO     | [PAPER] Warmup: 0 / 92 bars
+2026-04-11 12:58:55,765 | live           | INFO     | =================================================================
+2026-04-11 12:58:55,766 | live           | INFO     |   UPSTOX EMA ALGO — LIVE TRADING  v2.0
+2026-04-11 12:58:55,771 | live           | INFO     | =================================================================
+2026-04-11 12:58:55,773 | orderbook      | INFO     | Order book DB initialised at D:\software\ALGO_SETUP\data\trades.db
+2026-04-11 12:58:55,773 | auth           | INFO     | Scheduled re-login in 71465s at 08:50
+2026-04-11 12:58:55,774 | reminders      | INFO     | [REMINDER] Scheduled 'relogin' daily at 08:50
+2026-04-11 12:58:55,776 | reminders      | INFO     | [REMINDER] Scheduled 'market_open' daily at 09:10
+2026-04-11 12:58:55,777 | reminders      | INFO     | [REMINDER] Scheduled 'eod_summary' daily at 15:20
+2026-04-11 12:58:55,778 | reminders      | INFO     | [REMINDER] Scheduled 'expiry_check' daily at 09:10
+2026-04-11 12:58:55,779 | reminders      | INFO     | [REMINDER] Scheduled weekly 'weekly_summary' on weekday=6 at 20:00
+2026-04-11 12:58:56,221 | live           | ERROR    | Bar fetch error: 400 Client Error: Bad Request for url: https://api.upstox.com/v2/historical-candle/intraday/NSE_INDEX%7CNifty%2050/5minute
+2026-04-11 14:10:49,100 | main           | INFO     | ==============================================================
+2026-04-11 14:10:49,101 | main           | INFO     |          NIFTY EMA ALGO — Upstox  v2.0                        
+2026-04-11 14:10:49,101 | main           | INFO     | ==============================================================
+2026-04-11 14:10:49,158 | main           | INFO     |   MODE: DASHBOARD SERVER  (port 8080)
+2026-04-11 14:10:49,984 | orderbook      | INFO     | Order book DB initialised at D:\software\ALGO_SETUP\data\trades.db
+2026-04-11 14:10:55,042 | numexpr.utils  | INFO     | NumExpr defaulting to 12 threads.
+2026-04-11 14:10:55,701 | live           | INFO     | =================================================================
+2026-04-11 14:10:55,702 | live           | INFO     |   UPSTOX EMA ALGO — LIVE TRADING  v2.0
+2026-04-11 14:10:55,736 | live           | INFO     | =================================================================
+2026-04-11 14:10:55,738 | orderbook      | INFO     | Order book DB initialised at D:\software\ALGO_SETUP\data\trades.db
+2026-04-11 14:10:55,740 | auth           | INFO     | Scheduled re-login in 67145s at 08:50
+2026-04-11 14:10:55,741 | reminders      | INFO     | [REMINDER] Scheduled 'relogin' daily at 08:50
+2026-04-11 14:10:55,742 | reminders      | INFO     | [REMINDER] Scheduled 'market_open' daily at 09:10
+2026-04-11 14:10:55,744 | reminders      | INFO     | [REMINDER] Scheduled 'eod_summary' daily at 15:20
+2026-04-11 14:10:55,745 | reminders      | INFO     | [REMINDER] Scheduled 'expiry_check' daily at 09:10
+2026-04-11 14:10:55,746 | reminders      | INFO     | [REMINDER] Scheduled weekly 'weekly_summary' on weekday=6 at 20:00
+2026-04-11 14:10:56,923 | live           | ERROR    | Bar fetch error: 400 Client Error: Bad Request for url: https://api.upstox.com/v2/historical-candle/intraday/NSE_INDEX%7CNifty%2050/5minute
+2026-04-11 14:10:59,700 | paper          | INFO     | [PAPER] DB initialised at D:\software\ALGO_SETUP\data\paper_trades.db
+2026-04-11 14:10:59,704 | paper          | INFO     | [PAPER] Starting paper trading loop
+2026-04-11 14:10:59,705 | auth           | INFO     | Scheduled re-login in 67141s at 08:50
+2026-04-11 14:11:00,438 | paper          | WARNING  | [PAPER] Candle fetch error: 400 Client Error: Bad Request for url: https://api.upstox.com/v2/historical-candle/intraday/NSE_INDEX%7CNifty%2050/5minute
+2026-04-11 14:11:00,480 | paper          | INFO     | [PAPER] Warmup: 0 / 92 bars
+2026-04-11 14:11:04,685 | live           | INFO     | =================================================================
+2026-04-11 14:11:04,686 | live           | INFO     |   UPSTOX EMA ALGO — LIVE TRADING  v2.0
+2026-04-11 14:11:04,692 | live           | INFO     | =================================================================
+2026-04-11 14:11:04,695 | orderbook      | INFO     | Order book DB initialised at D:\software\ALGO_SETUP\data\trades.db
+2026-04-11 14:11:04,696 | auth           | INFO     | Scheduled re-login in 67136s at 08:50
+2026-04-11 14:11:04,697 | reminders      | INFO     | [REMINDER] Scheduled 'relogin' daily at 08:50
+2026-04-11 14:11:04,697 | reminders      | INFO     | [REMINDER] Scheduled 'market_open' daily at 09:10
+2026-04-11 14:11:04,698 | reminders      | INFO     | [REMINDER] Scheduled 'eod_summary' daily at 15:20
+2026-04-11 14:11:04,699 | reminders      | INFO     | [REMINDER] Scheduled 'expiry_check' daily at 09:10
+2026-04-11 14:11:04,700 | reminders      | INFO     | [REMINDER] Scheduled weekly 'weekly_summary' on weekday=6 at 20:00
+2026-04-11 14:11:05,405 | live           | ERROR    | Bar fetch error: 400 Client Error: Bad Request for url: https://api.upstox.com/v2/historical-candle/intraday/NSE_INDEX%7CNifty%2050/5minute
+2026-04-11 14:11:09,676 | paper          | INFO     | [PAPER] DB initialised at D:\software\ALGO_SETUP\data\paper_trades.db
+2026-04-11 14:11:09,680 | paper          | INFO     | [PAPER] Starting paper trading loop
+2026-04-11 14:11:09,681 | auth           | INFO     | Scheduled re-login in 67131s at 08:50
+2026-04-11 14:11:10,373 | paper          | WARNING  | [PAPER] Candle fetch error: 400 Client Error: Bad Request for url: https://api.upstox.com/v2/historical-candle/intraday/NSE_INDEX%7CNifty%2050/5minute
+2026-04-11 14:11:10,377 | paper          | INFO     | [PAPER] Warmup: 0 / 92 bars
+2026-04-11 14:11:12,170 | live           | INFO     | =================================================================
+2026-04-11 14:11:12,172 | live           | INFO     |   UPSTOX EMA ALGO — LIVE TRADING  v2.0
+2026-04-11 14:11:12,177 | live           | INFO     | =================================================================
+2026-04-11 14:11:12,179 | orderbook      | INFO     | Order book DB initialised at D:\software\ALGO_SETUP\data\trades.db
+2026-04-11 14:11:12,180 | auth           | INFO     | Scheduled re-login in 67128s at 08:50
+2026-04-11 14:11:12,181 | reminders      | INFO     | [REMINDER] Scheduled 'relogin' daily at 08:50
+2026-04-11 14:11:12,182 | reminders      | INFO     | [REMINDER] Scheduled 'market_open' daily at 09:10
+2026-04-11 14:11:12,182 | reminders      | INFO     | [REMINDER] Scheduled 'eod_summary' daily at 15:20
+2026-04-11 14:11:12,183 | reminders      | INFO     | [REMINDER] Scheduled 'expiry_check' daily at 09:10
+2026-04-11 14:11:12,184 | reminders      | INFO     | [REMINDER] Scheduled weekly 'weekly_summary' on weekday=6 at 20:00
+2026-04-11 14:11:14,299 | live           | ERROR    | Bar fetch error: 400 Client Error: Bad Request for url: https://api.upstox.com/v2/historical-candle/intraday/NSE_INDEX%7CNifty%2050/5minute
+2026-04-11 14:11:14,988 | paper          | INFO     | [PAPER] DB initialised at D:\software\ALGO_SETUP\data\paper_trades.db
+2026-04-11 14:11:14,995 | paper          | INFO     | [PAPER] Starting paper trading loop
+2026-04-11 14:11:14,995 | auth           | INFO     | Scheduled re-login in 67126s at 08:50
+2026-04-11 14:11:16,549 | paper          | WARNING  | [PAPER] Candle fetch error: 400 Client Error: Bad Request for url: https://api.upstox.com/v2/historical-candle/intraday/NSE_INDEX%7CNifty%2050/5minute
+2026-04-11 14:11:16,551 | paper          | INFO     | [PAPER] Warmup: 0 / 92 bars
+2026-04-11 14:11:25,492 | dashboard      | INFO     | Last NIFTY close price: 24050.50 (date=2026-04-10)
+2026-04-11 14:11:26,207 | dashboard      | WARNING  | Expiry fetch failed 401 — using synthetic expiries: {"status":"error","errors":[{"errorCode":"UDAPI100050","message":"Invalid token used to access API","propertyPath":null,
+2026-04-11 14:11:27,353 | dashboard      | WARNING  | Option chain fetch 2026-04-16 failed 401 — using synthetic strikes: {"status":"error","errors":[{"errorCode":"UDAPI100050","message":"Invalid token used to access API","propertyPath":null,
+2026-04-11 14:11:27,928 | live           | ERROR    | Bar fetch error: 400 Client Error: Bad Request for url: https://api.upstox.com/v2/historical-candle/intraday/NSE_INDEX%7CNifty%2050/5minute
+2026-04-11 14:11:28,156 | dashboard      | WARNING  | Option chain fetch 2026-04-23 failed 401 — using synthetic strikes: {"status":"error","errors":[{"errorCode":"UDAPI100050","message":"Invalid token used to access API","propertyPath":null,
+2026-04-11 14:11:28,827 | dashboard      | WARNING  | Option chain fetch 2026-04-30 failed 401 — using synthetic strikes: {"status":"error","errors":[{"errorCode":"UDAPI100050","message":"Invalid token used to access API","propertyPath":null,
+2026-04-11 14:11:36,146 | live           | ERROR    | Bar fetch error: 400 Client Error: Bad Request for url: https://api.upstox.com/v2/historical-candle/intraday/NSE_INDEX%7CNifty%2050/5minute
+2026-04-11 14:11:45,321 | live           | ERROR    | Bar fetch error: 400 Client Error: Bad Request for url: https://api.upstox.com/v2/historical-candle/intraday/NSE_INDEX%7CNifty%2050/5minute
+2026-04-11 14:11:58,644 | live           | ERROR    | Bar fetch error: 400 Client Error: Bad Request for url: https://api.upstox.com/v2/historical-candle/intraday/NSE_INDEX%7CNifty%2050/5minute
+2026-04-11 14:12:06,814 | live           | ERROR    | Bar fetch error: 400 Client Error: Bad Request for url: https://api.upstox.com/v2/historical-candle/intraday/NSE_INDEX%7CNifty%2050/5minute
+2026-04-11 14:12:16,110 | live           | ERROR    | Bar fetch error: 400 Client Error: Bad Request for url: https://api.upstox.com/v2/historical-candle/intraday/NSE_INDEX%7CNifty%2050/5minute
+2026-04-11 14:12:29,463 | live           | ERROR    | Bar fetch error: 400 Client Error: Bad Request for url: https://api.upstox.com/v2/historical-candle/intraday/NSE_INDEX%7CNifty%2050/5minute
+2026-04-11 14:12:37,556 | live           | ERROR    | Bar fetch error: 400 Client Error: Bad Request for url: https://api.upstox.com/v2/historical-candle/intraday/NSE_INDEX%7CNifty%2050/5minute
+2026-04-11 14:12:48,086 | live           | ERROR    | Bar fetch error: 400 Client Error: Bad Request for url: https://api.upstox.com/v2/historical-candle/intraday/NSE_INDEX%7CNifty%2050/5minute
+2026-04-11 14:13:03,873 | live           | ERROR    | Bar fetch error: 400 Client Error: Bad Request for url: https://api.upstox.com/v2/historical-candle/intraday/NSE_INDEX%7CNifty%2050/5minute
+2026-04-11 14:13:08,273 | live           | ERROR    | Bar fetch error: 400 Client Error: Bad Request for url: https://api.upstox.com/v2/historical-candle/intraday/NSE_INDEX%7CNifty%2050/5minute
+2026-04-11 14:13:19,318 | live           | ERROR    | Bar fetch error: 400 Client Error: Bad Request for url: https://api.upstox.com/v2/historical-candle/intraday/NSE_INDEX%7CNifty%2050/5minute
+2026-04-11 14:13:34,904 | live           | ERROR    | Bar fetch error: 400 Client Error: Bad Request for url: https://api.upstox.com/v2/historical-candle/intraday/NSE_INDEX%7CNifty%2050/5minute
+2026-04-11 14:13:39,072 | live           | ERROR    | Bar fetch error: 400 Client Error: Bad Request for url: https://api.upstox.com/v2/historical-candle/intraday/NSE_INDEX%7CNifty%2050/5minute
+2026-04-11 14:13:51,156 | live           | ERROR    | Bar fetch error: 400 Client Error: Bad Request for url: https://api.upstox.com/v2/historical-candle/intraday/NSE_INDEX%7CNifty%2050/5minute
+2026-04-11 14:14:06,228 | live           | ERROR    | Bar fetch error: 400 Client Error: Bad Request for url: https://api.upstox.com/v2/historical-candle/intraday/NSE_INDEX%7CNifty%2050/5minute
+2026-04-11 14:14:09,873 | live           | ERROR    | Bar fetch error: 400 Client Error: Bad Request for url: https://api.upstox.com/v2/historical-candle/intraday/NSE_INDEX%7CNifty%2050/5minute
+2026-04-11 14:14:21,904 | live           | ERROR    | Bar fetch error: 400 Client Error: Bad Request for url: https://api.upstox.com/v2/historical-candle/intraday/NSE_INDEX%7CNifty%2050/5minute
+2026-04-11 14:14:37,094 | live           | ERROR    | Bar fetch error: 400 Client Error: Bad Request for url: https://api.upstox.com/v2/historical-candle/intraday/NSE_INDEX%7CNifty%2050/5minute
+2026-04-11 14:14:40,607 | live           | ERROR    | Bar fetch error: 400 Client Error: Bad Request for url: https://api.upstox.com/v2/historical-candle/intraday/NSE_INDEX%7CNifty%2050/5minute
+2026-04-11 14:14:52,581 | live           | ERROR    | Bar fetch error: 400 Client Error: Bad Request for url: https://api.upstox.com/v2/historical-candle/intraday/NSE_INDEX%7CNifty%2050/5minute
+2026-04-11 14:15:08,878 | live           | ERROR    | Bar fetch error: 400 Client Error: Bad Request for url: https://api.upstox.com/v2/historical-candle/intraday/NSE_INDEX%7CNifty%2050/5minute
+2026-04-11 14:15:11,762 | live           | ERROR    | Bar fetch error: 400 Client Error: Bad Request for url: https://api.upstox.com/v2/historical-candle/intraday/NSE_INDEX%7CNifty%2050/5minute
+2026-04-11 14:15:23,456 | live           | ERROR    | Bar fetch error: 400 Client Error: Bad Request for url: https://api.upstox.com/v2/historical-candle/intraday/NSE_INDEX%7CNifty%2050/5minute
+2026-04-11 14:15:43,500 | live           | ERROR    | Bar fetch error: 400 Client Error: Bad Request for url: https://api.upstox.com/v2/historical-candle/intraday/NSE_INDEX%7CNifty%2050/5minute
+2026-04-11 14:15:44,635 | live           | ERROR    | Bar fetch error: 400 Client Error: Bad Request for url: https://api.upstox.com/v2/historical-candle/intraday/NSE_INDEX%7CNifty%2050/5minute
+2026-04-11 14:15:54,190 | live           | ERROR    | Bar fetch error: 400 Client Error: Bad Request for url: https://api.upstox.com/v2/historical-candle/intraday/NSE_INDEX%7CNifty%2050/5minute
+2026-04-11 14:16:00,965 | paper          | WARNING  | [PAPER] Candle fetch error: 400 Client Error: Bad Request for url: https://api.upstox.com/v2/historical-candle/intraday/NSE_INDEX%7CNifty%2050/5minute
+2026-04-11 14:16:00,967 | paper          | INFO     | [PAPER] Warmup: 0 / 92 bars
+2026-04-11 14:16:10,866 | paper          | WARNING  | [PAPER] Candle fetch error: 400 Client Error: Bad Request for url: https://api.upstox.com/v2/historical-candle/intraday/NSE_INDEX%7CNifty%2050/5minute
+2026-04-11 14:16:10,868 | paper          | INFO     | [PAPER] Warmup: 0 / 92 bars
+2026-04-11 14:16:13,989 | live           | ERROR    | Bar fetch error: 400 Client Error: Bad Request for url: https://api.upstox.com/v2/historical-candle/intraday/NSE_INDEX%7CNifty%2050/5minute
+2026-04-11 14:16:15,096 | live           | ERROR    | Bar fetch error: 400 Client Error: Bad Request for url: https://api.upstox.com/v2/historical-candle/intraday/NSE_INDEX%7CNifty%2050/5minute
+2026-04-11 14:16:17,019 | paper          | WARNING  | [PAPER] Candle fetch error: 400 Client Error: Bad Request for url: https://api.upstox.com/v2/historical-candle/intraday/NSE_INDEX%7CNifty%2050/5minute
+2026-04-11 14:16:17,021 | paper          | INFO     | [PAPER] Warmup: 0 / 92 bars
+2026-04-11 14:16:24,680 | live           | ERROR    | Bar fetch error: 400 Client Error: Bad Request for url: https://api.upstox.com/v2/historical-candle/intraday/NSE_INDEX%7CNifty%2050/5minute
+2026-04-11 14:16:45,006 | live           | ERROR    | Bar fetch error: 400 Client Error: Bad Request for url: https://api.upstox.com/v2/historical-candle/intraday/NSE_INDEX%7CNifty%2050/5minute
+2026-04-11 14:16:45,763 | live           | ERROR    | Bar fetch error: 400 Client Error: Bad Request for url: https://api.upstox.com/v2/historical-candle/intraday/NSE_INDEX%7CNifty%2050/5minute
+2026-04-11 14:16:55,277 | live           | ERROR    | Bar fetch error: 400 Client Error: Bad Request for url: https://api.upstox.com/v2/historical-candle/intraday/NSE_INDEX%7CNifty%2050/5minute
+2026-04-11 14:17:15,490 | live           | ERROR    | Bar fetch error: 400 Client Error: Bad Request for url: https://api.upstox.com/v2/historical-candle/intraday/NSE_INDEX%7CNifty%2050/5minute
+2026-04-11 14:17:16,413 | live           | ERROR    | Bar fetch error: 400 Client Error: Bad Request for url: https://api.upstox.com/v2/historical-candle/intraday/NSE_INDEX%7CNifty%2050/5minute
+2026-04-11 14:17:25,768 | live           | ERROR    | Bar fetch error: 400 Client Error: Bad Request for url: https://api.upstox.com/v2/historical-candle/intraday/NSE_INDEX%7CNifty%2050/5minute
+2026-04-11 14:17:49,223 | live           | ERROR    | Bar fetch error: 400 Client Error: Bad Request for url: https://api.upstox.com/v2/historical-candle/intraday/NSE_INDEX%7CNifty%2050/5minute
+2026-04-11 14:17:52,460 | live           | ERROR    | Bar fetch error: 400 Client Error: Bad Request for url: https://api.upstox.com/v2/historical-candle/intraday/NSE_INDEX%7CNifty%2050/5minute
+2026-04-11 14:17:56,632 | live           | ERROR    | Bar fetch error: 400 Client Error: Bad Request for url: https://api.upstox.com/v2/historical-candle/intraday/NSE_INDEX%7CNifty%2050/5minute
+2026-04-11 14:18:19,782 | live           | ERROR    | Bar fetch error: 400 Client Error: Bad Request for url: https://api.upstox.com/v2/historical-candle/intraday/NSE_INDEX%7CNifty%2050/5minute
+2026-04-11 14:18:23,145 | live           | ERROR    | Bar fetch error: 400 Client Error: Bad Request for url: https://api.upstox.com/v2/historical-candle/intraday/NSE_INDEX%7CNifty%2050/5minute
+2026-04-11 14:18:31,102 | live           | ERROR    | Bar fetch error: 400 Client Error: Bad Request for url: https://api.upstox.com/v2/historical-candle/intraday/NSE_INDEX%7CNifty%2050/5minute
+2026-04-11 14:18:50,828 | live           | ERROR    | Bar fetch error: 400 Client Error: Bad Request for url: https://api.upstox.com/v2/historical-candle/intraday/NSE_INDEX%7CNifty%2050/5minute
+2026-04-11 14:18:54,464 | live           | ERROR    | Bar fetch error: 400 Client Error: Bad Request for url: https://api.upstox.com/v2/historical-candle/intraday/NSE_INDEX%7CNifty%2050/5minute
+2026-04-11 14:19:01,677 | live           | ERROR    | Bar fetch error: 400 Client Error: Bad Request for url: https://api.upstox.com/v2/historical-candle/intraday/NSE_INDEX%7CNifty%2050/5minute
+2026-04-11 14:19:21,268 | live           | ERROR    | Bar fetch error: 400 Client Error: Bad Request for url: https://api.upstox.com/v2/historical-candle/intraday/NSE_INDEX%7CNifty%2050/5minute
+2026-04-11 14:19:26,010 | live           | ERROR    | Bar fetch error: 400 Client Error: Bad Request for url: https://api.upstox.com/v2/historical-candle/intraday/NSE_INDEX%7CNifty%2050/5minute
+2026-04-11 14:19:32,213 | live           | ERROR    | Bar fetch error: 400 Client Error: Bad Request for url: https://api.upstox.com/v2/historical-candle/intraday/NSE_INDEX%7CNifty%2050/5minute
+2026-04-11 14:19:51,859 | live           | ERROR    | Bar fetch error: 400 Client Error: Bad Request for url: https://api.upstox.com/v2/historical-candle/intraday/NSE_INDEX%7CNifty%2050/5minute
+2026-04-11 14:19:56,471 | live           | ERROR    | Bar fetch error: 400 Client Error: Bad Request for url: https://api.upstox.com/v2/historical-candle/intraday/NSE_INDEX%7CNifty%2050/5minute
+2026-04-11 14:20:02,756 | live           | ERROR    | Bar fetch error: 400 Client Error: Bad Request for url: https://api.upstox.com/v2/historical-candle/intraday/NSE_INDEX%7CNifty%2050/5minute
+2026-04-11 14:20:22,364 | live           | ERROR    | Bar fetch error: 400 Client Error: Bad Request for url: https://api.upstox.com/v2/historical-candle/intraday/NSE_INDEX%7CNifty%2050/5minute
+2026-04-11 14:20:27,175 | live           | ERROR    | Bar fetch error: 400 Client Error: Bad Request for url: https://api.upstox.com/v2/historical-candle/intraday/NSE_INDEX%7CNifty%2050/5minute
+2026-04-11 14:20:45,904 | main           | INFO     | ==============================================================
+2026-04-11 14:20:45,904 | main           | INFO     |          NIFTY EMA ALGO — Upstox  v2.0                        
+2026-04-11 14:20:45,904 | main           | INFO     | ==============================================================
+2026-04-11 14:20:45,924 | main           | INFO     |   MODE: DASHBOARD SERVER  (port 8080)
+2026-04-11 14:20:46,369 | orderbook      | INFO     | Order book DB initialised at D:\software\ALGO_SETUP\data\trades.db
+2026-04-11 14:20:53,689 | numexpr.utils  | INFO     | NumExpr defaulting to 12 threads.
+2026-04-11 14:20:54,025 | live           | INFO     | =================================================================
+2026-04-11 14:20:54,025 | live           | INFO     |   UPSTOX EMA ALGO — LIVE TRADING  v2.0
+2026-04-11 14:20:54,029 | live           | INFO     | =================================================================
+2026-04-11 14:20:54,030 | orderbook      | INFO     | Order book DB initialised at D:\software\ALGO_SETUP\data\trades.db
+2026-04-11 14:20:54,031 | auth           | INFO     | Scheduled re-login in 66546s at 08:50
+2026-04-11 14:20:54,031 | reminders      | INFO     | [REMINDER] Scheduled 'relogin' daily at 08:50
+2026-04-11 14:20:54,032 | reminders      | INFO     | [REMINDER] Scheduled 'market_open' daily at 09:10
+2026-04-11 14:20:54,033 | reminders      | INFO     | [REMINDER] Scheduled 'eod_summary' daily at 15:20
+2026-04-11 14:20:54,033 | reminders      | INFO     | [REMINDER] Scheduled 'expiry_check' daily at 09:10
+2026-04-11 14:20:54,034 | reminders      | INFO     | [REMINDER] Scheduled weekly 'weekly_summary' on weekday=6 at 20:00
+2026-04-11 14:20:54,561 | live           | ERROR    | Bar fetch error: 400 Client Error: Bad Request for url: https://api.upstox.com/v2/historical-candle/intraday/NSE_INDEX%7CNifty%2050/5minute
+2026-04-11 14:21:41,917 | paper          | INFO     | [PAPER] DB initialised at D:\software\ALGO_SETUP\data\paper_trades.db
+2026-04-11 14:21:41,921 | paper          | INFO     | [PAPER] Starting paper trading loop
+2026-04-11 14:21:41,922 | auth           | INFO     | Scheduled re-login in 66499s at 08:50
+2026-04-11 14:21:42,754 | paper          | WARNING  | [PAPER] Candle fetch error: 400 Client Error: Bad Request for url: https://api.upstox.com/v2/historical-candle/intraday/NSE_INDEX%7CNifty%2050/5minute
+2026-04-11 14:21:42,756 | paper          | INFO     | [PAPER] Warmup: 0 / 92 bars
+2026-04-11 14:22:22,153 | dashboard      | INFO     | Last NIFTY close price: 24050.50 (date=2026-04-10)
+2026-04-11 14:22:22,701 | dashboard      | WARNING  | get_nifty_expiries: API 401 — {"status":"error","errors":[{"errorCode":"UDAPI100050","message":"Invalid token used to access API","propertyPath":null,"invalidValue":null,"error_code":"UDAPI100050","property_path":null,"invalid_val
+2026-04-11 14:22:26,242 | dashboard      | WARNING  | get_nifty_expiries: API 401 — {"status":"error","errors":[{"errorCode":"UDAPI100050","message":"Invalid token used to access API","propertyPath":null,"invalidValue":null,"error_code":"UDAPI100050","property_path":null,"invalid_val
+2026-04-11 14:22:32,830 | dashboard      | WARNING  | get_nifty_expiries: API 401 — {"status":"error","errors":[{"errorCode":"UDAPI100050","message":"Invalid token used to access API","propertyPath":null,"invalidValue":null,"error_code":"UDAPI100050","property_path":null,"invalid_val
+2026-04-11 14:22:34,003 | dashboard      | INFO     | Sample timestamps: first=2026-04-10T15:29:00+05:30  last=2026-04-06T09:15:00+05:30
+2026-04-11 14:22:34,005 | dashboard      | INFO     | Using chart_date=2026-04-10  candles=375
+2026-04-11 14:22:40,285 | dashboard      | WARNING  | get_nifty_expiries: API 401 — {"status":"error","errors":[{"errorCode":"UDAPI100050","message":"Invalid token used to access API","propertyPath":null,"invalidValue":null,"error_code":"UDAPI100050","property_path":null,"invalid_val
+2026-04-11 14:22:42,599 | dashboard      | WARNING  | get_nifty_expiries: API 401 — {"status":"error","errors":[{"errorCode":"UDAPI100050","message":"Invalid token used to access API","propertyPath":null,"invalidValue":null,"error_code":"UDAPI100050","property_path":null,"invalid_val
+2026-04-11 14:24:17,774 | main           | INFO     | ==============================================================
+2026-04-11 14:24:17,774 | main           | INFO     |          NIFTY EMA ALGO — Upstox  v2.0                        
+2026-04-11 14:24:17,775 | main           | INFO     | ==============================================================
+2026-04-11 14:24:17,792 | main           | INFO     |   MODE: DASHBOARD SERVER  (port 8080)
+2026-04-11 14:24:18,213 | orderbook      | INFO     | Order book DB initialised at D:\software\ALGO_SETUP\data\trades.db
+2026-04-11 14:24:30,338 | dashboard      | WARNING  | get_last_close_price() failed: ('Connection aborted.', ConnectionResetError(10054, 'An existing connection was forcibly closed by the remote host', None, 10054, None))
+2026-04-11 14:24:33,612 | dashboard      | WARNING  | get_nifty_expiries: API 401 — {"status":"error","errors":[{"errorCode":"UDAPI100050","message":"Invalid token used to access API","propertyPath":null,"invalidValue":null,"error_code":"UDAPI100050","property_path":null,"invalid_val
+2026-04-11 14:24:42,809 | dashboard      | INFO     | Sample timestamps: first=2026-04-10T15:29:00+05:30  last=2026-04-06T09:15:00+05:30
+2026-04-11 14:24:42,810 | dashboard      | INFO     | Using chart_date=2026-04-10  candles=375
+2026-04-11 14:24:46,886 | dashboard      | INFO     | Last NIFTY close price: 24050.50 (date=2026-04-10)
+2026-04-11 14:24:47,970 | dashboard      | WARNING  | get_nifty_expiries: API 401 — {"status":"error","errors":[{"errorCode":"UDAPI100050","message":"Invalid token used to access API","propertyPath":null,"invalidValue":null,"error_code":"UDAPI100050","property_path":null,"invalid_val
+2026-04-11 14:24:50,556 | dashboard      | INFO     | Sample timestamps: first=2026-04-10T15:29:00+05:30  last=2026-04-06T09:15:00+05:30
+2026-04-11 14:24:50,557 | dashboard      | INFO     | Using chart_date=2026-04-10  candles=375
+2026-04-11 14:24:54,277 | dashboard      | INFO     | Sample timestamps: first=2026-04-10T15:29:00+05:30  last=2026-04-06T09:15:00+05:30
+2026-04-11 14:24:54,278 | dashboard      | INFO     | Using chart_date=2026-04-10  candles=375
+2026-04-11 14:24:56,977 | numexpr.utils  | INFO     | NumExpr defaulting to 12 threads.
+2026-04-11 14:24:57,289 | live           | INFO     | =================================================================
+2026-04-11 14:24:57,289 | live           | INFO     |   UPSTOX EMA ALGO — LIVE TRADING  v2.0
+2026-04-11 14:24:57,292 | live           | INFO     | =================================================================
+2026-04-11 14:24:57,293 | orderbook      | INFO     | Order book DB initialised at D:\software\ALGO_SETUP\data\trades.db
+2026-04-11 14:24:57,293 | auth           | INFO     | Scheduled re-login in 66303s at 08:50
+2026-04-11 14:24:57,294 | reminders      | INFO     | [REMINDER] Scheduled 'relogin' daily at 08:50
+2026-04-11 14:24:57,294 | reminders      | INFO     | [REMINDER] Scheduled 'market_open' daily at 09:10
+2026-04-11 14:24:57,294 | reminders      | INFO     | [REMINDER] Scheduled 'eod_summary' daily at 15:20
+2026-04-11 14:24:57,295 | reminders      | INFO     | [REMINDER] Scheduled 'expiry_check' daily at 09:10
+2026-04-11 14:24:57,295 | reminders      | INFO     | [REMINDER] Scheduled weekly 'weekly_summary' on weekday=6 at 20:00
+2026-04-11 14:24:58,000 | live           | ERROR    | Bar fetch error: 400 Client Error: Bad Request for url: https://api.upstox.com/v2/historical-candle/intraday/NSE_INDEX%7CNifty%2050/5minute
+2026-04-11 14:25:37,827 | paper          | INFO     | [PAPER] DB initialised at D:\software\ALGO_SETUP\data\paper_trades.db
+2026-04-11 14:25:37,831 | paper          | INFO     | [PAPER] Starting paper trading loop
+2026-04-11 14:25:37,831 | auth           | INFO     | Scheduled re-login in 66263s at 08:50
+2026-04-11 14:25:38,763 | paper          | WARNING  | [PAPER] Candle fetch error: 400 Client Error: Bad Request for url: https://api.upstox.com/v2/historical-candle/intraday/NSE_INDEX%7CNifty%2050/5minute
+2026-04-11 14:25:38,766 | paper          | INFO     | [PAPER] Warmup: 0 / 92 bars
+2026-04-11 14:25:50,773 | dashboard      | WARNING  | get_nifty_expiries: API 401 — {"status":"error","errors":[{"errorCode":"UDAPI100050","message":"Invalid token used to access API","propertyPath":null,"invalidValue":null,"error_code":"UDAPI100050","property_path":null,"invalid_val
+2026-04-11 14:25:52,334 | dashboard      | WARNING  | get_nifty_expiries: API 401 — {"status":"error","errors":[{"errorCode":"UDAPI100050","message":"Invalid token used to access API","propertyPath":null,"invalidValue":null,"error_code":"UDAPI100050","property_path":null,"invalid_val
+2026-04-11 14:27:52,136 | main           | INFO     | ==============================================================
+2026-04-11 14:27:52,137 | main           | INFO     |          NIFTY EMA ALGO — Upstox  v2.0                        
+2026-04-11 14:27:52,137 | main           | INFO     | ==============================================================
+2026-04-11 14:27:52,154 | main           | INFO     |   MODE: DASHBOARD SERVER  (port 8080)
+2026-04-11 14:27:52,544 | orderbook      | INFO     | Order book DB initialised at D:\software\ALGO_SETUP\data\trades.db
+2026-04-11 14:27:58,654 | numexpr.utils  | INFO     | NumExpr defaulting to 12 threads.
+2026-04-11 14:27:58,955 | live           | INFO     | =================================================================
+2026-04-11 14:27:58,956 | live           | INFO     |   UPSTOX EMA ALGO — LIVE TRADING  v2.0
+2026-04-11 14:27:58,959 | live           | INFO     | =================================================================
+2026-04-11 14:27:58,960 | orderbook      | INFO     | Order book DB initialised at D:\software\ALGO_SETUP\data\trades.db
+2026-04-11 14:27:58,961 | auth           | INFO     | Scheduled re-login in 66122s at 08:50
+2026-04-11 14:27:58,961 | reminders      | INFO     | [REMINDER] Scheduled 'relogin' daily at 08:50
+2026-04-11 14:27:58,961 | reminders      | INFO     | [REMINDER] Scheduled 'market_open' daily at 09:10
+2026-04-11 14:27:58,962 | reminders      | INFO     | [REMINDER] Scheduled 'eod_summary' daily at 15:20
+2026-04-11 14:27:58,962 | reminders      | INFO     | [REMINDER] Scheduled 'expiry_check' daily at 09:10
+2026-04-11 14:27:58,963 | reminders      | INFO     | [REMINDER] Scheduled weekly 'weekly_summary' on weekday=6 at 20:00
+2026-04-11 14:27:59,904 | live           | ERROR    | Bar fetch error: 400 Client Error: Bad Request for url: https://api.upstox.com/v2/historical-candle/intraday/NSE_INDEX%7CNifty%2050/5minute
+2026-04-11 14:28:00,866 | paper          | INFO     | [PAPER] DB initialised at D:\software\ALGO_SETUP\data\paper_trades.db
+2026-04-11 14:28:00,869 | paper          | INFO     | [PAPER] Starting paper trading loop
+2026-04-11 14:28:00,869 | auth           | INFO     | Scheduled re-login in 66120s at 08:50
+2026-04-11 14:28:01,337 | paper          | WARNING  | [PAPER] Candle fetch error: 400 Client Error: Bad Request for url: https://api.upstox.com/v2/historical-candle/intraday/NSE_INDEX%7CNifty%2050/5minute
+2026-04-11 14:28:01,340 | paper          | INFO     | [PAPER] Warmup: 0 / 92 bars
+2026-04-11 14:28:04,774 | live           | INFO     | =================================================================
+2026-04-11 14:28:04,775 | live           | INFO     |   UPSTOX EMA ALGO — LIVE TRADING  v2.0
+2026-04-11 14:28:04,780 | live           | INFO     | =================================================================
+2026-04-11 14:28:04,780 | orderbook      | INFO     | Order book DB initialised at D:\software\ALGO_SETUP\data\trades.db
+2026-04-11 14:28:04,781 | auth           | INFO     | Scheduled re-login in 66116s at 08:50
+2026-04-11 14:28:04,782 | reminders      | INFO     | [REMINDER] Scheduled 'relogin' daily at 08:50
+2026-04-11 14:28:04,782 | reminders      | INFO     | [REMINDER] Scheduled 'market_open' daily at 09:10
+2026-04-11 14:28:04,783 | reminders      | INFO     | [REMINDER] Scheduled 'eod_summary' daily at 15:20
+2026-04-11 14:28:04,783 | reminders      | INFO     | [REMINDER] Scheduled 'expiry_check' daily at 09:10
+2026-04-11 14:28:04,784 | reminders      | INFO     | [REMINDER] Scheduled weekly 'weekly_summary' on weekday=6 at 20:00
+2026-04-11 14:28:05,235 | live           | ERROR    | Bar fetch error: 400 Client Error: Bad Request for url: https://api.upstox.com/v2/historical-candle/intraday/NSE_INDEX%7CNifty%2050/5minute
+2026-04-11 14:28:08,427 | paper          | INFO     | [PAPER] DB initialised at D:\software\ALGO_SETUP\data\paper_trades.db
+2026-04-11 14:28:08,431 | paper          | INFO     | [PAPER] Starting paper trading loop
+2026-04-11 14:28:08,432 | auth           | INFO     | Scheduled re-login in 66112s at 08:50
+2026-04-11 14:28:09,263 | paper          | WARNING  | [PAPER] Candle fetch error: 400 Client Error: Bad Request for url: https://api.upstox.com/v2/historical-candle/intraday/NSE_INDEX%7CNifty%2050/5minute
+2026-04-11 14:28:09,265 | paper          | INFO     | [PAPER] Warmup: 0 / 92 bars
+2026-04-11 15:07:20,009 | main           | INFO     | ==============================================================
+2026-04-11 15:07:20,009 | main           | INFO     |          NIFTY EMA ALGO — Upstox  v2.0                        
+2026-04-11 15:07:20,009 | main           | INFO     | ==============================================================
+2026-04-11 15:07:20,029 | main           | INFO     |   MODE: DASHBOARD SERVER  (port 8080)
+2026-04-11 15:07:20,561 | orderbook      | INFO     | Order book DB initialised at D:\software\ALGO_SETUP\data\trades.db
+2026-04-11 15:07:26,378 | numexpr.utils  | INFO     | NumExpr defaulting to 12 threads.
+2026-04-11 15:07:26,704 | live           | INFO     | =================================================================
+2026-04-11 15:07:26,704 | live           | INFO     |   UPSTOX EMA ALGO — LIVE TRADING  v2.0
+2026-04-11 15:07:26,708 | live           | INFO     | =================================================================
+2026-04-11 15:07:26,709 | orderbook      | INFO     | Order book DB initialised at D:\software\ALGO_SETUP\data\trades.db
+2026-04-11 15:07:26,710 | auth           | INFO     | Scheduled re-login in 63754s at 08:50
+2026-04-11 15:07:26,710 | reminders      | INFO     | [REMINDER] Scheduled 'relogin' daily at 08:50
+2026-04-11 15:07:26,710 | reminders      | INFO     | [REMINDER] Scheduled 'market_open' daily at 09:10
+2026-04-11 15:07:26,711 | reminders      | INFO     | [REMINDER] Scheduled 'eod_summary' daily at 15:20
+2026-04-11 15:07:26,712 | reminders      | INFO     | [REMINDER] Scheduled 'expiry_check' daily at 09:10
+2026-04-11 15:07:26,712 | reminders      | INFO     | [REMINDER] Scheduled weekly 'weekly_summary' on weekday=6 at 20:00
+2026-04-11 15:07:27,216 | live           | ERROR    | Bar fetch error: 400 Client Error: Bad Request for url: https://api.upstox.com/v2/historical-candle/intraday/NSE_INDEX%7CNifty%2050/5minute
+2026-04-11 15:07:28,042 | paper          | INFO     | [PAPER] DB initialised at D:\software\ALGO_SETUP\data\paper_trades.db
+2026-04-11 15:07:28,046 | paper          | INFO     | [PAPER] Starting paper trading loop
+2026-04-11 15:07:28,047 | auth           | INFO     | Scheduled re-login in 63752s at 08:50
+2026-04-11 15:07:28,556 | paper          | WARNING  | [PAPER] Candle fetch error: 400 Client Error: Bad Request for url: https://api.upstox.com/v2/historical-candle/intraday/NSE_INDEX%7CNifty%2050/5minute
+2026-04-11 15:07:28,559 | paper          | INFO     | [PAPER] Warmup: 0 / 92 bars
+2026-04-11 15:07:32,459 | dashboard      | INFO     | Last NIFTY close price: 24050.50 (date=2026-04-10)
+2026-04-11 15:07:32,936 | dashboard      | WARNING  | Expiry fetch failed 401 — using synthetic expiries: {"status":"error","errors":[{"errorCode":"UDAPI100050","message":"Invalid token used to access API","propertyPath":null,
+2026-04-11 15:07:33,356 | dashboard      | WARNING  | _load_instrument_keys: API 401 — {"status":"error","errors":[{"errorCode":"UDAPI100050","message":"Invalid token used to access API","propertyPath":null,
+2026-04-11 15:07:33,360 | dashboard      | INFO     | [WS-OC] WebSocket option chain thread started
+2026-04-11 15:07:33,360 | dashboard      | INFO     | [WS-OC] Thread started for expiry=2026-04-16
+2026-04-11 15:07:33,737 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 401 Unauthorized
+Date: Sat, 11 Apr 2026 09:37:32 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: f9cba8a5-c8f3-42a0-8339-625f7b639f80
+X-Conte — reconnecting in 2s
+2026-04-11 15:07:33,802 | dashboard      | WARNING  | Option chain fetch 2026-04-16 failed 401 — using synthetic strikes: {"status":"error","errors":[{"errorCode":"UDAPI100050","message":"Invalid token used to access API","propertyPath":null,
+2026-04-11 15:07:34,227 | dashboard      | WARNING  | Option chain fetch 2026-04-23 failed 401 — using synthetic strikes: {"status":"error","errors":[{"errorCode":"UDAPI100050","message":"Invalid token used to access API","propertyPath":null,
+2026-04-11 15:07:34,636 | dashboard      | WARNING  | Option chain fetch 2026-04-30 failed 401 — using synthetic strikes: {"status":"error","errors":[{"errorCode":"UDAPI100050","message":"Invalid token used to access API","propertyPath":null,
+2026-04-11 15:07:36,028 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 401 Unauthorized
+Date: Sat, 11 Apr 2026 09:37:35 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: 6f87fea2-eb76-4642-be3b-29fb30cba4c5
+X-Conte — reconnecting in 4s
+2026-04-11 15:07:38,846 | dashboard      | WARNING  | Expiry fetch failed 401 — using synthetic expiries: {"status":"error","errors":[{"errorCode":"UDAPI100050","message":"Invalid token used to access API","propertyPath":null,
+2026-04-11 15:07:40,316 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 401 Unauthorized
+Date: Sat, 11 Apr 2026 09:37:39 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: 2bb32e60-e7b1-4eb2-ae99-a094128ec654
+X-Conte — reconnecting in 8s
+2026-04-11 15:07:48,027 | dashboard      | INFO     | Sample timestamps: first=2026-04-10T15:29:00+05:30  last=2026-04-06T09:15:00+05:30
+2026-04-11 15:07:48,028 | dashboard      | INFO     | Using chart_date=2026-04-10  candles=375
+2026-04-11 15:07:48,618 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 401 Unauthorized
+Date: Sat, 11 Apr 2026 09:37:47 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: 1c15c155-1275-407f-8e48-40aebd3ee998
+X-Conte — reconnecting in 16s
+2026-04-11 15:07:55,958 | dashboard      | WARNING  | Expiry fetch failed 401 — using synthetic expiries: {"status":"error","errors":[{"errorCode":"UDAPI100050","message":"Invalid token used to access API","propertyPath":null,
+2026-04-11 15:07:56,409 | dashboard      | WARNING  | Option chain fetch 2026-04-16 failed 401 — using synthetic strikes: {"status":"error","errors":[{"errorCode":"UDAPI100050","message":"Invalid token used to access API","propertyPath":null,
+2026-04-11 15:07:56,845 | dashboard      | WARNING  | Option chain fetch 2026-04-23 failed 401 — using synthetic strikes: {"status":"error","errors":[{"errorCode":"UDAPI100050","message":"Invalid token used to access API","propertyPath":null,
+2026-04-11 15:07:57,318 | dashboard      | WARNING  | Option chain fetch 2026-04-30 failed 401 — using synthetic strikes: {"status":"error","errors":[{"errorCode":"UDAPI100050","message":"Invalid token used to access API","propertyPath":null,
+2026-04-11 15:08:04,989 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 401 Unauthorized
+Date: Sat, 11 Apr 2026 09:38:04 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: b0e10f20-81ba-4fe3-8c7b-d93b28c72568
+X-Conte — reconnecting in 32s
+2026-04-11 15:08:38,208 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 401 Unauthorized
+Date: Sat, 11 Apr 2026 09:38:36 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: 1c7cf654-a427-4e1f-b2ea-a3eb3f1a9b02
+X-Conte — reconnecting in 60s
+2026-04-11 15:09:38,834 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 401 Unauthorized
+Date: Sat, 11 Apr 2026 09:39:37 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: d91657e4-7b3c-4735-900f-8d75615078ff
+X-Conte — reconnecting in 60s
+2026-04-11 15:10:39,272 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 401 Unauthorized
+Date: Sat, 11 Apr 2026 09:40:38 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: 03d142ad-486d-49c2-a1d8-184363c4868d
+X-Conte — reconnecting in 60s
+2026-04-11 15:11:39,656 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 401 Unauthorized
+Date: Sat, 11 Apr 2026 09:41:38 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: 0ad50630-fcb4-42b6-b465-197691fd037d
+X-Conte — reconnecting in 60s
+2026-04-11 15:12:40,059 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 401 Unauthorized
+Date: Sat, 11 Apr 2026 09:42:39 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: 58a4f946-a08b-4212-ba31-8b8dd4db4a53
+X-Conte — reconnecting in 60s
+2026-04-11 15:13:41,491 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 401 Unauthorized
+Date: Sat, 11 Apr 2026 09:43:40 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: 42c636f3-cc44-4d1e-b9ce-ff215278b919
+X-Conte — reconnecting in 60s
+2026-04-11 15:14:41,770 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 401 Unauthorized
+Date: Sat, 11 Apr 2026 09:44:40 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: dd5754f6-7131-457a-b77e-1844d97a0407
+X-Conte — reconnecting in 60s
+2026-04-11 15:15:42,136 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 401 Unauthorized
+Date: Sat, 11 Apr 2026 09:45:41 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: 5649cb2c-bcff-467f-b94d-e932d3cfad82
+X-Conte — reconnecting in 60s
+2026-04-11 15:16:42,758 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 401 Unauthorized
+Date: Sat, 11 Apr 2026 09:46:41 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: 54b75485-8add-4a9e-86b3-50491c42fe0e
+X-Conte — reconnecting in 60s
+2026-04-11 15:17:43,114 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 401 Unauthorized
+Date: Sat, 11 Apr 2026 09:47:42 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: 87b13f30-87b9-4ea8-817e-9b06dfd465fc
+X-Conte — reconnecting in 60s
+2026-04-11 15:18:44,619 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 401 Unauthorized
+Date: Sat, 11 Apr 2026 09:48:43 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: 707c987b-07c3-4b53-a178-5a386a112825
+X-Conte — reconnecting in 60s
+2026-04-11 15:19:45,145 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 401 Unauthorized
+Date: Sat, 11 Apr 2026 09:49:44 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: da8977d7-09d0-425c-935a-1e833555636d
+X-Conte — reconnecting in 60s
+2026-04-11 15:20:45,769 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 401 Unauthorized
+Date: Sat, 11 Apr 2026 09:50:44 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: b88e767c-3f0f-4d26-a01c-b5b9f9ecc773
+X-Conte — reconnecting in 60s
+2026-04-11 15:21:46,149 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 401 Unauthorized
+Date: Sat, 11 Apr 2026 09:51:45 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: b13ae3bf-2910-4adb-8576-05eec8269874
+X-Conte — reconnecting in 60s
+2026-04-11 15:22:46,516 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 401 Unauthorized
+Date: Sat, 11 Apr 2026 09:52:45 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: ef0f1804-51f9-4574-9531-d6450e004710
+X-Conte — reconnecting in 60s
+2026-04-11 15:23:46,968 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 401 Unauthorized
+Date: Sat, 11 Apr 2026 09:53:45 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: 7b3c6259-a2e2-4a09-967b-6eed0a80e15c
+X-Conte — reconnecting in 60s
+2026-04-11 15:24:47,307 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 401 Unauthorized
+Date: Sat, 11 Apr 2026 09:54:46 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: 67a1c5b4-b957-4cd8-886b-6a78489c47e1
+X-Conte — reconnecting in 60s
+2026-04-11 15:25:47,770 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 401 Unauthorized
+Date: Sat, 11 Apr 2026 09:55:46 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: b9c4913d-421e-4a8e-84c6-df57348fedd2
+X-Conte — reconnecting in 60s
+2026-04-11 15:26:48,532 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 401 Unauthorized
+Date: Sat, 11 Apr 2026 09:56:47 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: 5a914f65-1343-4124-b99c-9fe89b61a70d
+X-Conte — reconnecting in 60s
+2026-04-11 15:27:48,890 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 401 Unauthorized
+Date: Sat, 11 Apr 2026 09:57:47 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: 8f9042d9-fa97-4a8f-ab64-44ce4651d949
+X-Conte — reconnecting in 60s
+2026-04-11 15:28:49,261 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 401 Unauthorized
+Date: Sat, 11 Apr 2026 09:58:48 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: d3f32d2c-59e0-4912-8951-acfb8dbe50d4
+X-Conte — reconnecting in 60s
+2026-04-11 15:29:49,985 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 401 Unauthorized
+Date: Sat, 11 Apr 2026 09:59:48 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: cebae543-f77d-436e-8037-4a9adacd7de1
+X-Conte — reconnecting in 60s
+2026-04-11 15:30:50,818 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 401 Unauthorized
+Date: Sat, 11 Apr 2026 10:00:49 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: b7c7661f-d878-45f4-908b-7eec2d024b49
+X-Conte — reconnecting in 60s
+2026-04-11 15:31:51,711 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 401 Unauthorized
+Date: Sat, 11 Apr 2026 10:01:50 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: 147911b1-f5dc-4584-880f-584784180204
+X-Conte — reconnecting in 60s
+2026-04-11 15:32:52,190 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 401 Unauthorized
+Date: Sat, 11 Apr 2026 10:02:51 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: 7809a561-31d8-47ae-a77c-5f2c3c591cb0
+X-Conte — reconnecting in 60s
+2026-04-11 15:33:52,757 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 401 Unauthorized
+Date: Sat, 11 Apr 2026 10:03:51 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: 123eaafe-d9fa-4db8-8566-45d20a55459b
+X-Conte — reconnecting in 60s
+2026-04-11 15:34:53,882 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 401 Unauthorized
+Date: Sat, 11 Apr 2026 10:04:52 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: c0ec9387-7aff-40ba-8fd1-89eee94eea5f
+X-Conte — reconnecting in 60s
+2026-04-11 15:35:55,361 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 401 Unauthorized
+Date: Sat, 11 Apr 2026 10:05:54 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: 53059f91-f026-40b9-8cb7-7578d3c81c24
+X-Conte — reconnecting in 60s
+2026-04-11 15:36:43,421 | main           | INFO     | ==============================================================
+2026-04-11 15:36:43,421 | main           | INFO     |          NIFTY EMA ALGO — Upstox  v2.0                        
+2026-04-11 15:36:43,422 | main           | INFO     | ==============================================================
+2026-04-11 15:36:43,455 | main           | INFO     |   MODE: DASHBOARD SERVER  (port 8080)
+2026-04-11 15:36:44,389 | orderbook      | INFO     | Order book DB initialised at D:\software\ALGO_SETUP\data\trades.db
+2026-04-11 15:36:51,133 | numexpr.utils  | INFO     | NumExpr defaulting to 12 threads.
+2026-04-11 15:36:51,728 | live           | INFO     | =================================================================
+2026-04-11 15:36:51,729 | live           | INFO     |   UPSTOX EMA ALGO — LIVE TRADING  v2.0
+2026-04-11 15:36:51,736 | live           | INFO     | =================================================================
+2026-04-11 15:36:51,738 | orderbook      | INFO     | Order book DB initialised at D:\software\ALGO_SETUP\data\trades.db
+2026-04-11 15:36:51,740 | auth           | INFO     | Scheduled re-login in 61989s at 08:50
+2026-04-11 15:36:51,741 | reminders      | INFO     | [REMINDER] Scheduled 'relogin' daily at 08:50
+2026-04-11 15:36:51,743 | reminders      | INFO     | [REMINDER] Scheduled 'market_open' daily at 09:10
+2026-04-11 15:36:51,745 | reminders      | INFO     | [REMINDER] Scheduled 'eod_summary' daily at 15:20
+2026-04-11 15:36:51,746 | reminders      | INFO     | [REMINDER] Scheduled 'expiry_check' daily at 09:10
+2026-04-11 15:36:51,747 | reminders      | INFO     | [REMINDER] Scheduled weekly 'weekly_summary' on weekday=6 at 20:00
+2026-04-11 15:36:52,435 | paper          | INFO     | [PAPER] DB initialised at D:\software\ALGO_SETUP\data\paper_trades.db
+2026-04-11 15:36:52,439 | paper          | INFO     | [PAPER] Starting paper trading loop
+2026-04-11 15:36:52,440 | auth           | INFO     | Scheduled re-login in 61988s at 08:50
+2026-04-11 15:36:52,737 | live           | ERROR    | Bar fetch error: 400 Client Error: Bad Request for url: https://api.upstox.com/v2/historical-candle/intraday/NSE_INDEX%7CNifty%2050/5minute
+2026-04-11 15:36:57,814 | dashboard      | INFO     | Last NIFTY close price: 24050.50 (date=2026-04-10)
+2026-04-11 15:36:58,515 | dashboard      | ERROR    | get_nifty_expiries: Upstox API returned HTTP 401 — {"status":"error","errors":[{"errorCode":"UDAPI100050","message":"Invalid token used to access API","propertyPath":null,"invalidValue":null,"error_code":"UDAPI100050","property_path":null,"invalid_val
+2026-04-11 15:37:03,138 | dashboard      | ERROR    | get_nifty_expiries: Upstox API returned HTTP 401 — {"status":"error","errors":[{"errorCode":"UDAPI100050","message":"Invalid token used to access API","propertyPath":null,"invalidValue":null,"error_code":"UDAPI100050","property_path":null,"invalid_val
+2026-04-11 15:37:10,107 | dashboard      | INFO     | Sample timestamps: first=2026-04-10T15:29:00+05:30  last=2026-04-06T09:15:00+05:30
+2026-04-11 15:37:10,110 | dashboard      | INFO     | Using chart_date=2026-04-10  candles=375
+2026-04-11 15:37:15,536 | dashboard      | ERROR    | get_nifty_expiries: Upstox API returned HTTP 401 — {"status":"error","errors":[{"errorCode":"UDAPI100050","message":"Invalid token used to access API","propertyPath":null,"invalidValue":null,"error_code":"UDAPI100050","property_path":null,"invalid_val
+2026-04-11 22:57:54,384 | live           | INFO     | =================================================================
+2026-04-11 22:57:54,385 | live           | INFO     |   UPSTOX EMA ALGO — LIVE TRADING  v2.0
+2026-04-11 22:57:54,389 | live           | INFO     | =================================================================
+2026-04-11 22:57:54,390 | orderbook      | INFO     | Order book DB initialised at D:\software\ALGO_SETUP\data\trades.db
+2026-04-11 22:57:54,390 | auth           | INFO     | Scheduled re-login in 35526s at 08:50
+2026-04-11 22:57:54,391 | reminders      | INFO     | [REMINDER] Scheduled 'relogin' daily at 08:50
+2026-04-11 22:57:54,391 | reminders      | INFO     | [REMINDER] Scheduled 'market_open' daily at 09:10
+2026-04-11 22:57:54,392 | reminders      | INFO     | [REMINDER] Scheduled 'eod_summary' daily at 15:20
+2026-04-11 22:57:54,392 | reminders      | INFO     | [REMINDER] Scheduled 'expiry_check' daily at 09:10
+2026-04-11 22:57:54,392 | reminders      | INFO     | [REMINDER] Scheduled weekly 'weekly_summary' on weekday=6 at 20:00
+2026-04-11 22:57:56,556 | live           | ERROR    | Bar fetch error: 400 Client Error: Bad Request for url: https://api.upstox.com/v2/historical-candle/intraday/NSE_INDEX%7CNifty%2050/5minute
+2026-04-11 22:57:57,188 | paper          | INFO     | [PAPER] DB initialised at D:\software\ALGO_SETUP\data\paper_trades.db
+2026-04-11 22:57:57,191 | paper          | INFO     | [PAPER] Starting paper trading loop
+2026-04-11 22:57:57,192 | auth           | INFO     | Scheduled re-login in 35523s at 08:50
+2026-04-12 00:03:10,380 | risk           | INFO     | New trading day — resetting risk state

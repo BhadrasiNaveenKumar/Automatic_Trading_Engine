@@ -1,0 +1,88 @@
+# ============================================================
+#  ALGO ENGINE — Complete Requirements
+#  Upstox EMA Straddle v3.0
+#  Python 3.11+ required  (3.13 confirmed working in source)
+# ============================================================
+# Install command:
+#   pip install -r requirements.txt
+#
+# For TA-Lib (needs C library first — see README below):
+#   Windows : install binary wheel manually (see note below)
+#   Linux   : sudo apt-get install libta-lib-dev  then pip install TA-Lib
+# ============================================================
+
+
+# ── Web Framework (dashboard_server.py, auth.py, all_charts.py) ──────────────
+Flask>=3.0.0
+flask-cors>=4.0.0
+flask-sock>=0.7.0              # dashboard WebSocket push feed
+
+
+# ── HTTP / Networking ─────────────────────────────────────────────────────────
+requests>=2.31.0
+urllib3>=2.0.0                 # used by requests internally; pin for stability
+websocket-client>=1.7.0        # AUDIT FIX #7: replace raw WS with stable library
+
+
+# ── Data / Numerics ───────────────────────────────────────────────────────────
+numpy>=1.26.0
+pandas>=2.1.0
+TA-Lib>=0.4.28                 # technical indicators (EMA) — requires C lib (see note)
+
+
+# ── Authentication / Login Automation ─────────────────────────────────────────
+pyotp>=2.9.0                   # TOTP 2FA code generation (auth.py)
+selenium>=4.20.0               # headless Chrome auto-login (auth.py)
+webdriver-manager>=4.0.0       # auto-downloads ChromeDriver (auth.py)
+
+
+# ── Environment / Secrets ─────────────────────────────────────────────────────
+python-dotenv>=1.0.0           # AUDIT FIX CRITICAL-1: load .env secrets safely
+
+
+# ── Timezone (stdlib fallback, install for Python < 3.9) ──────────────────────
+# tzdata is needed on Windows where zoneinfo has no bundled timezone data
+tzdata>=2024.1                 # zoneinfo("Asia/Kolkata") works on all platforms
+
+
+# ============================================================
+#  NOTES
+# ============================================================
+#
+#  TA-Lib INSTALLATION (Windows):
+#  --------------------------------
+#  TA-Lib requires a pre-compiled C library. On Windows:
+#
+#  Option A — Binary wheel (easiest):
+#    1. Go to: https://github.com/cgohlke/talib-build/releases
+#    2. Download the .whl matching your Python version
+#       e.g. TA_Lib-0.4.29-cp311-cp311-win_amd64.whl  (Python 3.11, 64-bit)
+#    3. Run: pip install TA_Lib-0.4.29-cp311-cp311-win_amd64.whl
+#
+#  Option B — Conda (if using Anaconda):
+#    conda install -c conda-forge ta-lib
+#
+#  TA-Lib INSTALLATION (Ubuntu/Debian Linux):
+#  -------------------------------------------
+#    sudo apt-get update
+#    sudo apt-get install -y build-essential libta-lib-dev
+#    pip install TA-Lib
+#
+#  TA-Lib INSTALLATION (Mumbai Cloud VM — Ubuntu):
+#  ------------------------------------------------
+#    sudo apt-get install -y wget build-essential
+#    wget http://prdownloads.sourceforge.net/ta-lib/ta-lib-0.4.0-src.tar.gz
+#    tar -xzf ta-lib-0.4.0-src.tar.gz
+#    cd ta-lib && ./configure --prefix=/usr && make && sudo make install
+#    pip install TA-Lib
+#
+#  Chrome / ChromeDriver (for Selenium login):
+#  --------------------------------------------
+#  webdriver-manager auto-downloads the correct ChromeDriver.
+#  But you must have Google Chrome (or Chromium) installed:
+#
+#  Windows : https://www.google.com/chrome/
+#  Linux   : sudo apt-get install -y google-chrome-stable
+#            (or: sudo apt-get install -y chromium-browser)
+#
+# ============================================================

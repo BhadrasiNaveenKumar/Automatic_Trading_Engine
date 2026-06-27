@@ -1,0 +1,537 @@
+2026-04-24 07:06:16,950 | main           | INFO     | ==============================================================
+2026-04-24 07:06:16,950 | main           | INFO     |          NIFTY EMA ALGO — Upstox  v3.0                        
+2026-04-24 07:06:16,952 | main           | INFO     | ==============================================================
+2026-04-24 07:06:16,965 | main           | INFO     | -----------------------------------------------------------------
+2026-04-24 07:06:16,966 | main           | INFO     |   MODE: DASHBOARD SERVER  (port 8080)
+2026-04-24 07:06:16,967 | main           | INFO     | -----------------------------------------------------------------
+2026-04-24 07:06:17,053 | orderbook      | INFO     | Order book DB initialised at D:\software\ALGO_SETUP\data\trades.db
+2026-04-24 07:06:20,296 | auth           | WARNING  | [TokenManager] Token invalid — waiting for re-login (timeout=120s)
+2026-04-24 07:07:07,523 | auth           | INFO     | [TokenManager] OK Token stored. Expires 23:45:00
+2026-04-24 07:07:07,524 | auth           | INFO     | Upstox OAuth2 login OK. Token expires ~23:45
+2026-04-24 07:07:32,153 | dashboard      | INFO     | NIFTY expiries — this-month weeklies: [] | nearest monthly: 2026-04-28
+2026-04-24 07:07:32,154 | dashboard      | INFO     | NIFTY expiries fetched from API: ['2026-04-28']
+2026-04-24 07:07:32,829 | dashboard      | INFO     | [WS-OC] WebSocket option chain thread started
+2026-04-24 07:07:32,829 | dashboard      | INFO     | [WS-OC] Thread started for expiry=2026-04-28
+2026-04-24 07:07:32,922 | dashboard      | WARNING  | [WS-OC] Error: [Errno 11001] getaddrinfo failed — reconnecting in 2s
+2026-04-24 07:07:34,957 | dashboard      | WARNING  | [WS-OC] Error: [Errno 11001] getaddrinfo failed — reconnecting in 4s
+2026-04-24 07:07:39,030 | dashboard      | WARNING  | [WS-OC] Error: [Errno 11001] getaddrinfo failed — reconnecting in 8s
+2026-04-24 07:07:47,120 | dashboard      | WARNING  | [WS-OC] Error: [Errno 11001] getaddrinfo failed — reconnecting in 16s
+2026-04-24 07:08:03,202 | dashboard      | WARNING  | [WS-OC] Error: [Errno 11001] getaddrinfo failed — reconnecting in 32s
+2026-04-24 07:08:35,270 | dashboard      | WARNING  | [WS-OC] Error: [Errno 11001] getaddrinfo failed — reconnecting in 60s
+2026-04-24 07:09:35,373 | dashboard      | WARNING  | [WS-OC] Error: [Errno 11001] getaddrinfo failed — reconnecting in 60s
+2026-04-24 07:10:22,266 | numexpr.utils  | INFO     | NumExpr defaulting to 12 threads.
+2026-04-24 07:10:23,718 | paper          | INFO     | Auto-detected monthly expiry from Upstox API: 28APR2026
+2026-04-24 07:10:23,730 | paper          | INFO     | [PAPER] DB initialised at D:\software\ALGO_SETUP\data\paper_trades.db
+2026-04-24 07:10:23,798 | paper          | INFO     | [PAPER] Expiry: 28APR2026
+2026-04-24 07:10:23,798 | paper          | INFO     | [PAPER] Starting paper trading loop
+2026-04-24 07:10:23,799 | auth           | INFO     | [Scheduler] Automated re-login in 5977s (08:50)
+2026-04-24 07:10:23,799 | auth           | INFO     | [Scheduler] Daily automated re-login scheduled at 08:50
+2026-04-24 07:10:35,450 | dashboard      | WARNING  | [WS-OC] Error: [Errno 11001] getaddrinfo failed — reconnecting in 60s
+2026-04-24 07:11:35,516 | dashboard      | WARNING  | [WS-OC] Error: [Errno 11001] getaddrinfo failed — reconnecting in 60s
+2026-04-24 07:12:35,595 | dashboard      | WARNING  | [WS-OC] Error: [Errno 11001] getaddrinfo failed — reconnecting in 60s
+2026-04-24 07:13:35,944 | dashboard      | WARNING  | [WS-OC] Error: [Errno 11001] getaddrinfo failed — reconnecting in 60s
+2026-04-24 07:14:36,005 | dashboard      | WARNING  | [WS-OC] Error: [Errno 11001] getaddrinfo failed — reconnecting in 60s
+2026-04-24 07:15:36,080 | dashboard      | WARNING  | [WS-OC] Error: [Errno 11001] getaddrinfo failed — reconnecting in 60s
+2026-04-24 07:16:36,160 | dashboard      | WARNING  | [WS-OC] Error: [Errno 11001] getaddrinfo failed — reconnecting in 60s
+2026-04-24 07:17:36,233 | dashboard      | WARNING  | [WS-OC] Error: [Errno 11001] getaddrinfo failed — reconnecting in 60s
+2026-04-24 07:18:36,303 | dashboard      | WARNING  | [WS-OC] Error: [Errno 11001] getaddrinfo failed — reconnecting in 60s
+2026-04-24 07:19:36,393 | dashboard      | WARNING  | [WS-OC] Error: [Errno 11001] getaddrinfo failed — reconnecting in 60s
+2026-04-24 07:20:36,460 | dashboard      | WARNING  | [WS-OC] Error: [Errno 11001] getaddrinfo failed — reconnecting in 60s
+2026-04-24 07:21:36,544 | dashboard      | WARNING  | [WS-OC] Error: [Errno 11001] getaddrinfo failed — reconnecting in 60s
+2026-04-24 07:22:36,714 | dashboard      | WARNING  | [WS-OC] Error: [Errno 11001] getaddrinfo failed — reconnecting in 60s
+2026-04-24 07:23:36,805 | dashboard      | WARNING  | [WS-OC] Error: [Errno 11001] getaddrinfo failed — reconnecting in 60s
+2026-04-24 07:24:36,907 | dashboard      | WARNING  | [WS-OC] Error: [Errno 11001] getaddrinfo failed — reconnecting in 60s
+2026-04-24 07:25:36,996 | dashboard      | WARNING  | [WS-OC] Error: [Errno 11001] getaddrinfo failed — reconnecting in 60s
+2026-04-24 07:26:37,073 | dashboard      | WARNING  | [WS-OC] Error: [Errno 11001] getaddrinfo failed — reconnecting in 60s
+2026-04-24 07:27:37,171 | dashboard      | WARNING  | [WS-OC] Error: [Errno 11001] getaddrinfo failed — reconnecting in 60s
+2026-04-24 07:28:37,371 | dashboard      | WARNING  | [WS-OC] Error: [Errno 11001] getaddrinfo failed — reconnecting in 60s
+2026-04-24 07:29:37,462 | dashboard      | WARNING  | [WS-OC] Error: [Errno 11001] getaddrinfo failed — reconnecting in 60s
+2026-04-24 07:30:37,530 | dashboard      | WARNING  | [WS-OC] Error: [Errno 11001] getaddrinfo failed — reconnecting in 60s
+2026-04-24 07:31:37,634 | dashboard      | WARNING  | [WS-OC] Error: [Errno 11001] getaddrinfo failed — reconnecting in 60s
+2026-04-24 07:32:37,736 | dashboard      | WARNING  | [WS-OC] Error: [Errno 11001] getaddrinfo failed — reconnecting in 60s
+2026-04-24 07:33:37,876 | dashboard      | WARNING  | [WS-OC] Error: [Errno 11001] getaddrinfo failed — reconnecting in 60s
+2026-04-24 07:34:37,946 | dashboard      | WARNING  | [WS-OC] Error: [Errno 11001] getaddrinfo failed — reconnecting in 60s
+2026-04-24 07:35:38,026 | dashboard      | WARNING  | [WS-OC] Error: [Errno 11001] getaddrinfo failed — reconnecting in 60s
+2026-04-24 07:36:38,108 | dashboard      | WARNING  | [WS-OC] Error: [Errno 11001] getaddrinfo failed — reconnecting in 60s
+2026-04-24 07:37:38,203 | dashboard      | WARNING  | [WS-OC] Error: [Errno 11001] getaddrinfo failed — reconnecting in 60s
+2026-04-24 07:38:38,291 | dashboard      | WARNING  | [WS-OC] Error: [Errno 11001] getaddrinfo failed — reconnecting in 60s
+2026-04-24 07:39:38,378 | dashboard      | WARNING  | [WS-OC] Error: [Errno 11001] getaddrinfo failed — reconnecting in 60s
+2026-04-24 07:40:38,474 | dashboard      | WARNING  | [WS-OC] Error: [Errno 11001] getaddrinfo failed — reconnecting in 60s
+2026-04-24 07:41:38,566 | dashboard      | WARNING  | [WS-OC] Error: [Errno 11001] getaddrinfo failed — reconnecting in 60s
+2026-04-24 07:42:38,654 | dashboard      | WARNING  | [WS-OC] Error: [Errno 11001] getaddrinfo failed — reconnecting in 60s
+2026-04-24 07:43:38,742 | dashboard      | WARNING  | [WS-OC] Error: [Errno 11001] getaddrinfo failed — reconnecting in 60s
+2026-04-24 07:45:40,713 | dashboard      | WARNING  | [WS-OC] Error: [Errno 11001] getaddrinfo failed — reconnecting in 60s
+2026-04-24 07:46:40,809 | dashboard      | WARNING  | [WS-OC] Error: [Errno 11001] getaddrinfo failed — reconnecting in 60s
+2026-04-24 07:48:47,828 | main           | INFO     | ==============================================================
+2026-04-24 07:48:47,828 | main           | INFO     |          NIFTY EMA ALGO — Upstox  v3.0                        
+2026-04-24 07:48:47,829 | main           | INFO     | ==============================================================
+2026-04-24 07:48:47,840 | main           | INFO     | -----------------------------------------------------------------
+2026-04-24 07:48:47,840 | main           | INFO     |   MODE: DASHBOARD SERVER  (port 8080)
+2026-04-24 07:48:47,840 | main           | INFO     | -----------------------------------------------------------------
+2026-04-24 07:48:47,979 | orderbook      | INFO     | Order book DB initialised at D:\software\ALGO_SETUP\data\trades.db
+2026-04-24 07:49:24,531 | dashboard      | INFO     | NIFTY expiries — this-month weeklies: [] | nearest monthly: 2026-04-28
+2026-04-24 07:49:24,532 | dashboard      | INFO     | NIFTY expiries fetched from API: ['2026-04-28']
+2026-04-24 07:49:25,118 | dashboard      | INFO     | [WS-OC] WebSocket option chain thread started
+2026-04-24 07:49:25,118 | dashboard      | INFO     | [WS-OC] Thread started for expiry=2026-04-28
+2026-04-24 07:49:46,179 | numexpr.utils  | INFO     | NumExpr defaulting to 12 threads.
+2026-04-24 07:49:47,411 | paper          | INFO     | Auto-detected monthly expiry from Upstox API: 28APR2026
+2026-04-24 07:49:47,418 | paper          | INFO     | [PAPER] DB initialised at D:\software\ALGO_SETUP\data\paper_trades.db
+2026-04-24 07:49:47,465 | paper          | INFO     | [PAPER] Expiry: 28APR2026
+2026-04-24 07:49:47,465 | paper          | INFO     | [PAPER] Starting paper trading loop
+2026-04-24 07:49:47,466 | auth           | INFO     | [Scheduler] Automated re-login in 3613s (08:50)
+2026-04-24 07:49:47,467 | auth           | INFO     | [Scheduler] Daily automated re-login scheduled at 08:50
+2026-04-24 07:51:09,772 | paper          | INFO     | Auto-detected monthly expiry from Upstox API: 28APR2026
+2026-04-24 07:51:09,778 | paper          | INFO     | [PAPER] DB initialised at D:\software\ALGO_SETUP\data\paper_trades.db
+2026-04-24 07:51:09,781 | paper          | INFO     | [PAPER] Expiry: 28APR2026
+2026-04-24 07:51:09,781 | paper          | INFO     | [PAPER] Starting paper trading loop
+2026-04-24 07:51:09,782 | auth           | INFO     | [Scheduler] Automated re-login in 3531s (08:50)
+2026-04-24 07:51:09,783 | auth           | INFO     | [Scheduler] Daily automated re-login scheduled at 08:50
+2026-04-24 21:17:20,297 | main           | INFO     | ==============================================================
+2026-04-24 21:17:20,297 | main           | INFO     |          NIFTY EMA ALGO — Upstox  v3.0                        
+2026-04-24 21:17:20,298 | main           | INFO     | ==============================================================
+2026-04-24 21:17:20,307 | main           | INFO     | -----------------------------------------------------------------
+2026-04-24 21:17:20,307 | main           | INFO     |   MODE: DASHBOARD SERVER  (port 8080)
+2026-04-24 21:17:20,308 | main           | INFO     | -----------------------------------------------------------------
+2026-04-24 21:17:20,497 | orderbook      | INFO     | Order book DB initialised at D:\software\ALGO_SETUP\data\trades.db
+2026-04-24 21:17:23,640 | risk           | ERROR    | Could not fetch used margin: 401 Client Error: Unauthorized for url: https://api.upstox.com/v3/user/get-funds-and-margin?segment=SEC
+2026-04-24 21:17:36,422 | risk           | ERROR    | Could not fetch used margin: 401 Client Error: Unauthorized for url: https://api.upstox.com/v3/user/get-funds-and-margin?segment=SEC
+2026-04-24 21:17:38,521 | risk           | ERROR    | Could not fetch used margin: 401 Client Error: Unauthorized for url: https://api.upstox.com/v3/user/get-funds-and-margin?segment=SEC
+2026-04-24 21:17:53,501 | risk           | ERROR    | Could not fetch used margin: 401 Client Error: Unauthorized for url: https://api.upstox.com/v3/user/get-funds-and-margin?segment=SEC
+2026-04-24 21:18:08,008 | auth           | INFO     | [TokenManager] Token cleared
+2026-04-24 21:18:08,270 | auth           | WARNING  | [TokenManager] Token invalid — waiting for re-login (timeout=120s)
+2026-04-24 21:18:45,708 | auth           | INFO     | [TokenManager] OK Token stored. Expires 23:45:00
+2026-04-24 21:18:45,708 | auth           | INFO     | Upstox OAuth2 login OK. Token expires ~23:45
+2026-04-24 21:19:43,700 | risk           | ERROR    | Could not fetch used margin: HTTPSConnectionPool(host='api.upstox.com', port=443): Read timed out. (read timeout=8)
+2026-04-24 21:19:55,397 | dashboard      | ERROR    | get_nifty_expiries: unexpected error — ('Connection aborted.', ConnectionResetError(10054, 'An existing connection was forcibly closed by the remote host', None, 10054, None))
+Traceback (most recent call last):
+  File "C:\Users\bhadr\AppData\Roaming\Python\Python313\site-packages\urllib3\connectionpool.py", line 787, in urlopen
+    response = self._make_request(
+        conn,
+    ...<10 lines>...
+        **response_kw,
+    )
+  File "C:\Users\bhadr\AppData\Roaming\Python\Python313\site-packages\urllib3\connectionpool.py", line 488, in _make_request
+    raise new_e
+  File "C:\Users\bhadr\AppData\Roaming\Python\Python313\site-packages\urllib3\connectionpool.py", line 464, in _make_request
+    self._validate_conn(conn)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\bhadr\AppData\Roaming\Python\Python313\site-packages\urllib3\connectionpool.py", line 1093, in _validate_conn
+    conn.connect()
+    ~~~~~~~~~~~~^^
+  File "C:\Users\bhadr\AppData\Roaming\Python\Python313\site-packages\urllib3\connection.py", line 796, in connect
+    sock_and_verified = _ssl_wrap_socket_and_match_hostname(
+        sock=sock,
+    ...<14 lines>...
+        assert_fingerprint=self.assert_fingerprint,
+    )
+  File "C:\Users\bhadr\AppData\Roaming\Python\Python313\site-packages\urllib3\connection.py", line 975, in _ssl_wrap_socket_and_match_hostname
+    ssl_sock = ssl_wrap_socket(
+        sock=sock,
+    ...<8 lines>...
+        tls_in_tls=tls_in_tls,
+    )
+  File "C:\Users\bhadr\AppData\Roaming\Python\Python313\site-packages\urllib3\util\ssl_.py", line 483, in ssl_wrap_socket
+    ssl_sock = _ssl_wrap_socket_impl(sock, context, tls_in_tls, server_hostname)
+  File "C:\Users\bhadr\AppData\Roaming\Python\Python313\site-packages\urllib3\util\ssl_.py", line 527, in _ssl_wrap_socket_impl
+    return ssl_context.wrap_socket(sock, server_hostname=server_hostname)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\anaconda\Lib\ssl.py", line 455, in wrap_socket
+    return self.sslsocket_class._create(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        sock=sock,
+        ^^^^^^^^^^
+    ...<5 lines>...
+        session=session
+        ^^^^^^^^^^^^^^^
+    )
+    ^
+  File "D:\anaconda\Lib\ssl.py", line 1076, in _create
+    self.do_handshake()
+    ~~~~~~~~~~~~~~~~~^^
+  File "D:\anaconda\Lib\ssl.py", line 1372, in do_handshake
+    self._sslobj.do_handshake()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+ConnectionResetError: [WinError 10054] An existing connection was forcibly closed by the remote host
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\bhadr\AppData\Roaming\Python\Python313\site-packages\requests\adapters.py", line 644, in send
+    resp = conn.urlopen(
+        method=request.method,
+    ...<9 lines>...
+        chunked=chunked,
+    )
+  File "C:\Users\bhadr\AppData\Roaming\Python\Python313\site-packages\urllib3\connectionpool.py", line 841, in urlopen
+    retries = retries.increment(
+        method, url, error=new_e, _pool=self, _stacktrace=sys.exc_info()[2]
+    )
+  File "C:\Users\bhadr\AppData\Roaming\Python\Python313\site-packages\urllib3\util\retry.py", line 490, in increment
+    raise reraise(type(error), error, _stacktrace)
+          ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\bhadr\AppData\Roaming\Python\Python313\site-packages\urllib3\util\util.py", line 38, in reraise
+    raise value.with_traceback(tb)
+  File "C:\Users\bhadr\AppData\Roaming\Python\Python313\site-packages\urllib3\connectionpool.py", line 787, in urlopen
+    response = self._make_request(
+        conn,
+    ...<10 lines>...
+        **response_kw,
+    )
+  File "C:\Users\bhadr\AppData\Roaming\Python\Python313\site-packages\urllib3\connectionpool.py", line 488, in _make_request
+    raise new_e
+  File "C:\Users\bhadr\AppData\Roaming\Python\Python313\site-packages\urllib3\connectionpool.py", line 464, in _make_request
+    self._validate_conn(conn)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\bhadr\AppData\Roaming\Python\Python313\site-packages\urllib3\connectionpool.py", line 1093, in _validate_conn
+    conn.connect()
+    ~~~~~~~~~~~~^^
+  File "C:\Users\bhadr\AppData\Roaming\Python\Python313\site-packages\urllib3\connection.py", line 796, in connect
+    sock_and_verified = _ssl_wrap_socket_and_match_hostname(
+        sock=sock,
+    ...<14 lines>...
+        assert_fingerprint=self.assert_fingerprint,
+    )
+  File "C:\Users\bhadr\AppData\Roaming\Python\Python313\site-packages\urllib3\connection.py", line 975, in _ssl_wrap_socket_and_match_hostname
+    ssl_sock = ssl_wrap_socket(
+        sock=sock,
+    ...<8 lines>...
+        tls_in_tls=tls_in_tls,
+    )
+  File "C:\Users\bhadr\AppData\Roaming\Python\Python313\site-packages\urllib3\util\ssl_.py", line 483, in ssl_wrap_socket
+    ssl_sock = _ssl_wrap_socket_impl(sock, context, tls_in_tls, server_hostname)
+  File "C:\Users\bhadr\AppData\Roaming\Python\Python313\site-packages\urllib3\util\ssl_.py", line 527, in _ssl_wrap_socket_impl
+    return ssl_context.wrap_socket(sock, server_hostname=server_hostname)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\anaconda\Lib\ssl.py", line 455, in wrap_socket
+    return self.sslsocket_class._create(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        sock=sock,
+        ^^^^^^^^^^
+    ...<5 lines>...
+        session=session
+        ^^^^^^^^^^^^^^^
+    )
+    ^
+  File "D:\anaconda\Lib\ssl.py", line 1076, in _create
+    self.do_handshake()
+    ~~~~~~~~~~~~~~~~~^^
+  File "D:\anaconda\Lib\ssl.py", line 1372, in do_handshake
+    self._sslobj.do_handshake()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+urllib3.exceptions.ProtocolError: ('Connection aborted.', ConnectionResetError(10054, 'An existing connection was forcibly closed by the remote host', None, 10054, None))
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "D:\software\ALGO_SETUP\dashboard_server.py", line 763, in get_nifty_expiries
+    resp   = requests.get(url, headers=auth_headers(), params=params, timeout=10)
+  File "C:\Users\bhadr\AppData\Roaming\Python\Python313\site-packages\requests\api.py", line 73, in get
+    return request("get", url, params=params, **kwargs)
+  File "C:\Users\bhadr\AppData\Roaming\Python\Python313\site-packages\requests\api.py", line 59, in request
+    return session.request(method=method, url=url, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\bhadr\AppData\Roaming\Python\Python313\site-packages\requests\sessions.py", line 589, in request
+    resp = self.send(prep, **send_kwargs)
+  File "C:\Users\bhadr\AppData\Roaming\Python\Python313\site-packages\requests\sessions.py", line 703, in send
+    r = adapter.send(request, **kwargs)
+  File "C:\Users\bhadr\AppData\Roaming\Python\Python313\site-packages\requests\adapters.py", line 659, in send
+    raise ConnectionError(err, request=request)
+requests.exceptions.ConnectionError: ('Connection aborted.', ConnectionResetError(10054, 'An existing connection was forcibly closed by the remote host', None, 10054, None))
+2026-04-24 21:19:57,756 | risk           | ERROR    | Could not fetch used margin: ('Connection aborted.', ConnectionResetError(10054, 'An existing connection was forcibly closed by the remote host', None, 10054, None))
+2026-04-24 21:20:32,511 | dashboard      | INFO     | NIFTY expiries — this-month weeklies: [] | nearest monthly: 2026-04-28
+2026-04-24 21:20:32,512 | dashboard      | INFO     | NIFTY expiries fetched from API: ['2026-04-28']
+2026-04-24 21:20:33,924 | dashboard      | INFO     | [WS-OC] WebSocket option chain thread started
+2026-04-24 21:20:33,924 | dashboard      | INFO     | [WS-OC] Thread started for expiry=2026-04-28
+2026-04-24 21:30:49,555 | main           | INFO     | ==============================================================
+2026-04-24 21:30:49,556 | main           | INFO     |          NIFTY EMA ALGO — Upstox  v3.0                        
+2026-04-24 21:30:49,557 | main           | INFO     | ==============================================================
+2026-04-24 21:30:49,570 | main           | INFO     | -----------------------------------------------------------------
+2026-04-24 21:30:49,571 | main           | INFO     |   MODE: DASHBOARD SERVER  (port 8080)
+2026-04-24 21:30:49,571 | main           | INFO     | -----------------------------------------------------------------
+2026-04-24 21:30:49,602 | orderbook      | INFO     | Order book DB initialised at D:\software\ALGO_SETUP\data\trades.db
+2026-04-24 21:31:08,527 | risk           | ERROR    | Could not fetch used margin: HTTPSConnectionPool(host='api.upstox.com', port=443): Max retries exceeded with url: /v3/user/get-funds-and-margin?segment=SEC (Caused by ConnectTimeoutError(<HTTPSConnection(host='api.upstox.com', port=443) at 0x1ec3328fa10>, 'Connection to api.upstox.com timed out. (connect timeout=8)'))
+2026-04-24 21:31:12,562 | risk           | ERROR    | Could not fetch used margin: HTTPSConnectionPool(host='api.upstox.com', port=443): Max retries exceeded with url: /v3/user/get-funds-and-margin?segment=SEC (Caused by ConnectTimeoutError(<HTTPSConnection(host='api.upstox.com', port=443) at 0x1ec332abd90>, 'Connection to api.upstox.com timed out. (connect timeout=8)'))
+2026-04-24 21:31:22,804 | risk           | ERROR    | Could not fetch used margin: ('Connection aborted.', ConnectionResetError(10054, 'An existing connection was forcibly closed by the remote host', None, 10054, None))
+2026-04-24 21:31:33,501 | risk           | ERROR    | Could not fetch used margin: HTTPSConnectionPool(host='api.upstox.com', port=443): Read timed out. (read timeout=8)
+2026-04-24 21:33:08,495 | risk           | ERROR    | Could not fetch used margin: HTTPSConnectionPool(host='api.upstox.com', port=443): Max retries exceeded with url: /v3/user/get-funds-and-margin?segment=SEC (Caused by ConnectTimeoutError(<HTTPSConnection(host='api.upstox.com', port=443) at 0x1ec332aac10>, 'Connection to api.upstox.com timed out. (connect timeout=8)'))
+2026-04-24 21:33:25,076 | risk           | ERROR    | Could not fetch used margin: HTTPSConnectionPool(host='api.upstox.com', port=443): Max retries exceeded with url: /v3/user/get-funds-and-margin?segment=SEC (Caused by ConnectTimeoutError(<HTTPSConnection(host='api.upstox.com', port=443) at 0x1ec332aa5d0>, 'Connection to api.upstox.com timed out. (connect timeout=8)'))
+2026-04-24 21:33:41,406 | risk           | ERROR    | Could not fetch used margin: HTTPSConnectionPool(host='api.upstox.com', port=443): Max retries exceeded with url: /v3/user/get-funds-and-margin?segment=SEC (Caused by ConnectTimeoutError(<HTTPSConnection(host='api.upstox.com', port=443) at 0x1ec332aa490>, 'Connection to api.upstox.com timed out. (connect timeout=8)'))
+2026-04-24 21:33:57,438 | risk           | ERROR    | Could not fetch used margin: HTTPSConnectionPool(host='api.upstox.com', port=443): Max retries exceeded with url: /v3/user/get-funds-and-margin?segment=SEC (Caused by ConnectTimeoutError(<HTTPSConnection(host='api.upstox.com', port=443) at 0x1ec332a9950>, 'Connection to api.upstox.com timed out. (connect timeout=8)'))
+2026-04-24 21:34:12,132 | risk           | ERROR    | Could not fetch used margin: ('Connection aborted.', ConnectionResetError(10054, 'An existing connection was forcibly closed by the remote host', None, 10054, None))
+2026-04-24 21:34:24,501 | dashboard      | INFO     | NIFTY expiries — this-month weeklies: [] | nearest monthly: 2026-04-28
+2026-04-24 21:34:24,502 | dashboard      | INFO     | NIFTY expiries fetched from API: ['2026-04-28']
+2026-04-24 21:34:33,051 | dashboard      | INFO     | [WS-OC] WebSocket option chain thread started
+2026-04-24 21:34:33,052 | dashboard      | INFO     | [WS-OC] Thread started for expiry=2026-04-28
+2026-04-24 21:34:42,641 | dashboard      | ERROR    | fetch_option_chain_for_expiry(2026-04-28): unexpected error — ('Connection aborted.', ConnectionResetError(10054, 'An existing connection was forcibly closed by the remote host', None, 10054, None))
+Traceback (most recent call last):
+  File "C:\Users\bhadr\AppData\Roaming\Python\Python313\site-packages\urllib3\connectionpool.py", line 787, in urlopen
+    response = self._make_request(
+        conn,
+    ...<10 lines>...
+        **response_kw,
+    )
+  File "C:\Users\bhadr\AppData\Roaming\Python\Python313\site-packages\urllib3\connectionpool.py", line 488, in _make_request
+    raise new_e
+  File "C:\Users\bhadr\AppData\Roaming\Python\Python313\site-packages\urllib3\connectionpool.py", line 464, in _make_request
+    self._validate_conn(conn)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\bhadr\AppData\Roaming\Python\Python313\site-packages\urllib3\connectionpool.py", line 1093, in _validate_conn
+    conn.connect()
+    ~~~~~~~~~~~~^^
+  File "C:\Users\bhadr\AppData\Roaming\Python\Python313\site-packages\urllib3\connection.py", line 796, in connect
+    sock_and_verified = _ssl_wrap_socket_and_match_hostname(
+        sock=sock,
+    ...<14 lines>...
+        assert_fingerprint=self.assert_fingerprint,
+    )
+  File "C:\Users\bhadr\AppData\Roaming\Python\Python313\site-packages\urllib3\connection.py", line 975, in _ssl_wrap_socket_and_match_hostname
+    ssl_sock = ssl_wrap_socket(
+        sock=sock,
+    ...<8 lines>...
+        tls_in_tls=tls_in_tls,
+    )
+  File "C:\Users\bhadr\AppData\Roaming\Python\Python313\site-packages\urllib3\util\ssl_.py", line 483, in ssl_wrap_socket
+    ssl_sock = _ssl_wrap_socket_impl(sock, context, tls_in_tls, server_hostname)
+  File "C:\Users\bhadr\AppData\Roaming\Python\Python313\site-packages\urllib3\util\ssl_.py", line 527, in _ssl_wrap_socket_impl
+    return ssl_context.wrap_socket(sock, server_hostname=server_hostname)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\anaconda\Lib\ssl.py", line 455, in wrap_socket
+    return self.sslsocket_class._create(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        sock=sock,
+        ^^^^^^^^^^
+    ...<5 lines>...
+        session=session
+        ^^^^^^^^^^^^^^^
+    )
+    ^
+  File "D:\anaconda\Lib\ssl.py", line 1076, in _create
+    self.do_handshake()
+    ~~~~~~~~~~~~~~~~~^^
+  File "D:\anaconda\Lib\ssl.py", line 1372, in do_handshake
+    self._sslobj.do_handshake()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+ConnectionResetError: [WinError 10054] An existing connection was forcibly closed by the remote host
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\bhadr\AppData\Roaming\Python\Python313\site-packages\requests\adapters.py", line 644, in send
+    resp = conn.urlopen(
+        method=request.method,
+    ...<9 lines>...
+        chunked=chunked,
+    )
+  File "C:\Users\bhadr\AppData\Roaming\Python\Python313\site-packages\urllib3\connectionpool.py", line 841, in urlopen
+    retries = retries.increment(
+        method, url, error=new_e, _pool=self, _stacktrace=sys.exc_info()[2]
+    )
+  File "C:\Users\bhadr\AppData\Roaming\Python\Python313\site-packages\urllib3\util\retry.py", line 490, in increment
+    raise reraise(type(error), error, _stacktrace)
+          ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\bhadr\AppData\Roaming\Python\Python313\site-packages\urllib3\util\util.py", line 38, in reraise
+    raise value.with_traceback(tb)
+  File "C:\Users\bhadr\AppData\Roaming\Python\Python313\site-packages\urllib3\connectionpool.py", line 787, in urlopen
+    response = self._make_request(
+        conn,
+    ...<10 lines>...
+        **response_kw,
+    )
+  File "C:\Users\bhadr\AppData\Roaming\Python\Python313\site-packages\urllib3\connectionpool.py", line 488, in _make_request
+    raise new_e
+  File "C:\Users\bhadr\AppData\Roaming\Python\Python313\site-packages\urllib3\connectionpool.py", line 464, in _make_request
+    self._validate_conn(conn)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\bhadr\AppData\Roaming\Python\Python313\site-packages\urllib3\connectionpool.py", line 1093, in _validate_conn
+    conn.connect()
+    ~~~~~~~~~~~~^^
+  File "C:\Users\bhadr\AppData\Roaming\Python\Python313\site-packages\urllib3\connection.py", line 796, in connect
+    sock_and_verified = _ssl_wrap_socket_and_match_hostname(
+        sock=sock,
+    ...<14 lines>...
+        assert_fingerprint=self.assert_fingerprint,
+    )
+  File "C:\Users\bhadr\AppData\Roaming\Python\Python313\site-packages\urllib3\connection.py", line 975, in _ssl_wrap_socket_and_match_hostname
+    ssl_sock = ssl_wrap_socket(
+        sock=sock,
+    ...<8 lines>...
+        tls_in_tls=tls_in_tls,
+    )
+  File "C:\Users\bhadr\AppData\Roaming\Python\Python313\site-packages\urllib3\util\ssl_.py", line 483, in ssl_wrap_socket
+    ssl_sock = _ssl_wrap_socket_impl(sock, context, tls_in_tls, server_hostname)
+  File "C:\Users\bhadr\AppData\Roaming\Python\Python313\site-packages\urllib3\util\ssl_.py", line 527, in _ssl_wrap_socket_impl
+    return ssl_context.wrap_socket(sock, server_hostname=server_hostname)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\anaconda\Lib\ssl.py", line 455, in wrap_socket
+    return self.sslsocket_class._create(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        sock=sock,
+        ^^^^^^^^^^
+    ...<5 lines>...
+        session=session
+        ^^^^^^^^^^^^^^^
+    )
+    ^
+  File "D:\anaconda\Lib\ssl.py", line 1076, in _create
+    self.do_handshake()
+    ~~~~~~~~~~~~~~~~~^^
+  File "D:\anaconda\Lib\ssl.py", line 1372, in do_handshake
+    self._sslobj.do_handshake()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+urllib3.exceptions.ProtocolError: ('Connection aborted.', ConnectionResetError(10054, 'An existing connection was forcibly closed by the remote host', None, 10054, None))
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "D:\software\ALGO_SETUP\dashboard_server.py", line 879, in fetch_option_chain_for_expiry
+    resp   = requests.get(url, headers=auth_headers(), params=params, timeout=10)
+  File "C:\Users\bhadr\AppData\Roaming\Python\Python313\site-packages\requests\api.py", line 73, in get
+    return request("get", url, params=params, **kwargs)
+  File "C:\Users\bhadr\AppData\Roaming\Python\Python313\site-packages\requests\api.py", line 59, in request
+    return session.request(method=method, url=url, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\bhadr\AppData\Roaming\Python\Python313\site-packages\requests\sessions.py", line 589, in request
+    resp = self.send(prep, **send_kwargs)
+  File "C:\Users\bhadr\AppData\Roaming\Python\Python313\site-packages\requests\sessions.py", line 703, in send
+    r = adapter.send(request, **kwargs)
+  File "C:\Users\bhadr\AppData\Roaming\Python\Python313\site-packages\requests\adapters.py", line 659, in send
+    raise ConnectionError(err, request=request)
+requests.exceptions.ConnectionError: ('Connection aborted.', ConnectionResetError(10054, 'An existing connection was forcibly closed by the remote host', None, 10054, None))
+2026-04-24 21:34:51,095 | risk           | ERROR    | Could not fetch used margin: HTTPSConnectionPool(host='api.upstox.com', port=443): Read timed out. (read timeout=8)
+2026-04-24 21:35:08,494 | risk           | ERROR    | Could not fetch used margin: HTTPSConnectionPool(host='api.upstox.com', port=443): Max retries exceeded with url: /v3/user/get-funds-and-margin?segment=SEC (Caused by ConnectTimeoutError(<HTTPSConnection(host='api.upstox.com', port=443) at 0x1ec332aaad0>, 'Connection to api.upstox.com timed out. (connect timeout=8)'))
+2026-04-24 21:35:24,828 | risk           | ERROR    | Could not fetch used margin: HTTPSConnectionPool(host='api.upstox.com', port=443): Max retries exceeded with url: /v3/user/get-funds-and-margin?segment=SEC (Caused by ConnectTimeoutError(<HTTPSConnection(host='api.upstox.com', port=443) at 0x1ec332ab250>, 'Connection to api.upstox.com timed out. (connect timeout=8)'))
+2026-04-24 21:35:41,171 | risk           | ERROR    | Could not fetch used margin: HTTPSConnectionPool(host='api.upstox.com', port=443): Max retries exceeded with url: /v3/user/get-funds-and-margin?segment=SEC (Caused by ConnectTimeoutError(<HTTPSConnection(host='api.upstox.com', port=443) at 0x1ec332a9a90>, 'Connection to api.upstox.com timed out. (connect timeout=8)'))
+2026-04-24 21:37:32,645 | risk           | ERROR    | Could not fetch used margin: HTTPSConnectionPool(host='api.upstox.com', port=443): Read timed out. (read timeout=8)
+2026-04-24 21:45:15,915 | main           | INFO     | ==============================================================
+2026-04-24 21:45:15,916 | main           | INFO     |          NIFTY EMA ALGO — Upstox  v3.0                        
+2026-04-24 21:45:15,916 | main           | INFO     | ==============================================================
+2026-04-24 21:45:15,933 | main           | INFO     | -----------------------------------------------------------------
+2026-04-24 21:45:15,934 | main           | INFO     |   MODE: DASHBOARD SERVER  (port 8080)
+2026-04-24 21:45:15,934 | main           | INFO     | -----------------------------------------------------------------
+2026-04-24 21:45:16,123 | orderbook      | INFO     | Order book DB initialised at D:\software\ALGO_SETUP\data\trades.db
+2026-04-24 21:46:14,117 | dashboard      | INFO     | NIFTY expiries — this-month weeklies: [] | nearest monthly: 2026-04-28
+2026-04-24 21:46:14,117 | dashboard      | INFO     | NIFTY expiries fetched from API: ['2026-04-28']
+2026-04-24 21:46:14,914 | dashboard      | INFO     | [WS-OC] WebSocket option chain thread started
+2026-04-24 21:46:14,914 | dashboard      | INFO     | [WS-OC] Thread started for expiry=2026-04-28
+2026-04-24 21:58:48,126 | main           | INFO     | ==============================================================
+2026-04-24 21:58:48,127 | main           | INFO     |          NIFTY EMA ALGO — Upstox  v3.0                        
+2026-04-24 21:58:48,127 | main           | INFO     | ==============================================================
+2026-04-24 21:58:48,142 | main           | INFO     | -----------------------------------------------------------------
+2026-04-24 21:58:48,142 | main           | INFO     |   MODE: DASHBOARD SERVER  (port 8080)
+2026-04-24 21:58:48,143 | main           | INFO     | -----------------------------------------------------------------
+2026-04-24 21:58:48,301 | orderbook      | INFO     | Order book DB initialised at D:\software\ALGO_SETUP\data\trades.db
+2026-04-24 21:59:04,735 | risk           | ERROR    | Could not fetch funds/margin: HTTPSConnectionPool(host='api.upstox.com', port=443): Read timed out. (read timeout=8)
+2026-04-24 22:07:13,874 | main           | INFO     | ==============================================================
+2026-04-24 22:07:13,874 | main           | INFO     |          NIFTY EMA ALGO — Upstox  v3.0                        
+2026-04-24 22:07:13,875 | main           | INFO     | ==============================================================
+2026-04-24 22:07:13,890 | main           | INFO     | -----------------------------------------------------------------
+2026-04-24 22:07:13,890 | main           | INFO     |   MODE: DASHBOARD SERVER  (port 8080)
+2026-04-24 22:07:13,891 | main           | INFO     | -----------------------------------------------------------------
+2026-04-24 22:07:13,957 | orderbook      | INFO     | Order book DB initialised at D:\software\ALGO_SETUP\data\trades.db
+2026-04-24 22:07:21,888 | dashboard_server | ERROR    | Exception on /api/capital [GET]
+Traceback (most recent call last):
+  File "C:\Users\bhadr\AppData\Roaming\Python\Python313\site-packages\flask\app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+  File "C:\Users\bhadr\AppData\Roaming\Python\Python313\site-packages\flask\app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "C:\Users\bhadr\AppData\Roaming\Python\Python313\site-packages\flask_cors\extension.py", line 176, in wrapped_function
+    return cors_after_request(app.make_response(f(*args, **kwargs)))
+                                                ~^^^^^^^^^^^^^^^^^
+  File "C:\Users\bhadr\AppData\Roaming\Python\Python313\site-packages\flask\app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "C:\Users\bhadr\AppData\Roaming\Python\Python313\site-packages\flask\app.py", line 902, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "D:\software\ALGO_SETUP\dashboard_server.py", line 1274, in api_capital
+    from risk_management import _fetch_funds_data
+ImportError: cannot import name '_fetch_funds_data' from 'risk_management' (D:\software\ALGO_SETUP\risk_management.py)
+2026-04-24 22:10:21,524 | main           | INFO     | ==============================================================
+2026-04-24 22:10:21,525 | main           | INFO     |          NIFTY EMA ALGO — Upstox  v3.0                        
+2026-04-24 22:10:21,525 | main           | INFO     | ==============================================================
+2026-04-24 22:10:21,541 | main           | INFO     | -----------------------------------------------------------------
+2026-04-24 22:10:21,541 | main           | INFO     |   MODE: DASHBOARD SERVER  (port 8080)
+2026-04-24 22:10:21,542 | main           | INFO     | -----------------------------------------------------------------
+2026-04-24 22:10:21,611 | orderbook      | INFO     | Order book DB initialised at D:\software\ALGO_SETUP\data\trades.db
+2026-04-24 22:10:46,347 | dashboard      | INFO     | NIFTY expiries — this-month weeklies: [] | nearest monthly: 2026-04-28
+2026-04-24 22:10:46,348 | dashboard      | INFO     | NIFTY expiries fetched from API: ['2026-04-28']
+2026-04-24 22:10:47,108 | dashboard      | INFO     | [WS-OC] WebSocket option chain thread started
+2026-04-24 22:10:47,108 | dashboard      | INFO     | [WS-OC] Thread started for expiry=2026-04-28
+2026-04-24 23:06:00,656 | main           | INFO     | ==============================================================
+2026-04-24 23:06:00,656 | main           | INFO     |          NIFTY EMA ALGO — Upstox  v3.0                        
+2026-04-24 23:06:00,656 | main           | INFO     | ==============================================================
+2026-04-24 23:06:00,666 | main           | INFO     | -----------------------------------------------------------------
+2026-04-24 23:06:00,666 | main           | INFO     |   MODE: DASHBOARD SERVER  (port 8080)
+2026-04-24 23:06:00,666 | main           | INFO     | -----------------------------------------------------------------
+2026-04-24 23:06:00,698 | orderbook      | INFO     | Order book DB initialised at D:\software\ALGO_SETUP\data\trades.db
+2026-04-24 23:09:50,756 | dashboard      | INFO     | NIFTY expiries — this-month weeklies: [] | nearest monthly: 2026-04-28
+2026-04-24 23:09:50,756 | dashboard      | INFO     | NIFTY expiries fetched from API: ['2026-04-28']
+2026-04-24 23:09:51,597 | dashboard      | INFO     | [WS-OC] WebSocket option chain thread started
+2026-04-24 23:09:51,598 | dashboard      | INFO     | [WS-OC] Thread started for expiry=2026-04-28
+2026-04-24 23:10:07,059 | numexpr.utils  | INFO     | NumExpr defaulting to 12 threads.
+2026-04-24 23:10:08,403 | paper          | INFO     | Auto-detected monthly expiry from Upstox API: 28APR2026
+2026-04-24 23:10:08,409 | paper          | INFO     | [PAPER] DB initialised at D:\software\ALGO_SETUP\data\paper_trades.db
+2026-04-24 23:10:08,483 | paper          | INFO     | [PAPER] Expiry: 28APR2026
+2026-04-24 23:10:08,483 | paper          | INFO     | [PAPER] Starting paper trading loop
+2026-04-24 23:10:08,484 | auth           | INFO     | [Scheduler] Automated re-login in 34792s (08:50)
+2026-04-24 23:10:08,484 | auth           | INFO     | [Scheduler] Daily automated re-login scheduled at 08:50
+2026-04-24 23:12:53,693 | paper          | INFO     | Auto-detected monthly expiry from Upstox API: 28APR2026
+2026-04-24 23:12:53,700 | paper          | INFO     | [PAPER] DB initialised at D:\software\ALGO_SETUP\data\paper_trades.db
+2026-04-24 23:12:53,704 | paper          | INFO     | [PAPER] Expiry: 28APR2026
+2026-04-24 23:12:53,704 | paper          | INFO     | [PAPER] Starting paper trading loop
+2026-04-24 23:12:53,705 | auth           | INFO     | [Scheduler] Automated re-login in 34627s (08:50)
+2026-04-24 23:12:53,705 | auth           | INFO     | [Scheduler] Daily automated re-login scheduled at 08:50
+2026-04-24 23:22:42,965 | main           | INFO     | ==============================================================
+2026-04-24 23:22:42,966 | main           | INFO     |          NIFTY EMA ALGO — Upstox  v3.0                        
+2026-04-24 23:22:42,966 | main           | INFO     | ==============================================================
+2026-04-24 23:22:42,978 | main           | INFO     | -----------------------------------------------------------------
+2026-04-24 23:22:42,979 | main           | INFO     |   MODE: DASHBOARD SERVER  (port 8080)
+2026-04-24 23:22:42,979 | main           | INFO     | -----------------------------------------------------------------
+2026-04-24 23:22:43,005 | orderbook      | INFO     | Order book DB initialised at D:\software\ALGO_SETUP\data\trades.db
+2026-04-24 23:25:07,019 | dashboard      | INFO     | NIFTY expiries — this-month weeklies: [] | nearest monthly: 2026-04-28
+2026-04-24 23:25:07,020 | dashboard      | INFO     | NIFTY expiries fetched from API: ['2026-04-28']
+2026-04-24 23:25:07,666 | dashboard      | INFO     | [WS-OC] WebSocket option chain thread started
+2026-04-24 23:25:07,666 | dashboard      | INFO     | [WS-OC] Thread started for expiry=2026-04-28
+2026-04-24 23:36:16,362 | main           | INFO     | ==============================================================
+2026-04-24 23:36:16,363 | main           | INFO     |          NIFTY EMA ALGO — Upstox  v3.0                        
+2026-04-24 23:36:16,363 | main           | INFO     | ==============================================================
+2026-04-24 23:36:16,376 | main           | INFO     | -----------------------------------------------------------------
+2026-04-24 23:36:16,377 | main           | INFO     |   MODE: DASHBOARD SERVER  (port 8080)
+2026-04-24 23:36:16,378 | main           | INFO     | -----------------------------------------------------------------
+2026-04-24 23:36:16,424 | orderbook      | INFO     | Order book DB initialised at D:\software\ALGO_SETUP\data\trades.db
+2026-04-24 23:36:54,882 | dashboard      | INFO     | NIFTY expiries — this-month weeklies: [] | nearest monthly: 2026-04-28
+2026-04-24 23:36:54,882 | dashboard      | INFO     | NIFTY expiries fetched from API: ['2026-04-28']
+2026-04-24 23:36:55,606 | dashboard      | INFO     | [WS-OC] WebSocket option chain thread started
+2026-04-24 23:36:55,607 | dashboard      | INFO     | [WS-OC] Thread started for expiry=2026-04-28
+2026-04-24 23:44:32,805 | risk           | ERROR    | Upstox session expired — please login again
+2026-04-24 23:45:32,492 | risk           | ERROR    | Upstox session expired — please login again
+2026-04-24 23:46:32,492 | risk           | ERROR    | Upstox session expired — please login again
+2026-04-24 23:47:32,788 | risk           | ERROR    | Upstox session expired — please login again
+2026-04-24 23:48:32,485 | risk           | ERROR    | Upstox session expired — please login again
+2026-04-24 23:49:32,791 | risk           | ERROR    | Upstox session expired — please login again
+2026-04-24 23:50:32,494 | risk           | ERROR    | Upstox session expired — please login again
+2026-04-24 23:51:32,479 | risk           | ERROR    | Upstox session expired — please login again
+2026-04-24 23:52:32,788 | risk           | ERROR    | Upstox session expired — please login again
+2026-04-24 23:53:32,491 | risk           | ERROR    | Upstox session expired — please login again
+2026-04-24 23:54:32,793 | risk           | ERROR    | Upstox session expired — please login again
+2026-04-24 23:55:32,482 | risk           | ERROR    | Upstox session expired — please login again
+2026-04-24 23:56:32,480 | risk           | ERROR    | Upstox session expired — please login again
+2026-04-24 23:57:30,428 | risk           | ERROR    | Upstox session expired — please login again
+2026-04-24 23:57:35,258 | risk           | ERROR    | Upstox session expired — please login again
+2026-04-24 23:58:03,493 | auth           | INFO     | [TokenManager] OK Token stored. Expires 23:45:00
+2026-04-24 23:58:03,494 | auth           | INFO     | Upstox OAuth2 login OK. Token expires ~23:45
+2026-04-25 00:00:32,795 | risk           | INFO     | New trading day — resetting risk state
+2026-04-25 00:00:33,555 | risk           | ERROR    | Could not fetch funds/margin: 423 Client Error: Locked for url: https://api.upstox.com/v3/user/get-funds-and-margin?segment=SEC
+2026-04-25 00:01:33,438 | risk           | ERROR    | Could not fetch funds/margin: 423 Client Error: Locked for url: https://api.upstox.com/v3/user/get-funds-and-margin?segment=SEC
+2026-04-25 00:02:33,487 | risk           | ERROR    | Could not fetch funds/margin: 423 Client Error: Locked for url: https://api.upstox.com/v3/user/get-funds-and-margin?segment=SEC
+2026-04-25 00:03:33,331 | risk           | ERROR    | Could not fetch funds/margin: 423 Client Error: Locked for url: https://api.upstox.com/v3/user/get-funds-and-margin?segment=SEC
+2026-04-25 00:04:33,128 | risk           | ERROR    | Could not fetch funds/margin: 423 Client Error: Locked for url: https://api.upstox.com/v3/user/get-funds-and-margin?segment=SEC
+2026-04-25 00:05:33,323 | risk           | ERROR    | Could not fetch funds/margin: 423 Client Error: Locked for url: https://api.upstox.com/v3/user/get-funds-and-margin?segment=SEC
+2026-04-25 00:06:33,380 | risk           | ERROR    | Could not fetch funds/margin: 423 Client Error: Locked for url: https://api.upstox.com/v3/user/get-funds-and-margin?segment=SEC
+2026-04-25 00:07:33,221 | risk           | ERROR    | Could not fetch funds/margin: 423 Client Error: Locked for url: https://api.upstox.com/v3/user/get-funds-and-margin?segment=SEC
+2026-04-25 00:08:33,513 | risk           | ERROR    | Could not fetch funds/margin: 423 Client Error: Locked for url: https://api.upstox.com/v3/user/get-funds-and-margin?segment=SEC
+2026-04-25 00:09:33,524 | risk           | ERROR    | Could not fetch funds/margin: 423 Client Error: Locked for url: https://api.upstox.com/v3/user/get-funds-and-margin?segment=SEC
+2026-04-25 00:10:33,548 | risk           | ERROR    | Could not fetch funds/margin: 423 Client Error: Locked for url: https://api.upstox.com/v3/user/get-funds-and-margin?segment=SEC
+2026-04-25 00:11:22,930 | risk           | ERROR    | Could not fetch funds/margin: 423 Client Error: Locked for url: https://api.upstox.com/v3/user/get-funds-and-margin?segment=SEC
+2026-04-25 00:11:38,457 | risk           | ERROR    | Could not fetch funds/margin: 423 Client Error: Locked for url: https://api.upstox.com/v3/user/get-funds-and-margin?segment=SEC
+2026-04-25 00:11:53,386 | risk           | ERROR    | Could not fetch funds/margin: 423 Client Error: Locked for url: https://api.upstox.com/v3/user/get-funds-and-margin?segment=SEC
+2026-04-25 00:12:07,770 | risk           | ERROR    | Could not fetch funds/margin: 423 Client Error: Locked for url: https://api.upstox.com/v3/user/get-funds-and-margin?segment=SEC

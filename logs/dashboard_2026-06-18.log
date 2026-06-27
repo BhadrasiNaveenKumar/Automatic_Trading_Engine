@@ -1,0 +1,333 @@
+2026-06-18 09:57:43,427 | main           | INFO     | ==============================================================
+2026-06-18 09:57:43,427 | main           | INFO     |          NIFTY EMA ALGO � Upstox  v3.0                        
+2026-06-18 09:57:43,428 | main           | INFO     | ==============================================================
+2026-06-18 09:57:43,429 | main           | INFO     | -----------------------------------------------------------------
+2026-06-18 09:57:43,429 | main           | INFO     |   MODE: DASHBOARD SERVER  (port 8080)
+2026-06-18 09:57:43,430 | main           | INFO     | -----------------------------------------------------------------
+2026-06-18 09:57:43,495 | orderbook      | INFO     | Order book DB initialised at D:\software\ALGO_SETUP\data\trades.db
+2026-06-18 09:57:43,796 | main           | INFO     | [Dashboard] No valid token — running automated login ...
+2026-06-18 09:57:43,802 | main           | INFO     | [Dashboard] Flask starting on port 8080 ...
+2026-06-18 09:57:44,597 | auth           | INFO     | [Auth] Secondary callback server listening on port 5001
+2026-06-18 09:57:44,598 | auth           | INFO     | [AutoLogin] Starting headless Selenium login
+2026-06-18 09:57:44,598 | auth           | INFO     | [AutoLogin] Auth URL: https://api.upstox.com/v2/login/authorization/dialog?response_type=code&client_id=df32cd53-b7bb-4537-96e5-bda6ac322aba&redirect_uri=http://localhost:8080/callback
+2026-06-18 09:57:44,599 | auth           | INFO     | [AutoLogin] Expecting redirect to: http://localhost:8080/callback
+2026-06-18 09:57:44,848 | WDM            | INFO     | ====== WebDriver manager ======
+2026-06-18 09:57:47,304 | auth           | CRITICAL | [TokenManager] [ALERT] AUTH FAILURE: [TokenManager] No valid token — cannot build auth headers
+2026-06-18 09:57:47,306 | auth           | CRITICAL | [FailSafe] TRIGGERED: [TokenManager] No valid token — cannot build auth headers
+2026-06-18 09:57:47,310 | WDM            | INFO     | Get LATEST chromedriver version for google-chrome
+2026-06-18 09:57:48,193 | WDM            | INFO     | Get LATEST chromedriver version for google-chrome
+2026-06-18 09:57:48,674 | WDM            | INFO     | There is no [win64] chromedriver "149.0.7827.155" for browser google-chrome "149.0.7827" in cache
+2026-06-18 09:57:48,674 | WDM            | INFO     | Get LATEST chromedriver version for google-chrome
+2026-06-18 09:57:49,930 | WDM            | INFO     | WebDriver version 149.0.7827.155 selected
+2026-06-18 09:57:49,940 | WDM            | INFO     | Modern chrome version https://storage.googleapis.com/chrome-for-testing-public/149.0.7827.155/win32/chromedriver-win32.zip
+2026-06-18 09:57:49,941 | WDM            | INFO     | About to download new driver from https://storage.googleapis.com/chrome-for-testing-public/149.0.7827.155/win32/chromedriver-win32.zip
+2026-06-18 09:57:50,791 | WDM            | INFO     | Driver downloading response is 200
+2026-06-18 09:57:53,840 | WDM            | INFO     | Get LATEST chromedriver version for google-chrome
+2026-06-18 09:57:54,658 | WDM            | INFO     | Driver has been saved in cache [C:\Users\bhadr\.wdm\drivers\chromedriver\win64\149.0.7827.155]
+2026-06-18 09:57:56,913 | auth           | INFO     | [AutoLogin] Browser opened — navigating to Upstox login…
+2026-06-18 09:57:57,457 | risk           | WARNING  | [Funds] Fetch error from /v3/user/get-funds-and-margin: [TokenManager] No valid token — cannot build auth headers
+2026-06-18 09:57:57,457 | auth           | CRITICAL | [TokenManager] [ALERT] AUTH FAILURE: [TokenManager] No valid token — cannot build auth headers
+2026-06-18 09:57:57,457 | risk           | WARNING  | [Funds] Fetch error from /user/get-funds-and-margin: [TokenManager] No valid token — cannot build auth headers
+2026-06-18 09:58:01,026 | auth           | INFO     | [AutoLogin] Step 1 — entering mobile number
+2026-06-18 09:58:01,467 | auth           | INFO     | [AutoLogin] Mobile entered
+2026-06-18 09:58:01,652 | auth           | INFO     | [AutoLogin] Clicked Get OTP button
+2026-06-18 09:58:03,153 | auth           | INFO     | [AutoLogin] Step 2 — waiting for TOTP field
+2026-06-18 09:58:03,167 | auth           | INFO     | [AutoLogin] TOTP generated (27s remaining in window)
+2026-06-18 09:58:03,548 | auth           | INFO     | [AutoLogin] TOTP entered: 866901
+2026-06-18 09:58:04,192 | auth           | INFO     | [AutoLogin] TOTP submitted
+2026-06-18 09:58:05,693 | auth           | INFO     | [AutoLogin] Step 3 — entering PIN
+2026-06-18 09:58:06,119 | auth           | INFO     | [AutoLogin] PIN entered
+2026-06-18 09:58:37,917 | auth           | INFO     | [TokenManager] OK Token stored. Expires 23:45:00
+2026-06-18 09:58:37,918 | auth           | INFO     | [FailSafe] Reset OK
+2026-06-18 09:58:37,918 | auth           | INFO     | [Auth] RISK.halted cleared after successful re-login
+2026-06-18 09:58:37,919 | auth           | INFO     | Upstox OAuth2 login OK. Token expires ~23:45
+2026-06-18 09:58:53,898 | dashboard      | INFO     | [Engine] Starting mode=paper | strategy=st_ema (SuperTrend + EMA)
+2026-06-18 09:58:53,923 | paper_st_ema   | INFO     | [PAPER_ST] DB ready: D:\software\ALGO_SETUP\data\paper_trades_st_ema.db
+2026-06-18 09:58:53,928 | paper_st_ema   | INFO     | [PAPER_ST] ═══════════════════════════════════════════════════
+2026-06-18 09:58:53,929 | paper_st_ema   | INFO     | [PAPER_ST] Starting SuperTrend + EMA paper trading engine v1.0
+2026-06-18 09:58:53,929 | paper_st_ema   | INFO     | [PAPER_ST]   Strategy  : SuperTrend + EMA
+2026-06-18 09:58:53,929 | paper_st_ema   | INFO     | [PAPER_ST]   Indicators: SuperTrend(10,3) on 5-min | 100 EMA on 15-min
+2026-06-18 09:58:53,929 | paper_st_ema   | INFO     | [PAPER_ST]   Instrument: NIFTY Spot (signal) → NIFTY Futures (execution)
+2026-06-18 09:58:53,929 | paper_st_ema   | INFO     | [PAPER_ST] ═══════════════════════════════════════════════════
+2026-06-18 09:58:53,930 | paper_st_ema   | INFO     | [PAPER_ST] Capital=Rs2500000 (50% of assigned Rs5000000)
+2026-06-18 09:58:53,930 | paper_st_ema   | INFO     | [PAPER_ST] Auth/margin services already running
+2026-06-18 09:58:54,733 | strategy_st_ema | INFO     | [FUT] Contract verified via LTP: NIFTY25JUN26FUT | LTP=0.00 | Key=NSE_FO|NIFTY25JUN26FUT
+2026-06-18 09:58:54,734 | strategy_st_ema | INFO     | [FUT] Active contract cached: NIFTY25JUN26FUT | Expiry=2026-06-25 | Lot=65 | Key=NSE_FO|NIFTY25JUN26FUT | LTP=unconfirmed (REST restricted)
+2026-06-18 09:58:54,737 | paper_st_ema   | INFO     | [PAPER_ST] Active futures: NIFTY25JUN26FUT | Expiry=2026-06-25 | Lot=65
+2026-06-18 09:58:54,737 | candle_engine  | INFO     | [CandleEngine] Clearing strategy callbacks — 5min:0 tick:0
+2026-06-18 09:58:54,738 | paper_st_ema   | INFO     | [PAPER_ST] Registered SuperTrend+EMA callbacks on CandleEngine
+2026-06-18 09:58:54,913 | candle_engine  | INFO     | [CandleEngine] [Warmup] Historical seed: 375 prior-day 5-min bars
+2026-06-18 09:58:55,008 | candle_engine  | INFO     | [CandleEngine] [Warmup] Fetched 43 intraday 1-min bars (up to 09:57)
+2026-06-18 09:58:55,042 | candle_engine  | INFO     | [CandleEngine] [Warmup] Today completed 5-min bars: 8 | current window starts: 09:55
+2026-06-18 09:58:55,042 | candle_engine  | INFO     | [CandleEngine] [Warmup] Partial 5-min window: 3 1-min bars collected
+2026-06-18 09:58:55,042 | candle_engine  | INFO     | [CandleEngine] [Warmup] EMA buffer loaded: 200 5-min closes total
+2026-06-18 09:58:55,042 | candle_engine  | INFO     | [CandleEngine] [Warmup] 5-min agg rebuilt: window=09:55 | bars=3 | O=24137.40 H=24139.65 L=24125.15 C=24133.40 | next_close=10:00:00
+2026-06-18 09:58:55,043 | candle_engine  | INFO     | [CandleEngine] [Warmup] 1-min candle seeded: bar=09:57 | C=24133.40 | closes_at=09:58:00
+2026-06-18 09:58:55,043 | candle_engine  | INFO     | [CandleEngine] [Warmup] Complete: 200 5-min closes | market=True | partial_bars=3
+2026-06-18 09:58:55,045 | candle_engine  | INFO     | [CandleEngine] Boundary thread started
+2026-06-18 09:58:55,045 | candle_engine  | INFO     | [CandleEngine] Started (boundary thread running)
+2026-06-18 09:58:55,045 | paper_st_ema   | INFO     | [PAPER_ST] CandleEngine has 0 completed 5-min bars in buffer
+2026-06-18 09:58:55,331 | paper_st_ema   | INFO     | [PAPER_ST] Fetched 975 additional bars from REST to prime indicators
+2026-06-18 09:58:55,337 | strategy_st_ema | INFO     | [ST_EMA] Warmup complete: 620 bars replayed | ST=READY (lower=24032.83 upper=24127.42) | EMA100(15m)=23848.89 | EMA200(15m)=23666.77
+2026-06-18 09:58:55,337 | paper_st_ema   | INFO     | [PAPER_ST] Indicator prime complete — 620 bars replayed | ST=READY | EMA100(15m)=READY | EMA200(15m)=READY
+2026-06-18 09:58:55,341 | paper_st_ema   | INFO     | [PAPER_ST] Running (event-driven). Waiting for 5-min candle closes…
+2026-06-18 09:59:12,008 | auth           | INFO     | [AutoLogin] PIN submitted — waiting for OAuth2 redirect…
+2026-06-18 09:59:12,009 | auth           | INFO     | [AutoLogin] Token already stored by dashboard /callback — login complete
+2026-06-18 09:59:14,956 | auth           | INFO     | [AutoLogin] OK Token was stored by /callback route — skipping exchange_code()
+2026-06-18 09:59:14,957 | auth           | INFO     | [AutoLogin] OK Automated login complete. Token expires ~23:45
+2026-06-18 09:59:24,985 | main           | INFO     | [Dashboard] Automated login OK
+2026-06-18 09:59:24,987 | auth           | INFO     | [Scheduler] Automated re-login in 82236s (08:50)
+2026-06-18 09:59:24,987 | auth           | INFO     | [Scheduler] Daily automated re-login scheduled at 08:50
+2026-06-18 09:59:24,988 | auth           | INFO     | [ProactiveRefresh] Started — refreshes at -15min before expiry
+2026-06-18 09:59:24,988 | auth           | INFO     | [ProactiveRefresh] Thread started
+2026-06-18 09:59:25,150 | risk           | INFO     | [Funds] Initial fetch: available_margin=Rs-708
+2026-06-18 09:59:25,152 | risk           | INFO     | [Funds] Background refresh thread started (every 30s)
+2026-06-18 09:59:25,152 | risk           | INFO     | [Funds] Background margin refresh thread started
+2026-06-18 09:59:25,261 | candle_engine  | INFO     | [CandleEngine] [Warmup] Historical seed: 375 prior-day 5-min bars
+2026-06-18 09:59:25,352 | candle_engine  | INFO     | [CandleEngine] [Warmup] Fetched 44 intraday 1-min bars (up to 09:58)
+2026-06-18 09:59:25,363 | candle_engine  | INFO     | [CandleEngine] [Warmup] Today completed 5-min bars: 8 | current window starts: 09:55
+2026-06-18 09:59:25,364 | candle_engine  | INFO     | [CandleEngine] [Warmup] Partial 5-min window: 4 1-min bars collected
+2026-06-18 09:59:25,364 | candle_engine  | INFO     | [CandleEngine] [Warmup] EMA buffer loaded: 200 5-min closes total
+2026-06-18 09:59:25,365 | candle_engine  | INFO     | [CandleEngine] [Warmup] 5-min agg rebuilt: window=09:55 | bars=4 | O=24137.40 H=24139.65 L=24125.15 C=24127.80 | next_close=10:00:00
+2026-06-18 09:59:25,365 | candle_engine  | INFO     | [CandleEngine] [Warmup] 1-min candle seeded: bar=09:58 | C=24127.80 | closes_at=09:59:00
+2026-06-18 09:59:25,366 | candle_engine  | INFO     | [CandleEngine] [Warmup] Complete: 200 5-min closes | market=True | partial_bars=4
+2026-06-18 09:59:25,366 | main           | INFO     | CandleEngine warmup complete: 200 5-min closes loaded
+2026-06-18 09:59:25,367 | candle_engine  | INFO     | [CandleEngine] Already running — start() ignored (idempotent)
+2026-06-18 09:59:25,443 | live           | INFO     | [WS-Tick] Thread started (SDK mode)
+2026-06-18 09:59:25,443 | main           | INFO     | [Dashboard] WS tick thread started (SDK - MarketDataStreamerV3)
+2026-06-18 09:59:25,444 | main           | INFO     | [Dashboard] Full initialisation complete — algo is live
+2026-06-18 09:59:27,160 | websocket      | INFO     | Websocket connected
+2026-06-18 09:59:27,160 | websocket      | ERROR    | error from callback <bound method MarketDataStreamerV3.handle_open of <upstox_client.feeder.market_data_streamer_v3.MarketDataStreamerV3 object at 0x00000235C7F5F4D0>>: WebSocket is not open.
+2026-06-18 09:59:27,161 | websocket      | ERROR    | 'NoneType' object has no attribute 'sock' - goodbye
+2026-06-18 09:59:27,161 | live           | WARNING  | [WS-Tick] SDK connection closed (code=None)
+2026-06-18 09:59:32,005 | websocket      | INFO     | Websocket connected
+2026-06-18 09:59:32,006 | websocket      | ERROR    | error from callback <bound method MarketDataStreamerV3.handle_open of <upstox_client.feeder.market_data_streamer_v3.MarketDataStreamerV3 object at 0x00000235C7FC0F50>>: WebSocket is not open.
+2026-06-18 09:59:32,007 | websocket      | ERROR    | 'NoneType' object has no attribute 'sock' - goodbye
+2026-06-18 09:59:32,007 | live           | WARNING  | [WS-Tick] SDK connection closed (code=None)
+2026-06-18 09:59:37,731 | websocket      | INFO     | Websocket connected
+2026-06-18 09:59:37,732 | websocket      | ERROR    | error from callback <bound method MarketDataStreamerV3.handle_open of <upstox_client.feeder.market_data_streamer_v3.MarketDataStreamerV3 object at 0x00000235C7FC1450>>: WebSocket is not open.
+2026-06-18 09:59:37,732 | websocket      | ERROR    | 'NoneType' object has no attribute 'sock' - goodbye
+2026-06-18 09:59:37,732 | live           | WARNING  | [WS-Tick] SDK connection closed (code=None)
+2026-06-18 09:59:42,969 | websocket      | INFO     | Websocket connected
+2026-06-18 09:59:42,969 | websocket      | ERROR    | error from callback <bound method MarketDataStreamerV3.handle_open of <upstox_client.feeder.market_data_streamer_v3.MarketDataStreamerV3 object at 0x00000235C7F6B230>>: WebSocket is not open.
+2026-06-18 09:59:42,970 | websocket      | ERROR    | 'NoneType' object has no attribute 'sock' - goodbye
+2026-06-18 09:59:42,970 | live           | WARNING  | [WS-Tick] SDK connection closed (code=None)
+2026-06-18 09:59:47,353 | websocket      | INFO     | Websocket connected
+2026-06-18 09:59:47,354 | websocket      | ERROR    | error from callback <bound method MarketDataStreamerV3.handle_open of <upstox_client.feeder.market_data_streamer_v3.MarketDataStreamerV3 object at 0x00000235C7FE43E0>>: WebSocket is not open.
+2026-06-18 09:59:47,354 | websocket      | ERROR    | 'NoneType' object has no attribute 'sock' - goodbye
+2026-06-18 09:59:47,355 | live           | WARNING  | [WS-Tick] SDK connection closed (code=None)
+2026-06-18 09:59:52,387 | websocket      | INFO     | Websocket connected
+2026-06-18 09:59:52,388 | websocket      | ERROR    | error from callback <bound method MarketDataStreamerV3.handle_open of <upstox_client.feeder.market_data_streamer_v3.MarketDataStreamerV3 object at 0x00000235C7F2F2F0>>: WebSocket is not open.
+2026-06-18 09:59:52,388 | websocket      | ERROR    | 'NoneType' object has no attribute 'sock' - goodbye
+2026-06-18 09:59:52,388 | live           | WARNING  | [WS-Tick] SDK connection closed (code=None)
+2026-06-18 09:59:57,163 | websocket      | INFO     | Websocket connected
+2026-06-18 09:59:57,164 | websocket      | ERROR    | error from callback <bound method MarketDataStreamerV3.handle_open of <upstox_client.feeder.market_data_streamer_v3.MarketDataStreamerV3 object at 0x00000235C7FB0C00>>: WebSocket is not open.
+2026-06-18 09:59:57,164 | websocket      | ERROR    | 'NoneType' object has no attribute 'sock' - goodbye
+2026-06-18 09:59:57,164 | live           | WARNING  | [WS-Tick] SDK connection closed (code=None)
+2026-06-18 09:59:59,957 | candle_engine  | INFO     | [5min] CLOSE 09:55 | O=24137.40 H=24139.65 L=24125.15 C=24127.80 | buf=200
+2026-06-18 09:59:59,957 | strategy_st_ema | INFO     | [ST_EMA] [09:55] *** BUY SIGNAL *** | SPOT=24127.80 | ST=UP | EMA100(15m)=23854.41 (price ABOVE) | ST_lower=24072.52
+2026-06-18 10:00:01,117 | paper_st_ema   | INFO     | [PAPER_ST] [09:55] MODE=PAPER | SPOT=24127.80 | FUT=NIFTY25JUN26FUT LTP=N/A | ST=UP ↑ lower=24072.52 upper=24192.28 | EMA100(15m)=23854.41 ↑above | EMA200(15m)=23671.36 ↑above | Signal=BUY | Position=NONE
+2026-06-18 10:00:01,871 | websocket      | INFO     | Websocket connected
+2026-06-18 10:00:01,872 | websocket      | ERROR    | error from callback <bound method MarketDataStreamerV3.handle_open of <upstox_client.feeder.market_data_streamer_v3.MarketDataStreamerV3 object at 0x00000235C7FB19D0>>: WebSocket is not open.
+2026-06-18 10:00:01,872 | websocket      | ERROR    | 'NoneType' object has no attribute 'sock' - goodbye
+2026-06-18 10:00:01,872 | live           | WARNING  | [WS-Tick] SDK connection closed (code=None)
+2026-06-18 10:00:02,476 | paper_st_ema   | INFO     | [PAPER_ST] ENTRY LONG | NIFTY25JUN26FUT | Fill=Rs24151.93 SL=Rs23548.15 Lots=10 Margin=Rs2354813
+2026-06-18 10:00:07,495 | websocket      | INFO     | Websocket connected
+2026-06-18 10:00:07,496 | live           | INFO     | [WS-Tick] SDK connected — subscribed NSE_INDEX|Nifty 50 ltpc
+2026-06-18 10:00:07,542 | live           | WARNING  | [WS-Tick] SDK connection closed (code=None)
+2026-06-18 10:00:13,053 | websocket      | INFO     | Websocket connected
+2026-06-18 10:00:13,054 | websocket      | ERROR    | error from callback <bound method MarketDataStreamerV3.handle_open of <upstox_client.feeder.market_data_streamer_v3.MarketDataStreamerV3 object at 0x00000235C7F3F950>>: WebSocket is not open.
+2026-06-18 10:00:13,054 | websocket      | ERROR    | 'NoneType' object has no attribute 'sock' - goodbye
+2026-06-18 10:00:13,054 | live           | WARNING  | [WS-Tick] SDK connection closed (code=None)
+2026-06-18 10:00:17,108 | websocket      | INFO     | Websocket connected
+2026-06-18 10:00:17,109 | websocket      | ERROR    | error from callback <bound method MarketDataStreamerV3.handle_open of <upstox_client.feeder.market_data_streamer_v3.MarketDataStreamerV3 object at 0x00000235C7FDE6C0>>: WebSocket is not open.
+2026-06-18 10:00:17,109 | websocket      | ERROR    | 'NoneType' object has no attribute 'sock' - goodbye
+2026-06-18 10:00:17,109 | live           | WARNING  | [WS-Tick] SDK connection closed (code=None)
+2026-06-18 10:00:22,368 | websocket      | INFO     | Websocket connected
+2026-06-18 10:00:22,369 | websocket      | ERROR    | error from callback <bound method MarketDataStreamerV3.handle_open of <upstox_client.feeder.market_data_streamer_v3.MarketDataStreamerV3 object at 0x00000235C7FDE030>>: WebSocket is not open.
+2026-06-18 10:00:22,369 | websocket      | ERROR    | 'NoneType' object has no attribute 'sock' - goodbye
+2026-06-18 10:00:22,369 | live           | WARNING  | [WS-Tick] SDK connection closed (code=None)
+2026-06-18 10:00:27,014 | live           | WARNING  | [WS-Tick] SDK error: Handshake status 403 Forbidden -+-+- {'date': 'Thu, 18 Jun 2026 04:30:26 GMT', 'transfer-encoding': 'chunked', 'connecti
+2026-06-18 10:00:27,015 | websocket      | ERROR    | Handshake status 403 Forbidden -+-+- {'date': 'Thu, 18 Jun 2026 04:30:26 GMT', 'transfer-encoding': 'chunked', 'connection': 'keep-alive'} -+-+- None - goodbye
+2026-06-18 10:00:27,015 | live           | WARNING  | [WS-Tick] SDK connection closed (code=None)
+2026-06-18 10:00:31,461 | live           | WARNING  | [WS-Tick] 403 received (1 time(s)) — switching to REST LTP poll. Register a static IP in Upstox My Apps to restore WebSocket.
+2026-06-18 10:00:31,462 | live           | INFO     | [WS-Tick] Switching to REST LTP poll (1s interval) — WS blocked by 403. Register static IP in Upstox My Apps to enable WebSocket for live trading.
+2026-06-18 10:00:32,013 | websocket      | INFO     | Websocket connected
+2026-06-18 10:00:32,013 | websocket      | ERROR    | error from callback <bound method MarketDataStreamerV3.handle_open of <upstox_client.feeder.market_data_streamer_v3.MarketDataStreamerV3 object at 0x00000235C7FCEA50>>: WebSocket is not open.
+2026-06-18 10:00:32,014 | websocket      | ERROR    | 'NoneType' object has no attribute 'sock' - goodbye
+2026-06-18 10:00:32,014 | live           | WARNING  | [WS-Tick] SDK connection closed (code=None)
+2026-06-18 10:04:59,976 | candle_engine  | INFO     | [5min] CLOSE 10:00 | O=24127.80 H=24127.80 L=24113.95 C=24115.00 | buf=200
+2026-06-18 10:05:00,903 | paper_st_ema   | INFO     | [PAPER_ST] [10:00] MODE=PAPER | SPOT=24115.00 | FUT=NIFTY25JUN26FUT LTP=N/A | ST=UP ↑ lower=24062.83 upper=24178.92 | EMA100(15m)=23854.41 ↑above | EMA200(15m)=23671.36 ↑above | Signal=none | Position=OPEN(LONG) [15m EMA updated]
+2026-06-18 10:09:59,955 | candle_engine  | INFO     | [5min] CLOSE 10:05 | O=24120.50 H=24126.90 L=24113.25 C=24126.90 | buf=200
+2026-06-18 10:10:00,899 | paper_st_ema   | INFO     | [PAPER_ST] [10:05] MODE=PAPER | SPOT=24126.90 | FUT=NIFTY25JUN26FUT LTP=N/A | ST=UP ↑ lower=24063.74 upper=24176.41 | EMA100(15m)=23854.41 ↑above | EMA200(15m)=23671.36 ↑above | Signal=none | Position=OPEN(LONG)
+2026-06-18 10:14:59,983 | candle_engine  | INFO     | [5min] CLOSE 10:10 | O=24118.25 H=24137.90 L=24118.25 C=24125.20 | buf=200
+2026-06-18 10:15:00,715 | paper_st_ema   | INFO     | [PAPER_ST] [10:10] MODE=PAPER | SPOT=24125.20 | FUT=NIFTY25JUN26FUT LTP=N/A | ST=UP ↑ lower=24071.48 upper=24184.67 | EMA100(15m)=23859.77 ↑above | EMA200(15m)=23675.88 ↑above | Signal=none | Position=OPEN(LONG)
+2026-06-18 10:19:59,988 | candle_engine  | INFO     | [5min] CLOSE 10:15 | O=24129.60 H=24131.15 L=24108.10 C=24113.15 | buf=200
+2026-06-18 10:20:00,772 | paper_st_ema   | INFO     | [PAPER_ST] [10:15] MODE=PAPER | SPOT=24113.15 | FUT=NIFTY25JUN26FUT LTP=N/A | ST=UP ↑ lower=24061.77 upper=24177.48 | EMA100(15m)=23859.77 ↑above | EMA200(15m)=23675.88 ↑above | Signal=none | Position=OPEN(LONG) [15m EMA updated]
+2026-06-18 10:24:59,972 | candle_engine  | INFO     | [5min] CLOSE 10:20 | O=24110.50 H=24116.70 L=24107.20 C=24115.35 | buf=200
+2026-06-18 10:25:00,642 | paper_st_ema   | INFO     | [PAPER_ST] [10:20] MODE=PAPER | SPOT=24115.35 | FUT=NIFTY25JUN26FUT LTP=N/A | ST=UP ↑ lower=24057.03 upper=24166.87 | EMA100(15m)=23859.77 ↑above | EMA200(15m)=23675.88 ↑above | Signal=none | Position=OPEN(LONG)
+2026-06-18 10:29:59,950 | candle_engine  | INFO     | [5min] CLOSE 10:25 | O=24115.35 H=24116.70 L=24103.80 C=24109.40 | buf=200
+2026-06-18 10:30:00,754 | paper_st_ema   | INFO     | [PAPER_ST] [10:25] MODE=PAPER | SPOT=24109.40 | FUT=NIFTY25JUN26FUT LTP=N/A | ST=UP ↑ lower=24056.95 upper=24163.55 | EMA100(15m)=23864.72 ↑above | EMA200(15m)=23680.19 ↑above | Signal=none | Position=OPEN(LONG)
+2026-06-18 10:34:59,970 | candle_engine  | INFO     | [5min] CLOSE 10:30 | O=24108.70 H=24113.15 L=24100.45 C=24111.45 | buf=200
+2026-06-18 10:35:00,745 | paper_st_ema   | INFO     | [PAPER_ST] [10:30] MODE=PAPER | SPOT=24111.45 | FUT=NIFTY25JUN26FUT LTP=N/A | ST=UP ↑ lower=24055.02 upper=24158.58 | EMA100(15m)=23864.72 ↑above | EMA200(15m)=23680.19 ↑above | Signal=none | Position=OPEN(LONG) [15m EMA updated]
+2026-06-18 10:39:59,965 | candle_engine  | INFO     | [5min] CLOSE 10:35 | O=24110.60 H=24113.40 L=24078.75 C=24078.75 | buf=200
+2026-06-18 10:40:01,323 | paper_st_ema   | INFO     | [PAPER_ST] [10:35] MODE=PAPER | SPOT=24078.75 | FUT=NIFTY25JUN26FUT LTP=N/A | ST=UP ↑ lower=24039.08 upper=24153.07 | EMA100(15m)=23864.72 ↑above | EMA200(15m)=23680.19 ↑above | Signal=none | Position=OPEN(LONG)
+2026-06-18 10:44:59,958 | candle_engine  | INFO     | [5min] CLOSE 10:40 | O=24095.80 H=24097.15 L=24060.70 C=24077.60 | buf=200
+2026-06-18 10:45:00,702 | paper_st_ema   | INFO     | [PAPER_ST] [10:40] MODE=PAPER | SPOT=24077.60 | FUT=NIFTY25JUN26FUT LTP=N/A | ST=UP ↑ lower=24016.70 upper=24141.15 | EMA100(15m)=23868.93 ↑above | EMA200(15m)=23684.14 ↑above | Signal=none | Position=OPEN(LONG)
+2026-06-18 10:49:59,998 | candle_engine  | INFO     | [5min] CLOSE 10:45 | O=24080.85 H=24091.15 L=24073.00 C=24076.10 | buf=200
+2026-06-18 10:50:01,733 | paper_st_ema   | INFO     | [PAPER_ST] [10:45] MODE=PAPER | SPOT=24076.10 | FUT=NIFTY25JUN26FUT LTP=N/A | ST=UP ↑ lower=24020.62 upper=24143.53 | EMA100(15m)=23868.93 ↑above | EMA200(15m)=23684.14 ↑above | Signal=none | Position=OPEN(LONG) [15m EMA updated]
+2026-06-18 10:54:59,957 | candle_engine  | INFO     | [5min] CLOSE 10:50 | O=24081.10 H=24085.15 L=24067.20 C=24083.00 | buf=200
+2026-06-18 10:55:00,776 | paper_st_ema   | INFO     | [PAPER_ST] [10:50] MODE=PAPER | SPOT=24083.00 | FUT=NIFTY25JUN26FUT LTP=N/A | ST=UP ↑ lower=24015.48 upper=24136.87 | EMA100(15m)=23868.93 ↑above | EMA200(15m)=23684.14 ↑above | Signal=none | Position=OPEN(LONG)
+2026-06-18 10:59:59,970 | candle_engine  | INFO     | [5min] CLOSE 10:55 | O=24082.15 H=24093.70 L=24079.00 C=24093.70 | buf=200
+2026-06-18 11:00:00,798 | paper_st_ema   | INFO     | [PAPER_ST] [10:55] MODE=PAPER | SPOT=24093.70 | FUT=NIFTY25JUN26FUT LTP=N/A | ST=UP ↑ lower=24027.32 upper=24145.38 | EMA100(15m)=23873.38 ↑above | EMA200(15m)=23688.22 ↑above | Signal=none | Position=OPEN(LONG)
+2026-06-18 11:04:59,979 | candle_engine  | INFO     | [5min] CLOSE 11:00 | O=24085.55 H=24093.70 L=24080.70 C=24083.10 | buf=200
+2026-06-18 11:05:00,708 | paper_st_ema   | INFO     | [PAPER_ST] [11:00] MODE=PAPER | SPOT=24083.10 | FUT=NIFTY25JUN26FUT LTP=N/A | ST=UP ↑ lower=24030.17 upper=24144.23 | EMA100(15m)=23873.38 ↑above | EMA200(15m)=23688.22 ↑above | Signal=none | Position=OPEN(LONG) [15m EMA updated]
+2026-06-18 11:09:59,951 | candle_engine  | INFO     | [5min] CLOSE 11:05 | O=24084.20 H=24086.95 L=24073.30 C=24078.75 | buf=200
+2026-06-18 11:10:01,073 | paper_st_ema   | INFO     | [PAPER_ST] [11:05] MODE=PAPER | SPOT=24078.75 | FUT=NIFTY25JUN26FUT LTP=N/A | ST=UP ↑ lower=24024.70 upper=24135.55 | EMA100(15m)=23873.38 ↑above | EMA200(15m)=23688.22 ↑above | Signal=none | Position=OPEN(LONG)
+2026-06-18 11:14:59,971 | candle_engine  | INFO     | [5min] CLOSE 11:10 | O=24076.90 H=24081.35 L=24060.25 C=24064.85 | buf=200
+2026-06-18 11:15:00,975 | paper_st_ema   | INFO     | [PAPER_ST] [11:10] MODE=PAPER | SPOT=24064.85 | FUT=NIFTY25JUN26FUT LTP=N/A | ST=UP ↑ lower=24014.59 upper=24127.01 | EMA100(15m)=23877.18 ↑above | EMA200(15m)=23691.97 ↑above | Signal=none | Position=OPEN(LONG)
+2026-06-18 11:19:59,969 | candle_engine  | INFO     | [5min] CLOSE 11:15 | O=24060.45 H=24074.15 L=24048.60 C=24048.60 | buf=200
+2026-06-18 11:20:01,050 | paper_st_ema   | INFO     | [PAPER_ST] [11:15] MODE=PAPER | SPOT=24048.60 | FUT=NIFTY25JUN26FUT LTP=N/A | ST=UP ↑ lower=24003.12 upper=24119.63 | EMA100(15m)=23877.18 ↑above | EMA200(15m)=23691.97 ↑above | Signal=none | Position=OPEN(LONG) [15m EMA updated]
+2026-06-18 11:24:59,983 | candle_engine  | INFO     | [5min] CLOSE 11:20 | O=24053.50 H=24055.85 L=24037.75 C=24050.85 | buf=200
+2026-06-18 11:25:00,816 | paper_st_ema   | INFO     | [PAPER_ST] [11:20] MODE=PAPER | SPOT=24050.85 | FUT=NIFTY25JUN26FUT LTP=N/A | ST=UP ↑ lower=23988.94 upper=24104.66 | EMA100(15m)=23877.18 ↑above | EMA200(15m)=23691.97 ↑above | Signal=none | Position=OPEN(LONG)
+2026-06-18 11:29:59,966 | candle_engine  | INFO     | [5min] CLOSE 11:25 | O=24051.95 H=24057.40 L=24044.80 C=24055.15 | buf=200
+2026-06-18 11:30:00,993 | paper_st_ema   | INFO     | [PAPER_ST] [11:25] MODE=PAPER | SPOT=24055.15 | FUT=NIFTY25JUN26FUT LTP=N/A | ST=UP ↑ lower=23995.25 upper=24106.95 | EMA100(15m)=23880.70 ↑above | EMA200(15m)=23695.58 ↑above | Signal=none | Position=OPEN(LONG)
+2026-06-18 11:34:59,975 | candle_engine  | INFO     | [5min] CLOSE 11:30 | O=24051.00 H=24063.25 L=24049.80 C=24061.50 | buf=200
+2026-06-18 11:35:00,764 | paper_st_ema   | INFO     | [PAPER_ST] [11:30] MODE=PAPER | SPOT=24061.50 | FUT=NIFTY25JUN26FUT LTP=N/A | ST=UP ↑ lower=24002.22 upper=24110.83 | EMA100(15m)=23880.70 ↑above | EMA200(15m)=23695.58 ↑above | Signal=none | Position=OPEN(LONG) [15m EMA updated]
+2026-06-18 11:39:59,985 | candle_engine  | INFO     | [5min] CLOSE 11:35 | O=24060.15 H=24064.60 L=24048.00 C=24053.65 | buf=200
+2026-06-18 11:40:01,038 | paper_st_ema   | INFO     | [PAPER_ST] [11:35] MODE=PAPER | SPOT=24053.65 | FUT=NIFTY25JUN26FUT LTP=N/A | ST=UP ↑ lower=24002.45 upper=24110.15 | EMA100(15m)=23880.70 ↑above | EMA200(15m)=23695.58 ↑above | Signal=none | Position=OPEN(LONG)
+2026-06-18 11:44:59,965 | candle_engine  | INFO     | [5min] CLOSE 11:40 | O=24050.30 H=24064.65 L=24049.10 C=24062.90 | buf=200
+2026-06-18 11:45:00,689 | paper_st_ema   | INFO     | [PAPER_ST] [11:40] MODE=PAPER | SPOT=24062.90 | FUT=NIFTY25JUN26FUT LTP=N/A | ST=UP ↑ lower=24003.74 upper=24110.01 | EMA100(15m)=23884.31 ↑above | EMA200(15m)=23699.23 ↑above | Signal=none | Position=OPEN(LONG)
+2026-06-18 11:49:59,974 | candle_engine  | INFO     | [5min] CLOSE 11:45 | O=24056.20 H=24074.85 L=24056.20 C=24064.60 | buf=200
+2026-06-18 11:50:00,847 | paper_st_ema   | INFO     | [PAPER_ST] [11:45] MODE=PAPER | SPOT=24064.60 | FUT=NIFTY25JUN26FUT LTP=N/A | ST=UP ↑ lower=24012.11 upper=24118.94 | EMA100(15m)=23884.31 ↑above | EMA200(15m)=23699.23 ↑above | Signal=none | Position=OPEN(LONG) [15m EMA updated]
+2026-06-18 11:54:59,989 | candle_engine  | INFO     | [5min] CLOSE 11:50 | O=24063.85 H=24070.30 L=24050.80 C=24062.70 | buf=200
+2026-06-18 11:55:00,787 | paper_st_ema   | INFO     | [PAPER_ST] [11:50] MODE=PAPER | SPOT=24062.70 | FUT=NIFTY25JUN26FUT LTP=N/A | ST=UP ↑ lower=24006.63 upper=24114.47 | EMA100(15m)=23884.31 ↑above | EMA200(15m)=23699.23 ↑above | Signal=none | Position=OPEN(LONG)
+2026-06-18 11:59:59,961 | candle_engine  | INFO     | [5min] CLOSE 11:55 | O=24063.75 H=24073.30 L=24060.30 C=24072.00 | buf=200
+2026-06-18 12:00:00,793 | paper_st_ema   | INFO     | [PAPER_ST] [11:55] MODE=PAPER | SPOT=24072.00 | FUT=NIFTY25JUN26FUT LTP=N/A | ST=UP ↑ lower=24014.37 upper=24119.23 | EMA100(15m)=23888.02 ↑above | EMA200(15m)=23702.94 ↑above | Signal=none | Position=OPEN(LONG)
+2026-06-18 12:04:59,970 | candle_engine  | INFO     | [5min] CLOSE 12:00 | O=24067.85 H=24090.70 L=24063.00 C=24090.70 | buf=200
+2026-06-18 12:05:00,781 | paper_st_ema   | INFO     | [PAPER_ST] [12:00] MODE=PAPER | SPOT=24090.70 | FUT=NIFTY25JUN26FUT LTP=N/A | ST=UP ↑ lower=24021.35 upper=24132.35 | EMA100(15m)=23888.02 ↑above | EMA200(15m)=23702.94 ↑above | Signal=none | Position=OPEN(LONG) [15m EMA updated]
+2026-06-18 12:06:22,063 | dashboard      | INFO     | NIFTY expiries — this-month weeklies: ['2026-06-23'] | nearest monthly: 2026-06-30
+2026-06-18 12:06:22,064 | dashboard      | INFO     | NIFTY expiries fetched from API: ['2026-06-23', '2026-06-30']
+2026-06-18 12:06:22,785 | dashboard      | INFO     | [WS-OC] WebSocket option chain thread started (SDK mode)
+2026-06-18 12:06:22,785 | dashboard      | INFO     | [WS-OC] Thread started for expiry=2026-06-23
+2026-06-18 12:06:29,881 | charts         | INFO     | [charts] background updater started
+2026-06-18 12:06:31,808 | charts         | INFO     | [charts] backfill NIFTY_SPOT: 3171 candles stored
+2026-06-18 12:06:35,184 | charts         | INFO     | [charts] current-month NIFTY future: NIFTY FUT 30 JUN 26 (expiry 2026-06-30, key=NSE_FO|62329)
+2026-06-18 12:06:37,191 | charts         | INFO     | [charts] backfill NIFTY_FUT: 3171 candles stored
+2026-06-18 12:09:59,951 | candle_engine  | INFO     | [5min] CLOSE 12:05 | O=24087.25 H=24099.65 L=24083.40 C=24094.95 | buf=200
+2026-06-18 12:10:00,791 | paper_st_ema   | INFO     | [PAPER_ST] [12:05] MODE=PAPER | SPOT=24094.95 | FUT=NIFTY25JUN26FUT LTP=N/A | ST=UP ↑ lower=24036.70 upper=24146.35 | EMA100(15m)=23888.02 ↑above | EMA200(15m)=23702.94 ↑above | Signal=none | Position=OPEN(LONG)
+2026-06-18 12:14:59,974 | candle_engine  | INFO     | [5min] CLOSE 12:10 | O=24092.65 H=24096.55 L=24082.95 C=24087.45 | buf=200
+2026-06-18 12:15:01,072 | paper_st_ema   | INFO     | [PAPER_ST] [12:10] MODE=PAPER | SPOT=24087.45 | FUT=NIFTY25JUN26FUT LTP=N/A | ST=UP ↑ lower=24036.33 upper=24143.17 | EMA100(15m)=23891.97 ↑above | EMA200(15m)=23706.77 ↑above | Signal=none | Position=OPEN(LONG)
+2026-06-18 12:19:59,995 | candle_engine  | INFO     | [5min] CLOSE 12:15 | O=24092.25 H=24098.15 L=24079.55 C=24095.85 | buf=200
+2026-06-18 12:20:00,937 | paper_st_ema   | INFO     | [PAPER_ST] [12:15] MODE=PAPER | SPOT=24095.85 | FUT=NIFTY25JUN26FUT LTP=N/A | ST=UP ↑ lower=24035.19 upper=24142.51 | EMA100(15m)=23891.97 ↑above | EMA200(15m)=23706.77 ↑above | Signal=none | Position=OPEN(LONG) [15m EMA updated]
+2026-06-18 12:24:59,964 | candle_engine  | INFO     | [5min] CLOSE 12:20 | O=24095.50 H=24103.10 L=24088.45 C=24098.95 | buf=200
+2026-06-18 12:25:01,214 | paper_st_ema   | INFO     | [PAPER_ST] [12:20] MODE=PAPER | SPOT=24098.95 | FUT=NIFTY25JUN26FUT LTP=N/A | ST=UP ↑ lower=24043.09 upper=24148.46 | EMA100(15m)=23891.97 ↑above | EMA200(15m)=23706.77 ↑above | Signal=none | Position=OPEN(LONG)
+2026-06-18 12:29:59,977 | candle_engine  | INFO     | [5min] CLOSE 12:25 | O=24097.00 H=24119.30 L=24094.75 C=24119.30 | buf=200
+2026-06-18 12:30:01,004 | paper_st_ema   | INFO     | [PAPER_ST] [12:25] MODE=PAPER | SPOT=24119.30 | FUT=NIFTY25JUN26FUT LTP=N/A | ST=UP ↑ lower=24052.24 upper=24161.81 | EMA100(15m)=23896.47 ↑above | EMA200(15m)=23710.87 ↑above | Signal=none | Position=OPEN(LONG)
+2026-06-18 12:34:59,955 | candle_engine  | INFO     | [5min] CLOSE 12:30 | O=24111.55 H=24131.30 L=24109.30 C=24129.70 | buf=200
+2026-06-18 12:35:00,996 | paper_st_ema   | INFO     | [PAPER_ST] [12:30] MODE=PAPER | SPOT=24129.70 | FUT=NIFTY25JUN26FUT LTP=N/A | ST=UP ↑ lower=24064.39 upper=24176.21 | EMA100(15m)=23896.47 ↑above | EMA200(15m)=23710.87 ↑above | Signal=none | Position=OPEN(LONG) [15m EMA updated]
+2026-06-18 12:39:59,991 | candle_engine  | INFO     | [5min] CLOSE 12:35 | O=24130.25 H=24133.50 L=24113.60 C=24118.35 | buf=200
+2026-06-18 12:40:00,967 | paper_st_ema   | INFO     | [PAPER_ST] [12:35] MODE=PAPER | SPOT=24118.35 | FUT=NIFTY25JUN26FUT LTP=N/A | ST=UP ↑ lower=24067.27 upper=24179.83 | EMA100(15m)=23896.47 ↑above | EMA200(15m)=23710.87 ↑above | Signal=none | Position=OPEN(LONG)
+2026-06-18 12:44:59,998 | candle_engine  | INFO     | [5min] CLOSE 12:40 | O=24115.35 H=24126.10 L=24115.35 C=24117.60 | buf=200
+2026-06-18 12:45:00,919 | paper_st_ema   | INFO     | [PAPER_ST] [12:40] MODE=PAPER | SPOT=24117.60 | FUT=NIFTY25JUN26FUT LTP=N/A | ST=UP ↑ lower=24066.84 upper=24174.61 | EMA100(15m)=23900.85 ↑above | EMA200(15m)=23714.92 ↑above | Signal=none | Position=OPEN(LONG)
+2026-06-18 12:49:59,967 | candle_engine  | INFO     | [5min] CLOSE 12:45 | O=24120.35 H=24121.95 L=24112.05 C=24116.80 | buf=200
+2026-06-18 12:50:01,026 | paper_st_ema   | INFO     | [PAPER_ST] [12:45] MODE=PAPER | SPOT=24116.80 | FUT=NIFTY25JUN26FUT LTP=N/A | ST=UP ↑ lower=24065.54 upper=24168.46 | EMA100(15m)=23900.85 ↑above | EMA200(15m)=23714.92 ↑above | Signal=none | Position=OPEN(LONG) [15m EMA updated]
+2026-06-18 12:54:59,998 | candle_engine  | INFO     | [5min] CLOSE 12:50 | O=24116.85 H=24131.85 L=24116.00 C=24127.00 | buf=200
+2026-06-18 12:55:00,969 | paper_st_ema   | INFO     | [PAPER_ST] [12:50] MODE=PAPER | SPOT=24127.00 | FUT=NIFTY25JUN26FUT LTP=N/A | ST=UP ↑ lower=24072.85 upper=24175.00 | EMA100(15m)=23900.85 ↑above | EMA200(15m)=23714.92 ↑above | Signal=none | Position=OPEN(LONG)
+2026-06-18 12:59:59,985 | candle_engine  | INFO     | [5min] CLOSE 12:55 | O=24123.95 H=24130.70 L=24123.75 C=24125.40 | buf=200
+2026-06-18 13:00:01,033 | paper_st_ema   | INFO     | [PAPER_ST] [12:55] MODE=PAPER | SPOT=24125.40 | FUT=NIFTY25JUN26FUT LTP=N/A | ST=UP ↑ lower=24079.18 upper=24175.27 | EMA100(15m)=23905.30 ↑above | EMA200(15m)=23719.01 ↑above | Signal=none | Position=OPEN(LONG)
+2026-06-18 13:04:59,969 | candle_engine  | INFO     | [5min] CLOSE 13:00 | O=24128.05 H=24129.10 L=24118.75 C=24122.95 | buf=200
+2026-06-18 13:05:00,958 | paper_st_ema   | INFO     | [PAPER_ST] [13:00] MODE=PAPER | SPOT=24122.95 | FUT=NIFTY25JUN26FUT LTP=N/A | ST=UP ↑ lower=24077.58 upper=24170.27 | EMA100(15m)=23905.30 ↑above | EMA200(15m)=23719.01 ↑above | Signal=none | Position=OPEN(LONG) [15m EMA updated]
+2026-06-18 13:09:59,981 | candle_engine  | INFO     | [5min] CLOSE 13:05 | O=24123.80 H=24130.45 L=24116.60 C=24126.25 | buf=200
+2026-06-18 13:10:01,515 | paper_st_ema   | INFO     | [PAPER_ST] [13:05] MODE=PAPER | SPOT=24126.25 | FUT=NIFTY25JUN26FUT LTP=N/A | ST=UP ↑ lower=24077.66 upper=24169.39 | EMA100(15m)=23905.30 ↑above | EMA200(15m)=23719.01 ↑above | Signal=none | Position=OPEN(LONG)
+2026-06-18 13:14:59,968 | candle_engine  | INFO     | [5min] CLOSE 13:10 | O=24127.25 H=24128.40 L=24122.90 C=24127.00 | buf=200
+2026-06-18 13:15:00,970 | paper_st_ema   | INFO     | [PAPER_ST] [13:10] MODE=PAPER | SPOT=24127.00 | FUT=NIFTY25JUN26FUT LTP=N/A | ST=UP ↑ lower=24082.72 upper=24168.58 | EMA100(15m)=23909.69 ↑above | EMA200(15m)=23723.07 ↑above | Signal=none | Position=OPEN(LONG)
+2026-06-18 13:20:00,000 | candle_engine  | INFO     | [5min] CLOSE 13:15 | O=24124.85 H=24136.20 L=24115.80 C=24116.80 | buf=200
+2026-06-18 13:20:01,074 | paper_st_ema   | INFO     | [PAPER_ST] [13:15] MODE=PAPER | SPOT=24116.80 | FUT=NIFTY25JUN26FUT LTP=N/A | ST=UP ↑ lower=24081.24 upper=24170.76 | EMA100(15m)=23909.69 ↑above | EMA200(15m)=23723.07 ↑above | Signal=none | Position=OPEN(LONG) [15m EMA updated]
+2026-06-18 13:24:59,990 | candle_engine  | INFO     | [5min] CLOSE 13:20 | O=24117.20 H=24124.80 L=24113.25 C=24113.70 | buf=200
+2026-06-18 13:25:01,016 | paper_st_ema   | INFO     | [PAPER_ST] [13:20] MODE=PAPER | SPOT=24113.70 | FUT=NIFTY25JUN26FUT LTP=N/A | ST=UP ↑ lower=24075.28 upper=24162.77 | EMA100(15m)=23909.69 ↑above | EMA200(15m)=23723.07 ↑above | Signal=none | Position=OPEN(LONG)
+2026-06-18 13:29:59,969 | candle_engine  | INFO     | [5min] CLOSE 13:25 | O=24120.00 H=24123.10 L=24101.25 C=24119.75 | buf=200
+2026-06-18 13:30:01,028 | paper_st_ema   | INFO     | [PAPER_ST] [13:25] MODE=PAPER | SPOT=24119.75 | FUT=NIFTY25JUN26FUT LTP=N/A | ST=UP ↑ lower=24066.25 upper=24158.10 | EMA100(15m)=23913.85 ↑above | EMA200(15m)=23727.01 ↑above | Signal=none | Position=OPEN(LONG)
+2026-06-18 13:34:59,984 | candle_engine  | INFO     | [5min] CLOSE 13:30 | O=24116.90 H=24134.25 L=24112.65 C=24123.95 | buf=200
+2026-06-18 13:35:00,860 | paper_st_ema   | INFO     | [PAPER_ST] [13:30] MODE=PAPER | SPOT=24123.95 | FUT=NIFTY25JUN26FUT LTP=N/A | ST=UP ↑ lower=24075.63 upper=24171.27 | EMA100(15m)=23913.85 ↑above | EMA200(15m)=23727.01 ↑above | Signal=none | Position=OPEN(LONG) [15m EMA updated]
+2026-06-18 13:39:59,962 | candle_engine  | INFO     | [5min] CLOSE 13:35 | O=24123.00 H=24127.40 L=24117.50 C=24121.30 | buf=200
+2026-06-18 13:40:00,936 | paper_st_ema   | INFO     | [PAPER_ST] [13:35] MODE=PAPER | SPOT=24121.30 | FUT=NIFTY25JUN26FUT LTP=N/A | ST=UP ↑ lower=24076.45 upper=24168.45 | EMA100(15m)=23913.85 ↑above | EMA200(15m)=23727.01 ↑above | Signal=none | Position=OPEN(LONG)
+2026-06-18 13:44:59,968 | candle_engine  | INFO     | [5min] CLOSE 13:40 | O=24120.70 H=24127.90 L=24112.90 C=24121.15 | buf=200
+2026-06-18 13:45:00,911 | paper_st_ema   | INFO     | [PAPER_ST] [13:40] MODE=PAPER | SPOT=24121.15 | FUT=NIFTY25JUN26FUT LTP=N/A | ST=UP ↑ lower=24074.50 upper=24166.30 | EMA100(15m)=23917.95 ↑above | EMA200(15m)=23730.93 ↑above | Signal=none | Position=OPEN(LONG)
+2026-06-18 13:49:59,999 | candle_engine  | INFO     | [5min] CLOSE 13:45 | O=24124.55 H=24127.35 L=24113.05 C=24118.60 | buf=200
+2026-06-18 13:50:01,178 | paper_st_ema   | INFO     | [PAPER_ST] [13:45] MODE=PAPER | SPOT=24118.60 | FUT=NIFTY25JUN26FUT LTP=N/A | ST=UP ↑ lower=24074.60 upper=24165.80 | EMA100(15m)=23917.95 ↑above | EMA200(15m)=23730.93 ↑above | Signal=none | Position=OPEN(LONG) [15m EMA updated]
+2026-06-18 13:54:59,958 | candle_engine  | INFO     | [5min] CLOSE 13:50 | O=24123.00 H=24123.25 L=24113.05 C=24116.35 | buf=200
+2026-06-18 13:55:00,984 | paper_st_ema   | INFO     | [PAPER_ST] [13:50] MODE=PAPER | SPOT=24116.35 | FUT=NIFTY25JUN26FUT LTP=N/A | ST=UP ↑ lower=24074.05 upper=24162.25 | EMA100(15m)=23917.95 ↑above | EMA200(15m)=23730.93 ↑above | Signal=none | Position=OPEN(LONG)
+2026-06-18 13:59:59,971 | candle_engine  | INFO     | [5min] CLOSE 13:55 | O=24114.90 H=24119.00 L=24104.45 C=24109.15 | buf=200
+2026-06-18 14:00:00,946 | paper_st_ema   | INFO     | [PAPER_ST] [13:55] MODE=PAPER | SPOT=24109.15 | FUT=NIFTY25JUN26FUT LTP=N/A | ST=UP ↑ lower=24067.67 upper=24155.78 | EMA100(15m)=23921.74 ↑above | EMA200(15m)=23734.70 ↑above | Signal=none | Position=OPEN(LONG)
+2026-06-18 14:04:59,999 | candle_engine  | INFO     | [5min] CLOSE 14:00 | O=24111.55 H=24113.80 L=24101.70 C=24104.30 | buf=200
+2026-06-18 14:05:01,633 | paper_st_ema   | INFO     | [PAPER_ST] [14:00] MODE=PAPER | SPOT=24104.30 | FUT=NIFTY25JUN26FUT LTP=N/A | ST=UP ↑ lower=24064.47 upper=24151.03 | EMA100(15m)=23921.74 ↑above | EMA200(15m)=23734.70 ↑above | Signal=none | Position=OPEN(LONG) [15m EMA updated]
+2026-06-18 14:09:59,996 | candle_engine  | INFO     | [5min] CLOSE 14:05 | O=24110.65 H=24111.70 L=24095.85 C=24095.85 | buf=200
+2026-06-18 14:10:02,275 | paper_st_ema   | INFO     | [PAPER_ST] [14:05] MODE=PAPER | SPOT=24095.85 | FUT=NIFTY25JUN26FUT LTP=N/A | ST=UP ↑ lower=24060.07 upper=24147.48 | EMA100(15m)=23921.74 ↑above | EMA200(15m)=23734.70 ↑above | Signal=none | Position=OPEN(LONG)
+2026-06-18 14:14:59,991 | candle_engine  | INFO     | [5min] CLOSE 14:10 | O=24097.05 H=24109.50 L=24095.40 C=24100.70 | buf=200
+2026-06-18 14:15:01,043 | paper_st_ema   | INFO     | [PAPER_ST] [14:10] MODE=PAPER | SPOT=24100.70 | FUT=NIFTY25JUN26FUT LTP=N/A | ST=UP ↑ lower=24058.88 upper=24146.02 | EMA100(15m)=23925.28 ↑above | EMA200(15m)=23738.34 ↑above | Signal=none | Position=OPEN(LONG)
+2026-06-18 14:19:59,976 | candle_engine  | INFO     | [5min] CLOSE 14:15 | O=24103.85 H=24103.85 L=24087.40 C=24089.20 | buf=200
+2026-06-18 14:20:02,302 | paper_st_ema   | INFO     | [PAPER_ST] [14:15] MODE=PAPER | SPOT=24089.20 | FUT=NIFTY25JUN26FUT LTP=N/A | ST=UP ↑ lower=24051.48 upper=24139.77 | EMA100(15m)=23925.28 ↑above | EMA200(15m)=23738.34 ↑above | Signal=none | Position=OPEN(LONG) [15m EMA updated]
+2026-06-18 14:24:59,966 | candle_engine  | INFO     | [5min] CLOSE 14:20 | O=24090.60 H=24104.15 L=24084.35 C=24104.10 | buf=200
+2026-06-18 14:25:01,076 | paper_st_ema   | INFO     | [PAPER_ST] [14:20] MODE=PAPER | SPOT=24104.10 | FUT=NIFTY25JUN26FUT LTP=N/A | ST=UP ↑ lower=24048.58 upper=24139.92 | EMA100(15m)=23925.28 ↑above | EMA200(15m)=23738.34 ↑above | Signal=none | Position=OPEN(LONG)
+2026-06-18 14:29:59,953 | candle_engine  | INFO     | [5min] CLOSE 14:25 | O=24096.25 H=24109.55 L=24086.50 C=24090.10 | buf=200
+2026-06-18 14:30:01,174 | paper_st_ema   | INFO     | [PAPER_ST] [14:25] MODE=PAPER | SPOT=24090.10 | FUT=NIFTY25JUN26FUT LTP=N/A | ST=UP ↑ lower=24050.01 upper=24146.04 | EMA100(15m)=23928.55 ↑above | EMA200(15m)=23741.84 ↑above | Signal=none | Position=OPEN(LONG)
+2026-06-18 14:34:59,999 | candle_engine  | INFO     | [5min] CLOSE 14:30 | O=24090.20 H=24096.40 L=24075.75 C=24096.30 | buf=200
+2026-06-18 14:35:01,318 | paper_st_ema   | INFO     | [PAPER_ST] [14:30] MODE=PAPER | SPOT=24096.30 | FUT=NIFTY25JUN26FUT LTP=N/A | ST=UP ↑ lower=24036.66 upper=24135.49 | EMA100(15m)=23928.55 ↑above | EMA200(15m)=23741.84 ↑above | Signal=none | Position=OPEN(LONG) [15m EMA updated]
+2026-06-18 14:39:59,980 | candle_engine  | INFO     | [5min] CLOSE 14:35 | O=24087.95 H=24112.70 L=24087.95 C=24094.65 | buf=200
+2026-06-18 14:40:01,434 | paper_st_ema   | INFO     | [PAPER_ST] [14:35] MODE=PAPER | SPOT=24094.65 | FUT=NIFTY25JUN26FUT LTP=N/A | ST=UP ↑ lower=24048.43 upper=24152.22 | EMA100(15m)=23928.55 ↑above | EMA200(15m)=23741.84 ↑above | Signal=none | Position=OPEN(LONG)
+2026-06-18 14:44:59,966 | candle_engine  | INFO     | [5min] CLOSE 14:40 | O=24099.45 H=24102.30 L=24091.10 C=24096.70 | buf=200
+2026-06-18 14:45:00,902 | paper_st_ema   | INFO     | [PAPER_ST] [14:40] MODE=PAPER | SPOT=24096.70 | FUT=NIFTY25JUN26FUT LTP=N/A | ST=UP ↑ lower=24046.63 upper=24146.77 | EMA100(15m)=23931.88 ↑above | EMA200(15m)=23745.37 ↑above | Signal=none | Position=OPEN(LONG)
+2026-06-18 14:49:59,979 | candle_engine  | INFO     | [5min] CLOSE 14:45 | O=24097.50 H=24103.15 L=24082.35 C=24084.55 | buf=200
+2026-06-18 14:50:00,667 | paper_st_ema   | INFO     | [PAPER_ST] [14:45] MODE=PAPER | SPOT=24084.55 | FUT=NIFTY25JUN26FUT LTP=N/A | ST=UP ↑ lower=24041.45 upper=24144.05 | EMA100(15m)=23931.88 ↑above | EMA200(15m)=23745.37 ↑above | Signal=none | Position=OPEN(LONG) [15m EMA updated]
+2026-06-18 14:54:59,965 | candle_engine  | INFO     | [5min] CLOSE 14:50 | O=24094.40 H=24103.15 L=24082.25 C=24099.55 | buf=200
+2026-06-18 14:55:00,415 | paper_st_ema   | INFO     | [PAPER_ST] [14:50] MODE=PAPER | SPOT=24099.55 | FUT=NIFTY25JUN26FUT LTP=N/A | ST=UP ↑ lower=24040.26 upper=24145.14 | EMA100(15m)=23931.88 ↑above | EMA200(15m)=23745.37 ↑above | Signal=none | Position=OPEN(LONG)
+2026-06-18 14:59:59,958 | candle_engine  | INFO     | [5min] CLOSE 14:55 | O=24096.45 H=24120.60 L=24095.85 C=24120.60 | buf=200
+2026-06-18 15:00:00,433 | paper_st_ema   | INFO     | [PAPER_ST] [14:55] MODE=PAPER | SPOT=24120.60 | FUT=NIFTY25JUN26FUT LTP=N/A | ST=UP ↑ lower=24053.60 upper=24162.85 | EMA100(15m)=23935.61 ↑above | EMA200(15m)=23749.10 ↑above | Signal=none | Position=OPEN(LONG)
+2026-06-18 15:04:59,964 | candle_engine  | INFO     | [5min] CLOSE 15:00 | O=24110.30 H=24155.25 L=24108.45 C=24150.90 | buf=200
+2026-06-18 15:05:00,752 | paper_st_ema   | INFO     | [PAPER_ST] [15:00] MODE=PAPER | SPOT=24150.90 | FUT=NIFTY25JUN26FUT LTP=N/A | ST=UP ↑ lower=24068.65 upper=24195.05 | EMA100(15m)=23935.61 ↑above | EMA200(15m)=23749.10 ↑above | Signal=none | Position=OPEN(LONG) [15m EMA updated]
+2026-06-18 15:09:59,957 | candle_engine  | INFO     | [5min] CLOSE 15:05 | O=24147.75 H=24176.15 L=24145.20 C=24174.85 | buf=200
+2026-06-18 15:10:00,530 | paper_st_ema   | INFO     | [PAPER_ST] [15:05] MODE=PAPER | SPOT=24174.85 | FUT=NIFTY25JUN26FUT LTP=N/A | ST=UP ↑ lower=24094.51 upper=24226.84 | EMA100(15m)=23935.61 ↑above | EMA200(15m)=23749.10 ↑above | Signal=none | Position=OPEN(LONG)
+2026-06-18 15:14:59,991 | candle_engine  | INFO     | [5min] CLOSE 15:10 | O=24173.75 H=24182.75 L=24159.00 C=24177.85 | buf=200
+2026-06-18 15:15:00,739 | paper_st_ema   | INFO     | [PAPER_ST] [15:10] MODE=PAPER | SPOT=24177.85 | FUT=NIFTY25JUN26FUT LTP=N/A | ST=UP ↑ lower=24104.20 upper=24237.55 | EMA100(15m)=23940.41 ↑above | EMA200(15m)=23753.37 ↑above | Signal=none | Position=OPEN(LONG)
+2026-06-18 15:19:59,956 | candle_engine  | INFO     | [5min] CLOSE 15:15 | O=24178.65 H=24186.05 L=24175.80 C=24182.65 | buf=200
+2026-06-18 15:20:01,901 | paper_st_ema   | INFO     | [PAPER_ST] [15:15] MODE=PAPER | SPOT=24182.65 | FUT=NIFTY25JUN26FUT LTP=N/A | ST=UP ↑ lower=24117.84 upper=24244.01 | EMA100(15m)=23940.41 ↑above | EMA200(15m)=23753.37 ↑above | Signal=none | Position=OPEN(LONG) [15m EMA updated]
+2026-06-18 15:20:02,515 | paper_st_ema   | INFO     | [PAPER_ST] EXIT LONG | FORCE EXIT 15:15 | Pts=7.69 Charges=Rs3065.24 Net=Rs1932.22 | Equity=₹2501932
+2026-06-18 15:24:59,988 | candle_engine  | INFO     | [5min] CLOSE 15:20 | O=24184.75 H=24188.65 L=24174.45 C=24182.40 | buf=200
+2026-06-18 15:25:00,710 | paper_st_ema   | INFO     | [PAPER_ST] [15:20] MODE=PAPER | SPOT=24182.40 | FUT=NIFTY25JUN26FUT LTP=N/A | ST=UP ↑ lower=24120.52 upper=24242.58 | EMA100(15m)=23940.41 ↑above | EMA200(15m)=23753.37 ↑above | Signal=none | Position=NONE
+2026-06-18 15:29:59,984 | candle_engine  | INFO     | [5min] CLOSE 15:25 | O=24184.35 H=24186.65 L=24173.55 C=24180.20 | buf=200
+2026-06-18 15:30:00,560 | paper_st_ema   | INFO     | [PAPER_ST] [15:25] MODE=PAPER | SPOT=24180.20 | FUT=NIFTY25JUN26FUT LTP=N/A | ST=UP ↑ lower=24121.24 upper=24238.96 | EMA100(15m)=23945.16 ↑above | EMA200(15m)=23757.62 ↑above | Signal=none | Position=NONE
+2026-06-18 15:34:59,961 | candle_engine  | INFO     | [5min] CLOSE 15:30 | O=24179.25 H=24183.90 L=24168.00 C=24168.00 | buf=200
+2026-06-18 15:35:00,418 | paper_st_ema   | INFO     | [PAPER_ST] [15:30] MODE=PAPER | SPOT=24168.00 | FUT=NIFTY25JUN26FUT LTP=N/A | ST=UP ↑ lower=24118.21 upper=24233.69 | EMA100(15m)=23945.16 ↑above | EMA200(15m)=23757.62 ↑above | Signal=none | Position=NONE [15m EMA updated]
+2026-06-18 15:39:59,955 | candle_engine  | INFO     | [5min] CLOSE 15:35 | O=24168.00 H=24168.00 L=24168.00 C=24168.00 | buf=200
+2026-06-18 15:40:00,397 | paper_st_ema   | INFO     | [PAPER_ST] [15:35] MODE=PAPER | SPOT=24168.00 | FUT=NIFTY25JUN26FUT LTP=N/A | ST=UP ↑ lower=24116.03 upper=24219.97 | EMA100(15m)=23945.16 ↑above | EMA200(15m)=23757.62 ↑above | Signal=none | Position=NONE
+2026-06-18 15:44:59,971 | candle_engine  | INFO     | [5min] CLOSE 15:40 | O=24168.00 H=24168.00 L=24168.00 C=24168.00 | buf=200
+2026-06-18 15:45:00,463 | paper_st_ema   | INFO     | [PAPER_ST] [15:40] MODE=PAPER | SPOT=24168.00 | FUT=NIFTY25JUN26FUT LTP=N/A | ST=UP ↑ lower=24121.23 upper=24214.77 | EMA100(15m)=23949.57 ↑above | EMA200(15m)=23761.70 ↑above | Signal=none | Position=NONE
+2026-06-18 15:49:59,986 | candle_engine  | INFO     | [5min] CLOSE 15:45 | O=24168.00 H=24168.00 L=24168.00 C=24168.00 | buf=200
+2026-06-18 15:50:00,522 | paper_st_ema   | INFO     | [PAPER_ST] [15:45] MODE=PAPER | SPOT=24168.00 | FUT=NIFTY25JUN26FUT LTP=N/A | ST=UP ↑ lower=24125.91 upper=24210.09 | EMA100(15m)=23949.57 ↑above | EMA200(15m)=23761.70 ↑above | Signal=none | Position=NONE [15m EMA updated]
+2026-06-18 15:54:59,999 | candle_engine  | INFO     | [5min] CLOSE 15:50 | O=24168.00 H=24168.00 L=24168.00 C=24168.00 | buf=200
+2026-06-18 15:55:00,607 | paper_st_ema   | INFO     | [PAPER_ST] [15:50] MODE=PAPER | SPOT=24168.00 | FUT=NIFTY25JUN26FUT LTP=N/A | ST=UP ↑ lower=24130.11 upper=24205.89 | EMA100(15m)=23949.57 ↑above | EMA200(15m)=23761.70 ↑above | Signal=none | Position=NONE
+2026-06-18 15:59:59,991 | candle_engine  | INFO     | [5min] CLOSE 15:55 | O=24168.00 H=24168.00 L=24168.00 C=24168.00 | buf=200
+2026-06-18 16:00:00,612 | strategy_st_ema | INFO     | [FUT] Contract verified via LTP: NIFTY25JUN26FUT | LTP=0.00 | Key=NSE_FO|NIFTY25JUN26FUT
+2026-06-18 16:00:00,612 | strategy_st_ema | INFO     | [FUT] Active contract cached: NIFTY25JUN26FUT | Expiry=2026-06-25 | Lot=65 | Key=NSE_FO|NIFTY25JUN26FUT | LTP=unconfirmed (REST restricted)
+2026-06-18 16:00:01,098 | paper_st_ema   | INFO     | [PAPER_ST] [15:55] MODE=PAPER | SPOT=24168.00 | FUT=NIFTY25JUN26FUT LTP=N/A | ST=UP ↑ lower=24133.90 upper=24202.10 | EMA100(15m)=23953.90 ↑above | EMA200(15m)=23765.74 ↑above | Signal=none | Position=NONE
+2026-06-18 16:04:59,987 | candle_engine  | INFO     | [5min] CLOSE 16:00 | O=24168.00 H=24168.00 L=24168.00 C=24168.00 | buf=200
+2026-06-18 16:05:00,869 | paper_st_ema   | INFO     | [PAPER_ST] [16:00] MODE=PAPER | SPOT=24168.00 | FUT=NIFTY25JUN26FUT LTP=N/A | ST=UP ↑ lower=24137.31 upper=24198.69 | EMA100(15m)=23953.90 ↑above | EMA200(15m)=23765.74 ↑above | Signal=none | Position=NONE [15m EMA updated]
+2026-06-18 16:09:59,961 | candle_engine  | INFO     | [5min] CLOSE 16:05 | O=24168.00 H=24168.00 L=24168.00 C=24168.00 | buf=200
+2026-06-18 16:10:00,423 | paper_st_ema   | INFO     | [PAPER_ST] [16:05] MODE=PAPER | SPOT=24168.00 | FUT=NIFTY25JUN26FUT LTP=N/A | ST=UP ↑ lower=24140.38 upper=24195.62 | EMA100(15m)=23953.90 ↑above | EMA200(15m)=23765.74 ↑above | Signal=none | Position=NONE
+2026-06-18 16:14:59,991 | candle_engine  | INFO     | [5min] CLOSE 16:10 | O=24168.00 H=24168.00 L=24168.00 C=24168.00 | buf=200
+2026-06-18 16:15:00,718 | paper_st_ema   | INFO     | [PAPER_ST] [16:10] MODE=PAPER | SPOT=24168.00 | FUT=NIFTY25JUN26FUT LTP=N/A | ST=UP ↑ lower=24143.14 upper=24192.86 | EMA100(15m)=23958.14 ↑above | EMA200(15m)=23769.75 ↑above | Signal=none | Position=NONE
+2026-06-18 16:19:59,955 | candle_engine  | INFO     | [5min] CLOSE 16:15 | O=24168.00 H=24168.00 L=24168.00 C=24168.00 | buf=200
+2026-06-18 16:20:00,418 | paper_st_ema   | INFO     | [PAPER_ST] [16:15] MODE=PAPER | SPOT=24168.00 | FUT=NIFTY25JUN26FUT LTP=N/A | ST=UP ↑ lower=24145.63 upper=24190.37 | EMA100(15m)=23958.14 ↑above | EMA200(15m)=23769.75 ↑above | Signal=none | Position=NONE [15m EMA updated]
+2026-06-18 16:24:59,970 | candle_engine  | INFO     | [5min] CLOSE 16:20 | O=24168.00 H=24168.00 L=24168.00 C=24168.00 | buf=200
+2026-06-18 16:25:00,456 | paper_st_ema   | INFO     | [PAPER_ST] [16:20] MODE=PAPER | SPOT=24168.00 | FUT=NIFTY25JUN26FUT LTP=N/A | ST=UP ↑ lower=24147.87 upper=24188.13 | EMA100(15m)=23958.14 ↑above | EMA200(15m)=23769.75 ↑above | Signal=none | Position=NONE
+2026-06-18 16:29:59,962 | candle_engine  | INFO     | [5min] CLOSE 16:25 | O=24168.00 H=24168.00 L=24168.00 C=24168.00 | buf=200
+2026-06-18 16:30:00,415 | paper_st_ema   | INFO     | [PAPER_ST] [16:25] MODE=PAPER | SPOT=24168.00 | FUT=NIFTY25JUN26FUT LTP=N/A | ST=UP ↑ lower=24149.88 upper=24186.12 | EMA100(15m)=23962.29 ↑above | EMA200(15m)=23773.71 ↑above | Signal=none | Position=NONE
+2026-06-18 16:35:00,000 | candle_engine  | INFO     | [5min] CLOSE 16:30 | O=24168.00 H=24168.00 L=24168.00 C=24168.00 | buf=200
+2026-06-18 16:35:01,216 | paper_st_ema   | INFO     | [PAPER_ST] [16:30] MODE=PAPER | SPOT=24168.00 | FUT=NIFTY25JUN26FUT LTP=N/A | ST=UP ↑ lower=24151.69 upper=24184.31 | EMA100(15m)=23962.29 ↑above | EMA200(15m)=23773.71 ↑above | Signal=none | Position=NONE [15m EMA updated]
+2026-06-18 16:39:59,965 | candle_engine  | INFO     | [5min] CLOSE 16:35 | O=24168.00 H=24168.00 L=24168.00 C=24168.00 | buf=200
+2026-06-18 16:40:00,471 | paper_st_ema   | INFO     | [PAPER_ST] [16:35] MODE=PAPER | SPOT=24168.00 | FUT=NIFTY25JUN26FUT LTP=N/A | ST=UP ↑ lower=24153.32 upper=24182.68 | EMA100(15m)=23962.29 ↑above | EMA200(15m)=23773.71 ↑above | Signal=none | Position=NONE
+2026-06-18 16:44:59,987 | candle_engine  | INFO     | [5min] CLOSE 16:40 | O=24168.00 H=24168.00 L=24168.00 C=24168.00 | buf=200
+2026-06-18 16:45:00,551 | paper_st_ema   | INFO     | [PAPER_ST] [16:40] MODE=PAPER | SPOT=24168.00 | FUT=NIFTY25JUN26FUT LTP=N/A | ST=UP ↑ lower=24154.79 upper=24181.21 | EMA100(15m)=23966.37 ↑above | EMA200(15m)=23777.63 ↑above | Signal=none | Position=NONE
+2026-06-18 16:49:59,987 | candle_engine  | INFO     | [5min] CLOSE 16:45 | O=24168.00 H=24168.00 L=24168.00 C=24168.00 | buf=200
+2026-06-18 16:50:00,465 | paper_st_ema   | INFO     | [PAPER_ST] [16:45] MODE=PAPER | SPOT=24168.00 | FUT=NIFTY25JUN26FUT LTP=N/A | ST=UP ↑ lower=24156.11 upper=24179.89 | EMA100(15m)=23966.37 ↑above | EMA200(15m)=23777.63 ↑above | Signal=none | Position=NONE [15m EMA updated]

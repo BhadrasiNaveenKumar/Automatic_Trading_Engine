@@ -1,0 +1,14 @@
+2026-05-02 23:35:13,826 | main           | INFO     | ==============================================================
+2026-05-02 23:35:13,827 | main           | INFO     |          NIFTY EMA ALGO — Upstox  v3.0                        
+2026-05-02 23:35:13,827 | main           | INFO     | ==============================================================
+2026-05-02 23:35:13,828 | main           | INFO     | -----------------------------------------------------------------
+2026-05-02 23:35:13,828 | main           | INFO     |   MODE: DASHBOARD SERVER  (port 8080)
+2026-05-02 23:35:13,829 | main           | INFO     | -----------------------------------------------------------------
+2026-05-02 23:35:14,133 | orderbook      | INFO     | Order book DB initialised at D:\software\ALGO_SETUP\data\trades.db
+2026-05-02 23:35:31,772 | auth           | INFO     | [TokenManager] OK Token stored. Expires 23:45:00
+2026-05-02 23:35:31,772 | auth           | INFO     | Upstox OAuth2 login OK. Token expires ~23:45
+2026-05-02 23:38:08,411 | dashboard      | INFO     | NIFTY expiries — this-month weeklies: ['2026-05-05', '2026-05-12', '2026-05-19'] | nearest monthly: 2026-05-26
+2026-05-02 23:38:08,411 | dashboard      | INFO     | NIFTY expiries fetched from API: ['2026-05-05', '2026-05-12', '2026-05-19', '2026-05-26']
+2026-05-02 23:38:10,826 | numexpr.utils  | INFO     | NumExpr defaulting to 12 threads.
+2026-05-02 23:38:11,339 | dashboard      | INFO     | [WS-OC] WebSocket option chain thread started
+2026-05-02 23:38:11,339 | dashboard      | INFO     | [WS-OC] Thread started for expiry=2026-05-05

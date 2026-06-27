@@ -1,0 +1,459 @@
+2026-04-23 07:08:35,266 | main           | INFO     | ==============================================================
+2026-04-23 07:08:35,266 | main           | INFO     |          NIFTY EMA ALGO — Upstox  v2.0                        
+2026-04-23 07:08:35,267 | main           | INFO     | ==============================================================
+2026-04-23 07:08:35,280 | main           | INFO     | -----------------------------------------------------------------
+2026-04-23 07:08:35,281 | main           | INFO     |   MODE: DASHBOARD SERVER  (port 8080)
+2026-04-23 07:08:35,281 | main           | INFO     | -----------------------------------------------------------------
+2026-04-23 07:08:35,362 | orderbook      | INFO     | Order book DB initialised at D:\software\ALGO_SETUP\data\trades.db
+2026-04-23 07:08:39,792 | auth           | WARNING  | [TokenManager] Token invalid — waiting for re-login (timeout=120s)
+2026-04-23 07:10:39,795 | risk           | ERROR    | Could not fetch used margin: [TokenManager] Login timed out — no valid token available
+2026-04-23 07:12:09,094 | main           | INFO     | ==============================================================
+2026-04-23 07:12:09,094 | main           | INFO     |          NIFTY EMA ALGO — Upstox  v2.0                        
+2026-04-23 07:12:09,095 | main           | INFO     | ==============================================================
+2026-04-23 07:12:09,106 | main           | INFO     | -----------------------------------------------------------------
+2026-04-23 07:12:09,106 | main           | INFO     |   MODE: DASHBOARD SERVER  (port 8080)
+2026-04-23 07:12:09,107 | main           | INFO     | -----------------------------------------------------------------
+2026-04-23 07:12:09,133 | orderbook      | INFO     | Order book DB initialised at D:\software\ALGO_SETUP\data\trades.db
+2026-04-23 07:12:12,041 | auth           | WARNING  | [TokenManager] Token invalid — waiting for re-login (timeout=120s)
+2026-04-23 07:14:21,532 | main           | INFO     | ==============================================================
+2026-04-23 07:14:21,532 | main           | INFO     |          NIFTY EMA ALGO — Upstox  v2.0                        
+2026-04-23 07:14:21,532 | main           | INFO     | ==============================================================
+2026-04-23 07:14:21,543 | main           | INFO     | -----------------------------------------------------------------
+2026-04-23 07:14:21,544 | main           | INFO     |   MODE: DASHBOARD SERVER  (port 8080)
+2026-04-23 07:14:21,544 | main           | INFO     | -----------------------------------------------------------------
+2026-04-23 07:14:21,573 | orderbook      | INFO     | Order book DB initialised at D:\software\ALGO_SETUP\data\trades.db
+2026-04-23 07:14:24,414 | auth           | WARNING  | [TokenManager] Token invalid — waiting for re-login (timeout=120s)
+2026-04-23 07:14:56,176 | auth           | INFO     | Upstox OAuth2 login OK. Token expires ~23:45
+2026-04-23 07:16:27,648 | dashboard      | INFO     | NIFTY expiries — this-month weeklies: [] | nearest monthly: 2026-04-28
+2026-04-23 07:16:27,649 | dashboard      | INFO     | NIFTY expiries fetched from API: ['2026-04-28']
+2026-04-23 07:16:28,412 | dashboard      | INFO     | [WS-OC] WebSocket option chain thread started
+2026-04-23 07:16:28,413 | dashboard      | INFO     | [WS-OC] Thread started for expiry=2026-04-28
+2026-04-23 07:16:28,757 | dashboard      | WARNING  | [WS-OC] Auth error (HTTP/1.1 410 Gone) — clearing token for re-login
+2026-04-23 07:16:28,758 | auth           | INFO     | [TokenManager] Token cleared
+2026-04-23 07:16:28,758 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Thu, 23 Apr 2026 01:46:28 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: 6a0920d0-cb45-4191-9e4d-225b7bb21471
+Vary: Origin
+Vary: Access-Control-Request-Method
+Vary: Access-Control-Request-Headers
+message: request failed
+r — reconnecting in 5s
+2026-04-23 07:16:28,931 | auth           | WARNING  | [TokenManager] Token invalid — waiting for re-login (timeout=120s)
+2026-04-23 07:16:33,761 | auth           | WARNING  | [WS-Guard] No valid token — attempting automated re-login before WS connect
+2026-04-23 07:16:34,563 | auth           | INFO     | [Auth] Callback server listening on port 8080
+2026-04-23 07:16:34,865 | auth           | ERROR    | [WS-Guard] Re-login failed: Selenium / webdriver-manager not installed: No module named 'dotenv'
+Run: pip install selenium webdriver-manager
+2026-04-23 07:16:34,866 | auth           | WARNING  | [WS-Guard] No valid token for WebSocket — will retry after back-off
+2026-04-23 07:16:34,866 | dashboard      | WARNING  | [WS-OC] Not authenticated — retry in 10s
+2026-04-23 07:16:44,868 | auth           | WARNING  | [WS-Guard] No valid token — attempting automated re-login before WS connect
+2026-04-23 07:16:44,881 | auth           | ERROR    | [WS-Guard] Re-login failed: Selenium / webdriver-manager not installed: No module named 'dotenv'
+Run: pip install selenium webdriver-manager
+2026-04-23 07:16:44,882 | auth           | WARNING  | [WS-Guard] No valid token for WebSocket — will retry after back-off
+2026-04-23 07:16:44,882 | dashboard      | WARNING  | [WS-OC] Not authenticated — retry in 20s
+2026-04-23 07:17:04,237 | auth           | WARNING  | [TokenManager] Token invalid — waiting for re-login (timeout=120s)
+2026-04-23 07:17:04,883 | auth           | WARNING  | [WS-Guard] No valid token — attempting automated re-login before WS connect
+2026-04-23 07:17:04,893 | auth           | ERROR    | [WS-Guard] Re-login failed: Selenium / webdriver-manager not installed: No module named 'dotenv'
+Run: pip install selenium webdriver-manager
+2026-04-23 07:17:04,893 | auth           | WARNING  | [WS-Guard] No valid token for WebSocket — will retry after back-off
+2026-04-23 07:17:04,894 | dashboard      | WARNING  | [WS-OC] Not authenticated — retry in 40s
+2026-04-23 07:17:19,252 | auth           | WARNING  | [TokenManager] Token invalid — waiting for re-login (timeout=120s)
+2026-04-23 07:17:34,247 | auth           | WARNING  | [TokenManager] Token invalid — waiting for re-login (timeout=120s)
+2026-04-23 07:17:44,897 | auth           | WARNING  | [WS-Guard] No valid token — attempting automated re-login before WS connect
+2026-04-23 07:17:44,907 | auth           | ERROR    | [WS-Guard] Re-login failed: Selenium / webdriver-manager not installed: No module named 'dotenv'
+Run: pip install selenium webdriver-manager
+2026-04-23 07:17:44,908 | auth           | WARNING  | [WS-Guard] No valid token for WebSocket — will retry after back-off
+2026-04-23 07:17:44,908 | dashboard      | WARNING  | [WS-OC] Not authenticated — retry in 60s
+2026-04-23 07:17:49,245 | auth           | WARNING  | [TokenManager] Token invalid — waiting for re-login (timeout=120s)
+2026-04-23 07:18:04,254 | auth           | WARNING  | [TokenManager] Token invalid — waiting for re-login (timeout=120s)
+2026-04-23 07:18:28,938 | risk           | ERROR    | Could not fetch used margin: [TokenManager] Login timed out — no valid token available
+2026-04-23 07:18:29,262 | auth           | WARNING  | [TokenManager] Token invalid — waiting for re-login (timeout=120s)
+2026-04-23 07:18:44,911 | auth           | WARNING  | [WS-Guard] No valid token — attempting automated re-login before WS connect
+2026-04-23 07:18:44,922 | auth           | ERROR    | [WS-Guard] Re-login failed: Selenium / webdriver-manager not installed: No module named 'dotenv'
+Run: pip install selenium webdriver-manager
+2026-04-23 07:18:44,922 | auth           | WARNING  | [WS-Guard] No valid token for WebSocket — will retry after back-off
+2026-04-23 07:18:44,922 | dashboard      | WARNING  | [WS-OC] Not authenticated — retry in 60s
+2026-04-23 07:19:04,252 | risk           | ERROR    | Could not fetch used margin: [TokenManager] Login timed out — no valid token available
+2026-04-23 07:19:04,560 | auth           | WARNING  | [TokenManager] Token invalid — waiting for re-login (timeout=120s)
+2026-04-23 07:19:19,256 | risk           | ERROR    | Could not fetch used margin: [TokenManager] Login timed out — no valid token available
+2026-04-23 07:19:20,202 | auth           | WARNING  | [TokenManager] Token invalid — waiting for re-login (timeout=120s)
+2026-04-23 07:19:34,267 | risk           | ERROR    | Could not fetch used margin: [TokenManager] Login timed out — no valid token available
+2026-04-23 07:19:34,584 | auth           | WARNING  | [TokenManager] Token invalid — waiting for re-login (timeout=120s)
+2026-04-23 07:19:44,925 | auth           | WARNING  | [WS-Guard] No valid token — attempting automated re-login before WS connect
+2026-04-23 07:19:44,936 | auth           | ERROR    | [WS-Guard] Re-login failed: Selenium / webdriver-manager not installed: No module named 'dotenv'
+Run: pip install selenium webdriver-manager
+2026-04-23 07:19:44,937 | auth           | WARNING  | [WS-Guard] No valid token for WebSocket — will retry after back-off
+2026-04-23 07:19:44,937 | dashboard      | WARNING  | [WS-OC] Not authenticated — retry in 60s
+2026-04-23 07:19:49,249 | risk           | ERROR    | Could not fetch used margin: [TokenManager] Login timed out — no valid token available
+2026-04-23 07:19:49,867 | auth           | WARNING  | [TokenManager] Token invalid — waiting for re-login (timeout=120s)
+2026-04-23 07:20:04,263 | risk           | ERROR    | Could not fetch used margin: [TokenManager] Login timed out — no valid token available
+2026-04-23 07:20:04,895 | auth           | WARNING  | [TokenManager] Token invalid — waiting for re-login (timeout=120s)
+2026-04-23 07:20:29,273 | risk           | ERROR    | Could not fetch used margin: [TokenManager] Login timed out — no valid token available
+2026-04-23 07:20:31,172 | auth           | WARNING  | [TokenManager] Token invalid — waiting for re-login (timeout=120s)
+2026-04-23 07:20:44,940 | auth           | WARNING  | [WS-Guard] No valid token — attempting automated re-login before WS connect
+2026-04-23 07:20:44,951 | auth           | ERROR    | [WS-Guard] Re-login failed: Selenium / webdriver-manager not installed: No module named 'dotenv'
+Run: pip install selenium webdriver-manager
+2026-04-23 07:20:44,952 | auth           | WARNING  | [WS-Guard] No valid token for WebSocket — will retry after back-off
+2026-04-23 07:20:44,952 | dashboard      | WARNING  | [WS-OC] Not authenticated — retry in 60s
+2026-04-23 07:21:04,562 | risk           | ERROR    | Could not fetch used margin: [TokenManager] Login timed out — no valid token available
+2026-04-23 07:21:05,830 | auth           | WARNING  | [TokenManager] Token invalid — waiting for re-login (timeout=120s)
+2026-04-23 07:21:20,213 | risk           | ERROR    | Could not fetch used margin: [TokenManager] Login timed out — no valid token available
+2026-04-23 07:21:34,596 | risk           | ERROR    | Could not fetch used margin: [TokenManager] Login timed out — no valid token available
+2026-04-23 07:21:44,959 | auth           | WARNING  | [WS-Guard] No valid token — attempting automated re-login before WS connect
+2026-04-23 07:21:44,979 | auth           | ERROR    | [WS-Guard] Re-login failed: Selenium / webdriver-manager not installed: No module named 'dotenv'
+Run: pip install selenium webdriver-manager
+2026-04-23 07:21:44,979 | auth           | WARNING  | [WS-Guard] No valid token for WebSocket — will retry after back-off
+2026-04-23 07:21:44,980 | dashboard      | WARNING  | [WS-OC] Not authenticated — retry in 60s
+2026-04-23 07:21:49,884 | risk           | ERROR    | Could not fetch used margin: [TokenManager] Login timed out — no valid token available
+2026-04-23 07:22:04,905 | risk           | ERROR    | Could not fetch used margin: [TokenManager] Login timed out — no valid token available
+2026-04-23 07:22:11,090 | auth           | WARNING  | [TokenManager] Token invalid — waiting for re-login (timeout=120s)
+2026-04-23 07:22:31,182 | risk           | ERROR    | Could not fetch used margin: [TokenManager] Login timed out — no valid token available
+2026-04-23 07:22:44,984 | auth           | WARNING  | [WS-Guard] No valid token — attempting automated re-login before WS connect
+2026-04-23 07:22:44,996 | auth           | ERROR    | [WS-Guard] Re-login failed: Selenium / webdriver-manager not installed: No module named 'dotenv'
+Run: pip install selenium webdriver-manager
+2026-04-23 07:22:44,997 | auth           | WARNING  | [WS-Guard] No valid token for WebSocket — will retry after back-off
+2026-04-23 07:22:44,997 | dashboard      | WARNING  | [WS-OC] Not authenticated — retry in 60s
+2026-04-23 07:23:05,842 | risk           | ERROR    | Could not fetch used margin: [TokenManager] Login timed out — no valid token available
+2026-04-23 07:23:06,152 | auth           | WARNING  | [TokenManager] Token invalid — waiting for re-login (timeout=120s)
+2026-04-23 07:23:45,000 | auth           | WARNING  | [WS-Guard] No valid token — attempting automated re-login before WS connect
+2026-04-23 07:23:45,013 | auth           | ERROR    | [WS-Guard] Re-login failed: Selenium / webdriver-manager not installed: No module named 'dotenv'
+Run: pip install selenium webdriver-manager
+2026-04-23 07:23:45,014 | auth           | WARNING  | [WS-Guard] No valid token for WebSocket — will retry after back-off
+2026-04-23 07:23:45,014 | dashboard      | WARNING  | [WS-OC] Not authenticated — retry in 60s
+2026-04-23 07:24:11,100 | risk           | ERROR    | Could not fetch used margin: [TokenManager] Login timed out — no valid token available
+2026-04-23 07:24:11,112 | auth           | WARNING  | [TokenManager] Token invalid — waiting for re-login (timeout=120s)
+2026-04-23 07:24:45,017 | auth           | WARNING  | [WS-Guard] No valid token — attempting automated re-login before WS connect
+2026-04-23 07:24:45,028 | auth           | ERROR    | [WS-Guard] Re-login failed: Selenium / webdriver-manager not installed: No module named 'dotenv'
+Run: pip install selenium webdriver-manager
+2026-04-23 07:24:45,029 | auth           | WARNING  | [WS-Guard] No valid token for WebSocket — will retry after back-off
+2026-04-23 07:24:45,029 | dashboard      | WARNING  | [WS-OC] Not authenticated — retry in 60s
+2026-04-23 07:25:06,165 | risk           | ERROR    | Could not fetch used margin: [TokenManager] Login timed out — no valid token available
+2026-04-23 07:25:06,474 | auth           | WARNING  | [TokenManager] Token invalid — waiting for re-login (timeout=120s)
+2026-04-23 07:25:45,032 | auth           | WARNING  | [WS-Guard] No valid token — attempting automated re-login before WS connect
+2026-04-23 07:25:45,120 | WDM            | INFO     | ====== WebDriver manager ======
+2026-04-23 07:25:47,496 | WDM            | INFO     | Get LATEST chromedriver version for google-chrome
+2026-04-23 07:25:48,153 | WDM            | INFO     | Get LATEST chromedriver version for google-chrome
+2026-04-23 07:25:48,773 | WDM            | INFO     | There is no [win64] chromedriver "147.0.7727.117" for browser google-chrome "147.0.7727" in cache
+2026-04-23 07:25:48,773 | WDM            | INFO     | Get LATEST chromedriver version for google-chrome
+2026-04-23 07:25:50,195 | WDM            | INFO     | WebDriver version 147.0.7727.117 selected
+2026-04-23 07:25:50,206 | WDM            | INFO     | Modern chrome version https://storage.googleapis.com/chrome-for-testing-public/147.0.7727.117/win32/chromedriver-win32.zip
+2026-04-23 07:25:50,207 | WDM            | INFO     | About to download new driver from https://storage.googleapis.com/chrome-for-testing-public/147.0.7727.117/win32/chromedriver-win32.zip
+2026-04-23 07:25:50,876 | WDM            | INFO     | Driver downloading response is 200
+2026-04-23 07:25:52,412 | WDM            | INFO     | Get LATEST chromedriver version for google-chrome
+2026-04-23 07:25:53,302 | WDM            | INFO     | Driver has been saved in cache [C:\Users\bhadr\.wdm\drivers\chromedriver\win64\147.0.7727.117]
+2026-04-23 07:25:56,297 | auth           | INFO     | [AutoLogin] Browser opened — navigating to Upstox login…
+2026-04-23 07:25:56,854 | auth           | INFO     | [AutoLogin] Step 1 — entering mobile number
+2026-04-23 07:25:57,349 | auth           | INFO     | [AutoLogin] Clicked Get OTP / Continue
+2026-04-23 07:25:57,349 | auth           | INFO     | [AutoLogin] Step 2 — waiting for TOTP input field
+2026-04-23 07:25:57,882 | auth           | INFO     | [AutoLogin] Near TOTP window edge (3s) — waiting for fresh window
+2026-04-23 07:26:01,883 | auth           | INFO     | [AutoLogin] Generated TOTP code (not shown for security)
+2026-04-23 07:26:02,275 | auth           | INFO     | [AutoLogin] TOTP submitted
+2026-04-23 07:26:02,276 | auth           | INFO     | [AutoLogin] Step 3 — entering PIN
+2026-04-23 07:26:03,040 | auth           | INFO     | [AutoLogin] PIN submitted — waiting for OAuth2 redirect…
+2026-04-23 07:26:04,592 | auth           | INFO     | Upstox OAuth2 login OK. Token expires ~23:45
+2026-04-23 07:27:50,719 | auth           | ERROR    | [WS-Guard] Re-login failed: [AutoLogin] OAuth2 redirect not captured — login may have failed. Check UPSTOX_MOBILE / UPSTOX_PIN / UPSTOX_TOTP_SECRET and try again.
+2026-04-23 07:27:50,720 | auth           | WARNING  | [WS-Guard] No valid token for WebSocket — will retry after back-off
+2026-04-23 07:27:50,720 | dashboard      | WARNING  | [WS-OC] Not authenticated — retry in 60s
+2026-04-23 07:31:46,266 | main           | INFO     | ==============================================================
+2026-04-23 07:31:46,267 | main           | INFO     |          NIFTY EMA ALGO — Upstox  v2.0                        
+2026-04-23 07:31:46,267 | main           | INFO     | ==============================================================
+2026-04-23 07:31:46,279 | main           | INFO     | -----------------------------------------------------------------
+2026-04-23 07:31:46,280 | main           | INFO     |   MODE: DASHBOARD SERVER  (port 8080)
+2026-04-23 07:31:46,280 | main           | INFO     | -----------------------------------------------------------------
+2026-04-23 07:31:46,319 | orderbook      | INFO     | Order book DB initialised at D:\software\ALGO_SETUP\data\trades.db
+2026-04-23 07:32:01,232 | dashboard      | INFO     | NIFTY expiries — this-month weeklies: [] | nearest monthly: 2026-04-28
+2026-04-23 07:32:01,232 | dashboard      | INFO     | NIFTY expiries fetched from API: ['2026-04-28']
+2026-04-23 07:32:01,912 | dashboard      | INFO     | [WS-OC] WebSocket option chain thread started
+2026-04-23 07:32:01,912 | dashboard      | INFO     | [WS-OC] Thread started for expiry=2026-04-28
+2026-04-23 07:32:02,262 | dashboard      | WARNING  | [WS-OC] Auth error (HTTP/1.1 410 Gone) — clearing token for re-login
+2026-04-23 07:32:02,262 | auth           | INFO     | [TokenManager] Token cleared
+2026-04-23 07:32:02,263 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Thu, 23 Apr 2026 02:02:02 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: 09145e84-9ded-4faf-95da-19f08a89cd84
+Vary: Origin
+Vary: Access-Control-Request-Method
+Vary: Access-Control-Request-Headers
+message: request failed
+r — reconnecting in 5s
+2026-04-23 07:32:04,518 | auth           | WARNING  | [TokenManager] Token invalid — waiting for re-login (timeout=120s)
+2026-04-23 07:32:07,264 | auth           | WARNING  | [WS-Guard] No valid token — attempting automated re-login before WS connect
+2026-04-23 07:32:08,067 | auth           | INFO     | [Auth] Callback server listening on port 8080
+2026-04-23 07:32:08,068 | auth           | INFO     | [AutoLogin] Starting headless Selenium login -> https://api.upstox.com/v2/login/authorization/dialog?response_type=code&client_id=df32cd53-b7bb-4537-96e5-bda6ac322aba&redirect_uri=http://localhost:8080/callback
+2026-04-23 07:32:08,275 | WDM            | INFO     | ====== WebDriver manager ======
+2026-04-23 07:32:10,164 | WDM            | INFO     | Get LATEST chromedriver version for google-chrome
+2026-04-23 07:32:10,845 | WDM            | INFO     | Get LATEST chromedriver version for google-chrome
+2026-04-23 07:32:11,487 | WDM            | INFO     | Driver [C:\Users\bhadr\.wdm\drivers\chromedriver\win64\147.0.7727.117\chromedriver-win32/chromedriver.exe] found in cache
+2026-04-23 07:32:12,342 | auth           | INFO     | [AutoLogin] Browser opened — navigating to Upstox login…
+2026-04-23 07:32:13,074 | auth           | INFO     | [AutoLogin] Step 1 — entering mobile number
+2026-04-23 07:32:13,404 | auth           | INFO     | [AutoLogin] Clicked Get OTP / Continue
+2026-04-23 07:32:13,404 | auth           | INFO     | [AutoLogin] Step 2 — waiting for TOTP input field
+2026-04-23 07:32:13,934 | auth           | INFO     | [AutoLogin] TOTP generated (window has 17s remaining)
+2026-04-23 07:32:14,165 | auth           | INFO     | [AutoLogin] TOTP submitted
+2026-04-23 07:32:14,166 | auth           | INFO     | [AutoLogin] Step 3 — entering PIN
+2026-04-23 07:32:14,991 | auth           | INFO     | [AutoLogin] PIN submitted — waiting for OAuth2 redirect…
+2026-04-23 07:32:16,440 | auth           | INFO     | [TokenManager] OK Token stored. Expires 23:45:00
+2026-04-23 07:32:16,441 | auth           | INFO     | Upstox OAuth2 login OK. Token expires ~23:45
+2026-04-23 07:33:50,501 | numexpr.utils  | INFO     | NumExpr defaulting to 12 threads.
+2026-04-23 07:33:51,990 | paper          | INFO     | Auto-detected monthly expiry from Upstox API: 28APR2026
+2026-04-23 07:33:52,037 | paper          | INFO     | [PAPER] DB initialised at D:\software\ALGO_SETUP\data\paper_trades.db
+2026-04-23 07:33:52,047 | paper          | INFO     | [PAPER] Expiry: 28APR2026
+2026-04-23 07:33:52,048 | paper          | INFO     | [PAPER] Starting paper trading loop
+2026-04-23 07:33:52,048 | auth           | INFO     | [Scheduler] Automated re-login in 4568s (08:50)
+2026-04-23 07:33:52,049 | auth           | INFO     | [Scheduler] Daily automated re-login scheduled at 08:50
+2026-04-23 07:34:02,560 | auth           | ERROR    | [WS-Guard] Re-login failed: [AutoLogin] OAuth2 redirect not captured — login may have failed. Check UPSTOX_MOBILE / UPSTOX_PIN / UPSTOX_TOTP_SECRET and try again.
+2026-04-23 07:34:02,561 | auth           | WARNING  | [WS-Guard] No valid token for WebSocket — will retry after back-off
+2026-04-23 07:34:02,561 | dashboard      | WARNING  | [WS-OC] Not authenticated — retry in 10s
+2026-04-23 07:34:13,031 | dashboard      | WARNING  | [WS-OC] Auth error (HTTP/1.1 410 Gone) — clearing token for re-login
+2026-04-23 07:34:13,032 | auth           | INFO     | [TokenManager] Token cleared
+2026-04-23 07:34:13,032 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Thu, 23 Apr 2026 02:04:12 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: 401f01b4-9cab-4d4a-9513-038fcbd2dc40
+Vary: Origin
+Vary: Access-Control-Request-Method
+Vary: Access-Control-Request-Headers
+message: request failed
+r — reconnecting in 5s
+2026-04-23 07:34:18,034 | auth           | WARNING  | [WS-Guard] No valid token — attempting automated re-login before WS connect
+2026-04-23 07:34:18,035 | auth           | INFO     | [AutoLogin] Starting headless Selenium login -> https://api.upstox.com/v2/login/authorization/dialog?response_type=code&client_id=df32cd53-b7bb-4537-96e5-bda6ac322aba&redirect_uri=http://localhost:8080/callback
+2026-04-23 07:34:18,035 | WDM            | INFO     | ====== WebDriver manager ======
+2026-04-23 07:34:19,228 | auth           | WARNING  | [TokenManager] Token invalid — waiting for re-login (timeout=120s)
+2026-04-23 07:34:19,939 | WDM            | INFO     | Get LATEST chromedriver version for google-chrome
+2026-04-23 07:34:20,571 | WDM            | INFO     | Get LATEST chromedriver version for google-chrome
+2026-04-23 07:34:21,177 | WDM            | INFO     | Driver [C:\Users\bhadr\.wdm\drivers\chromedriver\win64\147.0.7727.117\chromedriver-win32/chromedriver.exe] found in cache
+2026-04-23 07:34:22,082 | auth           | INFO     | [AutoLogin] Browser opened — navigating to Upstox login…
+2026-04-23 07:34:22,779 | auth           | INFO     | [AutoLogin] Step 1 — entering mobile number
+2026-04-23 07:34:23,113 | auth           | INFO     | [AutoLogin] Clicked Get OTP / Continue
+2026-04-23 07:34:23,114 | auth           | INFO     | [AutoLogin] Step 2 — waiting for TOTP input field
+2026-04-23 07:34:23,644 | auth           | INFO     | [AutoLogin] TOTP generated (window has 7s remaining)
+2026-04-23 07:34:23,971 | auth           | INFO     | [AutoLogin] TOTP submitted
+2026-04-23 07:34:23,971 | auth           | INFO     | [AutoLogin] Step 3 — entering PIN
+2026-04-23 07:34:24,759 | auth           | INFO     | [AutoLogin] PIN submitted — waiting for OAuth2 redirect…
+2026-04-23 07:34:26,253 | auth           | INFO     | [TokenManager] OK Token stored. Expires 23:45:00
+2026-04-23 07:34:26,255 | auth           | INFO     | Upstox OAuth2 login OK. Token expires ~23:45
+2026-04-23 07:36:12,162 | auth           | ERROR    | [WS-Guard] Re-login failed: [AutoLogin] OAuth2 redirect not captured — login may have failed. Check UPSTOX_MOBILE / UPSTOX_PIN / UPSTOX_TOTP_SECRET and try again.
+2026-04-23 07:36:12,164 | auth           | WARNING  | [WS-Guard] No valid token for WebSocket — will retry after back-off
+2026-04-23 07:36:12,164 | dashboard      | WARNING  | [WS-OC] Not authenticated — retry in 10s
+2026-04-23 07:36:22,485 | dashboard      | WARNING  | [WS-OC] Auth error (HTTP/1.1 410 Gone) — clearing token for re-login
+2026-04-23 07:36:22,486 | auth           | INFO     | [TokenManager] Token cleared
+2026-04-23 07:36:22,487 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Thu, 23 Apr 2026 02:06:22 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: f382ed8f-200b-48b8-a75a-601394f6f311
+Vary: Origin
+Vary: Access-Control-Request-Method
+Vary: Access-Control-Request-Headers
+message: request failed
+r — reconnecting in 5s
+2026-04-23 07:36:27,488 | auth           | WARNING  | [WS-Guard] No valid token — attempting automated re-login before WS connect
+2026-04-23 07:36:27,489 | auth           | INFO     | [AutoLogin] Starting headless Selenium login -> https://api.upstox.com/v2/login/authorization/dialog?response_type=code&client_id=df32cd53-b7bb-4537-96e5-bda6ac322aba&redirect_uri=http://localhost:8080/callback
+2026-04-23 07:36:27,489 | WDM            | INFO     | ====== WebDriver manager ======
+2026-04-23 07:36:29,301 | WDM            | INFO     | Get LATEST chromedriver version for google-chrome
+2026-04-23 07:36:30,108 | WDM            | INFO     | Get LATEST chromedriver version for google-chrome
+2026-04-23 07:36:30,753 | WDM            | INFO     | Driver [C:\Users\bhadr\.wdm\drivers\chromedriver\win64\147.0.7727.117\chromedriver-win32/chromedriver.exe] found in cache
+2026-04-23 07:36:31,674 | auth           | INFO     | [AutoLogin] Browser opened — navigating to Upstox login…
+2026-04-23 07:36:32,798 | auth           | INFO     | [AutoLogin] Step 1 — entering mobile number
+2026-04-23 07:36:33,185 | auth           | INFO     | [AutoLogin] Clicked Get OTP / Continue
+2026-04-23 07:36:33,186 | auth           | INFO     | [AutoLogin] Step 2 — waiting for TOTP input field
+2026-04-23 07:36:33,716 | auth           | INFO     | [AutoLogin] TOTP generated (window has 27s remaining)
+2026-04-23 07:36:33,982 | auth           | INFO     | [AutoLogin] TOTP submitted
+2026-04-23 07:36:33,983 | auth           | INFO     | [AutoLogin] Step 3 — entering PIN
+2026-04-23 07:36:34,773 | auth           | INFO     | [AutoLogin] PIN submitted — waiting for OAuth2 redirect…
+2026-04-23 07:36:35,094 | auth           | WARNING  | [TokenManager] Token invalid — waiting for re-login (timeout=120s)
+2026-04-23 07:36:39,695 | auth           | INFO     | [TokenManager] OK Token stored. Expires 23:45:00
+2026-04-23 07:36:39,695 | auth           | INFO     | Upstox OAuth2 login OK. Token expires ~23:45
+2026-04-23 07:38:22,133 | auth           | ERROR    | [WS-Guard] Re-login failed: [AutoLogin] OAuth2 redirect not captured — login may have failed. Check UPSTOX_MOBILE / UPSTOX_PIN / UPSTOX_TOTP_SECRET and try again.
+2026-04-23 07:38:22,133 | auth           | WARNING  | [WS-Guard] No valid token for WebSocket — will retry after back-off
+2026-04-23 07:38:22,134 | dashboard      | WARNING  | [WS-OC] Not authenticated — retry in 10s
+2026-04-23 07:38:32,501 | dashboard      | WARNING  | [WS-OC] Auth error (HTTP/1.1 410 Gone) — clearing token for re-login
+2026-04-23 07:38:32,502 | auth           | INFO     | [TokenManager] Token cleared
+2026-04-23 07:38:32,503 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Thu, 23 Apr 2026 02:08:32 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: d2cdddae-f9a2-4109-8b1d-52e558c09c49
+Vary: Origin
+Vary: Access-Control-Request-Method
+Vary: Access-Control-Request-Headers
+message: request failed
+r — reconnecting in 5s
+2026-04-23 07:38:37,505 | auth           | WARNING  | [WS-Guard] No valid token — attempting automated re-login before WS connect
+2026-04-23 07:38:37,505 | auth           | INFO     | [AutoLogin] Starting headless Selenium login -> https://api.upstox.com/v2/login/authorization/dialog?response_type=code&client_id=df32cd53-b7bb-4537-96e5-bda6ac322aba&redirect_uri=http://localhost:8080/callback
+2026-04-23 07:38:37,506 | WDM            | INFO     | ====== WebDriver manager ======
+2026-04-23 07:38:39,366 | WDM            | INFO     | Get LATEST chromedriver version for google-chrome
+2026-04-23 07:38:40,142 | WDM            | INFO     | Get LATEST chromedriver version for google-chrome
+2026-04-23 07:38:40,684 | WDM            | INFO     | Driver [C:\Users\bhadr\.wdm\drivers\chromedriver\win64\147.0.7727.117\chromedriver-win32/chromedriver.exe] found in cache
+2026-04-23 07:38:41,434 | auth           | INFO     | [AutoLogin] Browser opened — navigating to Upstox login…
+2026-04-23 07:38:41,966 | auth           | INFO     | [AutoLogin] Step 1 — entering mobile number
+2026-04-23 07:38:42,220 | auth           | INFO     | [AutoLogin] Clicked Get OTP / Continue
+2026-04-23 07:38:42,220 | auth           | INFO     | [AutoLogin] Step 2 — waiting for TOTP input field
+2026-04-23 07:38:42,746 | auth           | INFO     | [AutoLogin] TOTP generated (window has 18s remaining)
+2026-04-23 07:38:42,936 | auth           | INFO     | [AutoLogin] TOTP submitted
+2026-04-23 07:38:42,936 | auth           | INFO     | [AutoLogin] Step 3 — entering PIN
+2026-04-23 07:38:43,739 | auth           | INFO     | [AutoLogin] PIN submitted — waiting for OAuth2 redirect…
+2026-04-23 07:38:45,350 | auth           | INFO     | [TokenManager] OK Token stored. Expires 23:45:00
+2026-04-23 07:38:45,351 | auth           | INFO     | Upstox OAuth2 login OK. Token expires ~23:45
+2026-04-23 07:40:31,264 | auth           | ERROR    | [WS-Guard] Re-login failed: [AutoLogin] OAuth2 redirect not captured — login may have failed. Check UPSTOX_MOBILE / UPSTOX_PIN / UPSTOX_TOTP_SECRET and try again.
+2026-04-23 07:40:31,265 | auth           | WARNING  | [WS-Guard] No valid token for WebSocket — will retry after back-off
+2026-04-23 07:40:31,265 | dashboard      | WARNING  | [WS-OC] Not authenticated — retry in 10s
+2026-04-23 07:40:41,659 | dashboard      | WARNING  | [WS-OC] Auth error (HTTP/1.1 410 Gone) — clearing token for re-login
+2026-04-23 07:40:41,660 | auth           | INFO     | [TokenManager] Token cleared
+2026-04-23 07:40:41,661 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Thu, 23 Apr 2026 02:10:41 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: 6f32ee25-96fb-4430-ab35-6cdd5c5c4868
+Vary: Origin
+Vary: Access-Control-Request-Method
+Vary: Access-Control-Request-Headers
+message: request failed
+r — reconnecting in 5s
+2026-04-23 07:40:46,663 | auth           | WARNING  | [WS-Guard] No valid token — attempting automated re-login before WS connect
+2026-04-23 07:40:46,663 | auth           | INFO     | [AutoLogin] Starting headless Selenium login -> https://api.upstox.com/v2/login/authorization/dialog?response_type=code&client_id=df32cd53-b7bb-4537-96e5-bda6ac322aba&redirect_uri=http://localhost:8080/callback
+2026-04-23 07:40:46,664 | WDM            | INFO     | ====== WebDriver manager ======
+2026-04-23 07:40:48,344 | WDM            | INFO     | Get LATEST chromedriver version for google-chrome
+2026-04-23 07:40:49,064 | WDM            | INFO     | Get LATEST chromedriver version for google-chrome
+2026-04-23 07:40:49,225 | auth           | WARNING  | [TokenManager] Token invalid — waiting for re-login (timeout=120s)
+2026-04-23 07:40:49,736 | WDM            | INFO     | Driver [C:\Users\bhadr\.wdm\drivers\chromedriver\win64\147.0.7727.117\chromedriver-win32/chromedriver.exe] found in cache
+2026-04-23 07:40:50,634 | auth           | INFO     | [AutoLogin] Browser opened — navigating to Upstox login…
+2026-04-23 07:40:51,430 | auth           | INFO     | [AutoLogin] Step 1 — entering mobile number
+2026-04-23 07:40:51,753 | auth           | INFO     | [AutoLogin] Clicked Get OTP / Continue
+2026-04-23 07:40:51,753 | auth           | INFO     | [AutoLogin] Step 2 — waiting for TOTP input field
+2026-04-23 07:40:52,288 | auth           | INFO     | [AutoLogin] TOTP generated (window has 8s remaining)
+2026-04-23 07:40:52,554 | auth           | INFO     | [AutoLogin] TOTP submitted
+2026-04-23 07:40:52,555 | auth           | INFO     | [AutoLogin] Step 3 — entering PIN
+2026-04-23 07:40:53,319 | auth           | INFO     | [AutoLogin] PIN submitted — waiting for OAuth2 redirect…
+2026-04-23 07:40:54,826 | auth           | INFO     | [TokenManager] OK Token stored. Expires 23:45:00
+2026-04-23 07:40:54,827 | auth           | INFO     | Upstox OAuth2 login OK. Token expires ~23:45
+2026-04-23 23:14:39,500 | main           | INFO     | ==============================================================
+2026-04-23 23:14:39,502 | main           | INFO     |          NIFTY EMA ALGO — Upstox  v2.0                        
+2026-04-23 23:14:39,502 | main           | INFO     | ==============================================================
+2026-04-23 23:14:39,517 | main           | INFO     | -----------------------------------------------------------------
+2026-04-23 23:14:39,518 | main           | INFO     |   MODE: DASHBOARD SERVER  (port 8080)
+2026-04-23 23:14:39,519 | main           | INFO     | -----------------------------------------------------------------
+2026-04-23 23:14:39,730 | orderbook      | INFO     | Order book DB initialised at D:\software\ALGO_SETUP\data\trades.db
+2026-04-23 23:14:43,894 | auth           | INFO     | [TokenManager] Token cleared
+2026-04-23 23:14:43,894 | dashboard      | WARNING  | [auth_status] Token rejected by Upstox (401) — cleared
+2026-04-23 23:14:44,215 | auth           | WARNING  | [TokenManager] Token invalid — waiting for re-login (timeout=120s)
+2026-04-23 23:15:27,041 | auth           | INFO     | [TokenManager] OK Token stored. Expires 23:45:00
+2026-04-23 23:15:27,042 | auth           | INFO     | Upstox OAuth2 login OK. Token expires ~23:45
+2026-04-23 23:16:04,180 | dashboard      | INFO     | NIFTY expiries — this-month weeklies: [] | nearest monthly: 2026-04-28
+2026-04-23 23:16:04,181 | dashboard      | INFO     | NIFTY expiries fetched from API: ['2026-04-28']
+2026-04-23 23:16:04,751 | dashboard      | INFO     | [WS-OC] WebSocket option chain thread started
+2026-04-23 23:16:04,752 | dashboard      | INFO     | [WS-OC] Thread started for expiry=2026-04-28
+2026-04-23 23:16:06,010 | dashboard      | WARNING  | [WS-OC] Auth error (HTTP/1.1 410 Gone) — clearing token for re-login
+2026-04-23 23:16:06,011 | auth           | INFO     | [TokenManager] Token cleared
+2026-04-23 23:16:06,012 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Thu, 23 Apr 2026 17:46:05 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: 56f84516-6dcf-4a09-b972-166a912fe867
+Vary: Origin
+Vary: Access-Control-Request-Method
+Vary: Access-Control-Request-Headers
+message: request failed
+r — reconnecting in 5s
+2026-04-23 23:16:11,014 | auth           | WARNING  | [WS-Guard] No valid token — attempting automated re-login before WS connect
+2026-04-23 23:16:11,816 | auth           | INFO     | [Auth] Callback server listening on port 8080
+2026-04-23 23:16:11,816 | auth           | INFO     | [AutoLogin] Starting headless Selenium login -> https://api.upstox.com/v2/login/authorization/dialog?response_type=code&client_id=df32cd53-b7bb-4537-96e5-bda6ac322aba&redirect_uri=http://localhost:8080/callback
+2026-04-23 23:16:12,200 | WDM            | INFO     | ====== WebDriver manager ======
+2026-04-23 23:16:14,698 | WDM            | INFO     | Get LATEST chromedriver version for google-chrome
+2026-04-23 23:16:15,544 | WDM            | INFO     | Get LATEST chromedriver version for google-chrome
+2026-04-23 23:16:15,856 | auth           | WARNING  | [TokenManager] Token invalid — waiting for re-login (timeout=120s)
+2026-04-23 23:16:16,140 | WDM            | INFO     | Driver [C:\Users\bhadr\.wdm\drivers\chromedriver\win64\147.0.7727.117\chromedriver-win32/chromedriver.exe] found in cache
+2026-04-23 23:16:18,978 | auth           | INFO     | [AutoLogin] Browser opened — navigating to Upstox login…
+2026-04-23 23:16:19,817 | auth           | INFO     | [AutoLogin] Step 1 — entering mobile number
+2026-04-23 23:16:20,293 | auth           | INFO     | [AutoLogin] Clicked Get OTP / Continue
+2026-04-23 23:16:20,293 | auth           | INFO     | [AutoLogin] Step 2 — waiting for TOTP input field
+2026-04-23 23:16:20,826 | auth           | INFO     | [AutoLogin] TOTP generated (window has 10s remaining)
+2026-04-23 23:16:21,112 | auth           | INFO     | [AutoLogin] TOTP submitted
+2026-04-23 23:16:21,112 | auth           | INFO     | [AutoLogin] Step 3 — entering PIN
+2026-04-23 23:16:21,704 | auth           | WARNING  | [TokenManager] Token invalid — waiting for re-login (timeout=120s)
+2026-04-23 23:16:21,887 | auth           | INFO     | [AutoLogin] PIN submitted — waiting for OAuth2 redirect…
+2026-04-23 23:16:23,322 | auth           | INFO     | [TokenManager] OK Token stored. Expires 23:45:00
+2026-04-23 23:16:23,322 | auth           | INFO     | Upstox OAuth2 login OK. Token expires ~23:45
+2026-04-23 23:18:09,881 | auth           | ERROR    | [WS-Guard] Re-login failed: [AutoLogin] OAuth2 redirect not captured — login may have failed. Check UPSTOX_MOBILE / UPSTOX_PIN / UPSTOX_TOTP_SECRET and try again.
+2026-04-23 23:18:09,882 | auth           | WARNING  | [WS-Guard] No valid token for WebSocket — will retry after back-off
+2026-04-23 23:18:09,883 | dashboard      | WARNING  | [WS-OC] Not authenticated — retry in 10s
+2026-04-23 23:18:20,550 | dashboard      | WARNING  | [WS-OC] Auth error (HTTP/1.1 410 Gone) — clearing token for re-login
+2026-04-23 23:18:20,551 | auth           | INFO     | [TokenManager] Token cleared
+2026-04-23 23:18:20,552 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Thu, 23 Apr 2026 17:48:20 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: edd0e583-e2a3-4e56-a30a-e74ab6cd8175
+Vary: Origin
+Vary: Access-Control-Request-Method
+Vary: Access-Control-Request-Headers
+message: request failed
+r — reconnecting in 5s
+2026-04-23 23:18:25,554 | auth           | WARNING  | [WS-Guard] No valid token — attempting automated re-login before WS connect
+2026-04-23 23:18:25,555 | auth           | INFO     | [AutoLogin] Starting headless Selenium login -> https://api.upstox.com/v2/login/authorization/dialog?response_type=code&client_id=df32cd53-b7bb-4537-96e5-bda6ac322aba&redirect_uri=http://localhost:8080/callback
+2026-04-23 23:18:25,555 | WDM            | INFO     | ====== WebDriver manager ======
+2026-04-23 23:18:27,331 | WDM            | INFO     | Get LATEST chromedriver version for google-chrome
+2026-04-23 23:18:27,953 | WDM            | INFO     | Get LATEST chromedriver version for google-chrome
+2026-04-23 23:18:28,633 | WDM            | INFO     | Driver [C:\Users\bhadr\.wdm\drivers\chromedriver\win64\147.0.7727.117\chromedriver-win32/chromedriver.exe] found in cache
+2026-04-23 23:18:29,946 | auth           | INFO     | [AutoLogin] Browser opened — navigating to Upstox login…
+2026-04-23 23:18:31,005 | auth           | WARNING  | [TokenManager] Token invalid — waiting for re-login (timeout=120s)
+2026-04-23 23:18:31,284 | auth           | INFO     | [AutoLogin] Step 1 — entering mobile number
+2026-04-23 23:18:31,594 | auth           | INFO     | [AutoLogin] Clicked Get OTP / Continue
+2026-04-23 23:18:31,594 | auth           | INFO     | [AutoLogin] Step 2 — waiting for TOTP input field
+2026-04-23 23:18:32,140 | auth           | INFO     | [AutoLogin] TOTP generated (window has 28s remaining)
+2026-04-23 23:18:32,428 | auth           | INFO     | [AutoLogin] TOTP submitted
+2026-04-23 23:18:32,429 | auth           | INFO     | [AutoLogin] Step 3 — entering PIN
+2026-04-23 23:18:33,234 | auth           | INFO     | [AutoLogin] PIN submitted — waiting for OAuth2 redirect…
+2026-04-23 23:18:34,802 | auth           | INFO     | [TokenManager] OK Token stored. Expires 23:45:00
+2026-04-23 23:18:34,803 | auth           | INFO     | Upstox OAuth2 login OK. Token expires ~23:45
+2026-04-23 23:18:54,228 | numexpr.utils  | INFO     | NumExpr defaulting to 12 threads.
+2026-04-23 23:18:57,020 | paper          | INFO     | Auto-detected monthly expiry from Upstox API: 28APR2026
+2026-04-23 23:18:57,026 | paper          | INFO     | [PAPER] DB initialised at D:\software\ALGO_SETUP\data\paper_trades.db
+2026-04-23 23:18:57,155 | paper          | INFO     | [PAPER] Expiry: 28APR2026
+2026-04-23 23:18:57,156 | paper          | INFO     | [PAPER] Starting paper trading loop
+2026-04-23 23:18:57,157 | auth           | INFO     | [Scheduler] Automated re-login in 34263s (08:50)
+2026-04-23 23:18:57,157 | auth           | INFO     | [Scheduler] Daily automated re-login scheduled at 08:50
+2026-04-23 23:20:21,291 | auth           | ERROR    | [WS-Guard] Re-login failed: [AutoLogin] OAuth2 redirect not captured — login may have failed. Check UPSTOX_MOBILE / UPSTOX_PIN / UPSTOX_TOTP_SECRET and try again.
+2026-04-23 23:20:21,292 | auth           | WARNING  | [WS-Guard] No valid token for WebSocket — will retry after back-off
+2026-04-23 23:20:21,292 | dashboard      | WARNING  | [WS-OC] Not authenticated — retry in 10s
+2026-04-23 23:20:32,122 | dashboard      | WARNING  | [WS-OC] Auth error (HTTP/1.1 410 Gone) — clearing token for re-login
+2026-04-23 23:20:32,124 | auth           | INFO     | [TokenManager] Token cleared
+2026-04-23 23:20:32,124 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Thu, 23 Apr 2026 17:50:31 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: ef994ed2-cb2b-4409-9932-d80a042e9c66
+Vary: Origin
+Vary: Access-Control-Request-Method
+Vary: Access-Control-Request-Headers
+message: request failed
+r — reconnecting in 5s
+2026-04-23 23:20:37,126 | auth           | WARNING  | [WS-Guard] No valid token — attempting automated re-login before WS connect
+2026-04-23 23:20:37,126 | auth           | INFO     | [AutoLogin] Starting headless Selenium login -> https://api.upstox.com/v2/login/authorization/dialog?response_type=code&client_id=df32cd53-b7bb-4537-96e5-bda6ac322aba&redirect_uri=http://localhost:8080/callback
+2026-04-23 23:20:37,127 | WDM            | INFO     | ====== WebDriver manager ======
+2026-04-23 23:20:39,022 | WDM            | INFO     | Get LATEST chromedriver version for google-chrome
+2026-04-23 23:20:39,709 | WDM            | INFO     | Get LATEST chromedriver version for google-chrome
+2026-04-23 23:20:40,480 | WDM            | INFO     | Driver [C:\Users\bhadr\.wdm\drivers\chromedriver\win64\147.0.7727.117\chromedriver-win32/chromedriver.exe] found in cache
+2026-04-23 23:20:41,847 | auth           | INFO     | [AutoLogin] Browser opened — navigating to Upstox login…
+2026-04-23 23:20:42,849 | auth           | INFO     | [AutoLogin] Step 1 — entering mobile number
+2026-04-23 23:20:43,159 | auth           | INFO     | [AutoLogin] Clicked Get OTP / Continue
+2026-04-23 23:20:43,160 | auth           | INFO     | [AutoLogin] Step 2 — waiting for TOTP input field
+2026-04-23 23:20:43,693 | auth           | INFO     | [AutoLogin] TOTP generated (window has 17s remaining)
+2026-04-23 23:20:43,979 | auth           | INFO     | [AutoLogin] TOTP submitted
+2026-04-23 23:20:43,979 | auth           | INFO     | [AutoLogin] Step 3 — entering PIN
+2026-04-23 23:20:44,803 | auth           | INFO     | [AutoLogin] PIN submitted — waiting for OAuth2 redirect…
+2026-04-23 23:20:45,999 | auth           | WARNING  | [TokenManager] Token invalid — waiting for re-login (timeout=120s)
+2026-04-23 23:20:46,406 | auth           | INFO     | [TokenManager] OK Token stored. Expires 23:45:00
+2026-04-23 23:20:46,407 | auth           | INFO     | Upstox OAuth2 login OK. Token expires ~23:45

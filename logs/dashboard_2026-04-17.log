@@ -1,0 +1,2147 @@
+2026-04-17 19:18:16,955 | main           | INFO     | ==============================================================
+2026-04-17 19:18:16,956 | main           | INFO     |          NIFTY EMA ALGO — Upstox  v2.0                        
+2026-04-17 19:18:16,957 | main           | INFO     | ==============================================================
+2026-04-17 19:18:16,968 | main           | INFO     | -----------------------------------------------------------------
+2026-04-17 19:18:16,969 | main           | INFO     |   MODE: DASHBOARD SERVER  (port 8080)
+2026-04-17 19:18:16,969 | main           | INFO     | -----------------------------------------------------------------
+2026-04-17 19:18:18,059 | orderbook      | INFO     | Order book DB initialised at D:\software\ALGO_SETUP\data\trades.db
+2026-04-17 19:18:19,930 | auth           | WARNING  | [TokenManager] Token invalid — waiting for re-login (timeout=120s)
+2026-04-17 19:18:51,287 | auth           | INFO     | Upstox OAuth2 login OK. Token expires ~23:45
+2026-04-17 19:18:57,969 | dashboard      | INFO     | NIFTY expiries — this-month weeklies: ['2026-04-21'] | nearest monthly: 2026-04-28
+2026-04-17 19:18:57,970 | dashboard      | INFO     | NIFTY expiries fetched from API: ['2026-04-21', '2026-04-28']
+2026-04-17 19:18:58,543 | dashboard      | INFO     | [WS-OC] WebSocket option chain thread started
+2026-04-17 19:18:58,543 | dashboard      | INFO     | [WS-OC] Thread started for expiry=2026-04-21
+2026-04-17 19:18:59,505 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Fri, 17 Apr 2026 13:48:57 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: 2ed77c56-ad8a-4362-a42a-81292aa4653b
+Vary: Origin
+V — reconnecting in 2s
+2026-04-17 19:18:59,697 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 19:18:59,699 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 19:19:02,300 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Fri, 17 Apr 2026 13:49:00 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: 0fdb4d4e-6019-431d-9b2c-5f5d37406f81
+Vary: Origin
+V — reconnecting in 4s
+2026-04-17 19:19:07,124 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Fri, 17 Apr 2026 13:49:05 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: 81808147-832f-4d97-ab34-d8972bf5f543
+Vary: Origin
+V — reconnecting in 8s
+2026-04-17 19:19:15,967 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Fri, 17 Apr 2026 13:49:13 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: 6cc17dfc-0c86-4214-b694-9e3568f007c8
+Vary: Origin
+V — reconnecting in 16s
+2026-04-17 19:19:32,610 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Fri, 17 Apr 2026 13:49:30 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: f4f3ea1a-1b68-4ab2-8791-2a396eb21574
+Vary: Origin
+V — reconnecting in 32s
+2026-04-17 19:19:38,074 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 19:19:38,077 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 19:19:48,368 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 19:19:48,370 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 19:19:58,794 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 19:19:58,797 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 19:20:05,213 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Fri, 17 Apr 2026 13:50:03 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: 87e64e5b-55bc-4d10-a678-c3f5ed40c047
+Vary: Origin
+V — reconnecting in 60s
+2026-04-17 19:20:09,058 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 19:20:09,060 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 19:20:20,106 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 19:20:20,108 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 19:20:30,696 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 19:20:30,697 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 19:20:41,995 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 19:20:41,997 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 19:20:52,722 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 19:20:52,724 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 19:21:03,732 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 19:21:03,734 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 19:21:05,863 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Fri, 17 Apr 2026 13:51:03 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: 50769dc0-aa15-40c3-a430-02e03e0c61b4
+Vary: Origin
+V — reconnecting in 60s
+2026-04-17 19:21:15,040 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 19:21:15,042 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 19:21:26,040 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 19:21:26,043 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 19:21:36,803 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 19:21:36,805 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 19:21:48,172 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 19:21:48,174 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 19:21:59,200 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 19:21:59,204 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 19:22:06,653 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Fri, 17 Apr 2026 13:52:04 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: a5397fc1-792a-46b8-9eb4-84e6e5f24b0a
+Vary: Origin
+V — reconnecting in 60s
+2026-04-17 19:22:09,938 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 19:22:09,941 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 19:22:21,674 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 19:22:21,676 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 19:22:32,925 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 19:22:32,927 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 19:22:43,124 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 19:22:43,126 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 19:22:53,874 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 19:22:53,878 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 19:23:05,179 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 19:23:05,182 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 19:23:07,342 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Fri, 17 Apr 2026 13:53:05 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: 19167785-5284-447c-90b4-7a19d967a0d9
+Vary: Origin
+V — reconnecting in 60s
+2026-04-17 19:23:15,840 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 19:23:15,843 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 19:23:27,210 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 19:23:27,213 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 19:23:37,833 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 19:23:37,834 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 19:23:49,203 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 19:23:49,206 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 19:24:00,178 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 19:24:00,181 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 19:24:08,066 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Fri, 17 Apr 2026 13:54:05 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: afc8f026-6995-452b-9fb5-d0b143473af7
+Vary: Origin
+V — reconnecting in 60s
+2026-04-17 19:24:10,961 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 19:24:10,963 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 19:24:22,350 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 19:24:22,353 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 19:24:32,826 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 19:24:32,830 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 19:24:44,340 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 19:24:44,342 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 19:24:55,078 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 19:24:55,080 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 19:25:06,302 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 19:25:06,304 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 19:25:09,032 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Fri, 17 Apr 2026 13:55:06 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: ad6abca9-af00-4986-a048-0f607061805e
+Vary: Origin
+V — reconnecting in 60s
+2026-04-17 19:25:16,940 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 19:25:16,943 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 19:25:28,506 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 19:25:28,509 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 19:25:38,998 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 19:25:39,000 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 19:25:50,171 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 19:25:50,174 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 19:26:00,983 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 19:26:00,986 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 19:26:09,700 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Fri, 17 Apr 2026 13:56:07 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: b4317eb0-4026-401d-a696-ce966988fdee
+Vary: Origin
+V — reconnecting in 60s
+2026-04-17 19:26:12,305 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 19:26:12,309 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 19:26:22,918 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 19:26:22,920 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 19:26:34,170 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 19:26:34,173 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 19:26:45,045 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 19:26:45,048 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 19:26:57,377 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 19:26:57,379 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 19:27:06,883 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 19:27:06,886 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 19:27:10,403 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Fri, 17 Apr 2026 13:57:08 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: 7e6a46f5-d175-48cf-9183-79150f155199
+Vary: Origin
+V — reconnecting in 60s
+2026-04-17 19:27:18,138 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 19:27:18,141 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 19:27:29,088 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 19:27:29,090 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 19:27:40,229 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 19:27:40,231 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 19:27:50,840 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 19:27:50,843 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 19:28:02,534 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 19:28:02,538 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 19:28:11,184 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Fri, 17 Apr 2026 13:58:09 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: 9f965979-6edb-4b89-9956-d54222a29506
+Vary: Origin
+V — reconnecting in 60s
+2026-04-17 19:28:12,887 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 19:28:12,890 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 19:28:24,173 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 19:28:24,176 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 19:28:35,255 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 19:28:35,258 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 19:28:45,977 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 19:28:45,979 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 19:28:56,894 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 19:28:56,898 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 19:29:08,328 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 19:29:08,331 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 19:29:12,113 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Fri, 17 Apr 2026 13:59:09 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: 8e5bc6f5-9e09-4a33-bdcb-ea251f036fdb
+Vary: Origin
+V — reconnecting in 60s
+2026-04-17 19:29:19,064 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 19:29:19,066 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 19:29:30,242 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 19:29:30,244 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 19:29:40,966 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 19:29:40,968 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 19:29:52,318 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 19:29:52,321 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 19:30:02,857 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 19:30:02,860 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 19:30:12,894 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Fri, 17 Apr 2026 14:00:10 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: 42bc9231-ff57-44bd-b938-ed701926fc39
+Vary: Origin
+V — reconnecting in 60s
+2026-04-17 19:30:14,206 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 19:30:14,209 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 19:30:25,362 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 19:30:25,365 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 19:30:36,126 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 19:30:36,129 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 19:30:47,566 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 19:30:47,568 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 19:30:57,991 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 19:30:57,994 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 19:31:09,563 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 19:31:09,566 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 19:31:13,846 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Fri, 17 Apr 2026 14:01:11 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: 70a85147-d77e-498a-beaa-b69149ca5fb2
+Vary: Origin
+V — reconnecting in 60s
+2026-04-17 19:31:19,962 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 19:31:19,966 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 19:31:31,332 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 19:31:31,334 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 19:31:42,106 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 19:31:42,109 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 19:31:53,254 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 19:31:53,256 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 19:32:03,856 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 19:32:03,860 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 19:32:14,618 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Fri, 17 Apr 2026 14:02:12 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: bc1b95e2-ac97-4b39-a182-ddcf7c197298
+Vary: Origin
+V — reconnecting in 60s
+2026-04-17 19:32:15,210 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 19:32:15,213 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 19:32:26,206 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 19:32:26,209 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 19:32:37,286 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 19:32:37,290 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 19:32:48,011 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 19:32:48,014 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 19:33:01,769 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 19:33:01,772 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 19:33:09,898 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 19:33:09,900 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 19:33:15,595 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Fri, 17 Apr 2026 14:03:13 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: f00cc5a8-a286-4284-83be-8e80e9a5b717
+Vary: Origin
+V — reconnecting in 60s
+2026-04-17 19:33:21,206 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 19:33:21,209 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 19:33:31,965 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 19:33:31,968 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 19:33:43,201 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 19:33:43,204 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 19:33:54,227 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 19:33:54,230 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 19:34:05,065 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 19:34:05,068 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 19:34:16,364 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 19:34:16,366 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 19:34:16,403 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Fri, 17 Apr 2026 14:04:14 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: ff7941e2-615e-4845-abae-5228b8974f78
+Vary: Origin
+V — reconnecting in 60s
+2026-04-17 19:34:26,893 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 19:34:26,897 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 19:34:38,227 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 19:34:38,231 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 19:34:48,864 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 19:34:48,867 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 19:35:00,248 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 19:35:00,251 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 19:35:14,969 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 19:35:14,973 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 19:35:17,166 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Fri, 17 Apr 2026 14:05:15 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: e017cdb4-ae69-41df-b9b0-737ab46efd51
+Vary: Origin
+V — reconnecting in 60s
+2026-04-17 19:35:22,231 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 19:35:22,234 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 19:35:33,554 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 19:35:33,556 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 19:35:44,321 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 19:35:44,323 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 19:35:54,882 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 19:35:54,885 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 19:36:06,391 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 19:36:06,393 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 19:36:16,892 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 19:36:16,894 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 19:36:18,334 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Fri, 17 Apr 2026 14:06:16 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: 660bf417-8a6b-4148-9dbd-9eaa9d2c5659
+Vary: Origin
+V — reconnecting in 60s
+2026-04-17 19:36:28,229 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 19:36:28,231 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 19:36:38,880 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 19:36:38,882 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 19:36:50,155 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 19:36:50,157 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 19:37:00,858 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 19:37:00,861 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 19:37:12,310 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 19:37:12,313 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 19:37:19,286 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Fri, 17 Apr 2026 14:07:16 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: 1ea957b5-a00f-48b8-8819-5844f61b79a3
+Vary: Origin
+V — reconnecting in 60s
+2026-04-17 19:37:22,929 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 19:37:22,931 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 19:37:34,254 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 19:37:34,257 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 19:37:44,889 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 19:37:44,891 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 19:37:56,236 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 19:37:56,239 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 19:38:06,932 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 19:38:06,935 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 19:38:18,236 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 19:38:18,240 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 19:38:20,281 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Fri, 17 Apr 2026 14:08:17 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: e29b70e3-f95f-489d-9c51-f6c5ee8a7de9
+Vary: Origin
+V — reconnecting in 60s
+2026-04-17 19:38:29,056 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 19:38:29,058 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 19:38:40,280 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 19:38:40,283 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 19:38:50,868 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 19:38:50,872 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 19:39:02,084 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 19:39:02,088 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 19:39:13,334 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 19:39:13,338 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 19:39:20,974 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Fri, 17 Apr 2026 14:09:18 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: f5c6a345-58ed-4320-b246-83c7e6097d53
+Vary: Origin
+V — reconnecting in 60s
+2026-04-17 19:39:24,236 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 19:39:24,240 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 19:39:35,007 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 19:39:35,010 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 19:39:46,225 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 19:39:46,228 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 19:39:57,188 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 19:39:57,197 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 19:40:08,258 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 19:40:08,261 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 19:40:19,319 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 19:40:19,324 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 19:40:21,846 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Fri, 17 Apr 2026 14:10:19 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: 1483a49f-b804-44cb-9cf5-8d9bbd9ca352
+Vary: Origin
+V — reconnecting in 60s
+2026-04-17 19:40:30,278 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 19:40:30,281 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 19:40:40,852 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 19:40:40,855 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 19:40:52,181 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 19:40:52,183 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 19:41:03,083 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 19:41:03,085 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 19:41:14,214 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 19:41:14,218 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 19:41:23,096 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Fri, 17 Apr 2026 14:11:20 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: a81ecc92-d12c-473d-acdd-875ae2587b9b
+Vary: Origin
+V — reconnecting in 60s
+2026-04-17 19:41:25,244 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 19:41:25,248 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 19:41:35,980 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 19:41:35,983 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 19:41:47,223 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 19:41:47,225 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 19:41:57,957 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 19:41:57,959 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 19:42:09,298 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 19:42:09,300 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 19:42:19,907 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 19:42:19,909 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 19:42:23,935 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Fri, 17 Apr 2026 14:12:21 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: df738436-50b7-40e7-9d66-224d0a50db8a
+Vary: Origin
+V — reconnecting in 60s
+2026-04-17 19:42:31,338 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 19:42:31,340 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 19:42:41,919 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 19:42:41,921 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 19:42:53,214 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 19:42:53,217 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 19:43:03,882 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 19:43:03,885 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 19:43:15,172 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 19:43:15,176 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 19:43:25,807 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Fri, 17 Apr 2026 14:13:23 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: b572a9f1-587b-4a74-ac04-1dc73d6ef65c
+Vary: Origin
+V — reconnecting in 60s
+2026-04-17 19:43:26,342 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 19:43:26,345 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 19:43:37,423 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 19:43:37,426 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 19:43:48,091 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 19:43:48,095 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 19:43:58,979 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 19:43:58,982 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 19:44:10,225 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 19:44:10,228 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 19:44:20,997 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 19:44:21,000 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 19:44:26,790 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Fri, 17 Apr 2026 14:14:24 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: 4cf7e852-2303-4ecd-94bf-dd6c8d0b3b02
+Vary: Origin
+V — reconnecting in 60s
+2026-04-17 19:44:40,074 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 19:44:40,077 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 19:44:43,602 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 19:44:43,605 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 19:44:54,657 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 19:44:54,660 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 19:45:09,725 | dashboard      | ERROR    | Chart candles error: ('Connection aborted.', ConnectionResetError(10054, 'An existing connection was forcibly closed by the remote host', None, 10054, None))
+Traceback (most recent call last):
+  File "C:\Users\bhadr\AppData\Roaming\Python\Python313\site-packages\urllib3\connectionpool.py", line 787, in urlopen
+    response = self._make_request(
+        conn,
+    ...<10 lines>...
+        **response_kw,
+    )
+  File "C:\Users\bhadr\AppData\Roaming\Python\Python313\site-packages\urllib3\connectionpool.py", line 488, in _make_request
+    raise new_e
+  File "C:\Users\bhadr\AppData\Roaming\Python\Python313\site-packages\urllib3\connectionpool.py", line 464, in _make_request
+    self._validate_conn(conn)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\bhadr\AppData\Roaming\Python\Python313\site-packages\urllib3\connectionpool.py", line 1093, in _validate_conn
+    conn.connect()
+    ~~~~~~~~~~~~^^
+  File "C:\Users\bhadr\AppData\Roaming\Python\Python313\site-packages\urllib3\connection.py", line 796, in connect
+    sock_and_verified = _ssl_wrap_socket_and_match_hostname(
+        sock=sock,
+    ...<14 lines>...
+        assert_fingerprint=self.assert_fingerprint,
+    )
+  File "C:\Users\bhadr\AppData\Roaming\Python\Python313\site-packages\urllib3\connection.py", line 975, in _ssl_wrap_socket_and_match_hostname
+    ssl_sock = ssl_wrap_socket(
+        sock=sock,
+    ...<8 lines>...
+        tls_in_tls=tls_in_tls,
+    )
+  File "C:\Users\bhadr\AppData\Roaming\Python\Python313\site-packages\urllib3\util\ssl_.py", line 483, in ssl_wrap_socket
+    ssl_sock = _ssl_wrap_socket_impl(sock, context, tls_in_tls, server_hostname)
+  File "C:\Users\bhadr\AppData\Roaming\Python\Python313\site-packages\urllib3\util\ssl_.py", line 527, in _ssl_wrap_socket_impl
+    return ssl_context.wrap_socket(sock, server_hostname=server_hostname)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\anaconda\Lib\ssl.py", line 455, in wrap_socket
+    return self.sslsocket_class._create(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        sock=sock,
+        ^^^^^^^^^^
+    ...<5 lines>...
+        session=session
+        ^^^^^^^^^^^^^^^
+    )
+    ^
+  File "D:\anaconda\Lib\ssl.py", line 1076, in _create
+    self.do_handshake()
+    ~~~~~~~~~~~~~~~~~^^
+  File "D:\anaconda\Lib\ssl.py", line 1372, in do_handshake
+    self._sslobj.do_handshake()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+ConnectionResetError: [WinError 10054] An existing connection was forcibly closed by the remote host
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\bhadr\AppData\Roaming\Python\Python313\site-packages\requests\adapters.py", line 644, in send
+    resp = conn.urlopen(
+        method=request.method,
+    ...<9 lines>...
+        chunked=chunked,
+    )
+  File "C:\Users\bhadr\AppData\Roaming\Python\Python313\site-packages\urllib3\connectionpool.py", line 841, in urlopen
+    retries = retries.increment(
+        method, url, error=new_e, _pool=self, _stacktrace=sys.exc_info()[2]
+    )
+  File "C:\Users\bhadr\AppData\Roaming\Python\Python313\site-packages\urllib3\util\retry.py", line 490, in increment
+    raise reraise(type(error), error, _stacktrace)
+          ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\bhadr\AppData\Roaming\Python\Python313\site-packages\urllib3\util\util.py", line 38, in reraise
+    raise value.with_traceback(tb)
+  File "C:\Users\bhadr\AppData\Roaming\Python\Python313\site-packages\urllib3\connectionpool.py", line 787, in urlopen
+    response = self._make_request(
+        conn,
+    ...<10 lines>...
+        **response_kw,
+    )
+  File "C:\Users\bhadr\AppData\Roaming\Python\Python313\site-packages\urllib3\connectionpool.py", line 488, in _make_request
+    raise new_e
+  File "C:\Users\bhadr\AppData\Roaming\Python\Python313\site-packages\urllib3\connectionpool.py", line 464, in _make_request
+    self._validate_conn(conn)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\bhadr\AppData\Roaming\Python\Python313\site-packages\urllib3\connectionpool.py", line 1093, in _validate_conn
+    conn.connect()
+    ~~~~~~~~~~~~^^
+  File "C:\Users\bhadr\AppData\Roaming\Python\Python313\site-packages\urllib3\connection.py", line 796, in connect
+    sock_and_verified = _ssl_wrap_socket_and_match_hostname(
+        sock=sock,
+    ...<14 lines>...
+        assert_fingerprint=self.assert_fingerprint,
+    )
+  File "C:\Users\bhadr\AppData\Roaming\Python\Python313\site-packages\urllib3\connection.py", line 975, in _ssl_wrap_socket_and_match_hostname
+    ssl_sock = ssl_wrap_socket(
+        sock=sock,
+    ...<8 lines>...
+        tls_in_tls=tls_in_tls,
+    )
+  File "C:\Users\bhadr\AppData\Roaming\Python\Python313\site-packages\urllib3\util\ssl_.py", line 483, in ssl_wrap_socket
+    ssl_sock = _ssl_wrap_socket_impl(sock, context, tls_in_tls, server_hostname)
+  File "C:\Users\bhadr\AppData\Roaming\Python\Python313\site-packages\urllib3\util\ssl_.py", line 527, in _ssl_wrap_socket_impl
+    return ssl_context.wrap_socket(sock, server_hostname=server_hostname)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\anaconda\Lib\ssl.py", line 455, in wrap_socket
+    return self.sslsocket_class._create(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        sock=sock,
+        ^^^^^^^^^^
+    ...<5 lines>...
+        session=session
+        ^^^^^^^^^^^^^^^
+    )
+    ^
+  File "D:\anaconda\Lib\ssl.py", line 1076, in _create
+    self.do_handshake()
+    ~~~~~~~~~~~~~~~~~^^
+  File "D:\anaconda\Lib\ssl.py", line 1372, in do_handshake
+    self._sslobj.do_handshake()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+urllib3.exceptions.ProtocolError: ('Connection aborted.', ConnectionResetError(10054, 'An existing connection was forcibly closed by the remote host', None, 10054, None))
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "D:\software\ALGO_SETUP\dashboard_server.py", line 1232, in api_chart_candles
+    resp = requests.get(url, headers=auth_headers(), timeout=15)
+  File "C:\Users\bhadr\AppData\Roaming\Python\Python313\site-packages\requests\api.py", line 73, in get
+    return request("get", url, params=params, **kwargs)
+  File "C:\Users\bhadr\AppData\Roaming\Python\Python313\site-packages\requests\api.py", line 59, in request
+    return session.request(method=method, url=url, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\bhadr\AppData\Roaming\Python\Python313\site-packages\requests\sessions.py", line 589, in request
+    resp = self.send(prep, **send_kwargs)
+  File "C:\Users\bhadr\AppData\Roaming\Python\Python313\site-packages\requests\sessions.py", line 703, in send
+    r = adapter.send(request, **kwargs)
+  File "C:\Users\bhadr\AppData\Roaming\Python\Python313\site-packages\requests\adapters.py", line 659, in send
+    raise ConnectionError(err, request=request)
+requests.exceptions.ConnectionError: ('Connection aborted.', ConnectionResetError(10054, 'An existing connection was forcibly closed by the remote host', None, 10054, None))
+2026-04-17 19:45:17,089 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 19:45:17,092 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 19:45:27,010 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 19:45:27,013 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 19:45:27,760 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Fri, 17 Apr 2026 14:15:25 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: c2574550-1dc4-491b-96ce-34777de3a48f
+Vary: Origin
+V — reconnecting in 60s
+2026-04-17 19:45:38,284 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 19:45:38,288 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 19:45:48,951 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 19:45:48,953 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 19:46:00,274 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 19:46:00,277 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 19:46:10,924 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 19:46:10,927 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 19:46:22,297 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 19:46:22,299 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 19:46:28,790 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Fri, 17 Apr 2026 14:16:26 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: 6e08694f-da40-4d49-8b9f-9434bdc02d86
+Vary: Origin
+V — reconnecting in 60s
+2026-04-17 19:46:32,969 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 19:46:32,972 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 19:46:44,410 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 19:46:44,412 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 19:46:54,973 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 19:46:54,976 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 19:47:06,225 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 19:47:06,227 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 19:47:16,878 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 19:47:16,881 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 19:47:28,241 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 19:47:28,245 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 19:47:29,601 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Fri, 17 Apr 2026 14:17:27 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: 35be1392-9df0-4535-b104-c88999642691
+Vary: Origin
+V — reconnecting in 60s
+2026-04-17 19:47:39,149 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 19:47:39,151 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 19:47:50,338 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 19:47:50,341 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 19:48:00,871 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 19:48:00,874 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 19:48:12,811 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 19:48:12,814 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 19:48:23,059 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 19:48:23,063 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 19:48:30,482 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Fri, 17 Apr 2026 14:18:28 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: 765026e8-65e6-481b-b15c-8c19251eb59e
+Vary: Origin
+V — reconnecting in 60s
+2026-04-17 19:48:34,291 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 19:48:34,295 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 19:48:45,340 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 19:48:45,345 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 19:48:56,441 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 19:48:56,445 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 19:49:07,227 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 19:49:07,230 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 19:49:17,958 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 19:49:17,960 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 19:49:29,239 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 19:49:29,242 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 19:49:31,377 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Fri, 17 Apr 2026 14:19:29 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: 9a1005d5-0321-4cf7-9cc9-b7bb29ba9e4e
+Vary: Origin
+V — reconnecting in 60s
+2026-04-17 19:49:39,999 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 19:49:40,002 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 19:49:51,268 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 19:49:51,271 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 19:50:32,366 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Fri, 17 Apr 2026 14:20:30 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: f9b2e042-fd85-46e0-ba68-52782e0274a4
+Vary: Origin
+V — reconnecting in 60s
+2026-04-17 19:51:33,287 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Fri, 17 Apr 2026 14:21:30 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: b514751f-0c6e-4b01-90f4-f1b8ee05b445
+Vary: Origin
+V — reconnecting in 60s
+2026-04-17 19:52:34,065 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Fri, 17 Apr 2026 14:22:31 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: 9b393125-1b19-4a4e-b6ef-cc4c12055a7f
+Vary: Origin
+V — reconnecting in 60s
+2026-04-17 19:53:34,829 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Fri, 17 Apr 2026 14:23:32 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: 065fb7a6-6be2-40a7-8434-7d86d1f5bee9
+Vary: Origin
+V — reconnecting in 60s
+2026-04-17 19:54:35,592 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Fri, 17 Apr 2026 14:24:33 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: 4d0748fd-1290-4f00-a4aa-89d4307c5981
+Vary: Origin
+V — reconnecting in 60s
+2026-04-17 19:55:36,344 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Fri, 17 Apr 2026 14:25:34 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: a128edbc-8dd3-4ed0-915e-d9ee6a6a487b
+Vary: Origin
+V — reconnecting in 60s
+2026-04-17 19:56:37,127 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Fri, 17 Apr 2026 14:26:34 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: 8a9fc925-4009-4cab-8a9a-f48d33f4c2d9
+Vary: Origin
+V — reconnecting in 60s
+2026-04-17 19:57:41,002 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Fri, 17 Apr 2026 14:27:38 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: 8853e250-fe16-41df-9ecf-fa108ddee00e
+Vary: Origin
+V — reconnecting in 60s
+2026-04-17 19:58:41,920 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Fri, 17 Apr 2026 14:28:39 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: 71462ef9-40cd-444d-af8a-c4ebd61b9bf1
+Vary: Origin
+V — reconnecting in 60s
+2026-04-17 19:59:42,837 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Fri, 17 Apr 2026 14:29:40 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: 1d879a96-ecca-4eaa-aae4-1edec688bef7
+Vary: Origin
+V — reconnecting in 60s
+2026-04-17 20:00:43,979 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Fri, 17 Apr 2026 14:30:41 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: 566855ae-3f8f-427b-887d-e9673b5770ef
+Vary: Origin
+V — reconnecting in 60s
+2026-04-17 20:01:25,812 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 20:01:25,815 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 20:28:34,801 | main           | INFO     | ==============================================================
+2026-04-17 20:28:34,801 | main           | INFO     |          NIFTY EMA ALGO — Upstox  v2.0                        
+2026-04-17 20:28:34,802 | main           | INFO     | ==============================================================
+2026-04-17 20:28:34,815 | main           | INFO     | -----------------------------------------------------------------
+2026-04-17 20:28:34,815 | main           | INFO     |   MODE: DASHBOARD SERVER  (port 8080)
+2026-04-17 20:28:34,816 | main           | INFO     | -----------------------------------------------------------------
+2026-04-17 20:28:35,744 | main           | ERROR    | Fatal error in mode=dashboard: No module named 'pyotp'
+Traceback (most recent call last):
+  File "D:\software\ALGO_SETUP\main.py", line 281, in main
+    dispatch[args.mode](args, log)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^
+  File "D:\software\ALGO_SETUP\main.py", line 204, in run_dashboard
+    import dashboard_server
+  File "D:\software\ALGO_SETUP\dashboard_server.py", line 28, in <module>
+    from auth import exchange_code
+  File "D:\software\ALGO_SETUP\auth.py", line 52, in <module>
+    import pyotp
+ModuleNotFoundError: No module named 'pyotp'
+2026-04-17 20:35:08,152 | main           | INFO     | ==============================================================
+2026-04-17 20:35:08,153 | main           | INFO     |          NIFTY EMA ALGO — Upstox  v2.0                        
+2026-04-17 20:35:08,153 | main           | INFO     | ==============================================================
+2026-04-17 20:35:08,204 | main           | INFO     | -----------------------------------------------------------------
+2026-04-17 20:35:08,205 | main           | INFO     |   MODE: DASHBOARD SERVER  (port 8080)
+2026-04-17 20:35:08,205 | main           | INFO     | -----------------------------------------------------------------
+2026-04-17 20:35:08,964 | auth           | INFO     | [TokenManager] Loaded valid token from disk (expires 23:45:00)
+2026-04-17 20:35:08,997 | orderbook      | INFO     | Order book DB initialised at D:\software\ALGO_SETUP\data\trades.db
+2026-04-17 20:35:17,689 | auth           | INFO     | [TokenManager] Token cleared
+2026-04-17 20:35:44,276 | auth           | INFO     | Upstox OAuth2 login OK. Token expires ~23:45
+2026-04-17 20:35:51,603 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 20:35:51,604 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 20:35:53,980 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 20:35:53,983 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 20:36:00,522 | numexpr.utils  | INFO     | NumExpr defaulting to 12 threads.
+2026-04-17 20:36:02,161 | paper          | INFO     | Auto-detected monthly expiry from Upstox API: 28APR2026
+2026-04-17 20:36:02,170 | paper          | INFO     | [PAPER] DB initialised at D:\software\ALGO_SETUP\data\paper_trades.db
+2026-04-17 20:36:02,182 | paper          | INFO     | [PAPER] Expiry: 28APR2026
+2026-04-17 20:36:02,183 | paper          | INFO     | [PAPER] Starting paper trading loop
+2026-04-17 20:36:02,184 | auth           | INFO     | [Scheduler] Automated re-login in 44038s (08:50)
+2026-04-17 20:36:02,184 | auth           | INFO     | [Scheduler] Daily automated re-login scheduled at 08:50
+2026-04-17 20:36:07,012 | live           | INFO     | Auto-detected monthly expiry from Upstox API: 28APR2026
+2026-04-17 20:36:07,018 | live           | INFO     | =================================================================
+2026-04-17 20:36:07,019 | live           | INFO     |   UPSTOX EMA ALGO — LIVE TRADING  v3.0  (WebSocket Edition)
+2026-04-17 20:36:07,024 | live           | INFO     | =================================================================
+2026-04-17 20:36:07,025 | orderbook      | INFO     | Order book DB initialised at D:\software\ALGO_SETUP\data\trades.db
+2026-04-17 20:36:07,028 | auth           | INFO     | [PreMarket] Pre-market refresh thread started
+2026-04-17 20:36:07,029 | auth           | INFO     | [PreMarket] Pre-market automated refresh thread started
+2026-04-17 20:36:07,031 | auth           | INFO     | [PreMarket] Next automated login at 2026-04-20 08:30 (in 215633s)
+2026-04-17 20:36:07,032 | auth           | INFO     | [Scheduler] Automated re-login in 44033s (08:50)
+2026-04-17 20:36:07,032 | auth           | INFO     | [Scheduler] Daily automated re-login scheduled at 08:50
+2026-04-17 20:36:07,033 | reminders      | INFO     | [REMINDER] Scheduled 'relogin' daily at 08:50
+2026-04-17 20:36:07,034 | reminders      | INFO     | [REMINDER] Scheduled 'market_open' daily at 09:10
+2026-04-17 20:36:07,035 | reminders      | INFO     | [REMINDER] Scheduled 'eod_summary' daily at 15:20
+2026-04-17 20:36:07,037 | reminders      | INFO     | [REMINDER] Scheduled 'expiry_check' daily at 09:10
+2026-04-17 20:36:07,039 | reminders      | INFO     | [REMINDER] Scheduled weekly 'weekly_summary' on weekday=6 at 20:00
+2026-04-17 20:36:07,086 | live           | INFO     | [WS-Tick] Tick feed thread started
+2026-04-17 20:36:07,087 | live           | INFO     | [BarBuilder] Starting — warming up from historical candles
+2026-04-17 20:36:07,114 | live           | INFO     | [Signal] Signal detection thread started
+2026-04-17 20:36:07,123 | live           | INFO     | All threads started. Engine running.
+2026-04-17 20:36:07,136 | live           | INFO     |   WS tick:   ws-tick
+2026-04-17 20:36:07,137 | live           | INFO     |   Bar build: bar-builder
+2026-04-17 20:36:07,138 | live           | INFO     |   Signal:    signal
+2026-04-17 20:36:09,831 | live           | WARNING  | [WS-Tick] Error: WS handshake failed: b'HTTP/1.1 410 Gone\r\nDate: Fri, 17 Apr 2026 15:06:07 GMT\r\nContent-Type: application/json\r\nTransfer-Encoding: chunked\r\nConnection: keep-alive\r\nreqId: e6f7934c-e0df-4b43-9abc-0458b1475a56\r\nVary: Origin\r\nV' — reconnect in 2s
+2026-04-17 20:36:09,948 | live           | WARNING  | [BarBuilder] HTTP warmup failed: 400 Client Error: Bad Request for url: https://api.upstox.com/v2/historical-candle/intraday/NSE_INDEX%7CNifty%2050/5minute — will build from ticks
+2026-04-17 20:36:09,951 | live           | INFO     | [BarBuilder] Warm-up done: 0 closes in buffer
+2026-04-17 20:36:12,336 | live           | WARNING  | [WS-Tick] Error: WS handshake failed: b'HTTP/1.1 410 Gone\r\nDate: Fri, 17 Apr 2026 15:06:09 GMT\r\nContent-Type: application/json\r\nTransfer-Encoding: chunked\r\nConnection: keep-alive\r\nreqId: 1d64839b-0560-467c-a34f-93f97d25e2ed\r\nVary: Origin\r\nV' — reconnect in 4s
+2026-04-17 20:36:17,057 | live           | WARNING  | [WS-Tick] Error: WS handshake failed: b'HTTP/1.1 410 Gone\r\nDate: Fri, 17 Apr 2026 15:06:14 GMT\r\nContent-Type: application/json\r\nTransfer-Encoding: chunked\r\nConnection: keep-alive\r\nreqId: 83530b90-3d7b-48e5-98ed-e031ac10cc3a\r\nVary: Origin\r\nV' — reconnect in 8s
+2026-04-17 20:36:27,228 | live           | WARNING  | [WS-Tick] Error: WS handshake failed: b'HTTP/1.1 410 Gone\r\nDate: Fri, 17 Apr 2026 15:06:24 GMT\r\nContent-Type: application/json\r\nTransfer-Encoding: chunked\r\nConnection: keep-alive\r\nreqId: e1190892-06f2-4715-b706-5c2cb38048fe\r\nVary: Origin\r\nV' — reconnect in 16s
+2026-04-17 20:36:38,230 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 20:36:38,231 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 20:36:42,373 | dashboard      | INFO     | NIFTY expiries — this-month weeklies: ['2026-04-21'] | nearest monthly: 2026-04-28
+2026-04-17 20:36:42,374 | dashboard      | INFO     | NIFTY expiries fetched from API: ['2026-04-21', '2026-04-28']
+2026-04-17 20:36:43,446 | dashboard      | INFO     | [WS-OC] WebSocket option chain thread started
+2026-04-17 20:36:43,446 | dashboard      | INFO     | [WS-OC] Thread started for expiry=2026-04-21
+2026-04-17 20:36:45,411 | live           | WARNING  | [WS-Tick] Error: WS handshake failed: b'HTTP/1.1 410 Gone\r\nDate: Fri, 17 Apr 2026 15:06:42 GMT\r\nContent-Type: application/json\r\nTransfer-Encoding: chunked\r\nConnection: keep-alive\r\nreqId: 7cd01a8a-38f5-4f77-a42e-56fdc6a22119\r\nVary: Origin\r\nV' — reconnect in 32s
+2026-04-17 20:36:45,784 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Fri, 17 Apr 2026 15:06:43 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: 51c5ffa0-82b7-4d64-a5af-c9eefdaa690f
+Vary: Origin
+V — reconnecting in 2s
+2026-04-17 20:36:48,148 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Fri, 17 Apr 2026 15:06:45 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: 5706d295-3021-445e-9fce-39746e1706f7
+Vary: Origin
+V — reconnecting in 4s
+2026-04-17 20:36:52,441 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Fri, 17 Apr 2026 15:06:50 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: 82595bdb-0143-4fd8-9e12-91585b86b29d
+Vary: Origin
+V — reconnecting in 8s
+2026-04-17 20:37:00,773 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Fri, 17 Apr 2026 15:06:58 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: d79859e3-f674-4017-afd8-1b7018072d30
+Vary: Origin
+V — reconnecting in 16s
+2026-04-17 20:37:19,640 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Fri, 17 Apr 2026 15:07:17 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: c948eb28-692f-4e5f-99bc-c1e351f730f4
+Vary: Origin
+V — reconnecting in 32s
+2026-04-17 20:37:22,738 | live           | WARNING  | [WS-Tick] Error: WS handshake failed: b'HTTP/1.1 410 Gone\r\nDate: Fri, 17 Apr 2026 15:07:17 GMT\r\nContent-Type: application/json\r\nTransfer-Encoding: chunked\r\nConnection: keep-alive\r\nreqId: 78ff08c5-a614-4c1f-8f25-9cff228d2b65\r\nVary: Origin\r\nV' — reconnect in 60s
+2026-04-17 20:37:52,609 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Fri, 17 Apr 2026 15:07:50 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: 61b270dc-e851-4f9f-9e22-33774e2c16cb
+Vary: Origin
+V — reconnecting in 60s
+2026-04-17 20:38:23,207 | live           | WARNING  | [WS-Tick] Error: WS handshake failed: b'HTTP/1.1 410 Gone\r\nDate: Fri, 17 Apr 2026 15:08:20 GMT\r\nContent-Type: application/json\r\nTransfer-Encoding: chunked\r\nConnection: keep-alive\r\nreqId: 0d5ccd2f-8f38-4d06-a755-cd6868e2edff\r\nVary: Origin\r\nV' — reconnect in 60s
+2026-04-17 20:38:52,942 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Fri, 17 Apr 2026 15:08:50 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: 66e937c1-57d1-418c-aa95-cd13f4450fdd
+Vary: Origin
+V — reconnecting in 60s
+2026-04-17 20:39:23,586 | live           | WARNING  | [WS-Tick] Error: WS handshake failed: b'HTTP/1.1 410 Gone\r\nDate: Fri, 17 Apr 2026 15:09:21 GMT\r\nContent-Type: application/json\r\nTransfer-Encoding: chunked\r\nConnection: keep-alive\r\nreqId: c6140f22-290f-4562-b84c-1288d8d736dc\r\nVary: Origin\r\nV' — reconnect in 60s
+2026-04-17 20:39:53,245 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Fri, 17 Apr 2026 15:09:50 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: 18d6dc22-e068-4f49-a209-a83fda3fde80
+Vary: Origin
+V — reconnecting in 60s
+2026-04-17 20:40:24,240 | live           | WARNING  | [WS-Tick] Error: WS handshake failed: b'HTTP/1.1 410 Gone\r\nDate: Fri, 17 Apr 2026 15:10:21 GMT\r\nContent-Type: application/json\r\nTransfer-Encoding: chunked\r\nConnection: keep-alive\r\nreqId: 79f53323-2e06-432b-9d75-22abb5d45f89\r\nVary: Origin\r\nV' — reconnect in 60s
+2026-04-17 20:40:53,570 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Fri, 17 Apr 2026 15:10:51 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: 205bcb8e-8032-4f29-b75d-34704590a2b2
+Vary: Origin
+V — reconnecting in 60s
+2026-04-17 20:41:26,057 | live           | WARNING  | [WS-Tick] Error: WS handshake failed: b'HTTP/1.1 410 Gone\r\nDate: Fri, 17 Apr 2026 15:11:23 GMT\r\nContent-Type: application/json\r\nTransfer-Encoding: chunked\r\nConnection: keep-alive\r\nreqId: f6c7f21c-5408-42ee-913b-48dbe9da1520\r\nVary: Origin\r\nV' — reconnect in 60s
+2026-04-17 20:41:55,288 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Fri, 17 Apr 2026 15:11:52 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: 6a2dd180-dc86-4095-ad6f-dd4c379886b3
+Vary: Origin
+V — reconnecting in 60s
+2026-04-17 20:42:27,754 | live           | WARNING  | [WS-Tick] Error: WS handshake failed: b'HTTP/1.1 410 Gone\r\nDate: Fri, 17 Apr 2026 15:12:25 GMT\r\nContent-Type: application/json\r\nTransfer-Encoding: chunked\r\nConnection: keep-alive\r\nreqId: 942aacd7-2d02-4c15-8e11-43c731eb7130\r\nVary: Origin\r\nV' — reconnect in 60s
+2026-04-17 20:42:55,984 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Fri, 17 Apr 2026 15:12:53 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: a28275fb-06e2-4c91-8b2c-c4274083d4d4
+Vary: Origin
+V — reconnecting in 60s
+2026-04-17 20:43:29,978 | live           | WARNING  | [WS-Tick] Error: WS handshake failed: b'HTTP/1.1 410 Gone\r\nDate: Fri, 17 Apr 2026 15:13:27 GMT\r\nContent-Type: application/json\r\nTransfer-Encoding: chunked\r\nConnection: keep-alive\r\nreqId: d59b1858-c852-4846-938f-090a0cad7093\r\nVary: Origin\r\nV' — reconnect in 60s
+2026-04-17 20:43:57,231 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Fri, 17 Apr 2026 15:13:54 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: 4faf1e92-95a9-4fc0-81b6-ba5a8a74d83b
+Vary: Origin
+V — reconnecting in 60s
+2026-04-17 20:44:31,243 | live           | WARNING  | [WS-Tick] Error: WS handshake failed: b'HTTP/1.1 410 Gone\r\nDate: Fri, 17 Apr 2026 15:14:28 GMT\r\nContent-Type: application/json\r\nTransfer-Encoding: chunked\r\nConnection: keep-alive\r\nreqId: 1b176373-fada-4566-ab9a-15dbf3c90006\r\nVary: Origin\r\nV' — reconnect in 60s
+2026-04-17 20:44:58,242 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Fri, 17 Apr 2026 15:14:55 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: 8d816342-1857-4e83-8d23-1a80a5cf93bc
+Vary: Origin
+V — reconnecting in 60s
+2026-04-17 20:45:31,808 | live           | WARNING  | [WS-Tick] Error: WS handshake failed: b'HTTP/1.1 410 Gone\r\nDate: Fri, 17 Apr 2026 15:15:29 GMT\r\nContent-Type: application/json\r\nTransfer-Encoding: chunked\r\nConnection: keep-alive\r\nreqId: 32355a04-1e4a-49bb-b0b4-afa5906e2bcf\r\nVary: Origin\r\nV' — reconnect in 60s
+2026-04-17 20:46:00,990 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Fri, 17 Apr 2026 15:15:58 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: 959da760-4d21-41ec-ab80-4c47b6874eef
+Vary: Origin
+V — reconnecting in 60s
+2026-04-17 20:46:37,524 | live           | WARNING  | [WS-Tick] Error: WS handshake failed: b'HTTP/1.1 410 Gone\r\nDate: Fri, 17 Apr 2026 15:16:34 GMT\r\nContent-Type: application/json\r\nTransfer-Encoding: chunked\r\nConnection: keep-alive\r\nreqId: 43c4e926-f5e0-4e50-a1e6-46979e876b22\r\nVary: Origin\r\nV' — reconnect in 60s
+2026-04-17 20:47:01,521 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Fri, 17 Apr 2026 15:16:59 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: b40855a7-114a-4459-839b-62cbbfcd4b96
+Vary: Origin
+V — reconnecting in 60s
+2026-04-17 20:47:39,534 | live           | WARNING  | [WS-Tick] Error: WS handshake failed: b'HTTP/1.1 410 Gone\r\nDate: Fri, 17 Apr 2026 15:17:36 GMT\r\nContent-Type: application/json\r\nTransfer-Encoding: chunked\r\nConnection: keep-alive\r\nreqId: a6a88d2f-2e27-4f87-9af5-7d05ccb2dd4d\r\nVary: Origin\r\nV' — reconnect in 60s
+2026-04-17 20:48:03,522 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Fri, 17 Apr 2026 15:18:01 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: 3432bb05-17b0-4142-8225-2873e5917d58
+Vary: Origin
+V — reconnecting in 60s
+2026-04-17 20:48:40,930 | live           | WARNING  | [WS-Tick] Error: WS handshake failed: b'HTTP/1.1 410 Gone\r\nDate: Fri, 17 Apr 2026 15:18:38 GMT\r\nContent-Type: application/json\r\nTransfer-Encoding: chunked\r\nConnection: keep-alive\r\nreqId: 937b3106-54d1-4565-a102-5f334be7fee7\r\nVary: Origin\r\nV' — reconnect in 60s
+2026-04-17 20:49:05,190 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Fri, 17 Apr 2026 15:19:02 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: 698afb6e-9f47-4c9b-8e68-ac34a069088f
+Vary: Origin
+V — reconnecting in 60s
+2026-04-17 20:49:43,465 | live           | WARNING  | [WS-Tick] Error: WS handshake failed: b'HTTP/1.1 410 Gone\r\nDate: Fri, 17 Apr 2026 15:19:40 GMT\r\nContent-Type: application/json\r\nTransfer-Encoding: chunked\r\nConnection: keep-alive\r\nreqId: 7c70ac2c-e121-429f-bedf-b8487c20a9a4\r\nVary: Origin\r\nV' — reconnect in 60s
+2026-04-17 20:50:06,486 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Fri, 17 Apr 2026 15:20:04 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: 77261839-ea51-4c9d-b9a3-461b6286737b
+Vary: Origin
+V — reconnecting in 60s
+2026-04-17 20:50:44,604 | live           | WARNING  | [WS-Tick] Error: WS handshake failed: b'HTTP/1.1 410 Gone\r\nDate: Fri, 17 Apr 2026 15:20:42 GMT\r\nContent-Type: application/json\r\nTransfer-Encoding: chunked\r\nConnection: keep-alive\r\nreqId: c362ccbd-e92a-431f-ba56-48712333e485\r\nVary: Origin\r\nV' — reconnect in 60s
+2026-04-17 20:51:08,040 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Fri, 17 Apr 2026 15:21:05 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: 50ca33df-570a-4110-9d03-6ca2f5e01951
+Vary: Origin
+V — reconnecting in 60s
+2026-04-17 20:51:46,472 | live           | WARNING  | [WS-Tick] Error: WS handshake failed: b'HTTP/1.1 410 Gone\r\nDate: Fri, 17 Apr 2026 15:21:43 GMT\r\nContent-Type: application/json\r\nTransfer-Encoding: chunked\r\nConnection: keep-alive\r\nreqId: 585e1435-48f9-4ba3-a9f4-e3c922951287\r\nVary: Origin\r\nV' — reconnect in 60s
+2026-04-17 20:52:08,889 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Fri, 17 Apr 2026 15:22:06 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: 3198c580-94e9-4dce-ae05-381d09accefd
+Vary: Origin
+V — reconnecting in 60s
+2026-04-17 20:52:47,087 | live           | WARNING  | [WS-Tick] Error: WS handshake failed: b'HTTP/1.1 410 Gone\r\nDate: Fri, 17 Apr 2026 15:22:44 GMT\r\nContent-Type: application/json\r\nTransfer-Encoding: chunked\r\nConnection: keep-alive\r\nreqId: 09c55236-1fc6-4a9d-b341-eb9a45cb9af9\r\nVary: Origin\r\nV' — reconnect in 60s
+2026-04-17 20:53:09,574 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Fri, 17 Apr 2026 15:23:07 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: ee8e69ac-8693-471a-adb5-34e80680f65e
+Vary: Origin
+V — reconnecting in 60s
+2026-04-17 20:53:48,543 | live           | WARNING  | [WS-Tick] Error: WS handshake failed: b'HTTP/1.1 410 Gone\r\nDate: Fri, 17 Apr 2026 15:23:45 GMT\r\nContent-Type: application/json\r\nTransfer-Encoding: chunked\r\nConnection: keep-alive\r\nreqId: 3116ecfc-f984-4474-b314-60ac4c59e635\r\nVary: Origin\r\nV' — reconnect in 60s
+2026-04-17 20:54:10,277 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Fri, 17 Apr 2026 15:24:07 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: bb281d11-be2b-4a0e-8155-782f647c02ae
+Vary: Origin
+V — reconnecting in 60s
+2026-04-17 20:54:49,270 | live           | WARNING  | [WS-Tick] Error: WS handshake failed: b'HTTP/1.1 410 Gone\r\nDate: Fri, 17 Apr 2026 15:24:46 GMT\r\nContent-Type: application/json\r\nTransfer-Encoding: chunked\r\nConnection: keep-alive\r\nreqId: 25c2b590-a207-4eb0-a2e5-510b7220629e\r\nVary: Origin\r\nV' — reconnect in 60s
+2026-04-17 20:55:10,828 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Fri, 17 Apr 2026 15:25:08 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: 4e9d248d-8a67-4541-88c3-3fe8e15537c3
+Vary: Origin
+V — reconnecting in 60s
+2026-04-17 20:55:49,710 | live           | WARNING  | [WS-Tick] Error: WS handshake failed: b'HTTP/1.1 410 Gone\r\nDate: Fri, 17 Apr 2026 15:25:47 GMT\r\nContent-Type: application/json\r\nTransfer-Encoding: chunked\r\nConnection: keep-alive\r\nreqId: 36505a36-e1c3-460c-822d-92cd64131433\r\nVary: Origin\r\nV' — reconnect in 60s
+2026-04-17 20:56:11,289 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Fri, 17 Apr 2026 15:26:08 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: fbde66d2-6e0f-4fef-927d-57daa92c9630
+Vary: Origin
+V — reconnecting in 60s
+2026-04-17 20:56:50,026 | live           | WARNING  | [WS-Tick] Error: WS handshake failed: b'HTTP/1.1 410 Gone\r\nDate: Fri, 17 Apr 2026 15:26:47 GMT\r\nContent-Type: application/json\r\nTransfer-Encoding: chunked\r\nConnection: keep-alive\r\nreqId: baa87eaf-4146-43dc-95c6-951b8ec221d5\r\nVary: Origin\r\nV' — reconnect in 60s
+2026-04-17 20:57:12,442 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Fri, 17 Apr 2026 15:27:09 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: f41814f3-ab2e-464f-933d-347f6110d940
+Vary: Origin
+V — reconnecting in 60s
+2026-04-17 20:57:55,424 | live           | WARNING  | [WS-Tick] Error: WS handshake failed: b'HTTP/1.1 410 Gone\r\nDate: Fri, 17 Apr 2026 15:27:52 GMT\r\nContent-Type: application/json\r\nTransfer-Encoding: chunked\r\nConnection: keep-alive\r\nreqId: fed0b8bd-20e1-423d-a8c8-196a2ba8481a\r\nVary: Origin\r\nV' — reconnect in 60s
+2026-04-17 20:58:13,035 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Fri, 17 Apr 2026 15:28:10 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: 4c5bbb67-6a94-48fa-9c75-da955d58d13f
+Vary: Origin
+V — reconnecting in 60s
+2026-04-17 20:58:55,947 | live           | WARNING  | [WS-Tick] Error: WS handshake failed: b'HTTP/1.1 410 Gone\r\nDate: Fri, 17 Apr 2026 15:28:53 GMT\r\nContent-Type: application/json\r\nTransfer-Encoding: chunked\r\nConnection: keep-alive\r\nreqId: b23551e5-56be-408b-bd24-35314c87e43e\r\nVary: Origin\r\nV' — reconnect in 60s
+2026-04-17 20:59:17,633 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Fri, 17 Apr 2026 15:29:14 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: a0b724a5-d4ac-4f11-a9cb-92f9dc64bfd5
+Vary: Origin
+V — reconnecting in 60s
+2026-04-17 20:59:56,438 | live           | WARNING  | [WS-Tick] Error: WS handshake failed: b'HTTP/1.1 410 Gone\r\nDate: Fri, 17 Apr 2026 15:29:53 GMT\r\nContent-Type: application/json\r\nTransfer-Encoding: chunked\r\nConnection: keep-alive\r\nreqId: 20569a24-19a0-49d8-82f3-db04717b44e1\r\nVary: Origin\r\nV' — reconnect in 60s
+2026-04-17 21:00:18,088 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Fri, 17 Apr 2026 15:30:15 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: 8f01c5e5-a914-4ead-9f5a-f7ea2e537b5a
+Vary: Origin
+V — reconnecting in 60s
+2026-04-17 21:00:56,760 | live           | WARNING  | [WS-Tick] Error: WS handshake failed: b'HTTP/1.1 410 Gone\r\nDate: Fri, 17 Apr 2026 15:30:54 GMT\r\nContent-Type: application/json\r\nTransfer-Encoding: chunked\r\nConnection: keep-alive\r\nreqId: 99aa6b01-025c-4439-af59-f10486bbfa94\r\nVary: Origin\r\nV' — reconnect in 60s
+2026-04-17 21:01:18,541 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Fri, 17 Apr 2026 15:31:16 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: 747fc1f8-6d24-4eef-a87c-f66db73b1063
+Vary: Origin
+V — reconnecting in 60s
+2026-04-17 21:01:57,114 | live           | WARNING  | [WS-Tick] Error: WS handshake failed: b'HTTP/1.1 410 Gone\r\nDate: Fri, 17 Apr 2026 15:31:54 GMT\r\nContent-Type: application/json\r\nTransfer-Encoding: chunked\r\nConnection: keep-alive\r\nreqId: 486cbb6e-a165-4423-9e91-97cf9d4f9446\r\nVary: Origin\r\nV' — reconnect in 60s
+2026-04-17 21:02:18,896 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Fri, 17 Apr 2026 15:32:16 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: 25d14ee1-b90f-44b0-8172-1b5eed7ee24d
+Vary: Origin
+V — reconnecting in 60s
+2026-04-17 21:02:59,560 | live           | WARNING  | [WS-Tick] Error: WS handshake failed: b'HTTP/1.1 410 Gone\r\nDate: Fri, 17 Apr 2026 15:32:56 GMT\r\nContent-Type: application/json\r\nTransfer-Encoding: chunked\r\nConnection: keep-alive\r\nreqId: 5758d69f-a550-4181-8e35-8a8c520c6672\r\nVary: Origin\r\nV' — reconnect in 60s
+2026-04-17 21:03:19,298 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Fri, 17 Apr 2026 15:33:16 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: 036bbb34-e87b-4782-bba8-38c7cd07b1e3
+Vary: Origin
+V — reconnecting in 60s
+2026-04-17 21:03:59,974 | live           | WARNING  | [WS-Tick] Error: WS handshake failed: b'HTTP/1.1 410 Gone\r\nDate: Fri, 17 Apr 2026 15:33:57 GMT\r\nContent-Type: application/json\r\nTransfer-Encoding: chunked\r\nConnection: keep-alive\r\nreqId: ee4534a0-7df6-4934-bc32-0bdb1c1b7cb2\r\nVary: Origin\r\nV' — reconnect in 60s
+2026-04-17 21:04:19,638 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Fri, 17 Apr 2026 15:34:17 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: 9b07ced6-9768-4dba-92c0-3120c40dfb10
+Vary: Origin
+V — reconnecting in 60s
+2026-04-17 21:05:00,346 | live           | WARNING  | [WS-Tick] Error: WS handshake failed: b'HTTP/1.1 410 Gone\r\nDate: Fri, 17 Apr 2026 15:34:57 GMT\r\nContent-Type: application/json\r\nTransfer-Encoding: chunked\r\nConnection: keep-alive\r\nreqId: 53527b8a-893f-47a2-976e-cbee27fd2db5\r\nVary: Origin\r\nV' — reconnect in 60s
+2026-04-17 21:05:20,082 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Fri, 17 Apr 2026 15:35:17 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: 2500353d-525e-40fe-a7c5-91d9ee1b1ca0
+Vary: Origin
+V — reconnecting in 60s
+2026-04-17 21:06:01,190 | live           | WARNING  | [WS-Tick] Error: WS handshake failed: b'HTTP/1.1 410 Gone\r\nDate: Fri, 17 Apr 2026 15:35:58 GMT\r\nContent-Type: application/json\r\nTransfer-Encoding: chunked\r\nConnection: keep-alive\r\nreqId: d38db0d1-1d75-4b12-a5f8-0674f5aad35f\r\nVary: Origin\r\nV' — reconnect in 60s
+2026-04-17 21:06:20,463 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Fri, 17 Apr 2026 15:36:17 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: 49c22a80-0832-4132-b5fc-20791d2355a8
+Vary: Origin
+V — reconnecting in 60s
+2026-04-17 21:07:05,215 | live           | WARNING  | [WS-Tick] Error: WS handshake failed: b'HTTP/1.1 410 Gone\r\nDate: Fri, 17 Apr 2026 15:37:01 GMT\r\nContent-Type: application/json\r\nTransfer-Encoding: chunked\r\nConnection: keep-alive\r\nreqId: 7022d79a-5889-4e69-9ac3-c0b98f865ac0\r\nVary: Origin\r\nV' — reconnect in 60s
+2026-04-17 21:07:21,352 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Fri, 17 Apr 2026 15:37:18 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: 9747d617-6f13-4aeb-bb66-4e479161a40b
+Vary: Origin
+V — reconnecting in 60s
+2026-04-17 21:08:05,607 | live           | WARNING  | [WS-Tick] Error: WS handshake failed: b'HTTP/1.1 410 Gone\r\nDate: Fri, 17 Apr 2026 15:38:03 GMT\r\nContent-Type: application/json\r\nTransfer-Encoding: chunked\r\nConnection: keep-alive\r\nreqId: 39ecac78-5df1-4cee-b0e0-4fb8c2b5760f\r\nVary: Origin\r\nV' — reconnect in 60s
+2026-04-17 21:08:21,854 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Fri, 17 Apr 2026 15:38:19 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: 980f21cc-40e5-46a7-a14c-0cbc2a5f1396
+Vary: Origin
+V — reconnecting in 60s
+2026-04-17 21:09:07,111 | live           | WARNING  | [WS-Tick] Error: WS handshake failed: b'HTTP/1.1 410 Gone\r\nDate: Fri, 17 Apr 2026 15:39:04 GMT\r\nContent-Type: application/json\r\nTransfer-Encoding: chunked\r\nConnection: keep-alive\r\nreqId: 83005773-22f3-445a-8c14-cb5f85b4a059\r\nVary: Origin\r\nV' — reconnect in 60s
+2026-04-17 21:09:22,178 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Fri, 17 Apr 2026 15:39:19 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: 1981d197-2c88-4c90-9a31-230b3fcbaf4e
+Vary: Origin
+V — reconnecting in 60s
+2026-04-17 21:10:07,429 | live           | WARNING  | [WS-Tick] Error: WS handshake failed: b'HTTP/1.1 410 Gone\r\nDate: Fri, 17 Apr 2026 15:40:04 GMT\r\nContent-Type: application/json\r\nTransfer-Encoding: chunked\r\nConnection: keep-alive\r\nreqId: 1074cacd-5ec9-4857-88d0-133c8d3072e8\r\nVary: Origin\r\nV' — reconnect in 60s
+2026-04-17 21:10:22,956 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Fri, 17 Apr 2026 15:40:20 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: b1de9692-c893-492b-ada0-b9accfd78824
+Vary: Origin
+V — reconnecting in 60s
+2026-04-17 21:11:07,771 | live           | WARNING  | [WS-Tick] Error: WS handshake failed: b'HTTP/1.1 410 Gone\r\nDate: Fri, 17 Apr 2026 15:41:05 GMT\r\nContent-Type: application/json\r\nTransfer-Encoding: chunked\r\nConnection: keep-alive\r\nreqId: 9f0d4966-4a77-4bdd-b4e9-af34e39b45f8\r\nVary: Origin\r\nV' — reconnect in 60s
+2026-04-17 21:11:24,265 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Fri, 17 Apr 2026 15:41:21 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: 947f8305-354a-43e5-9351-6b1867998faf
+Vary: Origin
+V — reconnecting in 60s
+2026-04-17 21:12:08,214 | live           | WARNING  | [WS-Tick] Error: WS handshake failed: b'HTTP/1.1 410 Gone\r\nDate: Fri, 17 Apr 2026 15:42:05 GMT\r\nContent-Type: application/json\r\nTransfer-Encoding: chunked\r\nConnection: keep-alive\r\nreqId: 238f52fb-0766-495e-8979-94d7a96f1efc\r\nVary: Origin\r\nV' — reconnect in 60s
+2026-04-17 21:12:25,910 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Fri, 17 Apr 2026 15:42:23 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: e9eb61f0-c6a0-44a9-ba9d-3bc9514ec851
+Vary: Origin
+V — reconnecting in 60s
+2026-04-17 21:13:10,433 | live           | WARNING  | [WS-Tick] Error: WS handshake failed: b'HTTP/1.1 410 Gone\r\nDate: Fri, 17 Apr 2026 15:43:07 GMT\r\nContent-Type: application/json\r\nTransfer-Encoding: chunked\r\nConnection: keep-alive\r\nreqId: c3b94d2f-f9a7-4f07-9cff-abdc8377c136\r\nVary: Origin\r\nV' — reconnect in 60s
+2026-04-17 21:13:26,458 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Fri, 17 Apr 2026 15:43:23 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: cc4dadc5-e5ab-4a88-982a-21d5e55fb112
+Vary: Origin
+V — reconnecting in 60s
+2026-04-17 21:25:06,494 | live           | WARNING  | [WS-Tick] Error: WS handshake failed: b'HTTP/1.1 410 Gone\r\nDate: Fri, 17 Apr 2026 15:55:03 GMT\r\nContent-Type: application/json\r\nTransfer-Encoding: chunked\r\nConnection: keep-alive\r\nreqId: 04758c46-b6f7-4e10-8afa-19f63b53c912\r\nVary: Origin\r\nV' — reconnect in 60s
+2026-04-17 21:25:06,526 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Fri, 17 Apr 2026 15:55:03 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: c233ebb1-a6d9-4a21-8459-f8686746d964
+Vary: Origin
+V — reconnecting in 60s
+2026-04-17 21:26:06,872 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Fri, 17 Apr 2026 15:56:04 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: 24096681-dc66-4dc6-99f2-687c951bbf4d
+Vary: Origin
+V — reconnecting in 60s
+2026-04-17 21:26:06,872 | live           | WARNING  | [WS-Tick] Error: WS handshake failed: b'HTTP/1.1 410 Gone\r\nDate: Fri, 17 Apr 2026 15:56:04 GMT\r\nContent-Type: application/json\r\nTransfer-Encoding: chunked\r\nConnection: keep-alive\r\nreqId: 6eab7034-252f-4e7e-befb-4b24d82f2063\r\nVary: Origin\r\nV' — reconnect in 60s
+2026-04-17 21:26:34,103 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 21:26:34,105 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 21:26:44,176 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 21:26:44,178 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 21:26:54,192 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 21:26:54,193 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 21:27:04,596 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 21:27:04,598 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 21:27:07,864 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Fri, 17 Apr 2026 15:57:05 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: 62b91c54-9e73-4890-b485-b26148de6e12
+Vary: Origin
+V — reconnecting in 60s
+2026-04-17 21:27:07,885 | live           | WARNING  | [WS-Tick] Error: WS handshake failed: b'HTTP/1.1 410 Gone\r\nDate: Fri, 17 Apr 2026 15:57:05 GMT\r\nContent-Type: application/json\r\nTransfer-Encoding: chunked\r\nConnection: keep-alive\r\nreqId: 1c4f9769-91f5-4958-a198-5efa20aa7dce\r\nVary: Origin\r\nV' — reconnect in 60s
+2026-04-17 21:27:14,662 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 21:27:14,663 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 21:27:24,939 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 21:27:24,941 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 21:27:35,693 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 21:27:35,695 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 21:27:45,989 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 21:27:45,991 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 21:27:56,354 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 21:27:56,355 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 21:28:07,973 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 21:28:07,975 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 21:28:08,352 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Fri, 17 Apr 2026 15:58:05 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: 0364e2da-f8c7-40c9-8e2d-f2ea0f703f79
+Vary: Origin
+V — reconnecting in 60s
+2026-04-17 21:28:08,353 | live           | WARNING  | [WS-Tick] Error: WS handshake failed: b'HTTP/1.1 410 Gone\r\nDate: Fri, 17 Apr 2026 15:58:05 GMT\r\nContent-Type: application/json\r\nTransfer-Encoding: chunked\r\nConnection: keep-alive\r\nreqId: 887e9615-eac7-4759-b3d2-4db341188e20\r\nVary: Origin\r\nV' — reconnect in 60s
+2026-04-17 21:28:18,105 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 21:28:18,106 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 21:28:28,829 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 21:28:28,832 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 21:28:39,966 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 21:28:39,968 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 21:28:50,785 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 21:28:50,786 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 21:29:02,064 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 21:29:02,065 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 21:29:09,674 | live           | WARNING  | [WS-Tick] Error: WS handshake failed: b'HTTP/1.1 410 Gone\r\nDate: Fri, 17 Apr 2026 15:59:07 GMT\r\nContent-Type: application/json\r\nTransfer-Encoding: chunked\r\nConnection: keep-alive\r\nreqId: 5234ec2b-92aa-4293-8aa7-073f33b9c850\r\nVary: Origin\r\nV' — reconnect in 60s
+2026-04-17 21:29:09,715 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Fri, 17 Apr 2026 15:59:07 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: e5791531-d25b-420a-8b3c-82bb837d53aa
+Vary: Origin
+V — reconnecting in 60s
+2026-04-17 21:29:12,864 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 21:29:12,865 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 21:29:24,085 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 21:29:24,086 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 21:29:34,852 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 21:29:34,853 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 21:29:46,005 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 21:29:46,006 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 21:29:56,797 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 21:29:56,798 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 21:30:08,074 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 21:30:08,075 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 21:30:10,111 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Fri, 17 Apr 2026 16:00:07 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: 6ce47d6e-c77d-41d8-82ad-f400d401beb7
+Vary: Origin
+V — reconnecting in 60s
+2026-04-17 21:30:10,111 | live           | WARNING  | [WS-Tick] Error: WS handshake failed: b'HTTP/1.1 410 Gone\r\nDate: Fri, 17 Apr 2026 16:00:07 GMT\r\nContent-Type: application/json\r\nTransfer-Encoding: chunked\r\nConnection: keep-alive\r\nreqId: 91b13e8b-ea56-4da4-b5e0-c4aae991d747\r\nVary: Origin\r\nV' — reconnect in 60s
+2026-04-17 21:30:18,700 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 21:30:18,702 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 21:30:30,134 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 21:30:30,135 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 21:30:43,758 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 21:30:43,759 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 21:30:52,059 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 21:30:52,060 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 21:31:02,739 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 21:31:02,740 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 21:31:10,469 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Fri, 17 Apr 2026 16:01:07 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: ed5e10c3-8140-4b02-9452-1a9a5fd1ef51
+Vary: Origin
+V — reconnecting in 60s
+2026-04-17 21:31:10,470 | live           | WARNING  | [WS-Tick] Error: WS handshake failed: b'HTTP/1.1 410 Gone\r\nDate: Fri, 17 Apr 2026 16:01:07 GMT\r\nContent-Type: application/json\r\nTransfer-Encoding: chunked\r\nConnection: keep-alive\r\nreqId: 73cb00bd-41bf-49d9-b911-e7549c3859ae\r\nVary: Origin\r\nV' — reconnect in 60s
+2026-04-17 21:31:13,963 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 21:31:13,964 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 21:31:25,320 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 21:31:25,321 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 21:31:35,726 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 21:31:35,727 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 21:31:47,033 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 21:31:47,034 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 21:31:57,698 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 21:31:57,699 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 21:32:08,990 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 21:32:08,992 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 21:32:10,997 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Fri, 17 Apr 2026 16:02:08 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: ecc2c889-e917-477f-9282-7c2831e3b510
+Vary: Origin
+V — reconnecting in 60s
+2026-04-17 21:32:11,001 | live           | WARNING  | [WS-Tick] Error: WS handshake failed: b'HTTP/1.1 410 Gone\r\nDate: Fri, 17 Apr 2026 16:02:08 GMT\r\nContent-Type: application/json\r\nTransfer-Encoding: chunked\r\nConnection: keep-alive\r\nreqId: f9aedf35-7b8f-45b7-9963-7ff5aa7658ec\r\nVary: Origin\r\nV' — reconnect in 60s
+2026-04-17 21:32:19,724 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 21:32:19,726 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 21:32:32,365 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 21:32:32,366 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 21:32:41,753 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 21:32:41,755 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 21:32:53,010 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 21:32:53,011 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 21:33:03,930 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 21:33:03,931 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 21:33:11,325 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Fri, 17 Apr 2026 16:03:08 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: 75f3481a-abe3-48ca-ba34-400a8b9c5275
+Vary: Origin
+V — reconnecting in 60s
+2026-04-17 21:33:11,329 | live           | WARNING  | [WS-Tick] Error: WS handshake failed: b'HTTP/1.1 410 Gone\r\nDate: Fri, 17 Apr 2026 16:03:08 GMT\r\nContent-Type: application/json\r\nTransfer-Encoding: chunked\r\nConnection: keep-alive\r\nreqId: e372eadc-c97a-4f49-a758-5df70ff936a6\r\nVary: Origin\r\nV' — reconnect in 60s
+2026-04-17 21:33:15,065 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 21:33:15,066 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 21:33:25,696 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 21:33:25,697 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 21:33:38,375 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 21:33:38,376 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 21:33:49,677 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 21:33:49,678 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 21:33:59,147 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 21:33:59,148 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 21:34:09,797 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 21:34:09,798 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 21:34:11,662 | live           | WARNING  | [WS-Tick] Error: WS handshake failed: b'HTTP/1.1 410 Gone\r\nDate: Fri, 17 Apr 2026 16:04:09 GMT\r\nContent-Type: application/json\r\nTransfer-Encoding: chunked\r\nConnection: keep-alive\r\nreqId: b464fe44-07a5-4434-a96c-64755e41cd07\r\nVary: Origin\r\nV' — reconnect in 60s
+2026-04-17 21:34:11,703 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Fri, 17 Apr 2026 16:04:09 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: 84dfe4b3-e4c0-4013-bc67-79705ffd1c04
+Vary: Origin
+V — reconnecting in 60s
+2026-04-17 21:34:20,965 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 21:34:20,966 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 21:34:31,856 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 21:34:31,857 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 21:34:42,975 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 21:34:42,976 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 21:34:53,759 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 21:34:53,760 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 21:35:07,060 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 21:35:07,061 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 21:35:15,604 | live           | WARNING  | [WS-Tick] Error: WS handshake failed: b'HTTP/1.1 410 Gone\r\nDate: Fri, 17 Apr 2026 16:05:12 GMT\r\nContent-Type: application/json\r\nTransfer-Encoding: chunked\r\nConnection: keep-alive\r\nreqId: 891f4162-ea37-4d07-80ac-cf928776f6fd\r\nVary: Origin\r\nV' — reconnect in 60s
+2026-04-17 21:35:15,605 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Fri, 17 Apr 2026 16:05:12 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: a20adba8-ee79-41ff-8ef0-4d69d5cba8d2
+Vary: Origin
+V — reconnecting in 60s
+2026-04-17 21:35:16,488 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 21:35:16,489 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 21:35:27,066 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 21:35:27,067 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 21:35:37,701 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 21:35:37,702 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 21:35:49,072 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 21:35:49,073 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 21:36:00,719 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 21:36:00,720 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 21:36:11,215 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 21:36:11,216 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 21:36:15,951 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Fri, 17 Apr 2026 16:06:13 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: 9100e077-f687-44bb-927f-61894818f7da
+Vary: Origin
+V — reconnecting in 60s
+2026-04-17 21:36:15,993 | live           | WARNING  | [WS-Tick] Error: WS handshake failed: b'HTTP/1.1 410 Gone\r\nDate: Fri, 17 Apr 2026 16:06:13 GMT\r\nContent-Type: application/json\r\nTransfer-Encoding: chunked\r\nConnection: keep-alive\r\nreqId: c788818d-8ad5-496e-b03f-dcda6424006d\r\nVary: Origin\r\nV' — reconnect in 60s
+2026-04-17 21:36:21,886 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 21:36:21,887 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 21:36:33,017 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 21:36:33,019 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 21:36:43,693 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 21:36:43,695 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 21:36:55,112 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 21:36:55,113 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 21:37:05,634 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 21:37:05,635 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 21:37:16,395 | live           | WARNING  | [WS-Tick] Error: WS handshake failed: b'HTTP/1.1 410 Gone\r\nDate: Fri, 17 Apr 2026 16:07:13 GMT\r\nContent-Type: application/json\r\nTransfer-Encoding: chunked\r\nConnection: keep-alive\r\nreqId: 1869906a-43a4-4235-bbda-9dbe5b789455\r\nVary: Origin\r\nV' — reconnect in 60s
+2026-04-17 21:37:16,398 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Fri, 17 Apr 2026 16:07:13 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: 8b2b9924-7ba2-4288-b25b-fe8e2414aa29
+Vary: Origin
+V — reconnecting in 60s
+2026-04-17 21:37:17,003 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 21:37:17,004 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 21:37:27,694 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 21:37:27,695 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 21:37:39,035 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 21:37:39,036 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 21:37:49,675 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 21:37:49,676 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 21:38:01,005 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 21:38:01,006 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 21:38:13,417 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 21:38:13,418 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 21:38:17,138 | live           | WARNING  | [WS-Tick] Error: WS handshake failed: b'HTTP/1.1 410 Gone\r\nDate: Fri, 17 Apr 2026 16:08:14 GMT\r\nContent-Type: application/json\r\nTransfer-Encoding: chunked\r\nConnection: keep-alive\r\nreqId: ea315df7-09f3-4526-be72-d0132e57d7e7\r\nVary: Origin\r\nV' — reconnect in 60s
+2026-04-17 21:38:17,197 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Fri, 17 Apr 2026 16:08:14 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: e59dbb7c-4007-41ba-b0fe-cb6bf644ccd6
+Vary: Origin
+V — reconnecting in 60s
+2026-04-17 21:38:23,015 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 21:38:23,016 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 21:38:34,315 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 21:38:34,316 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 21:38:44,788 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 21:38:44,789 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 21:38:56,160 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 21:38:56,161 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 21:39:06,841 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 21:39:06,842 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 21:39:17,757 | live           | WARNING  | [WS-Tick] Error: WS handshake failed: b'HTTP/1.1 410 Gone\r\nDate: Fri, 17 Apr 2026 16:09:15 GMT\r\nContent-Type: application/json\r\nTransfer-Encoding: chunked\r\nConnection: keep-alive\r\nreqId: 3e25053c-bbf9-4ec4-9df2-6f62b767399b\r\nVary: Origin\r\nV' — reconnect in 60s
+2026-04-17 21:39:17,773 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Fri, 17 Apr 2026 16:09:15 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: 73fa3c7d-bea8-4626-bae8-339478bb5ca7
+Vary: Origin
+V — reconnecting in 60s
+2026-04-17 21:39:18,187 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 21:39:18,188 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 21:39:28,813 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 21:39:28,814 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 21:39:39,958 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 21:39:39,959 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 21:39:50,839 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 21:39:50,840 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 21:40:02,012 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 21:40:02,013 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 21:40:12,683 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 21:40:12,684 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 21:40:18,153 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Fri, 17 Apr 2026 16:10:15 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: 994118d2-408b-4f9e-bb96-271c7501f7a9
+Vary: Origin
+V — reconnecting in 60s
+2026-04-17 21:40:18,207 | live           | WARNING  | [WS-Tick] Error: WS handshake failed: b'HTTP/1.1 410 Gone\r\nDate: Fri, 17 Apr 2026 16:10:15 GMT\r\nContent-Type: application/json\r\nTransfer-Encoding: chunked\r\nConnection: keep-alive\r\nreqId: 4bd5a7d9-a0e1-4349-ab68-0e86f9ce8d06\r\nVary: Origin\r\nV' — reconnect in 60s
+2026-04-17 21:40:23,822 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 21:40:23,823 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 21:40:36,299 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 21:40:36,300 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 21:40:46,103 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 21:40:46,105 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 21:40:58,520 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 21:40:58,521 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 21:41:08,260 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 21:41:08,261 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 21:41:18,444 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Fri, 17 Apr 2026 16:11:15 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: d07a536b-299f-4b77-8dfc-5214988da292
+Vary: Origin
+V — reconnecting in 60s
+2026-04-17 21:41:18,492 | live           | WARNING  | [WS-Tick] Error: WS handshake failed: b'HTTP/1.1 410 Gone\r\nDate: Fri, 17 Apr 2026 16:11:15 GMT\r\nContent-Type: application/json\r\nTransfer-Encoding: chunked\r\nConnection: keep-alive\r\nreqId: f46463b5-6584-4de7-a81b-104946c3fead\r\nVary: Origin\r\nV' — reconnect in 60s
+2026-04-17 21:41:19,225 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 21:41:19,226 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 21:41:29,844 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 21:41:29,845 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 21:41:41,087 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 21:41:41,088 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 21:41:53,568 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 21:41:53,569 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 21:42:03,383 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 21:42:03,384 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 21:42:14,054 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 21:42:14,055 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 21:42:19,578 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Fri, 17 Apr 2026 16:12:16 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: 866b49fb-ed8a-405a-b6b6-28e4b2e6ae50
+Vary: Origin
+V — reconnecting in 60s
+2026-04-17 21:42:19,578 | live           | WARNING  | [WS-Tick] Error: WS handshake failed: b'HTTP/1.1 410 Gone\r\nDate: Fri, 17 Apr 2026 16:12:16 GMT\r\nContent-Type: application/json\r\nTransfer-Encoding: chunked\r\nConnection: keep-alive\r\nreqId: 5b509258-4995-47be-9a01-2b745a0529b7\r\nVary: Origin\r\nV' — reconnect in 60s
+2026-04-17 21:42:25,884 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 21:42:25,885 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 21:42:35,693 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 21:42:35,695 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 21:42:47,311 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 21:42:47,313 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 21:42:59,075 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 21:42:59,076 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 21:43:09,553 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 21:43:09,554 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 21:43:21,656 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 21:43:21,657 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 21:43:21,713 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Fri, 17 Apr 2026 16:13:19 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: 406f1523-1562-4ce9-befb-e06c84976949
+Vary: Origin
+V — reconnecting in 60s
+2026-04-17 21:43:21,810 | live           | WARNING  | [WS-Tick] Error: WS handshake failed: b'HTTP/1.1 410 Gone\r\nDate: Fri, 17 Apr 2026 16:13:19 GMT\r\nContent-Type: application/json\r\nTransfer-Encoding: chunked\r\nConnection: keep-alive\r\nreqId: b73823af-377a-437c-b169-1c6b1c079f7e\r\nVary: Origin\r\nV' — reconnect in 60s
+2026-04-17 21:43:32,541 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 21:43:32,544 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 21:43:42,051 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 21:43:42,052 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 21:43:53,649 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 21:43:53,650 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 21:44:04,231 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 21:44:04,232 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 21:44:15,167 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 21:44:15,168 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 21:44:25,166 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Fri, 17 Apr 2026 16:14:22 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: a4a600a1-fdec-48ff-82d3-4ca7cd74bd8a
+Vary: Origin
+V — reconnecting in 60s
+2026-04-17 21:44:25,167 | live           | WARNING  | [WS-Tick] Error: WS handshake failed: b'HTTP/1.1 410 Gone\r\nDate: Fri, 17 Apr 2026 16:14:22 GMT\r\nContent-Type: application/json\r\nTransfer-Encoding: chunked\r\nConnection: keep-alive\r\nreqId: 55c55ae7-90d1-4287-b0b6-94a11e348b12\r\nVary: Origin\r\nV' — reconnect in 60s
+2026-04-17 21:44:25,822 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 21:44:25,823 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 21:44:37,144 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 21:44:37,147 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 21:44:47,955 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 21:44:47,956 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 21:44:59,050 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 21:44:59,051 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 21:45:11,044 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 21:45:11,045 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 21:45:21,049 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 21:45:21,051 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 21:45:26,478 | live           | WARNING  | [WS-Tick] Error: WS handshake failed: b'HTTP/1.1 410 Gone\r\nDate: Fri, 17 Apr 2026 16:15:23 GMT\r\nContent-Type: application/json\r\nTransfer-Encoding: chunked\r\nConnection: keep-alive\r\nreqId: 01ad9711-7dde-468b-8a8b-b6b9d4d2ae18\r\nVary: Origin\r\nV' — reconnect in 60s
+2026-04-17 21:45:26,601 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Fri, 17 Apr 2026 16:15:23 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: 492c7a5a-2dc0-4cd0-a8be-bc990b477bf7
+Vary: Origin
+V — reconnecting in 60s
+2026-04-17 21:45:32,252 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 21:45:32,253 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 21:45:44,412 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 21:45:44,414 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 21:45:53,722 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 21:45:53,723 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 21:46:05,524 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 21:46:05,525 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 21:46:15,996 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 21:46:15,997 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 21:46:26,863 | live           | WARNING  | [WS-Tick] Error: WS handshake failed: b'HTTP/1.1 410 Gone\r\nDate: Fri, 17 Apr 2026 16:16:24 GMT\r\nContent-Type: application/json\r\nTransfer-Encoding: chunked\r\nConnection: keep-alive\r\nreqId: 9c11aeab-9083-4c89-a52f-0a41bc5c02ab\r\nVary: Origin\r\nV' — reconnect in 60s
+2026-04-17 21:46:26,892 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Fri, 17 Apr 2026 16:16:24 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: 6d5b3e8f-4983-42c3-bc31-2f2852442758
+Vary: Origin
+V — reconnecting in 60s
+2026-04-17 21:46:27,377 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 21:46:27,379 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 21:46:37,849 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 21:46:37,850 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 21:46:49,006 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 21:46:49,008 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 21:46:59,869 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 21:46:59,870 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 21:47:11,197 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 21:47:11,199 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 21:47:21,745 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 21:47:21,746 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 21:47:27,273 | live           | WARNING  | [WS-Tick] Error: WS handshake failed: b'HTTP/1.1 410 Gone\r\nDate: Fri, 17 Apr 2026 16:17:24 GMT\r\nContent-Type: application/json\r\nTransfer-Encoding: chunked\r\nConnection: keep-alive\r\nreqId: 9fd80466-24d4-430f-a293-ac92ec30b71b\r\nVary: Origin\r\nV' — reconnect in 60s
+2026-04-17 21:47:27,361 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Fri, 17 Apr 2026 16:17:24 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: 2587af4e-0d60-4396-9315-a04d90498d26
+Vary: Origin
+V — reconnecting in 60s
+2026-04-17 21:47:33,036 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 21:47:33,037 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 21:47:43,770 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 21:47:43,771 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 21:47:55,312 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 21:47:55,313 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 21:48:05,868 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 21:48:05,869 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 21:48:17,038 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 21:48:17,039 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 21:48:27,721 | live           | WARNING  | [WS-Tick] Error: WS handshake failed: b'HTTP/1.1 410 Gone\r\nDate: Fri, 17 Apr 2026 16:18:25 GMT\r\nContent-Type: application/json\r\nTransfer-Encoding: chunked\r\nConnection: keep-alive\r\nreqId: 22a02fdb-cd7f-459d-aa00-3bb8efbe8043\r\nVary: Origin\r\nV' — reconnect in 60s
+2026-04-17 21:48:27,721 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Fri, 17 Apr 2026 16:18:25 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: 798bd428-9d7f-4340-a68f-9b5df3a236e6
+Vary: Origin
+V — reconnecting in 60s
+2026-04-17 21:48:27,792 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 21:48:27,793 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 21:48:39,215 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 21:48:39,216 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 21:48:50,733 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 21:48:50,734 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 21:49:01,105 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 21:49:01,106 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 21:49:11,690 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 21:49:11,691 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 21:49:22,988 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 21:49:22,990 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 21:49:28,096 | live           | WARNING  | [WS-Tick] Error: WS handshake failed: b'HTTP/1.1 410 Gone\r\nDate: Fri, 17 Apr 2026 16:19:25 GMT\r\nContent-Type: application/json\r\nTransfer-Encoding: chunked\r\nConnection: keep-alive\r\nreqId: 231a34f0-60ec-455d-b07f-793d81fbdfe6\r\nVary: Origin\r\nV' — reconnect in 60s
+2026-04-17 21:49:28,194 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Fri, 17 Apr 2026 16:19:25 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: 4af74815-9d17-4656-b825-481cbd0f39ab
+Vary: Origin
+V — reconnecting in 60s
+2026-04-17 21:49:33,722 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 21:49:33,723 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 21:49:44,971 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 21:49:44,972 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 21:49:55,676 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 21:49:55,678 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 21:50:06,980 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 21:50:06,981 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 21:50:17,694 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 21:50:17,695 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 21:50:28,434 | live           | WARNING  | [WS-Tick] Error: WS handshake failed: b'HTTP/1.1 410 Gone\r\nDate: Fri, 17 Apr 2026 16:20:25 GMT\r\nContent-Type: application/json\r\nTransfer-Encoding: chunked\r\nConnection: keep-alive\r\nreqId: 0ca3221a-c7fe-4071-be90-78a64a4368df\r\nVary: Origin\r\nV' — reconnect in 60s
+2026-04-17 21:50:28,467 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Fri, 17 Apr 2026 16:20:25 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: 17f29e1e-7e95-4b6a-a48b-83c18c3ed58e
+Vary: Origin
+V — reconnecting in 60s
+2026-04-17 21:50:28,998 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 21:50:28,999 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 21:50:39,753 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 21:50:39,755 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 21:50:51,022 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 21:50:51,025 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 21:51:02,483 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 21:51:02,484 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 21:51:14,473 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 21:51:14,474 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 21:51:24,130 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 21:51:24,131 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 21:51:28,865 | live           | WARNING  | [WS-Tick] Error: WS handshake failed: b'HTTP/1.1 410 Gone\r\nDate: Fri, 17 Apr 2026 16:21:26 GMT\r\nContent-Type: application/json\r\nTransfer-Encoding: chunked\r\nConnection: keep-alive\r\nreqId: 03ace787-855b-443d-80d4-bb4845ac3fee\r\nVary: Origin\r\nV' — reconnect in 60s
+2026-04-17 21:51:28,865 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Fri, 17 Apr 2026 16:21:26 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: 6e0343a2-8089-49e4-bad7-32f218f0896e
+Vary: Origin
+V — reconnecting in 60s
+2026-04-17 21:51:34,795 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 21:51:34,796 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 21:51:46,002 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 21:51:46,003 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 21:51:56,681 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 21:51:56,682 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 21:52:08,180 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 21:52:08,181 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 21:52:18,721 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 21:52:18,722 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 21:52:29,166 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Fri, 17 Apr 2026 16:22:26 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: d9b632a5-cbe4-4141-91ee-e4ede85405d5
+Vary: Origin
+V — reconnecting in 60s
+2026-04-17 21:52:29,167 | live           | WARNING  | [WS-Tick] Error: WS handshake failed: b'HTTP/1.1 410 Gone\r\nDate: Fri, 17 Apr 2026 16:22:26 GMT\r\nContent-Type: application/json\r\nTransfer-Encoding: chunked\r\nConnection: keep-alive\r\nreqId: 01719160-b6b8-44b2-acdf-7d5b21e7a51b\r\nVary: Origin\r\nV' — reconnect in 60s
+2026-04-17 21:52:30,073 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 21:52:30,074 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 21:52:40,708 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 21:52:40,710 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 21:52:52,148 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 21:52:52,149 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 21:53:02,715 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 21:53:02,716 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 21:53:13,957 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 21:53:13,958 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 21:53:25,119 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 21:53:25,121 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 21:53:29,509 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Fri, 17 Apr 2026 16:23:26 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: f7df9463-2763-4aef-98c4-961a14f2be72
+Vary: Origin
+V — reconnecting in 60s
+2026-04-17 21:53:29,526 | live           | WARNING  | [WS-Tick] Error: WS handshake failed: b'HTTP/1.1 410 Gone\r\nDate: Fri, 17 Apr 2026 16:23:26 GMT\r\nContent-Type: application/json\r\nTransfer-Encoding: chunked\r\nConnection: keep-alive\r\nreqId: f1be6043-de4c-4a75-a5fe-6d97f7bdab14\r\nVary: Origin\r\nV' — reconnect in 60s
+2026-04-17 21:53:35,929 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 21:53:35,931 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 21:53:47,024 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 21:53:47,025 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 21:53:57,640 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 21:53:57,641 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 21:54:09,081 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 21:54:09,083 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 21:54:19,705 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 21:54:19,706 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 21:54:29,837 | live           | WARNING  | [WS-Tick] Error: WS handshake failed: b'HTTP/1.1 410 Gone\r\nDate: Fri, 17 Apr 2026 16:24:27 GMT\r\nContent-Type: application/json\r\nTransfer-Encoding: chunked\r\nConnection: keep-alive\r\nreqId: 4b88ca2d-4fd6-4401-9a8c-2950776e4242\r\nVary: Origin\r\nV' — reconnect in 60s
+2026-04-17 21:54:29,877 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Fri, 17 Apr 2026 16:24:27 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: 0f0c0ed0-734a-4f0a-82f6-b8580031f92d
+Vary: Origin
+V — reconnecting in 60s
+2026-04-17 21:54:31,109 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 21:54:31,110 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 21:54:41,742 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 21:54:41,743 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 21:54:53,114 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 21:54:53,116 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 21:55:03,755 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 21:55:03,756 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 21:55:15,020 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 21:55:15,021 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 21:55:25,922 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 21:55:25,923 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 21:55:30,194 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Fri, 17 Apr 2026 16:25:27 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: 635ce69d-dc07-497b-aa75-78b7dffcc5f2
+Vary: Origin
+V — reconnecting in 60s
+2026-04-17 21:55:30,245 | live           | WARNING  | [WS-Tick] Error: WS handshake failed: b'HTTP/1.1 410 Gone\r\nDate: Fri, 17 Apr 2026 16:25:27 GMT\r\nContent-Type: application/json\r\nTransfer-Encoding: chunked\r\nConnection: keep-alive\r\nreqId: 8b699cba-63e4-463f-abdb-ab88ad1d928e\r\nVary: Origin\r\nV' — reconnect in 60s
+2026-04-17 21:55:38,550 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 21:55:38,552 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 21:55:47,662 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 21:55:47,664 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 21:55:59,186 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 21:55:59,188 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 21:56:09,777 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 21:56:09,778 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 21:56:21,128 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 21:56:21,129 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 21:56:30,567 | live           | WARNING  | [WS-Tick] Error: WS handshake failed: b'HTTP/1.1 410 Gone\r\nDate: Fri, 17 Apr 2026 16:26:27 GMT\r\nContent-Type: application/json\r\nTransfer-Encoding: chunked\r\nConnection: keep-alive\r\nreqId: 5444162c-fad4-48a8-a7b2-fd6fd6340700\r\nVary: Origin\r\nV' — reconnect in 60s
+2026-04-17 21:56:30,605 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Fri, 17 Apr 2026 16:26:27 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: 629f572f-28f7-4a74-bb1a-fc60f7af7466
+Vary: Origin
+V — reconnecting in 60s
+2026-04-17 21:56:31,858 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 21:56:31,859 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 21:56:43,342 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 21:56:43,343 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 21:56:53,857 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 21:56:53,858 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 21:57:05,910 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 21:57:05,911 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 21:57:16,030 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 21:57:16,032 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 21:57:27,432 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 21:57:27,433 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 21:57:31,540 | live           | WARNING  | [WS-Tick] Error: WS handshake failed: b'HTTP/1.1 410 Gone\r\nDate: Fri, 17 Apr 2026 16:27:28 GMT\r\nContent-Type: application/json\r\nTransfer-Encoding: chunked\r\nConnection: keep-alive\r\nreqId: 003d7d8b-fe0c-4627-bfab-beabcf21a788\r\nVary: Origin\r\nV' — reconnect in 60s
+2026-04-17 21:57:31,593 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Fri, 17 Apr 2026 16:27:28 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: b75377f7-6191-45e0-889c-be598616e1ec
+Vary: Origin
+V — reconnecting in 60s
+2026-04-17 21:57:39,418 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 21:57:39,419 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 21:57:49,018 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 21:57:49,020 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 21:57:59,945 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 21:57:59,946 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 21:58:11,085 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 21:58:11,086 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 21:58:21,741 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 21:58:21,742 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 21:58:32,016 | live           | WARNING  | [WS-Tick] Error: WS handshake failed: b'HTTP/1.1 410 Gone\r\nDate: Fri, 17 Apr 2026 16:28:29 GMT\r\nContent-Type: application/json\r\nTransfer-Encoding: chunked\r\nConnection: keep-alive\r\nreqId: c470e5bf-a34a-420d-8646-f6a9bc5e24ec\r\nVary: Origin\r\nV' — reconnect in 60s
+2026-04-17 21:58:32,043 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Fri, 17 Apr 2026 16:28:29 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: a05f906d-a25c-4ae2-b83f-375fdc432f1d
+Vary: Origin
+V — reconnecting in 60s
+2026-04-17 21:58:33,028 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 21:58:33,029 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 21:58:44,030 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 21:58:44,031 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 21:58:55,109 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 21:58:55,111 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 21:59:05,848 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 21:59:05,849 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 21:59:17,203 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 21:59:17,204 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 21:59:27,801 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 21:59:27,802 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 21:59:33,172 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Fri, 17 Apr 2026 16:29:30 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: 5f84607c-435f-4414-bac8-54cd989a43fe
+Vary: Origin
+V — reconnecting in 60s
+2026-04-17 21:59:33,173 | live           | WARNING  | [WS-Tick] Error: WS handshake failed: b'HTTP/1.1 410 Gone\r\nDate: Fri, 17 Apr 2026 16:29:30 GMT\r\nContent-Type: application/json\r\nTransfer-Encoding: chunked\r\nConnection: keep-alive\r\nreqId: 89467a00-5011-4d6a-95fa-087f9ed349c0\r\nVary: Origin\r\nV' — reconnect in 60s
+2026-04-17 21:59:39,809 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 21:59:39,810 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 21:59:49,885 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 21:59:49,886 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 22:00:00,990 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 22:00:00,991 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 22:00:12,413 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 22:00:12,414 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 22:00:22,806 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 22:00:22,807 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 22:00:33,798 | live           | WARNING  | [WS-Tick] Error: WS handshake failed: b'HTTP/1.1 410 Gone\r\nDate: Fri, 17 Apr 2026 16:30:31 GMT\r\nContent-Type: application/json\r\nTransfer-Encoding: chunked\r\nConnection: keep-alive\r\nreqId: 39e5ef8d-d377-4c58-adad-22f597632a79\r\nVary: Origin\r\nV' — reconnect in 60s
+2026-04-17 22:00:33,798 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Fri, 17 Apr 2026 16:30:31 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: a21bdf3b-f15a-4f1e-bcbc-9a36898f26e4
+Vary: Origin
+V — reconnecting in 60s
+2026-04-17 22:00:34,249 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 22:00:34,250 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 22:00:45,330 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 22:00:45,332 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 22:00:55,991 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 22:00:55,994 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 22:01:06,865 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 22:01:06,866 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 22:01:18,597 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 22:01:18,598 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 22:01:28,729 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 22:01:28,731 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 22:01:34,260 | live           | WARNING  | [WS-Tick] Error: WS handshake failed: b'HTTP/1.1 410 Gone\r\nDate: Fri, 17 Apr 2026 16:31:31 GMT\r\nContent-Type: application/json\r\nTransfer-Encoding: chunked\r\nConnection: keep-alive\r\nreqId: f1ff5e9f-2215-48bc-ab71-8a2db08f3690\r\nVary: Origin\r\nV' — reconnect in 60s
+2026-04-17 22:01:34,285 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Fri, 17 Apr 2026 16:31:31 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: fd7b248c-3b33-4d56-ab1e-296f9c69ad63
+Vary: Origin
+V — reconnecting in 60s
+2026-04-17 22:01:39,963 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 22:01:39,965 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 22:01:50,785 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 22:01:50,786 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 22:02:02,097 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 22:02:02,098 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 22:02:12,748 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 22:02:12,750 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 22:02:23,955 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 22:02:23,956 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 22:02:35,204 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Fri, 17 Apr 2026 16:32:32 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: 5bfb1adc-2635-411e-b178-b4995da40397
+Vary: Origin
+V — reconnecting in 60s
+2026-04-17 22:02:35,204 | live           | WARNING  | [WS-Tick] Error: WS handshake failed: b'HTTP/1.1 410 Gone\r\nDate: Fri, 17 Apr 2026 16:32:32 GMT\r\nContent-Type: application/json\r\nTransfer-Encoding: chunked\r\nConnection: keep-alive\r\nreqId: fa035faa-46b7-417b-adfb-bf9e8589b481\r\nVary: Origin\r\nV' — reconnect in 60s
+2026-04-17 22:03:35,687 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Fri, 17 Apr 2026 16:33:33 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: a1af70fb-06b9-4c22-9c20-fa6f8af20ba2
+Vary: Origin
+V — reconnecting in 60s
+2026-04-17 22:03:35,701 | live           | WARNING  | [WS-Tick] Error: WS handshake failed: b'HTTP/1.1 410 Gone\r\nDate: Fri, 17 Apr 2026 16:33:33 GMT\r\nContent-Type: application/json\r\nTransfer-Encoding: chunked\r\nConnection: keep-alive\r\nreqId: d77dfcbe-51e6-4bd8-b0e1-1bfa9d7edf2b\r\nVary: Origin\r\nV' — reconnect in 60s
+2026-04-17 22:03:49,907 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 22:03:49,910 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 22:04:12,349 | main           | INFO     | ==============================================================
+2026-04-17 22:04:12,349 | main           | INFO     |          NIFTY EMA ALGO — Upstox  v2.0                        
+2026-04-17 22:04:12,350 | main           | INFO     | ==============================================================
+2026-04-17 22:04:12,363 | main           | INFO     | -----------------------------------------------------------------
+2026-04-17 22:04:12,363 | main           | INFO     |   MODE: DASHBOARD SERVER  (port 8080)
+2026-04-17 22:04:12,364 | main           | INFO     | -----------------------------------------------------------------
+2026-04-17 22:04:12,393 | orderbook      | INFO     | Order book DB initialised at D:\software\ALGO_SETUP\data\trades.db
+2026-04-17 22:04:22,848 | dashboard      | INFO     | NIFTY expiries — this-month weeklies: ['2026-04-21'] | nearest monthly: 2026-04-28
+2026-04-17 22:04:22,849 | dashboard      | INFO     | NIFTY expiries fetched from API: ['2026-04-21', '2026-04-28']
+2026-04-17 22:04:23,557 | dashboard      | INFO     | [WS-OC] WebSocket option chain thread started
+2026-04-17 22:04:23,557 | dashboard      | INFO     | [WS-OC] Thread started for expiry=2026-04-21
+2026-04-17 22:04:23,899 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Fri, 17 Apr 2026 16:34:21 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: 1051162e-5c24-4222-adbf-770550f5c729
+Vary: Origin
+V — reconnecting in 2s
+2026-04-17 22:04:26,168 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Fri, 17 Apr 2026 16:34:23 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: b72232fc-fcaa-4d25-8f77-734388b30914
+Vary: Origin
+V — reconnecting in 4s
+2026-04-17 22:04:30,013 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 22:04:30,021 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 22:04:30,773 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Fri, 17 Apr 2026 16:34:27 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: c79c53e5-6641-4b60-93bf-a81720435562
+Vary: Origin
+V — reconnecting in 8s
+2026-04-17 22:04:31,907 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 22:04:31,908 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 22:04:38,610 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 22:04:38,611 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 22:04:39,199 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Fri, 17 Apr 2026 16:34:36 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: ad8bd094-db6f-4a06-98e5-7082a0b658ee
+Vary: Origin
+V — reconnecting in 16s
+2026-04-17 22:04:39,945 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 22:04:39,946 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 22:04:49,167 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 22:04:49,169 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 22:04:50,779 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 22:04:50,780 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 22:10:37,179 | main           | INFO     | ==============================================================
+2026-04-17 22:10:37,180 | main           | INFO     |          NIFTY EMA ALGO — Upstox  v2.0                        
+2026-04-17 22:10:37,180 | main           | INFO     | ==============================================================
+2026-04-17 22:10:37,191 | main           | INFO     | -----------------------------------------------------------------
+2026-04-17 22:10:37,191 | main           | INFO     |   MODE: DASHBOARD SERVER  (port 8080)
+2026-04-17 22:10:37,192 | main           | INFO     | -----------------------------------------------------------------
+2026-04-17 22:10:37,223 | orderbook      | INFO     | Order book DB initialised at D:\software\ALGO_SETUP\data\trades.db
+2026-04-17 22:10:45,887 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 22:10:45,888 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 22:10:48,169 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 22:10:48,170 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 22:10:54,715 | dashboard      | INFO     | NIFTY expiries — this-month weeklies: ['2026-04-21'] | nearest monthly: 2026-04-28
+2026-04-17 22:10:54,715 | dashboard      | INFO     | NIFTY expiries fetched from API: ['2026-04-21', '2026-04-28']
+2026-04-17 22:10:55,433 | dashboard      | INFO     | [WS-OC] WebSocket option chain thread started
+2026-04-17 22:10:55,433 | dashboard      | INFO     | [WS-OC] Thread started for expiry=2026-04-21
+2026-04-17 22:10:56,055 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Fri, 17 Apr 2026 16:40:53 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: b61330b8-25d7-41a4-956d-39b5f4c86f8f
+Vary: Origin
+V — reconnecting in 2s
+2026-04-17 22:10:58,736 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Fri, 17 Apr 2026 16:40:56 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: 8bff75d5-5fca-4751-bfe1-98621061ca88
+Vary: Origin
+V — reconnecting in 4s
+2026-04-17 22:11:03,262 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Fri, 17 Apr 2026 16:41:00 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: a3080103-17a1-4e6b-b7d4-8583ac9fb89a
+Vary: Origin
+V — reconnecting in 8s
+2026-04-17 22:11:10,294 | dashboard      | INFO     | Sample timestamps: first=2026-04-16T15:29:00+05:30  last=2026-04-10T09:15:00+05:30
+2026-04-17 22:11:10,297 | dashboard      | INFO     | Using chart_date=2026-04-16  candles=375
+2026-04-17 22:11:11,588 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Fri, 17 Apr 2026 16:41:08 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: af1f4e9c-aa1f-4a22-91c3-16499bbeab09
+Vary: Origin
+V — reconnecting in 16s
+2026-04-17 22:11:28,184 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Fri, 17 Apr 2026 16:41:25 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: 6d8496b5-e9ee-40d1-8d62-1d1d9fa8633a
+Vary: Origin
+V — reconnecting in 32s

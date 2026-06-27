@@ -1,0 +1,459 @@
+2026-06-13 12:29:27,176 | main           | INFO     | ==============================================================
+2026-06-13 12:29:27,177 | main           | INFO     |          NIFTY EMA ALGO � Upstox  v3.0                        
+2026-06-13 12:29:27,178 | main           | INFO     | ==============================================================
+2026-06-13 12:29:27,179 | main           | INFO     | -----------------------------------------------------------------
+2026-06-13 12:29:27,179 | main           | INFO     |   MODE: DASHBOARD SERVER  (port 8080)
+2026-06-13 12:29:27,180 | main           | INFO     | -----------------------------------------------------------------
+2026-06-13 12:29:27,243 | orderbook      | INFO     | Order book DB initialised at D:\software\ALGO_SETUP\data\trades.db
+2026-06-13 12:29:27,552 | main           | INFO     | [Dashboard] No valid token — running automated login ...
+2026-06-13 12:29:27,561 | main           | INFO     | [Dashboard] Flask starting on port 8080 ...
+2026-06-13 12:29:28,355 | auth           | INFO     | [Auth] Secondary callback server listening on port 5001
+2026-06-13 12:29:28,355 | auth           | INFO     | [AutoLogin] Starting headless Selenium login
+2026-06-13 12:29:28,356 | auth           | INFO     | [AutoLogin] Auth URL: https://api.upstox.com/v2/login/authorization/dialog?response_type=code&client_id=df32cd53-b7bb-4537-96e5-bda6ac322aba&redirect_uri=http://localhost:8080/callback
+2026-06-13 12:29:28,357 | auth           | INFO     | [AutoLogin] Expecting redirect to: http://localhost:8080/callback
+2026-06-13 12:29:29,648 | WDM            | INFO     | ====== WebDriver manager ======
+2026-06-13 12:29:31,064 | auth           | CRITICAL | [TokenManager] [ALERT] AUTH FAILURE: [TokenManager] No valid token — cannot build auth headers
+2026-06-13 12:29:31,068 | auth           | CRITICAL | [FailSafe] TRIGGERED: [TokenManager] No valid token — cannot build auth headers
+2026-06-13 12:29:33,265 | WDM            | INFO     | Get LATEST chromedriver version for google-chrome
+2026-06-13 12:29:34,799 | WDM            | INFO     | Get LATEST chromedriver version for google-chrome
+2026-06-13 12:29:35,845 | WDM            | INFO     | Get LATEST chromedriver version for google-chrome
+2026-06-13 12:29:38,044 | risk           | WARNING  | [Funds] Fetch error from /v3/user/get-funds-and-margin: [TokenManager] No valid token — cannot build auth headers
+2026-06-13 12:29:38,045 | auth           | CRITICAL | [TokenManager] [ALERT] AUTH FAILURE: [TokenManager] No valid token — cannot build auth headers
+2026-06-13 12:29:38,045 | risk           | WARNING  | [Funds] Fetch error from /user/get-funds-and-margin: [TokenManager] No valid token — cannot build auth headers
+2026-06-13 12:29:38,218 | WDM            | INFO     | WebDriver version 149.0.7827.115 selected
+2026-06-13 12:29:38,232 | WDM            | INFO     | Modern chrome version https://storage.googleapis.com/chrome-for-testing-public/149.0.7827.115/win32/chromedriver-win32.zip
+2026-06-13 12:29:38,233 | WDM            | INFO     | About to download new driver from https://storage.googleapis.com/chrome-for-testing-public/149.0.7827.115/win32/chromedriver-win32.zip
+2026-06-13 12:29:39,416 | WDM            | INFO     | Driver downloading response is 200
+2026-06-13 12:29:45,667 | WDM            | INFO     | Get LATEST chromedriver version for google-chrome
+2026-06-13 12:29:46,055 | auth           | CRITICAL | [TokenManager] [ALERT] AUTH FAILURE: [TokenManager] No valid token — cannot build auth headers
+2026-06-13 12:29:46,055 | risk           | WARNING  | [Funds] Fetch error from /v3/user/get-funds-and-margin: [TokenManager] No valid token — cannot build auth headers
+2026-06-13 12:29:46,055 | auth           | CRITICAL | [TokenManager] [ALERT] AUTH FAILURE: [TokenManager] No valid token — cannot build auth headers
+2026-06-13 12:29:46,056 | risk           | WARNING  | [Funds] Fetch error from /user/get-funds-and-margin: [TokenManager] No valid token — cannot build auth headers
+2026-06-13 12:29:46,853 | WDM            | INFO     | Driver has been saved in cache [C:\Users\bhadr\.wdm\drivers\chromedriver\win64\149.0.7827.115]
+2026-06-13 12:29:50,257 | auth           | INFO     | [AutoLogin] Browser opened — navigating to Upstox login…
+2026-06-13 12:29:57,074 | auth           | INFO     | [AutoLogin] Step 1 — entering mobile number
+2026-06-13 12:29:57,616 | auth           | INFO     | [AutoLogin] Mobile entered
+2026-06-13 12:29:57,931 | auth           | INFO     | [AutoLogin] Clicked Get OTP button
+2026-06-13 12:29:59,432 | auth           | INFO     | [AutoLogin] Step 2 — waiting for TOTP field
+2026-06-13 12:29:59,453 | auth           | INFO     | [AutoLogin] TOTP window expires in 1s — waiting for fresh window
+2026-06-13 12:30:01,067 | auth           | CRITICAL | [TokenManager] [ALERT] AUTH FAILURE: [TokenManager] No valid token — cannot build auth headers
+2026-06-13 12:30:01,069 | risk           | WARNING  | [Funds] Fetch error from /v3/user/get-funds-and-margin: [TokenManager] No valid token — cannot build auth headers
+2026-06-13 12:30:01,070 | auth           | CRITICAL | [TokenManager] [ALERT] AUTH FAILURE: [TokenManager] No valid token — cannot build auth headers
+2026-06-13 12:30:01,071 | risk           | WARNING  | [Funds] Fetch error from /user/get-funds-and-margin: [TokenManager] No valid token — cannot build auth headers
+2026-06-13 12:30:01,457 | auth           | INFO     | [AutoLogin] TOTP generated (29s remaining in window)
+2026-06-13 12:30:01,936 | auth           | INFO     | [AutoLogin] TOTP entered: 451040
+2026-06-13 12:30:02,645 | auth           | INFO     | [AutoLogin] TOTP submitted
+2026-06-13 12:30:04,146 | auth           | INFO     | [AutoLogin] Step 3 — entering PIN
+2026-06-13 12:30:04,617 | auth           | INFO     | [AutoLogin] PIN entered
+2026-06-13 12:30:16,057 | auth           | CRITICAL | [TokenManager] [ALERT] AUTH FAILURE: [TokenManager] No valid token — cannot build auth headers
+2026-06-13 12:30:16,058 | risk           | WARNING  | [Funds] Fetch error from /v3/user/get-funds-and-margin: [TokenManager] No valid token — cannot build auth headers
+2026-06-13 12:30:16,058 | auth           | CRITICAL | [TokenManager] [ALERT] AUTH FAILURE: [TokenManager] No valid token — cannot build auth headers
+2026-06-13 12:30:16,059 | risk           | WARNING  | [Funds] Fetch error from /user/get-funds-and-margin: [TokenManager] No valid token — cannot build auth headers
+2026-06-13 12:30:45,909 | auth           | INFO     | [TokenManager] OK Token stored. Expires 23:45:00
+2026-06-13 12:30:45,909 | auth           | INFO     | [FailSafe] Reset OK
+2026-06-13 12:30:45,910 | auth           | INFO     | [Auth] RISK.halted cleared after successful re-login
+2026-06-13 12:30:45,910 | auth           | INFO     | Upstox OAuth2 login OK. Token expires ~23:45
+2026-06-13 12:31:10,678 | auth           | INFO     | [AutoLogin] PIN submitted — waiting for OAuth2 redirect…
+2026-06-13 12:31:10,679 | auth           | INFO     | [AutoLogin] Token already stored by dashboard /callback — login complete
+2026-06-13 12:31:14,141 | auth           | INFO     | [AutoLogin] OK Token was stored by /callback route — skipping exchange_code()
+2026-06-13 12:31:14,142 | auth           | INFO     | [AutoLogin] OK Automated login complete. Token expires ~23:45
+2026-06-13 12:31:19,166 | main           | INFO     | [Dashboard] Automated login OK
+2026-06-13 12:31:19,168 | auth           | INFO     | [Scheduler] Automated re-login in 73121s (08:50)
+2026-06-13 12:31:19,168 | auth           | INFO     | [Scheduler] Daily automated re-login scheduled at 08:50
+2026-06-13 12:31:19,169 | auth           | INFO     | [ProactiveRefresh] Started — refreshes at -15min before expiry
+2026-06-13 12:31:19,169 | auth           | INFO     | [ProactiveRefresh] Thread started
+2026-06-13 12:31:19,294 | risk           | INFO     | [Funds] Initial fetch: available_margin=Rs-708
+2026-06-13 12:31:19,295 | risk           | INFO     | [Funds] Background refresh thread started (every 30s)
+2026-06-13 12:31:19,296 | risk           | INFO     | [Funds] Background margin refresh thread started
+2026-06-13 12:31:19,525 | candle_engine  | INFO     | [CandleEngine] [Warmup] Historical seed: 375 prior-day 5-min bars
+2026-06-13 12:31:19,675 | candle_engine  | INFO     | [CandleEngine] [Warmup] Fetched 375 intraday 1-min bars (up to 15:29)
+2026-06-13 12:31:19,781 | candle_engine  | INFO     | [CandleEngine] [Warmup] Today completed 5-min bars: 75 | current window starts: N/A
+2026-06-13 12:31:19,781 | candle_engine  | INFO     | [CandleEngine] [Warmup] EMA buffer loaded: 200 5-min closes total
+2026-06-13 12:31:19,782 | candle_engine  | INFO     | [CandleEngine] [Warmup] Complete: 200 5-min closes | market=False | partial_bars=0
+2026-06-13 12:31:19,785 | main           | INFO     | CandleEngine warmup complete: 200 5-min closes loaded
+2026-06-13 12:31:19,786 | candle_engine  | INFO     | [CandleEngine] Boundary thread started
+2026-06-13 12:31:19,786 | candle_engine  | INFO     | [CandleEngine] Started (boundary thread running)
+2026-06-13 12:31:19,884 | live           | INFO     | [WS-Tick] Thread started (SDK mode)
+2026-06-13 12:31:19,885 | main           | INFO     | [Dashboard] WS tick thread started (SDK - MarketDataStreamerV3)
+2026-06-13 12:31:19,887 | main           | INFO     | [Dashboard] Full initialisation complete — algo is live
+2026-06-13 12:31:21,767 | charts         | INFO     | [charts] background updater started
+2026-06-13 12:31:22,363 | websocket      | INFO     | Websocket connected
+2026-06-13 12:31:22,365 | websocket      | ERROR    | error from callback <bound method MarketDataStreamerV3.handle_open of <upstox_client.feeder.market_data_streamer_v3.MarketDataStreamerV3 object at 0x000001D79C173770>>: WebSocket is not open.
+2026-06-13 12:31:22,365 | websocket      | ERROR    | 'NoneType' object has no attribute 'sock' - goodbye
+2026-06-13 12:31:22,366 | live           | WARNING  | [WS-Tick] SDK connection closed (code=None)
+2026-06-13 12:31:23,204 | charts         | INFO     | [charts] backfill NIFTY_SPOT: 3000 candles stored
+2026-06-13 12:31:23,226 | charts         | INFO     | [charts] backfill NIFTY_SPOT: 3000 candles stored
+2026-06-13 12:31:25,992 | charts         | ERROR    | [charts] initial futures backfill failed: time data '1785263399' does not match format '%Y-%m-%d'
+2026-06-13 12:31:30,669 | charts         | ERROR    | [charts] updater cycle error: time data '1785263399' does not match format '%Y-%m-%d'
+Traceback (most recent call last):
+  File "D:\software\ALGO_SETUP\charts.py", line 493, in _updater_loop
+    _update_symbol(key)
+    ~~~~~~~~~~~~~~^^^^^
+  File "D:\software\ALGO_SETUP\charts.py", line 444, in _update_symbol
+    contract = _ensure_futures_contract_current()
+  File "D:\software\ALGO_SETUP\charts.py", line 379, in _ensure_futures_contract_current
+    contract = resolve_futures_contract()
+  File "D:\software\ALGO_SETUP\charts.py", line 348, in resolve_futures_contract
+    candidates = [r for r in futs if _exp_date(r) >= today]
+                                     ~~~~~~~~~^^^
+  File "D:\software\ALGO_SETUP\charts.py", line 345, in _exp_date
+    return datetime.strptime(str(r["expiry"])[:10], "%Y-%m-%d").date()
+           ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\anaconda\Lib\_strptime.py", line 673, in _strptime_datetime
+    tt, fraction, gmtoff_fraction = _strptime(data_string, format)
+                                    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^
+  File "D:\anaconda\Lib\_strptime.py", line 452, in _strptime
+    raise ValueError("time data %r does not match format %r" %
+                     (data_string, format))
+ValueError: time data '1785263399' does not match format '%Y-%m-%d'
+2026-06-13 12:31:31,696 | websocket      | INFO     | Websocket connected
+2026-06-13 12:31:31,697 | websocket      | ERROR    | error from callback <bound method MarketDataStreamerV3.handle_open of <upstox_client.feeder.market_data_streamer_v3.MarketDataStreamerV3 object at 0x000001D79C1D2210>>: WebSocket is not open.
+2026-06-13 12:31:31,697 | websocket      | ERROR    | 'NoneType' object has no attribute 'sock' - goodbye
+2026-06-13 12:31:31,697 | live           | WARNING  | [WS-Tick] SDK connection closed (code=None)
+2026-06-13 12:31:36,754 | websocket      | INFO     | Websocket connected
+2026-06-13 12:31:36,755 | websocket      | ERROR    | error from callback <bound method MarketDataStreamerV3.handle_open of <upstox_client.feeder.market_data_streamer_v3.MarketDataStreamerV3 object at 0x000001D79C16FE10>>: WebSocket is not open.
+2026-06-13 12:31:36,755 | websocket      | ERROR    | 'NoneType' object has no attribute 'sock' - goodbye
+2026-06-13 12:31:36,756 | live           | WARNING  | [WS-Tick] SDK connection closed (code=None)
+2026-06-13 12:31:42,024 | charts         | ERROR    | [charts] on-demand backfill failed: time data '1785263399' does not match format '%Y-%m-%d'
+2026-06-13 12:31:42,647 | websocket      | INFO     | Websocket connected
+2026-06-13 12:31:42,647 | websocket      | ERROR    | error from callback <bound method MarketDataStreamerV3.handle_open of <upstox_client.feeder.market_data_streamer_v3.MarketDataStreamerV3 object at 0x000001D79C2982B0>>: WebSocket is not open.
+2026-06-13 12:31:42,648 | websocket      | ERROR    | 'NoneType' object has no attribute 'sock' - goodbye
+2026-06-13 12:31:42,648 | live           | WARNING  | [WS-Tick] SDK connection closed (code=None)
+2026-06-13 12:31:47,563 | live           | WARNING  | [WS-Tick] SDK error: [WinError 10060] A connection attempt failed because the connected party did not properly respond after a period of time
+2026-06-13 12:31:47,564 | websocket      | ERROR    | [WinError 10060] A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond - goodbye
+2026-06-13 12:31:47,564 | live           | WARNING  | [WS-Tick] SDK connection closed (code=None)
+2026-06-13 12:31:47,620 | websocket      | INFO     | Websocket connected
+2026-06-13 12:31:47,621 | websocket      | ERROR    | error from callback <bound method MarketDataStreamerV3.handle_open of <upstox_client.feeder.market_data_streamer_v3.MarketDataStreamerV3 object at 0x000001D79C1E8CB0>>: WebSocket is not open.
+2026-06-13 12:31:47,622 | websocket      | ERROR    | 'NoneType' object has no attribute 'sock' - goodbye
+2026-06-13 12:31:47,622 | live           | WARNING  | [WS-Tick] SDK connection closed (code=None)
+2026-06-13 12:31:49,754 | charts         | ERROR    | [charts] on-demand backfill failed: time data '1785263399' does not match format '%Y-%m-%d'
+2026-06-13 12:31:52,812 | websocket      | INFO     | Websocket connected
+2026-06-13 12:31:52,812 | websocket      | ERROR    | error from callback <bound method MarketDataStreamerV3.handle_open of <upstox_client.feeder.market_data_streamer_v3.MarketDataStreamerV3 object at 0x000001D79C1C1260>>: WebSocket is not open.
+2026-06-13 12:31:52,813 | websocket      | ERROR    | 'NoneType' object has no attribute 'sock' - goodbye
+2026-06-13 12:31:52,813 | live           | WARNING  | [WS-Tick] SDK connection closed (code=None)
+2026-06-13 12:31:58,209 | websocket      | INFO     | Websocket connected
+2026-06-13 12:31:58,209 | websocket      | ERROR    | error from callback <bound method MarketDataStreamerV3.handle_open of <upstox_client.feeder.market_data_streamer_v3.MarketDataStreamerV3 object at 0x000001D79C1C2030>>: WebSocket is not open.
+2026-06-13 12:31:58,210 | websocket      | ERROR    | 'NoneType' object has no attribute 'sock' - goodbye
+2026-06-13 12:31:58,210 | live           | WARNING  | [WS-Tick] SDK connection closed (code=None)
+2026-06-13 12:32:04,235 | websocket      | INFO     | Websocket connected
+2026-06-13 12:32:04,236 | websocket      | ERROR    | error from callback <bound method MarketDataStreamerV3.handle_open of <upstox_client.feeder.market_data_streamer_v3.MarketDataStreamerV3 object at 0x000001D79C258450>>: WebSocket is not open.
+2026-06-13 12:32:04,237 | websocket      | ERROR    | 'NoneType' object has no attribute 'sock' - goodbye
+2026-06-13 12:32:04,239 | live           | WARNING  | [WS-Tick] SDK connection closed (code=None)
+2026-06-13 12:32:04,315 | charts         | ERROR    | [charts] on-demand backfill failed: time data '1785263399' does not match format '%Y-%m-%d'
+2026-06-13 12:32:08,305 | charts         | ERROR    | [charts] on-demand backfill failed: time data '1785263399' does not match format '%Y-%m-%d'
+2026-06-13 12:32:08,836 | websocket      | INFO     | Websocket connected
+2026-06-13 12:32:08,836 | websocket      | ERROR    | error from callback <bound method MarketDataStreamerV3.handle_open of <upstox_client.feeder.market_data_streamer_v3.MarketDataStreamerV3 object at 0x000001D79C259050>>: WebSocket is not open.
+2026-06-13 12:32:08,837 | websocket      | ERROR    | 'NoneType' object has no attribute 'sock' - goodbye
+2026-06-13 12:32:08,837 | live           | WARNING  | [WS-Tick] SDK connection closed (code=None)
+2026-06-13 12:32:14,482 | websocket      | INFO     | Websocket connected
+2026-06-13 12:32:14,483 | websocket      | ERROR    | error from callback <bound method MarketDataStreamerV3.handle_open of <upstox_client.feeder.market_data_streamer_v3.MarketDataStreamerV3 object at 0x000001D79C24E210>>: WebSocket is not open.
+2026-06-13 12:32:14,484 | websocket      | ERROR    | 'NoneType' object has no attribute 'sock' - goodbye
+2026-06-13 12:32:14,484 | live           | WARNING  | [WS-Tick] SDK connection closed (code=None)
+2026-06-13 12:32:19,300 | websocket      | INFO     | Websocket connected
+2026-06-13 12:32:19,301 | websocket      | ERROR    | error from callback <bound method MarketDataStreamerV3.handle_open of <upstox_client.feeder.market_data_streamer_v3.MarketDataStreamerV3 object at 0x000001D79C24F6B0>>: WebSocket is not open.
+2026-06-13 12:32:19,301 | websocket      | ERROR    | 'NoneType' object has no attribute 'sock' - goodbye
+2026-06-13 12:32:19,301 | live           | WARNING  | [WS-Tick] SDK connection closed (code=None)
+2026-06-13 12:32:24,282 | websocket      | INFO     | Websocket connected
+2026-06-13 12:32:24,282 | websocket      | ERROR    | error from callback <bound method MarketDataStreamerV3.handle_open of <upstox_client.feeder.market_data_streamer_v3.MarketDataStreamerV3 object at 0x000001D79C21DE10>>: WebSocket is not open.
+2026-06-13 12:32:24,283 | websocket      | ERROR    | 'NoneType' object has no attribute 'sock' - goodbye
+2026-06-13 12:32:24,283 | live           | WARNING  | [WS-Tick] SDK connection closed (code=None)
+2026-06-13 12:32:29,193 | websocket      | INFO     | Websocket connected
+2026-06-13 12:32:29,194 | websocket      | ERROR    | error from callback <bound method MarketDataStreamerV3.handle_open of <upstox_client.feeder.market_data_streamer_v3.MarketDataStreamerV3 object at 0x000001D79C288130>>: WebSocket is not open.
+2026-06-13 12:32:29,194 | websocket      | ERROR    | 'NoneType' object has no attribute 'sock' - goodbye
+2026-06-13 12:32:29,194 | live           | WARNING  | [WS-Tick] SDK connection closed (code=None)
+2026-06-13 12:32:34,381 | websocket      | INFO     | Websocket connected
+2026-06-13 12:32:34,382 | websocket      | ERROR    | error from callback <bound method MarketDataStreamerV3.handle_open of <upstox_client.feeder.market_data_streamer_v3.MarketDataStreamerV3 object at 0x000001D7A657CE20>>: WebSocket is not open.
+2026-06-13 12:32:34,383 | websocket      | ERROR    | 'NoneType' object has no attribute 'sock' - goodbye
+2026-06-13 12:32:34,384 | live           | WARNING  | [WS-Tick] SDK connection closed (code=None)
+2026-06-13 12:32:36,502 | charts         | ERROR    | [charts] on-demand backfill failed: time data '1785263399' does not match format '%Y-%m-%d'
+2026-06-13 12:32:39,610 | websocket      | INFO     | Websocket connected
+2026-06-13 12:32:39,611 | websocket      | ERROR    | error from callback <bound method MarketDataStreamerV3.handle_open of <upstox_client.feeder.market_data_streamer_v3.MarketDataStreamerV3 object at 0x000001D79C083AD0>>: WebSocket is not open.
+2026-06-13 12:32:39,612 | websocket      | ERROR    | 'NoneType' object has no attribute 'sock' - goodbye
+2026-06-13 12:32:39,613 | live           | WARNING  | [WS-Tick] SDK connection closed (code=None)
+2026-06-13 12:32:44,128 | websocket      | INFO     | Websocket connected
+2026-06-13 12:32:44,129 | websocket      | ERROR    | error from callback <bound method MarketDataStreamerV3.handle_open of <upstox_client.feeder.market_data_streamer_v3.MarketDataStreamerV3 object at 0x000001D79C218890>>: WebSocket is not open.
+2026-06-13 12:32:44,129 | websocket      | ERROR    | 'NoneType' object has no attribute 'sock' - goodbye
+2026-06-13 12:32:44,130 | live           | WARNING  | [WS-Tick] SDK connection closed (code=None)
+2026-06-13 12:32:49,549 | websocket      | INFO     | Websocket connected
+2026-06-13 12:32:49,550 | websocket      | ERROR    | error from callback <bound method MarketDataStreamerV3.handle_open of <upstox_client.feeder.market_data_streamer_v3.MarketDataStreamerV3 object at 0x000001D79AA2FDD0>>: WebSocket is not open.
+2026-06-13 12:32:49,550 | websocket      | ERROR    | 'NoneType' object has no attribute 'sock' - goodbye
+2026-06-13 12:32:49,551 | live           | WARNING  | [WS-Tick] SDK connection closed (code=None)
+2026-06-13 12:32:54,264 | websocket      | INFO     | Websocket connected
+2026-06-13 12:32:54,265 | websocket      | ERROR    | error from callback <bound method MarketDataStreamerV3.handle_open of <upstox_client.feeder.market_data_streamer_v3.MarketDataStreamerV3 object at 0x000001D79C083F50>>: WebSocket is not open.
+2026-06-13 12:32:54,266 | websocket      | ERROR    | 'NoneType' object has no attribute 'sock' - goodbye
+2026-06-13 12:32:54,266 | live           | WARNING  | [WS-Tick] SDK connection closed (code=None)
+2026-06-13 12:32:58,966 | live           | WARNING  | [WS-Tick] SDK error: Handshake status 403 Forbidden -+-+- {'date': 'Sat, 13 Jun 2026 07:02:58 GMT', 'transfer-encoding': 'chunked', 'connecti
+2026-06-13 12:32:58,967 | websocket      | ERROR    | Handshake status 403 Forbidden -+-+- {'date': 'Sat, 13 Jun 2026 07:02:58 GMT', 'transfer-encoding': 'chunked', 'connection': 'keep-alive'} -+-+- None - goodbye
+2026-06-13 12:32:58,967 | live           | WARNING  | [WS-Tick] SDK connection closed (code=None)
+2026-06-13 12:33:03,576 | live           | WARNING  | [WS-Tick] 403 received (1 time(s)) — switching to REST LTP poll. Register a static IP in Upstox My Apps to restore WebSocket.
+2026-06-13 12:33:03,576 | live           | INFO     | [WS-Tick] Switching to REST LTP poll (1s interval) — WS blocked by 403. Register static IP in Upstox My Apps to enable WebSocket for live trading.
+2026-06-13 12:33:04,240 | websocket      | INFO     | Websocket connected
+2026-06-13 12:33:04,241 | websocket      | ERROR    | error from callback <bound method MarketDataStreamerV3.handle_open of <upstox_client.feeder.market_data_streamer_v3.MarketDataStreamerV3 object at 0x000001D79AA2FDD0>>: WebSocket is not open.
+2026-06-13 12:33:04,241 | websocket      | ERROR    | 'NoneType' object has no attribute 'sock' - goodbye
+2026-06-13 12:33:04,242 | live           | WARNING  | [WS-Tick] SDK connection closed (code=None)
+2026-06-13 12:33:35,139 | charts         | ERROR    | [charts] updater cycle error: time data '1785263399' does not match format '%Y-%m-%d'
+Traceback (most recent call last):
+  File "D:\software\ALGO_SETUP\charts.py", line 493, in _updater_loop
+    _update_symbol(key)
+    ~~~~~~~~~~~~~~^^^^^
+  File "D:\software\ALGO_SETUP\charts.py", line 444, in _update_symbol
+    contract = _ensure_futures_contract_current()
+  File "D:\software\ALGO_SETUP\charts.py", line 379, in _ensure_futures_contract_current
+    contract = resolve_futures_contract()
+  File "D:\software\ALGO_SETUP\charts.py", line 348, in resolve_futures_contract
+    candidates = [r for r in futs if _exp_date(r) >= today]
+                                     ~~~~~~~~~^^^
+  File "D:\software\ALGO_SETUP\charts.py", line 345, in _exp_date
+    return datetime.strptime(str(r["expiry"])[:10], "%Y-%m-%d").date()
+           ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\anaconda\Lib\_strptime.py", line 673, in _strptime_datetime
+    tt, fraction, gmtoff_fraction = _strptime(data_string, format)
+                                    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^
+  File "D:\anaconda\Lib\_strptime.py", line 452, in _strptime
+    raise ValueError("time data %r does not match format %r" %
+                     (data_string, format))
+ValueError: time data '1785263399' does not match format '%Y-%m-%d'
+2026-06-13 12:34:59,981 | candle_engine  | INFO     | [5min] CLOSE 12:30 | O=23622.90 H=23622.90 L=23622.90 C=23622.90 | buf=200
+2026-06-13 12:35:39,255 | charts         | ERROR    | [charts] updater cycle error: time data '1785263399' does not match format '%Y-%m-%d'
+Traceback (most recent call last):
+  File "D:\software\ALGO_SETUP\charts.py", line 493, in _updater_loop
+    _update_symbol(key)
+    ~~~~~~~~~~~~~~^^^^^
+  File "D:\software\ALGO_SETUP\charts.py", line 444, in _update_symbol
+    contract = _ensure_futures_contract_current()
+  File "D:\software\ALGO_SETUP\charts.py", line 379, in _ensure_futures_contract_current
+    contract = resolve_futures_contract()
+  File "D:\software\ALGO_SETUP\charts.py", line 348, in resolve_futures_contract
+    candidates = [r for r in futs if _exp_date(r) >= today]
+                                     ~~~~~~~~~^^^
+  File "D:\software\ALGO_SETUP\charts.py", line 345, in _exp_date
+    return datetime.strptime(str(r["expiry"])[:10], "%Y-%m-%d").date()
+           ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\anaconda\Lib\_strptime.py", line 673, in _strptime_datetime
+    tt, fraction, gmtoff_fraction = _strptime(data_string, format)
+                                    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^
+  File "D:\anaconda\Lib\_strptime.py", line 452, in _strptime
+    raise ValueError("time data %r does not match format %r" %
+                     (data_string, format))
+ValueError: time data '1785263399' does not match format '%Y-%m-%d'
+2026-06-13 12:37:33,791 | main           | INFO     | ==============================================================
+2026-06-13 12:37:33,791 | main           | INFO     |          NIFTY EMA ALGO � Upstox  v3.0                        
+2026-06-13 12:37:33,792 | main           | INFO     | ==============================================================
+2026-06-13 12:37:33,792 | main           | INFO     | -----------------------------------------------------------------
+2026-06-13 12:37:33,792 | main           | INFO     |   MODE: DASHBOARD SERVER  (port 8080)
+2026-06-13 12:37:33,793 | main           | INFO     | -----------------------------------------------------------------
+2026-06-13 12:37:33,834 | auth           | INFO     | [TokenManager] Loaded valid token from disk (expires 23:45:00)
+2026-06-13 12:37:33,848 | orderbook      | INFO     | Order book DB initialised at D:\software\ALGO_SETUP\data\trades.db
+2026-06-13 12:37:34,043 | auth           | INFO     | [Scheduler] Automated re-login in 72746s (08:50)
+2026-06-13 12:37:34,043 | auth           | INFO     | [Scheduler] Daily automated re-login scheduled at 08:50
+2026-06-13 12:37:34,045 | auth           | INFO     | [ProactiveRefresh] Started — refreshes at -15min before expiry
+2026-06-13 12:37:34,045 | auth           | INFO     | [ProactiveRefresh] Thread started
+2026-06-13 12:37:34,051 | main           | INFO     | [Dashboard] Flask starting on port 8080 ...
+2026-06-13 12:37:35,046 | risk           | INFO     | [Funds] Initial fetch: available_margin=Rs-708
+2026-06-13 12:37:35,048 | risk           | INFO     | [Funds] Background refresh thread started (every 30s)
+2026-06-13 12:37:35,048 | risk           | INFO     | [Funds] Background margin refresh thread started
+2026-06-13 12:37:35,179 | candle_engine  | INFO     | [CandleEngine] [Warmup] Historical seed: 375 prior-day 5-min bars
+2026-06-13 12:37:35,306 | candle_engine  | INFO     | [CandleEngine] [Warmup] Fetched 375 intraday 1-min bars (up to 15:29)
+2026-06-13 12:37:35,333 | candle_engine  | INFO     | [CandleEngine] [Warmup] Today completed 5-min bars: 75 | current window starts: N/A
+2026-06-13 12:37:35,334 | candle_engine  | INFO     | [CandleEngine] [Warmup] EMA buffer loaded: 200 5-min closes total
+2026-06-13 12:37:35,334 | candle_engine  | INFO     | [CandleEngine] [Warmup] Complete: 200 5-min closes | market=False | partial_bars=0
+2026-06-13 12:37:35,336 | main           | INFO     | CandleEngine warmup complete: 200 5-min closes loaded
+2026-06-13 12:37:35,337 | candle_engine  | INFO     | [CandleEngine] Boundary thread started
+2026-06-13 12:37:35,338 | candle_engine  | INFO     | [CandleEngine] Started (boundary thread running)
+2026-06-13 12:37:35,367 | live           | INFO     | [WS-Tick] Thread started (SDK mode)
+2026-06-13 12:37:35,367 | main           | INFO     | [Dashboard] WS tick thread started (SDK - MarketDataStreamerV3)
+2026-06-13 12:37:35,369 | main           | INFO     | [Dashboard] Full initialisation complete — algo is live
+2026-06-13 12:37:36,542 | websocket      | INFO     | Websocket connected
+2026-06-13 12:37:36,542 | websocket      | ERROR    | error from callback <bound method MarketDataStreamerV3.handle_open of <upstox_client.feeder.market_data_streamer_v3.MarketDataStreamerV3 object at 0x00000130241FBA10>>: WebSocket is not open.
+2026-06-13 12:37:36,543 | websocket      | ERROR    | 'NoneType' object has no attribute 'sock' - goodbye
+2026-06-13 12:37:36,543 | live           | WARNING  | [WS-Tick] SDK connection closed (code=None)
+2026-06-13 12:37:46,871 | websocket      | INFO     | Websocket connected
+2026-06-13 12:37:46,872 | websocket      | ERROR    | error from callback <bound method MarketDataStreamerV3.handle_open of <upstox_client.feeder.market_data_streamer_v3.MarketDataStreamerV3 object at 0x000001302423FC50>>: WebSocket is not open.
+2026-06-13 12:37:46,872 | websocket      | ERROR    | 'NoneType' object has no attribute 'sock' - goodbye
+2026-06-13 12:37:46,872 | live           | WARNING  | [WS-Tick] SDK connection closed (code=None)
+2026-06-13 12:37:51,887 | websocket      | INFO     | Websocket connected
+2026-06-13 12:37:51,888 | websocket      | ERROR    | error from callback <bound method MarketDataStreamerV3.handle_open of <upstox_client.feeder.market_data_streamer_v3.MarketDataStreamerV3 object at 0x00000130241F7950>>: WebSocket is not open.
+2026-06-13 12:37:51,888 | websocket      | ERROR    | 'NoneType' object has no attribute 'sock' - goodbye
+2026-06-13 12:37:51,889 | live           | WARNING  | [WS-Tick] SDK connection closed (code=None)
+2026-06-13 12:37:56,773 | websocket      | INFO     | Websocket connected
+2026-06-13 12:37:56,773 | websocket      | ERROR    | error from callback <bound method MarketDataStreamerV3.handle_open of <upstox_client.feeder.market_data_streamer_v3.MarketDataStreamerV3 object at 0x0000013024294B00>>: WebSocket is not open.
+2026-06-13 12:37:56,774 | websocket      | ERROR    | 'NoneType' object has no attribute 'sock' - goodbye
+2026-06-13 12:37:56,774 | live           | WARNING  | [WS-Tick] SDK connection closed (code=None)
+2026-06-13 12:38:01,754 | live           | WARNING  | [WS-Tick] SDK error: Handshake status 403 Forbidden -+-+- {'date': 'Sat, 13 Jun 2026 07:08:01 GMT', 'transfer-encoding': 'chunked', 'connecti
+2026-06-13 12:38:01,755 | websocket      | ERROR    | Handshake status 403 Forbidden -+-+- {'date': 'Sat, 13 Jun 2026 07:08:01 GMT', 'transfer-encoding': 'chunked', 'connection': 'keep-alive'} -+-+- None - goodbye
+2026-06-13 12:38:01,756 | live           | WARNING  | [WS-Tick] SDK connection closed (code=None)
+2026-06-13 12:38:02,446 | live           | WARNING  | [WS-Tick] SDK error: [WinError 10060] A connection attempt failed because the connected party did not properly respond after a period of time
+2026-06-13 12:38:02,447 | websocket      | ERROR    | [WinError 10060] A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond - goodbye
+2026-06-13 12:38:02,447 | live           | WARNING  | [WS-Tick] SDK connection closed (code=None)
+2026-06-13 12:38:06,021 | live           | WARNING  | [WS-Tick] 403 received (1 time(s)) — switching to REST LTP poll. Register a static IP in Upstox My Apps to restore WebSocket.
+2026-06-13 12:38:06,021 | live           | INFO     | [WS-Tick] Switching to REST LTP poll (1s interval) — WS blocked by 403. Register static IP in Upstox My Apps to enable WebSocket for live trading.
+2026-06-13 12:38:06,074 | charts         | INFO     | [charts] background updater started
+2026-06-13 12:38:06,711 | websocket      | INFO     | Websocket connected
+2026-06-13 12:38:06,712 | websocket      | ERROR    | error from callback <bound method MarketDataStreamerV3.handle_open of <upstox_client.feeder.market_data_streamer_v3.MarketDataStreamerV3 object at 0x00000130241CBCE0>>: WebSocket is not open.
+2026-06-13 12:38:06,712 | websocket      | ERROR    | 'NoneType' object has no attribute 'sock' - goodbye
+2026-06-13 12:38:06,713 | live           | WARNING  | [WS-Tick] SDK connection closed (code=None)
+2026-06-13 12:38:07,270 | charts         | INFO     | [charts] backfill NIFTY_SPOT: 3000 candles stored
+2026-06-13 12:38:10,649 | charts         | ERROR    | [charts] initial futures backfill failed: time data '1785263399' does not match format '%Y-%m-%d'
+2026-06-13 12:38:14,912 | charts         | ERROR    | [charts] updater cycle error: time data '1785263399' does not match format '%Y-%m-%d'
+Traceback (most recent call last):
+  File "D:\software\ALGO_SETUP\charts.py", line 493, in _updater_loop
+    _update_symbol(key)
+    ~~~~~~~~~~~~~~^^^^^
+  File "D:\software\ALGO_SETUP\charts.py", line 444, in _update_symbol
+    contract = _ensure_futures_contract_current()
+  File "D:\software\ALGO_SETUP\charts.py", line 379, in _ensure_futures_contract_current
+    contract = resolve_futures_contract()
+  File "D:\software\ALGO_SETUP\charts.py", line 348, in resolve_futures_contract
+    candidates = [r for r in futs if _exp_date(r) >= today]
+                                     ~~~~~~~~~^^^
+  File "D:\software\ALGO_SETUP\charts.py", line 345, in _exp_date
+    return datetime.strptime(str(r["expiry"])[:10], "%Y-%m-%d").date()
+           ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\anaconda\Lib\_strptime.py", line 673, in _strptime_datetime
+    tt, fraction, gmtoff_fraction = _strptime(data_string, format)
+                                    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^
+  File "D:\anaconda\Lib\_strptime.py", line 452, in _strptime
+    raise ValueError("time data %r does not match format %r" %
+                     (data_string, format))
+ValueError: time data '1785263399' does not match format '%Y-%m-%d'
+2026-06-13 12:40:00,000 | candle_engine  | INFO     | [5min] CLOSE 12:35 | O=23622.90 H=23622.90 L=23622.90 C=23622.90 | buf=200
+2026-06-13 12:40:19,493 | charts         | ERROR    | [charts] updater cycle error: time data '1785263399' does not match format '%Y-%m-%d'
+Traceback (most recent call last):
+  File "D:\software\ALGO_SETUP\charts.py", line 493, in _updater_loop
+    _update_symbol(key)
+    ~~~~~~~~~~~~~~^^^^^
+  File "D:\software\ALGO_SETUP\charts.py", line 444, in _update_symbol
+    contract = _ensure_futures_contract_current()
+  File "D:\software\ALGO_SETUP\charts.py", line 379, in _ensure_futures_contract_current
+    contract = resolve_futures_contract()
+  File "D:\software\ALGO_SETUP\charts.py", line 348, in resolve_futures_contract
+    candidates = [r for r in futs if _exp_date(r) >= today]
+                                     ~~~~~~~~~^^^
+  File "D:\software\ALGO_SETUP\charts.py", line 345, in _exp_date
+    return datetime.strptime(str(r["expiry"])[:10], "%Y-%m-%d").date()
+           ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\anaconda\Lib\_strptime.py", line 673, in _strptime_datetime
+    tt, fraction, gmtoff_fraction = _strptime(data_string, format)
+                                    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^
+  File "D:\anaconda\Lib\_strptime.py", line 452, in _strptime
+    raise ValueError("time data %r does not match format %r" %
+                     (data_string, format))
+ValueError: time data '1785263399' does not match format '%Y-%m-%d'
+2026-06-13 12:40:23,118 | charts         | ERROR    | [charts] on-demand backfill failed: time data '1785263399' does not match format '%Y-%m-%d'
+2026-06-13 12:40:26,558 | charts         | ERROR    | [charts] on-demand backfill failed: time data '1785263399' does not match format '%Y-%m-%d'
+2026-06-13 12:40:32,761 | charts         | ERROR    | [charts] on-demand backfill failed: time data '1785263399' does not match format '%Y-%m-%d'
+2026-06-13 12:40:35,798 | charts         | ERROR    | [charts] on-demand backfill failed: time data '1785263399' does not match format '%Y-%m-%d'
+2026-06-13 12:41:45,664 | charts         | ERROR    | [charts] on-demand backfill failed: time data '1785263399' does not match format '%Y-%m-%d'
+2026-06-13 12:41:59,106 | charts         | ERROR    | [charts] on-demand backfill failed: time data '1785263399' does not match format '%Y-%m-%d'
+2026-06-13 12:42:14,148 | charts         | ERROR    | [charts] on-demand backfill failed: time data '1785263399' does not match format '%Y-%m-%d'
+2026-06-13 12:42:23,534 | charts         | ERROR    | [charts] updater cycle error: time data '1785263399' does not match format '%Y-%m-%d'
+Traceback (most recent call last):
+  File "D:\software\ALGO_SETUP\charts.py", line 493, in _updater_loop
+    _update_symbol(key)
+    ~~~~~~~~~~~~~~^^^^^
+  File "D:\software\ALGO_SETUP\charts.py", line 444, in _update_symbol
+    contract = _ensure_futures_contract_current()
+  File "D:\software\ALGO_SETUP\charts.py", line 379, in _ensure_futures_contract_current
+    contract = resolve_futures_contract()
+  File "D:\software\ALGO_SETUP\charts.py", line 348, in resolve_futures_contract
+    candidates = [r for r in futs if _exp_date(r) >= today]
+                                     ~~~~~~~~~^^^
+  File "D:\software\ALGO_SETUP\charts.py", line 345, in _exp_date
+    return datetime.strptime(str(r["expiry"])[:10], "%Y-%m-%d").date()
+           ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\anaconda\Lib\_strptime.py", line 673, in _strptime_datetime
+    tt, fraction, gmtoff_fraction = _strptime(data_string, format)
+                                    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^
+  File "D:\anaconda\Lib\_strptime.py", line 452, in _strptime
+    raise ValueError("time data %r does not match format %r" %
+                     (data_string, format))
+ValueError: time data '1785263399' does not match format '%Y-%m-%d'
+2026-06-13 12:42:28,790 | charts         | ERROR    | [charts] on-demand backfill failed: time data '1785263399' does not match format '%Y-%m-%d'
+2026-06-13 12:42:44,052 | charts         | ERROR    | [charts] on-demand backfill failed: time data '1785263399' does not match format '%Y-%m-%d'
+2026-06-13 12:43:08,956 | charts         | ERROR    | [charts] on-demand backfill failed: time data '1785263399' does not match format '%Y-%m-%d'
+2026-06-13 12:44:09,283 | charts         | ERROR    | [charts] on-demand backfill failed: time data '1785263399' does not match format '%Y-%m-%d'
+2026-06-13 12:44:27,953 | charts         | ERROR    | [charts] updater cycle error: time data '1785263399' does not match format '%Y-%m-%d'
+Traceback (most recent call last):
+  File "D:\software\ALGO_SETUP\charts.py", line 493, in _updater_loop
+    _update_symbol(key)
+    ~~~~~~~~~~~~~~^^^^^
+  File "D:\software\ALGO_SETUP\charts.py", line 444, in _update_symbol
+    contract = _ensure_futures_contract_current()
+  File "D:\software\ALGO_SETUP\charts.py", line 379, in _ensure_futures_contract_current
+    contract = resolve_futures_contract()
+  File "D:\software\ALGO_SETUP\charts.py", line 348, in resolve_futures_contract
+    candidates = [r for r in futs if _exp_date(r) >= today]
+                                     ~~~~~~~~~^^^
+  File "D:\software\ALGO_SETUP\charts.py", line 345, in _exp_date
+    return datetime.strptime(str(r["expiry"])[:10], "%Y-%m-%d").date()
+           ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\anaconda\Lib\_strptime.py", line 673, in _strptime_datetime
+    tt, fraction, gmtoff_fraction = _strptime(data_string, format)
+                                    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^
+  File "D:\anaconda\Lib\_strptime.py", line 452, in _strptime
+    raise ValueError("time data %r does not match format %r" %
+                     (data_string, format))
+ValueError: time data '1785263399' does not match format '%Y-%m-%d'
+2026-06-13 12:44:59,983 | candle_engine  | INFO     | [5min] CLOSE 12:40 | O=23622.90 H=23622.90 L=23622.90 C=23622.90 | buf=200
+2026-06-13 12:45:09,553 | charts         | ERROR    | [charts] on-demand backfill failed: time data '1785263399' does not match format '%Y-%m-%d'
+2026-06-13 12:46:42,782 | main           | INFO     | ==============================================================
+2026-06-13 12:46:42,783 | main           | INFO     |          NIFTY EMA ALGO � Upstox  v3.0                        
+2026-06-13 12:46:42,784 | main           | INFO     | ==============================================================
+2026-06-13 12:46:42,784 | main           | INFO     | -----------------------------------------------------------------
+2026-06-13 12:46:42,784 | main           | INFO     |   MODE: DASHBOARD SERVER  (port 8080)
+2026-06-13 12:46:42,785 | main           | INFO     | -----------------------------------------------------------------
+2026-06-13 12:46:42,821 | auth           | INFO     | [TokenManager] Loaded valid token from disk (expires 23:45:00)
+2026-06-13 12:46:42,839 | orderbook      | INFO     | Order book DB initialised at D:\software\ALGO_SETUP\data\trades.db
+2026-06-13 12:46:43,076 | auth           | INFO     | [Scheduler] Automated re-login in 72197s (08:50)
+2026-06-13 12:46:43,077 | auth           | INFO     | [Scheduler] Daily automated re-login scheduled at 08:50
+2026-06-13 12:46:43,078 | auth           | INFO     | [ProactiveRefresh] Started — refreshes at -15min before expiry
+2026-06-13 12:46:43,078 | auth           | INFO     | [ProactiveRefresh] Thread started
+2026-06-13 12:46:43,086 | main           | INFO     | [Dashboard] Flask starting on port 8080 ...
+2026-06-13 12:46:44,282 | risk           | INFO     | [Funds] Initial fetch: available_margin=Rs-708
+2026-06-13 12:46:44,284 | risk           | INFO     | [Funds] Background refresh thread started (every 30s)
+2026-06-13 12:46:44,285 | risk           | INFO     | [Funds] Background margin refresh thread started
+2026-06-13 12:46:44,416 | candle_engine  | INFO     | [CandleEngine] [Warmup] Historical seed: 375 prior-day 5-min bars
+2026-06-13 12:46:44,540 | candle_engine  | INFO     | [CandleEngine] [Warmup] Fetched 375 intraday 1-min bars (up to 15:29)
+2026-06-13 12:46:44,567 | candle_engine  | INFO     | [CandleEngine] [Warmup] Today completed 5-min bars: 75 | current window starts: N/A
+2026-06-13 12:46:44,568 | candle_engine  | INFO     | [CandleEngine] [Warmup] EMA buffer loaded: 200 5-min closes total
+2026-06-13 12:46:44,569 | candle_engine  | INFO     | [CandleEngine] [Warmup] Complete: 200 5-min closes | market=False | partial_bars=0
+2026-06-13 12:46:44,570 | main           | INFO     | CandleEngine warmup complete: 200 5-min closes loaded
+2026-06-13 12:46:44,571 | candle_engine  | INFO     | [CandleEngine] Boundary thread started
+2026-06-13 12:46:44,571 | candle_engine  | INFO     | [CandleEngine] Started (boundary thread running)
+2026-06-13 12:46:44,601 | live           | INFO     | [WS-Tick] Thread started (SDK mode)
+2026-06-13 12:46:44,601 | main           | INFO     | [Dashboard] WS tick thread started (SDK - MarketDataStreamerV3)
+2026-06-13 12:46:44,603 | main           | INFO     | [Dashboard] Full initialisation complete — algo is live
+2026-06-13 12:46:45,759 | websocket      | INFO     | Websocket connected
+2026-06-13 12:46:45,759 | websocket      | ERROR    | error from callback <bound method MarketDataStreamerV3.handle_open of <upstox_client.feeder.market_data_streamer_v3.MarketDataStreamerV3 object at 0x00000249A3143B60>>: WebSocket is not open.
+2026-06-13 12:46:45,760 | websocket      | ERROR    | 'NoneType' object has no attribute 'sock' - goodbye
+2026-06-13 12:46:45,761 | live           | WARNING  | [WS-Tick] SDK connection closed (code=None)
+2026-06-13 12:46:45,829 | charts         | INFO     | [charts] background updater started
+2026-06-13 12:46:46,949 | charts         | INFO     | [charts] backfill NIFTY_SPOT: 3000 candles stored
+2026-06-13 12:46:48,879 | charts         | INFO     | [charts] current-month NIFTY future: NIFTY FUT 30 JUN 26 (expiry 2026-06-30, key=NSE_FO|62329)
+2026-06-13 12:46:49,028 | charts         | INFO     | [charts] futures contract rolled -> NIFTY FUT 30 JUN 26 — cleared cached candles
+2026-06-13 12:46:51,222 | charts         | INFO     | [charts] current-month NIFTY future: NIFTY FUT 30 JUN 26 (expiry 2026-06-30, key=NSE_FO|62329)
+2026-06-13 12:46:51,418 | charts         | INFO     | [charts] backfill NIFTY_FUT: 3000 candles stored
+2026-06-13 12:46:51,904 | websocket      | INFO     | Websocket connected
+2026-06-13 12:46:51,904 | websocket      | ERROR    | error from callback <bound method MarketDataStreamerV3.handle_open of <upstox_client.feeder.market_data_streamer_v3.MarketDataStreamerV3 object at 0x00000249A318A210>>: WebSocket is not open.
+2026-06-13 12:46:51,905 | websocket      | ERROR    | 'NoneType' object has no attribute 'sock' - goodbye
+2026-06-13 12:46:51,905 | live           | WARNING  | [WS-Tick] SDK connection closed (code=None)
+2026-06-13 12:46:52,375 | charts         | INFO     | [charts] backfill NIFTY_FUT: 3000 candles stored
+2026-06-13 12:46:52,402 | charts         | INFO     | [charts] backfill NIFTY_FUT: 3000 candles stored
+2026-06-13 12:46:57,567 | websocket      | INFO     | Websocket connected
+2026-06-13 12:46:57,568 | websocket      | ERROR    | error from callback <bound method MarketDataStreamerV3.handle_open of <upstox_client.feeder.market_data_streamer_v3.MarketDataStreamerV3 object at 0x00000249A318A350>>: WebSocket is not open.
+2026-06-13 12:46:57,568 | websocket      | ERROR    | 'NoneType' object has no attribute 'sock' - goodbye
+2026-06-13 12:46:57,568 | live           | WARNING  | [WS-Tick] SDK connection closed (code=None)
+2026-06-13 12:47:01,980 | websocket      | INFO     | Websocket connected
+2026-06-13 12:47:01,980 | websocket      | ERROR    | error from callback <bound method MarketDataStreamerV3.handle_open of <upstox_client.feeder.market_data_streamer_v3.MarketDataStreamerV3 object at 0x00000249A313F490>>: WebSocket is not open.
+2026-06-13 12:47:01,981 | websocket      | ERROR    | 'NoneType' object has no attribute 'sock' - goodbye
+2026-06-13 12:47:01,981 | live           | WARNING  | [WS-Tick] SDK connection closed (code=None)
+2026-06-13 12:47:07,009 | live           | WARNING  | [WS-Tick] SDK error: Handshake status 403 Forbidden -+-+- {'date': 'Sat, 13 Jun 2026 07:17:06 GMT', 'transfer-encoding': 'chunked', 'connecti
+2026-06-13 12:47:07,010 | websocket      | ERROR    | Handshake status 403 Forbidden -+-+- {'date': 'Sat, 13 Jun 2026 07:17:06 GMT', 'transfer-encoding': 'chunked', 'connection': 'keep-alive'} -+-+- None - goodbye
+2026-06-13 12:47:07,010 | live           | WARNING  | [WS-Tick] SDK connection closed (code=None)
+2026-06-13 12:47:11,378 | live           | WARNING  | [WS-Tick] 403 received (1 time(s)) — switching to REST LTP poll. Register a static IP in Upstox My Apps to restore WebSocket.
+2026-06-13 12:47:11,379 | live           | INFO     | [WS-Tick] Switching to REST LTP poll (1s interval) — WS blocked by 403. Register static IP in Upstox My Apps to enable WebSocket for live trading.
+2026-06-13 12:47:12,674 | websocket      | INFO     | Websocket connected
+2026-06-13 12:47:12,674 | websocket      | ERROR    | error from callback <bound method MarketDataStreamerV3.handle_open of <upstox_client.feeder.market_data_streamer_v3.MarketDataStreamerV3 object at 0x00000249A3198950>>: WebSocket is not open.
+2026-06-13 12:47:12,675 | websocket      | ERROR    | 'NoneType' object has no attribute 'sock' - goodbye
+2026-06-13 12:47:12,675 | live           | WARNING  | [WS-Tick] SDK connection closed (code=None)
+2026-06-13 12:49:59,953 | candle_engine  | INFO     | [5min] CLOSE 12:45 | O=23622.90 H=23622.90 L=23622.90 C=23622.90 | buf=200

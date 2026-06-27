@@ -1,0 +1,462 @@
+2026-04-25 00:22:14,880 | main           | INFO     | ==============================================================
+2026-04-25 00:22:14,881 | main           | INFO     |          NIFTY EMA ALGO — Upstox  v3.0                        
+2026-04-25 00:22:14,881 | main           | INFO     | ==============================================================
+2026-04-25 00:22:14,893 | main           | INFO     | -----------------------------------------------------------------
+2026-04-25 00:22:14,893 | main           | INFO     |   MODE: DASHBOARD SERVER  (port 8080)
+2026-04-25 00:22:14,894 | main           | INFO     | -----------------------------------------------------------------
+2026-04-25 00:22:15,006 | orderbook      | INFO     | Order book DB initialised at D:\software\ALGO_SETUP\data\trades.db
+2026-04-25 00:22:18,551 | risk           | ERROR    | Could not fetch funds/margin: 423 Client Error: Locked for url: https://api.upstox.com/v3/user/get-funds-and-margin?segment=SEC
+2026-04-25 00:22:23,436 | risk           | ERROR    | Could not fetch funds/margin: 423 Client Error: Locked for url: https://api.upstox.com/v3/user/get-funds-and-margin?segment=SEC
+2026-04-25 00:22:24,106 | risk           | ERROR    | Could not fetch funds/margin: 423 Client Error: Locked for url: https://api.upstox.com/v3/user/get-funds-and-margin?segment=SEC
+2026-04-25 00:22:33,462 | risk           | ERROR    | Could not fetch funds/margin: 423 Client Error: Locked for url: https://api.upstox.com/v3/user/get-funds-and-margin?segment=SEC
+2026-04-25 00:22:48,846 | risk           | ERROR    | Could not fetch funds/margin: 423 Client Error: Locked for url: https://api.upstox.com/v3/user/get-funds-and-margin?segment=SEC
+2026-04-25 00:23:04,405 | risk           | ERROR    | Could not fetch funds/margin: 423 Client Error: Locked for url: https://api.upstox.com/v3/user/get-funds-and-margin?segment=SEC
+2026-04-25 00:23:19,438 | risk           | ERROR    | Could not fetch funds/margin: 423 Client Error: Locked for url: https://api.upstox.com/v3/user/get-funds-and-margin?segment=SEC
+2026-04-25 00:23:34,658 | risk           | ERROR    | Could not fetch funds/margin: 423 Client Error: Locked for url: https://api.upstox.com/v3/user/get-funds-and-margin?segment=SEC
+2026-04-25 00:23:49,477 | risk           | ERROR    | Could not fetch funds/margin: 423 Client Error: Locked for url: https://api.upstox.com/v3/user/get-funds-and-margin?segment=SEC
+2026-04-25 00:24:33,209 | risk           | ERROR    | Could not fetch funds/margin: 423 Client Error: Locked for url: https://api.upstox.com/v3/user/get-funds-and-margin?segment=SEC
+2026-04-25 00:25:33,234 | risk           | ERROR    | Could not fetch funds/margin: 423 Client Error: Locked for url: https://api.upstox.com/v3/user/get-funds-and-margin?segment=SEC
+2026-04-25 00:26:33,200 | risk           | ERROR    | Could not fetch funds/margin: 423 Client Error: Locked for url: https://api.upstox.com/v3/user/get-funds-and-margin?segment=SEC
+2026-04-25 00:27:33,513 | risk           | ERROR    | Could not fetch funds/margin: 423 Client Error: Locked for url: https://api.upstox.com/v3/user/get-funds-and-margin?segment=SEC
+2026-04-25 00:28:33,745 | risk           | ERROR    | Could not fetch funds/margin: 423 Client Error: Locked for url: https://api.upstox.com/v3/user/get-funds-and-margin?segment=SEC
+2026-04-25 00:29:33,464 | risk           | ERROR    | Could not fetch funds/margin: 423 Client Error: Locked for url: https://api.upstox.com/v3/user/get-funds-and-margin?segment=SEC
+2026-04-25 00:30:33,483 | risk           | ERROR    | Could not fetch funds/margin: 423 Client Error: Locked for url: https://api.upstox.com/v3/user/get-funds-and-margin?segment=SEC
+2026-04-25 00:31:33,565 | risk           | ERROR    | Could not fetch funds/margin: 423 Client Error: Locked for url: https://api.upstox.com/v3/user/get-funds-and-margin?segment=SEC
+2026-04-25 00:33:25,295 | main           | INFO     | ==============================================================
+2026-04-25 00:33:25,295 | main           | INFO     |          NIFTY EMA ALGO — Upstox  v3.0                        
+2026-04-25 00:33:25,296 | main           | INFO     | ==============================================================
+2026-04-25 00:33:25,307 | main           | INFO     | -----------------------------------------------------------------
+2026-04-25 00:33:25,307 | main           | INFO     |   MODE: DASHBOARD SERVER  (port 8080)
+2026-04-25 00:33:25,308 | main           | INFO     | -----------------------------------------------------------------
+2026-04-25 00:33:25,340 | orderbook      | INFO     | Order book DB initialised at D:\software\ALGO_SETUP\data\trades.db
+2026-04-25 00:33:28,929 | risk           | ERROR    | Could not fetch funds/margin: 423 Client Error: Locked for url: https://api.upstox.com/v3/user/get-funds-and-margin?segment=COM
+2026-04-25 00:33:44,091 | risk           | ERROR    | Could not fetch funds/margin: 423 Client Error: Locked for url: https://api.upstox.com/v3/user/get-funds-and-margin?segment=COM
+2026-04-25 00:33:59,281 | risk           | ERROR    | Could not fetch funds/margin: 423 Client Error: Locked for url: https://api.upstox.com/v3/user/get-funds-and-margin?segment=COM
+2026-04-25 00:34:14,132 | risk           | ERROR    | Could not fetch funds/margin: 423 Client Error: Locked for url: https://api.upstox.com/v3/user/get-funds-and-margin?segment=COM
+2026-04-25 00:34:29,130 | risk           | ERROR    | Could not fetch funds/margin: 423 Client Error: Locked for url: https://api.upstox.com/v3/user/get-funds-and-margin?segment=COM
+2026-04-25 00:34:46,462 | risk           | ERROR    | Could not fetch funds/margin: 423 Client Error: Locked for url: https://api.upstox.com/v3/user/get-funds-and-margin?segment=COM
+2026-04-25 00:34:59,149 | risk           | ERROR    | Could not fetch funds/margin: 423 Client Error: Locked for url: https://api.upstox.com/v3/user/get-funds-and-margin?segment=COM
+2026-04-25 00:35:33,495 | risk           | ERROR    | Could not fetch funds/margin: 423 Client Error: Locked for url: https://api.upstox.com/v3/user/get-funds-and-margin?segment=COM
+2026-04-25 00:36:33,502 | risk           | ERROR    | Could not fetch funds/margin: 423 Client Error: Locked for url: https://api.upstox.com/v3/user/get-funds-and-margin?segment=COM
+2026-04-25 00:37:33,461 | risk           | ERROR    | Could not fetch funds/margin: 423 Client Error: Locked for url: https://api.upstox.com/v3/user/get-funds-and-margin?segment=COM
+2026-04-25 00:38:33,456 | risk           | ERROR    | Could not fetch funds/margin: 423 Client Error: Locked for url: https://api.upstox.com/v3/user/get-funds-and-margin?segment=COM
+2026-04-25 00:39:33,087 | risk           | ERROR    | Could not fetch funds/margin: 423 Client Error: Locked for url: https://api.upstox.com/v3/user/get-funds-and-margin?segment=COM
+2026-04-25 00:40:33,152 | risk           | ERROR    | Could not fetch funds/margin: 423 Client Error: Locked for url: https://api.upstox.com/v3/user/get-funds-and-margin?segment=COM
+2026-04-25 00:41:04,666 | risk           | ERROR    | Could not fetch funds/margin: 423 Client Error: Locked for url: https://api.upstox.com/v3/user/get-funds-and-margin?segment=COM
+2026-04-25 00:41:14,103 | risk           | ERROR    | Could not fetch funds/margin: 423 Client Error: Locked for url: https://api.upstox.com/v3/user/get-funds-and-margin?segment=COM
+2026-04-25 10:17:18,911 | main           | INFO     | ==============================================================
+2026-04-25 10:17:18,912 | main           | INFO     |          NIFTY EMA ALGO — Upstox  v3.0                        
+2026-04-25 10:17:18,913 | main           | INFO     | ==============================================================
+2026-04-25 10:17:18,925 | main           | INFO     | -----------------------------------------------------------------
+2026-04-25 10:17:18,925 | main           | INFO     |   MODE: DASHBOARD SERVER  (port 8080)
+2026-04-25 10:17:18,926 | main           | INFO     | -----------------------------------------------------------------
+2026-04-25 10:17:18,985 | orderbook      | INFO     | Order book DB initialised at D:\software\ALGO_SETUP\data\trades.db
+2026-04-25 10:17:22,753 | risk           | ERROR    | Could not fetch funds/margin: 401 Client Error: Unauthorized for url: https://api.upstox.com/v3/user/get-funds-and-margin?segment=COM
+2026-04-25 10:17:37,515 | risk           | ERROR    | Could not fetch funds/margin: 401 Client Error: Unauthorized for url: https://api.upstox.com/v3/user/get-funds-and-margin?segment=COM
+2026-04-25 10:17:51,087 | auth           | WARNING  | [APIWrapper] 401 received — attempting token refresh
+2026-04-25 10:17:52,369 | auth           | WARNING  | [APIWrapper] 401 received — attempting token refresh
+2026-04-25 10:17:52,884 | risk           | ERROR    | Could not fetch funds/margin: 401 Client Error: Unauthorized for url: https://api.upstox.com/v3/user/get-funds-and-margin?segment=COM
+2026-04-25 10:17:53,682 | risk           | ERROR    | Could not fetch funds/margin: 401 Client Error: Unauthorized for url: https://api.upstox.com/v3/user/get-funds-and-margin?segment=COM
+2026-04-25 10:17:53,739 | dashboard      | ERROR    | get_nifty_expiries: Upstox API returned HTTP 401 — {"status":"error","errors":[{"errorCode":"UDAPI100050","message":"Invalid token used to access API","propertyPath":null,"invalidValue":null,"error_code":"UDAPI100050","property_path":null,"invalid_val
+2026-04-25 10:17:54,856 | risk           | ERROR    | Could not fetch funds/margin: 401 Client Error: Unauthorized for url: https://api.upstox.com/v3/user/get-funds-and-margin?segment=COM
+2026-04-25 10:18:08,491 | risk           | ERROR    | Could not fetch funds/margin: 401 Client Error: Unauthorized for url: https://api.upstox.com/v3/user/get-funds-and-margin?segment=COM
+2026-04-25 10:18:23,477 | risk           | ERROR    | Could not fetch funds/margin: 401 Client Error: Unauthorized for url: https://api.upstox.com/v3/user/get-funds-and-margin?segment=COM
+2026-04-25 10:32:26,385 | main           | INFO     | ==============================================================
+2026-04-25 10:32:26,386 | main           | INFO     |          NIFTY EMA ALGO — Upstox  v3.0                        
+2026-04-25 10:32:26,386 | main           | INFO     | ==============================================================
+2026-04-25 10:32:26,398 | main           | INFO     | -----------------------------------------------------------------
+2026-04-25 10:32:26,398 | main           | INFO     |   MODE: DASHBOARD SERVER  (port 8080)
+2026-04-25 10:32:26,399 | main           | INFO     | -----------------------------------------------------------------
+2026-04-25 10:32:26,533 | orderbook      | INFO     | Order book DB initialised at D:\software\ALGO_SETUP\data\trades.db
+2026-04-25 10:32:30,032 | risk           | ERROR    | Could not fetch funds/margin: 401 Client Error: Unauthorized for url: https://api.upstox.com/v3/user/get-funds-and-margin?segment=COM
+2026-04-25 10:32:44,999 | risk           | ERROR    | Could not fetch funds/margin: 401 Client Error: Unauthorized for url: https://api.upstox.com/v3/user/get-funds-and-margin?segment=COM
+2026-04-25 10:33:00,241 | risk           | ERROR    | Could not fetch funds/margin: 401 Client Error: Unauthorized for url: https://api.upstox.com/v3/user/get-funds-and-margin?segment=COM
+2026-04-25 10:33:15,504 | risk           | ERROR    | Could not fetch funds/margin: 401 Client Error: Unauthorized for url: https://api.upstox.com/v3/user/get-funds-and-margin?segment=COM
+2026-04-25 10:33:30,280 | risk           | ERROR    | Could not fetch funds/margin: 401 Client Error: Unauthorized for url: https://api.upstox.com/v3/user/get-funds-and-margin?segment=COM
+2026-04-25 10:33:45,206 | risk           | ERROR    | Could not fetch funds/margin: 401 Client Error: Unauthorized for url: https://api.upstox.com/v3/user/get-funds-and-margin?segment=COM
+2026-04-25 10:34:00,281 | risk           | ERROR    | Could not fetch funds/margin: 401 Client Error: Unauthorized for url: https://api.upstox.com/v3/user/get-funds-and-margin?segment=COM
+2026-04-25 10:34:31,596 | risk           | ERROR    | Could not fetch funds/margin: 401 Client Error: Unauthorized for url: https://api.upstox.com/v3/user/get-funds-and-margin?segment=COM
+2026-04-25 10:35:32,564 | risk           | ERROR    | Could not fetch funds/margin: 401 Client Error: Unauthorized for url: https://api.upstox.com/v3/user/get-funds-and-margin?segment=COM
+2026-04-25 10:36:31,962 | risk           | ERROR    | Could not fetch funds/margin: 401 Client Error: Unauthorized for url: https://api.upstox.com/v3/user/get-funds-and-margin?segment=COM
+2026-04-25 10:37:31,242 | risk           | ERROR    | Could not fetch funds/margin: 401 Client Error: Unauthorized for url: https://api.upstox.com/v3/user/get-funds-and-margin?segment=COM
+2026-04-25 10:38:31,266 | risk           | ERROR    | Could not fetch funds/margin: 401 Client Error: Unauthorized for url: https://api.upstox.com/v3/user/get-funds-and-margin?segment=COM
+2026-04-25 10:39:31,210 | risk           | ERROR    | Could not fetch funds/margin: 401 Client Error: Unauthorized for url: https://api.upstox.com/v3/user/get-funds-and-margin?segment=COM
+2026-04-25 10:40:08,556 | risk           | ERROR    | Could not fetch funds/margin: 401 Client Error: Unauthorized for url: https://api.upstox.com/v3/user/get-funds-and-margin?segment=COM
+2026-04-25 10:40:28,870 | main           | INFO     | ==============================================================
+2026-04-25 10:40:28,871 | main           | INFO     |          NIFTY EMA ALGO — Upstox  v3.0                        
+2026-04-25 10:40:28,871 | main           | INFO     | ==============================================================
+2026-04-25 10:40:28,885 | main           | INFO     | -----------------------------------------------------------------
+2026-04-25 10:40:28,886 | main           | INFO     |   MODE: DASHBOARD SERVER  (port 8080)
+2026-04-25 10:40:28,886 | main           | INFO     | -----------------------------------------------------------------
+2026-04-25 10:40:28,917 | orderbook      | INFO     | Order book DB initialised at D:\software\ALGO_SETUP\data\trades.db
+2026-04-25 10:40:33,447 | risk           | ERROR    | Could not fetch funds/margin: 401 Client Error: Unauthorized for url: https://api.upstox.com/v3/user/get-funds-and-margin?segment=COM
+2026-04-25 10:40:42,307 | auth           | INFO     | [TokenManager] Token cleared
+2026-04-25 10:42:05,117 | main           | INFO     | ==============================================================
+2026-04-25 10:42:05,118 | main           | INFO     |          NIFTY EMA ALGO — Upstox  v3.0                        
+2026-04-25 10:42:05,118 | main           | INFO     | ==============================================================
+2026-04-25 10:42:05,129 | main           | INFO     | -----------------------------------------------------------------
+2026-04-25 10:42:05,129 | main           | INFO     |   MODE: DASHBOARD SERVER  (port 8080)
+2026-04-25 10:42:05,130 | main           | INFO     | -----------------------------------------------------------------
+2026-04-25 10:42:05,168 | orderbook      | INFO     | Order book DB initialised at D:\software\ALGO_SETUP\data\trades.db
+2026-04-25 10:42:07,908 | risk           | ERROR    | Upstox session expired — please login again
+2026-04-25 10:43:07,673 | auth           | INFO     | [TokenManager] OK Token stored. Expires 23:45:00
+2026-04-25 10:43:07,673 | auth           | INFO     | Upstox OAuth2 login OK. Token expires ~23:45
+2026-04-25 10:43:58,135 | dashboard      | INFO     | NIFTY expiries — this-month weeklies: [] | nearest monthly: 2026-04-28
+2026-04-25 10:43:58,136 | dashboard      | INFO     | NIFTY expiries fetched from API: ['2026-04-28']
+2026-04-25 10:43:58,824 | dashboard      | INFO     | [WS-OC] WebSocket option chain thread started
+2026-04-25 10:43:58,825 | dashboard      | INFO     | [WS-OC] Thread started for expiry=2026-04-28
+2026-04-25 10:47:21,238 | risk           | ERROR    | Could not fetch funds/margin: HTTPSConnectionPool(host='api.upstox.com', port=443): Read timed out. (read timeout=20)
+2026-04-25 11:37:38,237 | main           | INFO     | ==============================================================
+2026-04-25 11:37:38,237 | main           | INFO     |          NIFTY EMA ALGO — Upstox  v3.0                        
+2026-04-25 11:37:38,237 | main           | INFO     | ==============================================================
+2026-04-25 11:37:38,248 | main           | INFO     | -----------------------------------------------------------------
+2026-04-25 11:37:38,248 | main           | INFO     |   MODE: DASHBOARD SERVER  (port 8080)
+2026-04-25 11:37:38,249 | main           | INFO     | -----------------------------------------------------------------
+2026-04-25 11:37:38,317 | orderbook      | INFO     | Order book DB initialised at D:\software\ALGO_SETUP\data\trades.db
+2026-04-25 11:37:41,806 | risk           | ERROR    | Could not fetch funds/margin: float() argument must be a string or a real number, not 'dict'
+2026-04-25 11:38:12,387 | risk           | ERROR    | Could not fetch funds/margin: float() argument must be a string or a real number, not 'dict'
+2026-04-25 11:38:57,665 | risk           | ERROR    | Could not fetch funds/margin: float() argument must be a string or a real number, not 'dict'
+2026-04-25 11:39:31,971 | risk           | ERROR    | Could not fetch funds/margin: float() argument must be a string or a real number, not 'dict'
+2026-04-25 11:40:31,465 | risk           | ERROR    | Could not fetch funds/margin: float() argument must be a string or a real number, not 'dict'
+2026-04-25 11:41:31,695 | risk           | ERROR    | Could not fetch funds/margin: float() argument must be a string or a real number, not 'dict'
+2026-04-25 11:42:31,648 | risk           | ERROR    | Could not fetch funds/margin: float() argument must be a string or a real number, not 'dict'
+2026-04-25 11:43:31,412 | risk           | ERROR    | Could not fetch funds/margin: float() argument must be a string or a real number, not 'dict'
+2026-04-25 11:44:39,319 | risk           | ERROR    | Could not fetch funds/margin: float() argument must be a string or a real number, not 'dict'
+2026-04-25 11:45:33,878 | risk           | ERROR    | Could not fetch funds/margin: float() argument must be a string or a real number, not 'dict'
+2026-04-25 11:46:20,128 | main           | INFO     | ==============================================================
+2026-04-25 11:46:20,129 | main           | INFO     |          NIFTY EMA ALGO — Upstox  v3.0                        
+2026-04-25 11:46:20,129 | main           | INFO     | ==============================================================
+2026-04-25 11:46:20,140 | main           | INFO     | -----------------------------------------------------------------
+2026-04-25 11:46:20,140 | main           | INFO     |   MODE: DASHBOARD SERVER  (port 8080)
+2026-04-25 11:46:20,141 | main           | INFO     | -----------------------------------------------------------------
+2026-04-25 11:46:20,199 | orderbook      | INFO     | Order book DB initialised at D:\software\ALGO_SETUP\data\trades.db
+2026-04-25 11:48:12,392 | dashboard      | INFO     | NIFTY expiries — this-month weeklies: [] | nearest monthly: 2026-04-28
+2026-04-25 11:48:12,393 | dashboard      | INFO     | NIFTY expiries fetched from API: ['2026-04-28']
+2026-04-25 11:48:16,172 | dashboard      | INFO     | [WS-OC] WebSocket option chain thread started
+2026-04-25 11:48:16,172 | dashboard      | INFO     | [WS-OC] Thread started for expiry=2026-04-28
+2026-04-25 11:49:32,784 | numexpr.utils  | INFO     | NumExpr defaulting to 12 threads.
+2026-04-25 11:49:34,686 | paper          | INFO     | Auto-detected monthly expiry from Upstox API: 28APR2026
+2026-04-25 11:49:34,740 | paper          | INFO     | [PAPER] DB initialised at D:\software\ALGO_SETUP\data\paper_trades.db
+2026-04-25 11:49:34,741 | paper          | INFO     | [PAPER] Starting capital: Rs 500,000
+2026-04-25 11:49:34,741 | paper          | INFO     | [PAPER] Expiry: 28APR2026
+2026-04-25 11:49:34,742 | paper          | INFO     | [PAPER] Starting paper trading loop
+2026-04-25 11:49:34,743 | auth           | INFO     | [Scheduler] Automated re-login in 75626s (08:50)
+2026-04-25 11:49:34,743 | auth           | INFO     | [Scheduler] Daily automated re-login scheduled at 08:50
+2026-04-25 11:49:37,978 | paper          | INFO     | [PAPER] Candle fetch OK: 54 bars (historical, IST=11:49)
+2026-04-25 11:54:41,216 | paper          | INFO     | [PAPER] Candle fetch OK: 54 bars (historical, IST=11:54)
+2026-04-25 11:59:02,802 | main           | INFO     | ==============================================================
+2026-04-25 11:59:02,802 | main           | INFO     |          NIFTY EMA ALGO — Upstox  v3.0                        
+2026-04-25 11:59:02,803 | main           | INFO     | ==============================================================
+2026-04-25 11:59:02,814 | main           | INFO     | -----------------------------------------------------------------
+2026-04-25 11:59:02,814 | main           | INFO     |   MODE: DASHBOARD SERVER  (port 8080)
+2026-04-25 11:59:02,815 | main           | INFO     | -----------------------------------------------------------------
+2026-04-25 11:59:02,843 | orderbook      | INFO     | Order book DB initialised at D:\software\ALGO_SETUP\data\trades.db
+2026-04-25 11:59:27,266 | numexpr.utils  | INFO     | NumExpr defaulting to 12 threads.
+2026-04-25 11:59:28,722 | paper          | INFO     | Auto-detected monthly expiry from Upstox API: 28APR2026
+2026-04-25 11:59:28,729 | paper          | INFO     | [PAPER] DB initialised at D:\software\ALGO_SETUP\data\paper_trades.db
+2026-04-25 11:59:28,729 | paper          | INFO     | [PAPER] Starting capital: Rs 500,000
+2026-04-25 11:59:28,729 | paper          | INFO     | [PAPER] Expiry: 28APR2026
+2026-04-25 11:59:28,730 | paper          | INFO     | [PAPER] Starting paper trading loop
+2026-04-25 11:59:28,731 | auth           | INFO     | [Scheduler] Automated re-login in 75032s (08:50)
+2026-04-25 11:59:28,731 | auth           | INFO     | [Scheduler] Daily automated re-login scheduled at 08:50
+2026-04-25 11:59:31,505 | paper          | INFO     | [PAPER] Candle fetch OK: 54 bars (historical, IST=11:59)
+2026-04-25 11:59:31,511 | paper          | INFO     | [PAPER] Bar 15:25 | Close=23903.95 | EMA25=23893.06 EMA33=23894.41 | EMA21=23894.07 EMA39=23896.95 | Equity=Rs 500000
+2026-04-25 12:04:32,308 | paper          | INFO     | [PAPER] Candle fetch OK: 54 bars (historical, IST=12:04)
+2026-04-25 12:04:32,310 | paper          | INFO     | [PAPER] Bar 15:25 | Close=23903.95 | EMA25=23893.06 EMA33=23894.41 | EMA21=23894.07 EMA39=23896.95 | Equity=Rs 500000
+2026-04-25 12:09:32,855 | paper          | INFO     | [PAPER] Candle fetch OK: 54 bars (historical, IST=12:09)
+2026-04-25 12:09:32,857 | paper          | INFO     | [PAPER] Bar 15:25 | Close=23903.95 | EMA25=23893.06 EMA33=23894.41 | EMA21=23894.07 EMA39=23896.95 | Equity=Rs 500000
+2026-04-25 12:14:33,869 | paper          | INFO     | [PAPER] Candle fetch OK: 54 bars (historical, IST=12:14)
+2026-04-25 12:14:33,871 | paper          | INFO     | [PAPER] Bar 15:25 | Close=23903.95 | EMA25=23893.06 EMA33=23894.41 | EMA21=23894.07 EMA39=23896.95 | Equity=Rs 500000
+2026-04-25 12:19:34,771 | paper          | INFO     | [PAPER] Candle fetch OK: 54 bars (historical, IST=12:19)
+2026-04-25 12:19:34,774 | paper          | INFO     | [PAPER] Bar 15:25 | Close=23903.95 | EMA25=23893.06 EMA33=23894.41 | EMA21=23894.07 EMA39=23896.95 | Equity=Rs 500000
+2026-04-25 12:24:36,805 | paper          | INFO     | [PAPER] Candle fetch OK: 54 bars (historical, IST=12:24)
+2026-04-25 12:24:36,807 | paper          | INFO     | [PAPER] Bar 15:25 | Close=23903.95 | EMA25=23893.06 EMA33=23894.41 | EMA21=23894.07 EMA39=23896.95 | Equity=Rs 500000
+2026-04-25 12:29:39,086 | paper          | INFO     | [PAPER] Candle fetch OK: 54 bars (historical, IST=12:29)
+2026-04-25 12:29:39,088 | paper          | INFO     | [PAPER] Bar 15:25 | Close=23903.95 | EMA25=23893.06 EMA33=23894.41 | EMA21=23894.07 EMA39=23896.95 | Equity=Rs 500000
+2026-04-25 12:34:40,709 | paper          | INFO     | [PAPER] Candle fetch OK: 54 bars (historical, IST=12:34)
+2026-04-25 12:34:40,712 | paper          | INFO     | [PAPER] Bar 15:25 | Close=23903.95 | EMA25=23893.06 EMA33=23894.41 | EMA21=23894.07 EMA39=23896.95 | Equity=Rs 500000
+2026-04-25 12:41:59,142 | main           | INFO     | ==============================================================
+2026-04-25 12:41:59,142 | main           | INFO     |          NIFTY EMA ALGO — Upstox  v3.0                        
+2026-04-25 12:41:59,143 | main           | INFO     | ==============================================================
+2026-04-25 12:41:59,143 | main           | INFO     | -----------------------------------------------------------------
+2026-04-25 12:41:59,143 | main           | INFO     |   MODE: DASHBOARD SERVER  (port 8080)
+2026-04-25 12:41:59,143 | main           | INFO     | -----------------------------------------------------------------
+2026-04-25 12:41:59,158 | orderbook      | INFO     | Order book DB initialised at D:\software\ALGO_SETUP\data\trades.db
+2026-04-25 12:42:48,586 | dashboard      | INFO     | NIFTY expiries — this-month weeklies: [] | nearest monthly: 2026-04-28
+2026-04-25 12:42:48,586 | dashboard      | INFO     | NIFTY expiries fetched from API: ['2026-04-28']
+2026-04-25 12:42:49,058 | dashboard      | INFO     | [WS-OC] WebSocket option chain thread started
+2026-04-25 12:42:49,058 | dashboard      | INFO     | [WS-OC] Thread started for expiry=2026-04-28
+2026-04-25 12:42:59,942 | numexpr.utils  | INFO     | NumExpr defaulting to 12 threads.
+2026-04-25 12:43:01,154 | paper          | INFO     | Auto-detected monthly expiry from Upstox API: 28APR2026
+2026-04-25 12:43:01,157 | paper          | INFO     | [PAPER] DB initialised at D:\software\ALGO_SETUP\data\paper_trades.db
+2026-04-25 12:43:01,158 | paper          | INFO     | [PAPER] Starting capital: Rs 500,000
+2026-04-25 12:43:01,158 | paper          | INFO     | [PAPER] Expiry: 28APR2026
+2026-04-25 12:43:01,158 | paper          | INFO     | [PAPER] Starting paper trading loop
+2026-04-25 12:43:01,159 | auth           | INFO     | [Scheduler] Automated re-login in 72419s (08:50)
+2026-04-25 12:43:01,159 | auth           | INFO     | [Scheduler] Daily automated re-login scheduled at 08:50
+2026-04-25 12:43:03,036 | paper          | INFO     | [PAPER] Candle fetch OK: 54 bars (historical, IST=12:43)
+2026-04-25 12:43:03,039 | paper          | INFO     | [PAPER] Bar 15:25 | Close=23903.95 | EMA25=23893.06 EMA33=23894.41 | EMA21=23894.07 EMA39=23896.95 | Equity=Rs 500000
+2026-04-25 12:55:26,355 | main           | INFO     | ==============================================================
+2026-04-25 12:55:26,355 | main           | INFO     |          NIFTY EMA ALGO — Upstox  v3.0                        
+2026-04-25 12:55:26,356 | main           | INFO     | ==============================================================
+2026-04-25 12:55:26,356 | main           | INFO     | -----------------------------------------------------------------
+2026-04-25 12:55:26,356 | main           | INFO     |   MODE: DASHBOARD SERVER  (port 8080)
+2026-04-25 12:55:26,356 | main           | INFO     | -----------------------------------------------------------------
+2026-04-25 12:55:26,373 | orderbook      | INFO     | Order book DB initialised at D:\software\ALGO_SETUP\data\trades.db
+2026-04-25 12:55:45,206 | numexpr.utils  | INFO     | NumExpr defaulting to 12 threads.
+2026-04-25 12:55:49,562 | paper          | INFO     | Auto-detected monthly expiry from Upstox API: 28APR2026
+2026-04-25 12:55:49,566 | paper          | INFO     | [PAPER] DB initialised at D:\software\ALGO_SETUP\data\paper_trades.db
+2026-04-25 12:55:49,567 | paper          | INFO     | [PAPER] Starting capital: Rs 500,000
+2026-04-25 12:55:49,567 | paper          | INFO     | [PAPER] Expiry: 28APR2026
+2026-04-25 12:55:49,567 | paper          | INFO     | [PAPER] Starting paper trading loop
+2026-04-25 12:55:49,568 | auth           | INFO     | [Scheduler] Automated re-login in 71651s (08:50)
+2026-04-25 12:55:49,568 | auth           | INFO     | [Scheduler] Daily automated re-login scheduled at 08:50
+2026-04-25 12:55:54,221 | paper          | INFO     | [PAPER] Candle fetch OK: 54 bars (historical, IST=12:55)
+2026-04-25 12:55:54,223 | paper          | INFO     | [PAPER] Bar 15:25 | Close=23903.95 | EMA25=23893.06 EMA33=23894.41 | EMA21=23894.07 EMA39=23896.95 | Equity=Rs 500000
+2026-04-25 13:00:54,904 | paper          | INFO     | [PAPER] Candle fetch OK: 54 bars (historical, IST=13:00)
+2026-04-25 13:00:54,907 | paper          | INFO     | [PAPER] Bar 15:25 | Close=23903.95 | EMA25=23893.06 EMA33=23894.41 | EMA21=23894.07 EMA39=23896.95 | Equity=Rs 500000
+2026-04-25 13:06:06,529 | main           | INFO     | ==============================================================
+2026-04-25 13:06:06,530 | main           | INFO     |          NIFTY EMA ALGO — Upstox  v3.0                        
+2026-04-25 13:06:06,530 | main           | INFO     | ==============================================================
+2026-04-25 13:06:06,530 | main           | INFO     | -----------------------------------------------------------------
+2026-04-25 13:06:06,531 | main           | INFO     |   MODE: DASHBOARD SERVER  (port 8080)
+2026-04-25 13:06:06,531 | main           | INFO     | -----------------------------------------------------------------
+2026-04-25 13:06:06,548 | orderbook      | INFO     | Order book DB initialised at D:\software\ALGO_SETUP\data\trades.db
+2026-04-25 13:06:28,664 | numexpr.utils  | INFO     | NumExpr defaulting to 12 threads.
+2026-04-25 13:06:29,448 | paper          | INFO     | Auto-detected monthly expiry from Upstox API: 28APR2026
+2026-04-25 13:06:29,452 | paper          | INFO     | [PAPER] DB initialised at D:\software\ALGO_SETUP\data\paper_trades.db
+2026-04-25 13:06:29,453 | paper          | INFO     | [PAPER] Starting capital: Rs 500,000
+2026-04-25 13:06:29,453 | paper          | INFO     | [PAPER] Expiry: 28APR2026
+2026-04-25 13:06:29,453 | paper          | INFO     | [PAPER] Starting paper trading loop
+2026-04-25 13:06:29,454 | auth           | INFO     | [Scheduler] Automated re-login in 71011s (08:50)
+2026-04-25 13:06:29,454 | auth           | INFO     | [Scheduler] Daily automated re-login scheduled at 08:50
+2026-04-25 13:06:31,247 | paper          | INFO     | [PAPER] Candle fetch OK: 54 bars (historical, IST=13:06)
+2026-04-25 13:06:31,249 | paper          | INFO     | [PAPER] Bar 15:25 | Close=23903.95 | EMA25=23893.06 EMA33=23894.41 | EMA21=23894.07 EMA39=23896.95 | Equity=Rs 500000
+2026-04-25 13:08:23,032 | paper          | INFO     | Auto-detected monthly expiry from Upstox API: 28APR2026
+2026-04-25 13:08:23,035 | paper          | INFO     | [PAPER] DB initialised at D:\software\ALGO_SETUP\data\paper_trades.db
+2026-04-25 13:08:23,036 | paper          | INFO     | [PAPER] Starting capital: Rs 500,000
+2026-04-25 13:08:23,036 | paper          | INFO     | [PAPER] Expiry: 28APR2026
+2026-04-25 13:08:23,036 | paper          | INFO     | [PAPER] Starting paper trading loop
+2026-04-25 13:08:23,037 | auth           | INFO     | [Scheduler] Automated re-login in 70897s (08:50)
+2026-04-25 13:08:23,037 | auth           | INFO     | [Scheduler] Daily automated re-login scheduled at 08:50
+2026-04-25 13:08:26,748 | paper          | INFO     | [PAPER] Candle fetch OK: 54 bars (historical, IST=13:08)
+2026-04-25 13:08:26,751 | paper          | INFO     | [PAPER] Bar 15:25 | Close=23903.95 | EMA25=23893.06 EMA33=23894.41 | EMA21=23894.07 EMA39=23896.95 | Equity=Rs 500000
+2026-04-25 13:11:33,794 | paper          | INFO     | [PAPER] Candle fetch OK: 54 bars (historical, IST=13:11)
+2026-04-25 13:11:33,796 | paper          | INFO     | [PAPER] Bar 15:25 | Close=23903.95 | EMA25=23893.06 EMA33=23894.41 | EMA21=23894.07 EMA39=23896.95 | Equity=Rs 500000
+2026-04-25 13:13:27,245 | paper          | INFO     | [PAPER] Candle fetch OK: 54 bars (historical, IST=13:13)
+2026-04-25 13:13:27,247 | paper          | INFO     | [PAPER] Bar 15:25 | Close=23903.95 | EMA25=23893.06 EMA33=23894.41 | EMA21=23894.07 EMA39=23896.95 | Equity=Rs 500000
+2026-04-25 13:38:25,666 | paper          | INFO     | [PAPER] Candle fetch OK: 54 bars (historical, IST=13:38)
+2026-04-25 13:38:25,678 | paper          | INFO     | [PAPER] Bar 15:25 | Close=23903.95 | EMA25=23893.06 EMA33=23894.41 | EMA21=23894.07 EMA39=23896.95 | Equity=Rs 500000
+2026-04-25 13:38:47,647 | dashboard      | INFO     | NIFTY expiries — this-month weeklies: [] | nearest monthly: 2026-04-28
+2026-04-25 13:38:47,647 | dashboard      | INFO     | NIFTY expiries fetched from API: ['2026-04-28']
+2026-04-25 13:38:48,089 | dashboard      | INFO     | [WS-OC] WebSocket option chain thread started
+2026-04-25 13:38:48,089 | dashboard      | INFO     | [WS-OC] Thread started for expiry=2026-04-28
+2026-04-25 13:39:31,628 | paper          | INFO     | [PAPER] Candle fetch OK: 54 bars (historical, IST=13:39)
+2026-04-25 13:39:31,631 | paper          | INFO     | [PAPER] Bar 15:25 | Close=23903.95 | EMA25=23893.06 EMA33=23894.41 | EMA21=23894.07 EMA39=23896.95 | Equity=Rs 500000
+2026-04-25 13:43:27,672 | paper          | INFO     | [PAPER] Candle fetch OK: 54 bars (historical, IST=13:43)
+2026-04-25 13:43:27,674 | paper          | INFO     | [PAPER] Bar 15:25 | Close=23903.95 | EMA25=23893.06 EMA33=23894.41 | EMA21=23894.07 EMA39=23896.95 | Equity=Rs 500000
+2026-04-25 13:44:32,195 | paper          | INFO     | [PAPER] Candle fetch OK: 54 bars (historical, IST=13:44)
+2026-04-25 13:44:32,197 | paper          | INFO     | [PAPER] Bar 15:25 | Close=23903.95 | EMA25=23893.06 EMA33=23894.41 | EMA21=23894.07 EMA39=23896.95 | Equity=Rs 500000
+2026-04-25 13:48:30,846 | paper          | INFO     | [PAPER] Candle fetch OK: 54 bars (historical, IST=13:48)
+2026-04-25 13:48:30,849 | paper          | INFO     | [PAPER] Bar 15:25 | Close=23903.95 | EMA25=23893.06 EMA33=23894.41 | EMA21=23894.07 EMA39=23896.95 | Equity=Rs 500000
+2026-04-25 13:49:33,567 | paper          | INFO     | [PAPER] Candle fetch OK: 54 bars (historical, IST=13:49)
+2026-04-25 13:49:33,572 | paper          | INFO     | [PAPER] Bar 15:25 | Close=23903.95 | EMA25=23893.06 EMA33=23894.41 | EMA21=23894.07 EMA39=23896.95 | Equity=Rs 500000
+2026-04-25 13:53:32,567 | paper          | INFO     | [PAPER] Candle fetch OK: 54 bars (historical, IST=13:53)
+2026-04-25 13:53:32,572 | paper          | INFO     | [PAPER] Bar 15:25 | Close=23903.95 | EMA25=23893.06 EMA33=23894.41 | EMA21=23894.07 EMA39=23896.95 | Equity=Rs 500000
+2026-04-25 13:54:34,713 | paper          | INFO     | [PAPER] Candle fetch OK: 54 bars (historical, IST=13:54)
+2026-04-25 13:54:34,721 | paper          | INFO     | [PAPER] Bar 15:25 | Close=23903.95 | EMA25=23893.06 EMA33=23894.41 | EMA21=23894.07 EMA39=23896.95 | Equity=Rs 500000
+2026-04-25 13:58:33,486 | paper          | INFO     | [PAPER] Candle fetch OK: 54 bars (historical, IST=13:58)
+2026-04-25 13:58:33,492 | paper          | INFO     | [PAPER] Bar 15:25 | Close=23903.95 | EMA25=23893.06 EMA33=23894.41 | EMA21=23894.07 EMA39=23896.95 | Equity=Rs 500000
+2026-04-25 13:59:37,249 | paper          | INFO     | [PAPER] Candle fetch OK: 54 bars (historical, IST=13:59)
+2026-04-25 13:59:37,252 | paper          | INFO     | [PAPER] Bar 15:25 | Close=23903.95 | EMA25=23893.06 EMA33=23894.41 | EMA21=23894.07 EMA39=23896.95 | Equity=Rs 500000
+2026-04-25 14:01:39,413 | main           | INFO     | ==============================================================
+2026-04-25 14:01:39,413 | main           | INFO     |          NIFTY EMA ALGO — Upstox  v3.0                        
+2026-04-25 14:01:39,414 | main           | INFO     | ==============================================================
+2026-04-25 14:01:39,414 | main           | INFO     | -----------------------------------------------------------------
+2026-04-25 14:01:39,415 | main           | INFO     |   MODE: DASHBOARD SERVER  (port 8080)
+2026-04-25 14:01:39,415 | main           | INFO     | -----------------------------------------------------------------
+2026-04-25 14:01:39,446 | orderbook      | INFO     | Order book DB initialised at D:\software\ALGO_SETUP\data\trades.db
+2026-04-25 14:03:00,205 | numexpr.utils  | INFO     | NumExpr defaulting to 12 threads.
+2026-04-25 14:03:02,966 | paper          | INFO     | Auto-detected monthly expiry from Upstox API: 28APR2026
+2026-04-25 14:03:03,015 | paper          | INFO     | [PAPER] DB initialised at D:\software\ALGO_SETUP\data\paper_trades.db
+2026-04-25 14:03:03,015 | paper          | INFO     | [PAPER] Starting capital: Rs 500,000
+2026-04-25 14:03:03,016 | paper          | INFO     | [PAPER] Expiry: 28APR2026
+2026-04-25 14:03:03,016 | paper          | INFO     | [PAPER] Starting paper trading loop
+2026-04-25 14:03:03,017 | auth           | INFO     | [Scheduler] Automated re-login in 67617s (08:50)
+2026-04-25 14:03:03,017 | auth           | INFO     | [Scheduler] Daily automated re-login scheduled at 08:50
+2026-04-25 14:03:07,134 | paper          | INFO     | [PAPER] Candle fetch OK: 54 bars (historical, IST=14:03)
+2026-04-25 14:03:07,137 | paper          | INFO     | [PAPER] Bar 15:25 | Close=23903.95 | EMA25=23893.06 EMA33=23894.41 | EMA21=23894.07 EMA39=23896.95 | Equity=Rs 500000
+2026-04-25 14:08:08,815 | paper          | INFO     | [PAPER] Candle fetch OK: 54 bars (historical, IST=14:08)
+2026-04-25 14:08:08,819 | paper          | INFO     | [PAPER] Bar 15:25 | Close=23903.95 | EMA25=23893.06 EMA33=23894.41 | EMA21=23894.07 EMA39=23896.95 | Equity=Rs 500000
+2026-04-25 14:13:09,816 | paper          | INFO     | [PAPER] Candle fetch OK: 54 bars (historical, IST=14:13)
+2026-04-25 14:13:09,820 | paper          | INFO     | [PAPER] Bar 15:25 | Close=23903.95 | EMA25=23893.06 EMA33=23894.41 | EMA21=23894.07 EMA39=23896.95 | Equity=Rs 500000
+2026-04-25 14:18:12,218 | paper          | INFO     | [PAPER] Candle fetch OK: 54 bars (historical, IST=14:18)
+2026-04-25 14:18:12,222 | paper          | INFO     | [PAPER] Bar 15:25 | Close=23903.95 | EMA25=23893.06 EMA33=23894.41 | EMA21=23894.07 EMA39=23896.95 | Equity=Rs 500000
+2026-04-25 14:23:13,160 | paper          | INFO     | [PAPER] Candle fetch OK: 54 bars (historical, IST=14:23)
+2026-04-25 14:23:13,164 | paper          | INFO     | [PAPER] Bar 15:25 | Close=23903.95 | EMA25=23893.06 EMA33=23894.41 | EMA21=23894.07 EMA39=23896.95 | Equity=Rs 500000
+2026-04-25 14:28:14,068 | paper          | INFO     | [PAPER] Candle fetch OK: 54 bars (historical, IST=14:28)
+2026-04-25 14:28:14,071 | paper          | INFO     | [PAPER] Bar 15:25 | Close=23903.95 | EMA25=23893.06 EMA33=23894.41 | EMA21=23894.07 EMA39=23896.95 | Equity=Rs 500000
+2026-04-25 14:30:26,422 | main           | INFO     | ==============================================================
+2026-04-25 14:30:26,423 | main           | INFO     |          NIFTY EMA ALGO — Upstox  v3.0                        
+2026-04-25 14:30:26,423 | main           | INFO     | ==============================================================
+2026-04-25 14:30:26,424 | main           | INFO     | -----------------------------------------------------------------
+2026-04-25 14:30:26,424 | main           | INFO     |   MODE: DASHBOARD SERVER  (port 8080)
+2026-04-25 14:30:26,425 | main           | INFO     | -----------------------------------------------------------------
+2026-04-25 14:30:26,454 | orderbook      | INFO     | Order book DB initialised at D:\software\ALGO_SETUP\data\trades.db
+2026-04-25 14:34:36,621 | numexpr.utils  | INFO     | NumExpr defaulting to 12 threads.
+2026-04-25 14:34:38,481 | paper          | INFO     | Auto-detected monthly expiry from Upstox API: 28APR2026
+2026-04-25 14:34:38,486 | paper          | INFO     | [PAPER] DB initialised at D:\software\ALGO_SETUP\data\paper_trades.db
+2026-04-25 14:34:38,486 | paper          | INFO     | [PAPER] Starting capital: Rs 500,000
+2026-04-25 14:34:38,487 | paper          | INFO     | [PAPER] Expiry: 28APR2026
+2026-04-25 14:34:38,487 | paper          | INFO     | [PAPER] Starting paper trading loop
+2026-04-25 14:34:38,488 | auth           | INFO     | [Scheduler] Automated re-login in 65722s (08:50)
+2026-04-25 14:34:38,488 | auth           | INFO     | [Scheduler] Daily automated re-login scheduled at 08:50
+2026-04-25 14:34:41,157 | paper          | INFO     | [PAPER] Candle fetch OK: 54 bars (historical, IST=14:34)
+2026-04-25 14:34:41,160 | paper          | INFO     | [PAPER] Bar 15:25 | Close=23903.95 | EMA25=23893.06 EMA33=23894.41 | EMA21=23894.07 EMA39=23896.95 | Equity=Rs 500000
+2026-04-25 14:38:24,499 | dashboard      | INFO     | NIFTY expiries — this-month weeklies: [] | nearest monthly: 2026-04-28
+2026-04-25 14:38:24,499 | dashboard      | INFO     | NIFTY expiries fetched from API: ['2026-04-28']
+2026-04-25 14:38:25,444 | dashboard      | INFO     | [WS-OC] WebSocket option chain thread started
+2026-04-25 14:38:25,444 | dashboard      | INFO     | [WS-OC] Thread started for expiry=2026-04-28
+2026-04-25 14:39:43,837 | paper          | INFO     | [PAPER] Candle fetch OK: 54 bars (historical, IST=14:39)
+2026-04-25 14:39:43,841 | paper          | INFO     | [PAPER] Bar 15:25 | Close=23903.95 | EMA25=23893.06 EMA33=23894.41 | EMA21=23894.07 EMA39=23896.95 | Equity=Rs 500000
+2026-04-25 14:44:44,801 | paper          | INFO     | [PAPER] Candle fetch OK: 54 bars (historical, IST=14:44)
+2026-04-25 14:44:44,805 | paper          | INFO     | [PAPER] Bar 15:25 | Close=23903.95 | EMA25=23893.06 EMA33=23894.41 | EMA21=23894.07 EMA39=23896.95 | Equity=Rs 500000
+2026-04-25 14:49:47,090 | paper          | INFO     | [PAPER] Candle fetch OK: 54 bars (historical, IST=14:49)
+2026-04-25 14:49:47,094 | paper          | INFO     | [PAPER] Bar 15:25 | Close=23903.95 | EMA25=23893.06 EMA33=23894.41 | EMA21=23894.07 EMA39=23896.95 | Equity=Rs 500000
+2026-04-25 14:54:49,163 | main           | INFO     | ==============================================================
+2026-04-25 14:54:49,163 | main           | INFO     |          NIFTY EMA ALGO — Upstox  v3.0                        
+2026-04-25 14:54:49,164 | main           | INFO     | ==============================================================
+2026-04-25 14:54:49,164 | main           | INFO     | -----------------------------------------------------------------
+2026-04-25 14:54:49,164 | main           | INFO     |   MODE: DASHBOARD SERVER  (port 8080)
+2026-04-25 14:54:49,165 | main           | INFO     | -----------------------------------------------------------------
+2026-04-25 14:54:49,201 | orderbook      | INFO     | Order book DB initialised at D:\software\ALGO_SETUP\data\trades.db
+2026-04-25 14:54:59,766 | numexpr.utils  | INFO     | NumExpr defaulting to 12 threads.
+2026-04-25 14:55:01,521 | paper          | INFO     | Auto-detected monthly expiry from Upstox API: 28APR2026
+2026-04-25 14:55:01,567 | paper          | INFO     | [PAPER] DB initialised at D:\software\ALGO_SETUP\data\paper_trades.db
+2026-04-25 14:55:01,568 | paper          | INFO     | [PAPER] Starting capital: Rs 500,000
+2026-04-25 14:55:01,569 | paper          | INFO     | [PAPER] Expiry: 28APR2026
+2026-04-25 14:55:01,569 | paper          | INFO     | [PAPER] Starting paper trading loop
+2026-04-25 14:55:01,570 | auth           | INFO     | [Scheduler] Automated re-login in 64499s (08:50)
+2026-04-25 14:55:01,571 | auth           | INFO     | [Scheduler] Daily automated re-login scheduled at 08:50
+2026-04-25 14:55:04,441 | paper          | INFO     | [PAPER] Candle fetch OK: 54 bars (historical, IST=14:55)
+2026-04-25 14:55:04,445 | paper          | INFO     | [PAPER] Bar 15:25 | Close=23903.95 | EMA25=23893.06 EMA33=23894.41 | EMA21=23894.07 EMA39=23896.95 | Equity=Rs 500000
+2026-04-25 15:00:05,489 | paper          | INFO     | [PAPER] Candle fetch OK: 54 bars (historical, IST=15:00)
+2026-04-25 15:00:05,492 | paper          | INFO     | [PAPER] Bar 15:25 | Close=23903.95 | EMA25=23893.06 EMA33=23894.41 | EMA21=23894.07 EMA39=23896.95 | Equity=Rs 500000
+2026-04-25 15:05:06,298 | paper          | INFO     | [PAPER] Candle fetch OK: 54 bars (historical, IST=15:05)
+2026-04-25 15:05:06,301 | paper          | INFO     | [PAPER] Bar 15:25 | Close=23903.95 | EMA25=23893.06 EMA33=23894.41 | EMA21=23894.07 EMA39=23896.95 | Equity=Rs 500000
+2026-04-25 15:07:46,843 | risk           | WARNING  | Funds API timed out (8 s) — serving stale data. Will retry in 30 s.
+2026-04-25 15:10:09,374 | paper          | INFO     | [PAPER] Candle fetch OK: 54 bars (historical, IST=15:10)
+2026-04-25 15:10:09,378 | paper          | INFO     | [PAPER] Bar 15:25 | Close=23903.95 | EMA25=23893.06 EMA33=23894.41 | EMA21=23894.07 EMA39=23896.95 | Equity=Rs 500000
+2026-04-25 15:11:24,362 | main           | INFO     | ==============================================================
+2026-04-25 15:11:24,362 | main           | INFO     |          NIFTY EMA ALGO — Upstox  v3.0                        
+2026-04-25 15:11:24,363 | main           | INFO     | ==============================================================
+2026-04-25 15:11:24,363 | main           | INFO     | -----------------------------------------------------------------
+2026-04-25 15:11:24,363 | main           | INFO     |   MODE: DASHBOARD SERVER  (port 8080)
+2026-04-25 15:11:24,364 | main           | INFO     | -----------------------------------------------------------------
+2026-04-25 15:11:24,394 | orderbook      | INFO     | Order book DB initialised at D:\software\ALGO_SETUP\data\trades.db
+2026-04-25 15:14:43,721 | main           | INFO     | ==============================================================
+2026-04-25 15:14:43,722 | main           | INFO     |          NIFTY EMA ALGO — Upstox  v3.0                        
+2026-04-25 15:14:43,722 | main           | INFO     | ==============================================================
+2026-04-25 15:14:43,723 | main           | INFO     | -----------------------------------------------------------------
+2026-04-25 15:14:43,723 | main           | INFO     |   MODE: DASHBOARD SERVER  (port 8080)
+2026-04-25 15:14:43,723 | main           | INFO     | -----------------------------------------------------------------
+2026-04-25 15:14:43,757 | orderbook      | INFO     | Order book DB initialised at D:\software\ALGO_SETUP\data\trades.db
+2026-04-25 15:14:57,083 | dashboard      | INFO     | NIFTY expiries — this-month weeklies: [] | nearest monthly: 2026-04-28
+2026-04-25 15:14:57,083 | dashboard      | INFO     | NIFTY expiries fetched from API: ['2026-04-28']
+2026-04-25 15:14:57,949 | dashboard      | INFO     | [WS-OC] WebSocket option chain thread started
+2026-04-25 15:14:57,949 | dashboard      | INFO     | [WS-OC] Thread started for expiry=2026-04-28
+2026-04-25 15:15:07,760 | numexpr.utils  | INFO     | NumExpr defaulting to 12 threads.
+2026-04-25 15:15:09,145 | paper          | INFO     | Auto-detected monthly expiry from Upstox API: 28APR2026
+2026-04-25 15:15:09,151 | paper          | INFO     | [PAPER] DB initialised at D:\software\ALGO_SETUP\data\paper_trades.db
+2026-04-25 15:15:09,151 | paper          | INFO     | [PAPER] Starting capital: Rs 500,000
+2026-04-25 15:15:09,152 | paper          | INFO     | [PAPER] Expiry: 28APR2026
+2026-04-25 15:15:09,152 | paper          | INFO     | [PAPER] Starting paper trading loop
+2026-04-25 15:15:09,153 | auth           | INFO     | [Scheduler] Automated re-login in 63291s (08:50)
+2026-04-25 15:15:09,153 | auth           | INFO     | [Scheduler] Daily automated re-login scheduled at 08:50
+2026-04-25 15:15:12,458 | paper          | INFO     | [PAPER] Candle fetch OK: 54 bars (historical, IST=15:15)
+2026-04-25 15:15:12,462 | paper          | INFO     | [PAPER] Bar 15:25 | Close=23903.95 | EMA25=23893.06 EMA33=23894.41 | EMA21=23894.07 EMA39=23896.95 | Equity=Rs 500000
+2026-04-25 17:45:27,108 | main           | INFO     | ==============================================================
+2026-04-25 17:45:27,109 | main           | INFO     |          NIFTY EMA ALGO — Upstox  v3.0                        
+2026-04-25 17:45:27,110 | main           | INFO     | ==============================================================
+2026-04-25 17:45:27,110 | main           | INFO     | -----------------------------------------------------------------
+2026-04-25 17:45:27,110 | main           | INFO     |   MODE: DASHBOARD SERVER  (port 8080)
+2026-04-25 17:45:27,111 | main           | INFO     | -----------------------------------------------------------------
+2026-04-25 17:45:27,315 | orderbook      | INFO     | Order book DB initialised at D:\software\ALGO_SETUP\data\trades.db
+2026-04-25 17:46:14,827 | dashboard      | INFO     | NIFTY expiries — this-month weeklies: [] | nearest monthly: 2026-04-28
+2026-04-25 17:46:14,828 | dashboard      | INFO     | NIFTY expiries fetched from API: ['2026-04-28']
+2026-04-25 17:46:15,827 | dashboard      | INFO     | [WS-OC] WebSocket option chain thread started
+2026-04-25 17:46:15,827 | dashboard      | INFO     | [WS-OC] Thread started for expiry=2026-04-28
+2026-04-25 17:46:16,344 | numexpr.utils  | INFO     | NumExpr defaulting to 12 threads.
+2026-04-25 17:46:26,815 | paper          | INFO     | Auto-detected monthly expiry from Upstox API: 28APR2026
+2026-04-25 17:46:26,861 | paper          | INFO     | [PAPER] DB initialised at D:\software\ALGO_SETUP\data\paper_trades.db
+2026-04-25 17:46:26,862 | paper          | INFO     | [PAPER] Starting capital: Rs 500,000
+2026-04-25 17:46:26,863 | paper          | INFO     | [PAPER] Expiry: 28APR2026
+2026-04-25 17:46:26,863 | paper          | INFO     | [PAPER] Starting paper trading loop
+2026-04-25 17:46:26,865 | auth           | INFO     | [Scheduler] Automated re-login in 54214s (08:50)
+2026-04-25 17:46:26,865 | auth           | INFO     | [Scheduler] Daily automated re-login scheduled at 08:50
+2026-04-25 18:01:31,895 | risk           | WARNING  | Funds API timed out (8 s) — serving stale data. Will retry in 30 s.
+2026-04-25 18:02:00,874 | risk           | ERROR    | Could not fetch funds/margin: HTTPSConnectionPool(host='api.upstox.com', port=443): Max retries exceeded with url: /v3/user/get-funds-and-margin (Caused by NameResolutionError("HTTPSConnection(host='api.upstox.com', port=443): Failed to resolve 'api.upstox.com' ([Errno 11001] getaddrinfo failed)"))
+2026-04-25 18:02:45,867 | risk           | ERROR    | Could not fetch funds/margin: HTTPSConnectionPool(host='api.upstox.com', port=443): Max retries exceeded with url: /v3/user/get-funds-and-margin (Caused by NameResolutionError("HTTPSConnection(host='api.upstox.com', port=443): Failed to resolve 'api.upstox.com' ([Errno 11001] getaddrinfo failed)"))
+2026-04-25 18:03:16,928 | risk           | ERROR    | Could not fetch funds/margin: HTTPSConnectionPool(host='api.upstox.com', port=443): Max retries exceeded with url: /v3/user/get-funds-and-margin (Caused by NameResolutionError("HTTPSConnection(host='api.upstox.com', port=443): Failed to resolve 'api.upstox.com' ([Errno 11001] getaddrinfo failed)"))
+2026-04-25 18:04:00,579 | risk           | ERROR    | Could not fetch funds/margin: HTTPSConnectionPool(host='api.upstox.com', port=443): Max retries exceeded with url: /v3/user/get-funds-and-margin (Caused by NameResolutionError("HTTPSConnection(host='api.upstox.com', port=443): Failed to resolve 'api.upstox.com' ([Errno 11001] getaddrinfo failed)"))
+2026-04-25 18:04:30,873 | risk           | ERROR    | Could not fetch funds/margin: HTTPSConnectionPool(host='api.upstox.com', port=443): Max retries exceeded with url: /v3/user/get-funds-and-margin (Caused by NameResolutionError("HTTPSConnection(host='api.upstox.com', port=443): Failed to resolve 'api.upstox.com' ([Errno 11001] getaddrinfo failed)"))
+2026-04-25 18:05:15,872 | risk           | ERROR    | Could not fetch funds/margin: HTTPSConnectionPool(host='api.upstox.com', port=443): Max retries exceeded with url: /v3/user/get-funds-and-margin (Caused by NameResolutionError("HTTPSConnection(host='api.upstox.com', port=443): Failed to resolve 'api.upstox.com' ([Errno 11001] getaddrinfo failed)"))
+2026-04-25 18:06:11,847 | risk           | ERROR    | Could not fetch funds/margin: HTTPSConnectionPool(host='api.upstox.com', port=443): Max retries exceeded with url: /v3/user/get-funds-and-margin (Caused by NameResolutionError("HTTPSConnection(host='api.upstox.com', port=443): Failed to resolve 'api.upstox.com' ([Errno 11001] getaddrinfo failed)"))
+2026-04-25 21:12:50,332 | main           | INFO     | ==============================================================
+2026-04-25 21:12:50,333 | main           | INFO     |          NIFTY EMA ALGO — Upstox  v3.0                        
+2026-04-25 21:12:50,334 | main           | INFO     | ==============================================================
+2026-04-25 21:12:50,334 | main           | INFO     | -----------------------------------------------------------------
+2026-04-25 21:12:50,334 | main           | INFO     |   MODE: DASHBOARD SERVER  (port 8080)
+2026-04-25 21:12:50,335 | main           | INFO     | -----------------------------------------------------------------
+2026-04-25 21:12:50,367 | orderbook      | INFO     | Order book DB initialised at D:\software\ALGO_SETUP\data\trades.db
+2026-04-25 21:13:32,200 | dashboard      | INFO     | NIFTY expiries — this-month weeklies: [] | nearest monthly: 2026-04-28
+2026-04-25 21:13:32,201 | dashboard      | INFO     | NIFTY expiries fetched from API: ['2026-04-28']
+2026-04-25 21:13:33,131 | dashboard      | INFO     | [WS-OC] WebSocket option chain thread started
+2026-04-25 21:13:33,132 | dashboard      | INFO     | [WS-OC] Thread started for expiry=2026-04-28
+2026-04-25 21:13:50,335 | numexpr.utils  | INFO     | NumExpr defaulting to 12 threads.
+2026-04-25 21:13:52,781 | paper          | INFO     | Auto-detected monthly expiry from Upstox API: 28APR2026
+2026-04-25 21:13:52,787 | paper          | INFO     | [PAPER] DB initialised at D:\software\ALGO_SETUP\data\paper_trades.db
+2026-04-25 21:13:52,788 | paper          | INFO     | [PAPER] Starting capital: Rs 500,000
+2026-04-25 21:13:52,789 | paper          | INFO     | [PAPER] Expiry: 28APR2026
+2026-04-25 21:13:52,789 | paper          | INFO     | [PAPER] Starting paper trading loop
+2026-04-25 21:13:52,790 | auth           | INFO     | [Scheduler] Automated re-login in 41768s (08:50)
+2026-04-25 21:13:52,791 | auth           | INFO     | [Scheduler] Daily automated re-login scheduled at 08:50
+2026-04-25 21:14:55,219 | paper          | INFO     | [PAPER] Stop: Engine stopped by dashboard
+2026-04-25 23:39:03,246 | main           | INFO     | ==============================================================
+2026-04-25 23:39:03,247 | main           | INFO     |          NIFTY EMA ALGO — Upstox  v3.0                        
+2026-04-25 23:39:03,247 | main           | INFO     | ==============================================================
+2026-04-25 23:39:03,247 | main           | INFO     | -----------------------------------------------------------------
+2026-04-25 23:39:03,248 | main           | INFO     |   MODE: DASHBOARD SERVER  (port 8080)
+2026-04-25 23:39:03,248 | main           | INFO     | -----------------------------------------------------------------
+2026-04-25 23:39:03,280 | orderbook      | INFO     | Order book DB initialised at D:\software\ALGO_SETUP\data\trades.db
+2026-04-25 23:39:57,528 | numexpr.utils  | INFO     | NumExpr defaulting to 12 threads.
+2026-04-25 23:39:59,029 | paper          | INFO     | Auto-detected monthly expiry from Upstox API: 28APR2026
+2026-04-25 23:39:59,035 | paper          | INFO     | [PAPER] DB initialised at D:\software\ALGO_SETUP\data\paper_trades.db
+2026-04-25 23:39:59,036 | paper          | INFO     | [PAPER] Starting capital: Rs 500,000
+2026-04-25 23:39:59,037 | paper          | INFO     | [PAPER] Expiry: 28APR2026
+2026-04-25 23:39:59,037 | paper          | INFO     | [PAPER] Starting paper trading loop
+2026-04-25 23:39:59,039 | auth           | INFO     | [Scheduler] Automated re-login in 33001s (08:50)
+2026-04-25 23:39:59,039 | auth           | INFO     | [Scheduler] Daily automated re-login scheduled at 08:50
+2026-04-25 23:40:30,813 | dashboard      | INFO     | NIFTY expiries — this-month weeklies: [] | nearest monthly: 2026-04-28
+2026-04-25 23:40:30,814 | dashboard      | INFO     | NIFTY expiries fetched from API: ['2026-04-28']
+2026-04-25 23:40:31,499 | dashboard      | INFO     | [WS-OC] WebSocket option chain thread started
+2026-04-25 23:40:31,500 | dashboard      | INFO     | [WS-OC] Thread started for expiry=2026-04-28
+2026-04-25 23:41:00,630 | paper          | INFO     | [PAPER] Stop: Engine stopped by dashboard
+2026-04-25 23:53:27,571 | auth           | INFO     | [TokenManager] OK Token stored. Expires 23:45:00
+2026-04-25 23:53:27,572 | auth           | INFO     | Upstox OAuth2 login OK. Token expires ~23:45
+2026-04-25 23:54:39,788 | main           | INFO     | ==============================================================
+2026-04-25 23:54:39,789 | main           | INFO     |          NIFTY EMA ALGO — Upstox  v3.0                        
+2026-04-25 23:54:39,790 | main           | INFO     | ==============================================================
+2026-04-25 23:54:39,790 | main           | INFO     | -----------------------------------------------------------------
+2026-04-25 23:54:39,790 | main           | INFO     |   MODE: DASHBOARD SERVER  (port 8080)
+2026-04-25 23:54:39,791 | main           | INFO     | -----------------------------------------------------------------
+2026-04-25 23:54:39,824 | orderbook      | INFO     | Order book DB initialised at D:\software\ALGO_SETUP\data\trades.db
+2026-04-25 23:55:11,298 | numexpr.utils  | INFO     | NumExpr defaulting to 12 threads.
+2026-04-25 23:55:13,544 | paper          | INFO     | Auto-detected monthly expiry from Upstox API: 28APR2026
+2026-04-25 23:55:13,553 | paper          | INFO     | [PAPER] DB initialised at D:\software\ALGO_SETUP\data\paper_trades.db
+2026-04-25 23:55:13,553 | paper          | INFO     | [PAPER] Starting capital: Rs 500,000
+2026-04-25 23:55:13,554 | paper          | INFO     | [PAPER] Expiry: 28APR2026
+2026-04-25 23:55:13,554 | paper          | INFO     | [PAPER] Starting paper trading loop
+2026-04-25 23:55:13,556 | auth           | INFO     | [Scheduler] Automated re-login in 32087s (08:50)
+2026-04-25 23:55:13,556 | auth           | INFO     | [Scheduler] Daily automated re-login scheduled at 08:50
+2026-04-25 23:55:16,185 | paper          | INFO     | [PAPER] Stop: Engine stopped by dashboard

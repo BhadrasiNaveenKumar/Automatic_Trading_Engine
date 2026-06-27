@@ -1,0 +1,146 @@
+2026-05-10 21:25:01,126 | main           | INFO     | ==============================================================
+2026-05-10 21:25:01,127 | main           | INFO     |          NIFTY EMA ALGO � Upstox  v3.0                        
+2026-05-10 21:25:01,128 | main           | INFO     | ==============================================================
+2026-05-10 21:25:01,128 | main           | INFO     | -----------------------------------------------------------------
+2026-05-10 21:25:01,128 | main           | INFO     |   MODE: DASHBOARD SERVER  (port 8080)
+2026-05-10 21:25:01,129 | main           | INFO     | -----------------------------------------------------------------
+2026-05-10 21:25:01,365 | orderbook      | INFO     | Order book DB initialised at D:\software\ALGO_SETUP\data\trades.db
+2026-05-10 21:25:01,697 | auth           | WARNING  | [TokenManager] Token invalid — waiting for re-login (timeout=120s)
+2026-05-10 21:27:01,695 | main           | ERROR    | Fatal error in mode=dashboard: [TokenManager] Login timed out — no valid token available
+Traceback (most recent call last):
+  File "D:\software\ALGO_SETUP\main.py", line 346, in main
+    dispatch[args.mode](args, log)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^
+  File "D:\software\ALGO_SETUP\main.py", line 220, in run_dashboard
+    get_valid_token()
+    ~~~~~~~~~~~~~~~^^
+  File "D:\software\ALGO_SETUP\auth.py", line 1050, in get_valid_token
+    return TOKEN_MANAGER.get_token_blocking(timeout=120)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "D:\software\ALGO_SETUP\auth.py", line 150, in get_token_blocking
+    raise RuntimeError("[TokenManager] Login timed out — no valid token available")
+RuntimeError: [TokenManager] Login timed out — no valid token available
+2026-05-10 21:34:34,614 | main           | INFO     | ==============================================================
+2026-05-10 21:34:34,615 | main           | INFO     |          NIFTY EMA ALGO � Upstox  v3.0                        
+2026-05-10 21:34:34,615 | main           | INFO     | ==============================================================
+2026-05-10 21:34:34,616 | main           | INFO     | -----------------------------------------------------------------
+2026-05-10 21:34:34,616 | main           | INFO     |   MODE: DASHBOARD SERVER  (port 8080)
+2026-05-10 21:34:34,617 | main           | INFO     | -----------------------------------------------------------------
+2026-05-10 21:34:34,667 | orderbook      | INFO     | Order book DB initialised at D:\software\ALGO_SETUP\data\trades.db
+2026-05-10 21:34:34,852 | main           | INFO     | [Dashboard] No valid token on disk — starting automated login thread …
+2026-05-10 21:34:34,854 | auth           | WARNING  | [TokenManager] Token invalid — waiting for re-login (timeout=120s)
+2026-05-10 21:34:35,656 | auth           | INFO     | [Auth] Secondary callback server listening on port 5001
+2026-05-10 21:34:35,656 | auth           | INFO     | [AutoLogin] Starting headless Selenium login
+2026-05-10 21:34:35,656 | auth           | INFO     | [AutoLogin] Auth URL: https://api.upstox.com/v2/login/authorization/dialog?response_type=code&client_id=df32cd53-b7bb-4537-96e5-bda6ac322aba&redirect_uri=http://localhost:8080/callback
+2026-05-10 21:34:35,657 | auth           | INFO     | [AutoLogin] Expecting redirect to: http://localhost:8080/callback
+2026-05-10 21:34:36,002 | WDM            | INFO     | ====== WebDriver manager ======
+2026-05-10 21:34:38,328 | WDM            | INFO     | Get LATEST chromedriver version for google-chrome
+2026-05-10 21:34:39,151 | WDM            | INFO     | Get LATEST chromedriver version for google-chrome
+2026-05-10 21:34:40,043 | WDM            | INFO     | Get LATEST chromedriver version for google-chrome
+2026-05-10 21:34:43,318 | WDM            | INFO     | WebDriver version 148.0.7778.97 selected
+2026-05-10 21:34:43,334 | WDM            | INFO     | Modern chrome version https://storage.googleapis.com/chrome-for-testing-public/148.0.7778.97/win32/chromedriver-win32.zip
+2026-05-10 21:34:43,335 | WDM            | INFO     | About to download new driver from https://storage.googleapis.com/chrome-for-testing-public/148.0.7778.97/win32/chromedriver-win32.zip
+2026-05-10 21:34:44,060 | WDM            | INFO     | Driver downloading response is 200
+2026-05-10 21:41:25,506 | main           | INFO     | ==============================================================
+2026-05-10 21:41:25,507 | main           | INFO     |          NIFTY EMA ALGO � Upstox  v3.0                        
+2026-05-10 21:41:25,508 | main           | INFO     | ==============================================================
+2026-05-10 21:41:25,508 | main           | INFO     | -----------------------------------------------------------------
+2026-05-10 21:41:25,508 | main           | INFO     |   MODE: DASHBOARD SERVER  (port 8080)
+2026-05-10 21:41:25,509 | main           | INFO     | -----------------------------------------------------------------
+2026-05-10 21:41:25,555 | orderbook      | INFO     | Order book DB initialised at D:\software\ALGO_SETUP\data\trades.db
+2026-05-10 21:41:25,728 | main           | INFO     | [Dashboard] No valid token on disk — starting automated login thread …
+2026-05-10 21:41:25,731 | auth           | WARNING  | [TokenManager] Token invalid — waiting for re-login (timeout=120s)
+2026-05-10 21:41:26,532 | auth           | INFO     | [Auth] Secondary callback server listening on port 5001
+2026-05-10 21:41:26,532 | auth           | INFO     | [AutoLogin] Starting headless Selenium login
+2026-05-10 21:41:26,533 | auth           | INFO     | [AutoLogin] Auth URL: https://api.upstox.com/v2/login/authorization/dialog?response_type=code&client_id=df32cd53-b7bb-4537-96e5-bda6ac322aba&redirect_uri=http://localhost:8080/callback
+2026-05-10 21:41:26,533 | auth           | INFO     | [AutoLogin] Expecting redirect to: http://localhost:8080/callback
+2026-05-10 21:41:26,711 | WDM            | INFO     | ====== WebDriver manager ======
+2026-05-10 21:41:28,795 | WDM            | INFO     | Get LATEST chromedriver version for google-chrome
+2026-05-10 21:41:29,583 | WDM            | INFO     | Get LATEST chromedriver version for google-chrome
+2026-05-10 21:41:31,568 | WDM            | INFO     | Get LATEST chromedriver version for google-chrome
+2026-05-10 21:41:33,336 | WDM            | INFO     | WebDriver version 148.0.7778.97 selected
+2026-05-10 21:41:33,351 | WDM            | INFO     | Modern chrome version https://storage.googleapis.com/chrome-for-testing-public/148.0.7778.97/win32/chromedriver-win32.zip
+2026-05-10 21:41:33,352 | WDM            | INFO     | About to download new driver from https://storage.googleapis.com/chrome-for-testing-public/148.0.7778.97/win32/chromedriver-win32.zip
+2026-05-10 21:41:34,144 | WDM            | INFO     | Driver downloading response is 200
+2026-05-10 21:43:12,893 | WDM            | INFO     | Get LATEST chromedriver version for google-chrome
+2026-05-10 21:43:13,783 | WDM            | INFO     | Driver has been saved in cache [C:\Users\bhadr\.wdm\drivers\chromedriver\win64\148.0.7778.97]
+2026-05-10 21:43:16,471 | auth           | INFO     | [AutoLogin] Browser opened — navigating to Upstox login…
+2026-05-10 21:43:25,730 | main           | ERROR    | Fatal error in mode=dashboard: [TokenManager] Login timed out — no valid token available
+Traceback (most recent call last):
+  File "D:\software\ALGO_SETUP\main.py", line 372, in main
+    dispatch[args.mode](args, log)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^
+  File "D:\software\ALGO_SETUP\main.py", line 246, in run_dashboard
+    get_valid_token()
+    ~~~~~~~~~~~~~~~^^
+  File "D:\software\ALGO_SETUP\auth.py", line 1050, in get_valid_token
+    return TOKEN_MANAGER.get_token_blocking(timeout=120)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "D:\software\ALGO_SETUP\auth.py", line 150, in get_token_blocking
+    raise RuntimeError("[TokenManager] Login timed out — no valid token available")
+RuntimeError: [TokenManager] Login timed out — no valid token available
+2026-05-10 21:48:22,063 | main           | INFO     | ==============================================================
+2026-05-10 21:48:22,063 | main           | INFO     |          NIFTY EMA ALGO � Upstox  v3.0                        
+2026-05-10 21:48:22,064 | main           | INFO     | ==============================================================
+2026-05-10 21:48:22,064 | main           | INFO     | -----------------------------------------------------------------
+2026-05-10 21:48:22,065 | main           | INFO     |   MODE: DASHBOARD SERVER  (port 8080)
+2026-05-10 21:48:22,065 | main           | INFO     | -----------------------------------------------------------------
+2026-05-10 21:48:22,122 | orderbook      | INFO     | Order book DB initialised at D:\software\ALGO_SETUP\data\trades.db
+2026-05-10 21:48:22,341 | main           | INFO     | [Dashboard] No valid token — running automated login ...
+2026-05-10 21:48:22,349 | main           | INFO     | [Dashboard] Flask starting on port 8080 ...
+2026-05-10 21:48:23,143 | auth           | INFO     | [Auth] Secondary callback server listening on port 5001
+2026-05-10 21:48:23,144 | auth           | INFO     | [AutoLogin] Starting headless Selenium login
+2026-05-10 21:48:23,144 | auth           | INFO     | [AutoLogin] Auth URL: https://api.upstox.com/v2/login/authorization/dialog?response_type=code&client_id=df32cd53-b7bb-4537-96e5-bda6ac322aba&redirect_uri=http://localhost:8080/callback
+2026-05-10 21:48:23,145 | auth           | INFO     | [AutoLogin] Expecting redirect to: http://localhost:8080/callback
+2026-05-10 21:48:23,387 | WDM            | INFO     | ====== WebDriver manager ======
+2026-05-10 21:48:25,618 | auth           | CRITICAL | [TokenManager] [ALERT] AUTH FAILURE: [TokenManager] No valid token — cannot build auth headers
+2026-05-10 21:48:25,619 | auth           | CRITICAL | [FailSafe] TRIGGERED: [TokenManager] No valid token — cannot build auth headers
+2026-05-10 21:48:26,132 | WDM            | INFO     | Get LATEST chromedriver version for google-chrome
+2026-05-10 21:48:27,582 | WDM            | INFO     | Get LATEST chromedriver version for google-chrome
+2026-05-10 21:48:28,113 | risk           | WARNING  | [Funds] Fetch error from /v3/user/get-funds-and-margin: [TokenManager] No valid token — cannot build auth headers
+2026-05-10 21:48:28,113 | auth           | CRITICAL | [TokenManager] [ALERT] AUTH FAILURE: [TokenManager] No valid token — cannot build auth headers
+2026-05-10 21:48:28,114 | risk           | WARNING  | [Funds] Fetch error from /user/get-funds-and-margin: [TokenManager] No valid token — cannot build auth headers
+2026-05-10 21:48:29,899 | WDM            | INFO     | Driver [C:\Users\bhadr\.wdm\drivers\chromedriver\win64\148.0.7778.97\chromedriver-win32/chromedriver.exe] found in cache
+2026-05-10 21:48:31,598 | auth           | INFO     | [AutoLogin] Browser opened — navigating to Upstox login…
+2026-05-10 21:48:35,299 | auth           | INFO     | [AutoLogin] Step 1 — entering mobile number
+2026-05-10 21:48:35,820 | auth           | INFO     | [AutoLogin] Mobile entered
+2026-05-10 21:48:36,195 | auth           | INFO     | [AutoLogin] Clicked Get OTP button
+2026-05-10 21:48:37,696 | auth           | INFO     | [AutoLogin] Step 2 — waiting for TOTP field
+2026-05-10 21:48:37,718 | auth           | INFO     | [AutoLogin] TOTP generated (23s remaining in window)
+2026-05-10 21:48:38,174 | auth           | INFO     | [AutoLogin] TOTP entered: 585875
+2026-05-10 21:48:38,839 | auth           | INFO     | [AutoLogin] TOTP submitted
+2026-05-10 21:48:40,340 | auth           | INFO     | [AutoLogin] Step 3 — entering PIN
+2026-05-10 21:48:40,801 | auth           | INFO     | [AutoLogin] PIN entered
+2026-05-10 21:49:17,741 | auth           | INFO     | [TokenManager] OK Token stored. Expires 23:45:00
+2026-05-10 21:49:17,742 | auth           | INFO     | [FailSafe] Reset OK
+2026-05-10 21:49:17,742 | auth           | INFO     | [Auth] RISK.halted cleared after successful re-login
+2026-05-10 21:49:17,743 | auth           | INFO     | Upstox OAuth2 login OK. Token expires ~23:45
+2026-05-10 21:49:40,178 | numexpr.utils  | INFO     | NumExpr defaulting to 12 threads.
+2026-05-10 21:49:46,714 | auth           | INFO     | [AutoLogin] PIN submitted — waiting for OAuth2 redirect…
+2026-05-10 21:49:48,831 | dashboard      | INFO     | NIFTY expiries — this-month weeklies: ['2026-05-12', '2026-05-19'] | nearest monthly: 2026-05-26
+2026-05-10 21:49:48,832 | dashboard      | INFO     | NIFTY expiries fetched from API: ['2026-05-12', '2026-05-19', '2026-05-26']
+2026-05-10 21:49:50,256 | dashboard      | INFO     | [WS-OC] WebSocket option chain thread started (SDK mode)
+2026-05-10 21:49:50,256 | dashboard      | INFO     | [WS-OC] Thread started for expiry=2026-05-12
+2026-05-10 21:49:52,557 | auth           | INFO     | [TokenManager] OK Token stored. Expires 23:45:00
+2026-05-10 21:49:52,558 | auth           | INFO     | Upstox OAuth2 login OK. Token expires ~23:45
+2026-05-10 21:49:54,598 | dashboard      | ERROR    | fetch_option_chain_for_expiry(2026-05-19): Upstox API returned HTTP 401 — {"status":"error","errors":[{"errorCode":"UDAPI100050","message":"Invalid token used to access API","propertyPath":null,"invalidValue":null,"error_code":"UDAPI100050","property_path":null,"invalid_val
+2026-05-10 21:50:29,684 | paper          | INFO     | [PAPER] DB ready: D:\software\ALGO_SETUP\data\paper_trades.db
+2026-05-10 21:50:29,691 | paper          | INFO     | [PAPER] Starting paper trading engine v4.0
+2026-05-10 21:50:29,691 | paper          | INFO     | [PAPER] Auth/margin services already running — skipping re-init
+2026-05-10 21:50:42,060 | paper          | INFO     | [PAPER] Auto-detected expiry: 2026-05-26
+2026-05-10 21:50:42,065 | paper          | INFO     | [PAPER] Expiry=2026-05-26 | Capital=Rs5000000
+2026-05-10 21:50:44,668 | candle_engine  | INFO     | [CandleEngine] [Warmup] Historical seed: 375 prior-day 5-min bars
+2026-05-10 21:50:46,288 | candle_engine  | INFO     | [CandleEngine] [Warmup] Fetched 375 intraday 1-min bars (up to 15:29)
+2026-05-10 21:50:46,378 | candle_engine  | INFO     | [CandleEngine] [Warmup] Today completed 5-min bars: 75 | current window starts: N/A
+2026-05-10 21:50:46,378 | candle_engine  | INFO     | [CandleEngine] [Warmup] EMA buffer loaded: 200 5-min closes total
+2026-05-10 21:50:46,379 | candle_engine  | INFO     | [CandleEngine] [Warmup] Complete: 200 5-min closes | market=False | partial_bars=0
+2026-05-10 21:50:46,381 | candle_engine  | INFO     | [CandleEngine] Boundary thread started
+2026-05-10 21:50:46,381 | candle_engine  | INFO     | [CandleEngine] Started (boundary thread running)
+2026-05-10 21:50:46,383 | paper          | INFO     | [PAPER] Running (event-driven). Waiting for 5-min candle closes…
+2026-05-10 21:50:46,385 | candle_engine  | INFO     | [CandleEngine] Stopped
+2026-05-10 21:50:46,387 | paper          | INFO     | [PAPER] Engine stopped
+2026-05-10 21:50:46,432 | candle_engine  | INFO     | [CandleEngine] Boundary thread stopped
+2026-05-10 21:54:47,047 | auth           | ERROR    | [AutoLogin] No redirect captured. Current URL: http://localhost:8080/
+2026-05-10 21:54:47,048 | auth           | ERROR    | [AutoLogin] Selenium error: [AutoLogin] OAuth2 redirect not captured after 300s. Check credentials: MOBILE=7980024542 PIN=*** TOTP_SECRET=***. Also verify REDIRECT_URI=http://localhost:8080/callback is registered in Upstox Developer Console.
+2026-05-10 21:54:50,291 | main           | ERROR    | [Dashboard] Automated login FAILED: Automated login failed (Selenium): [AutoLogin] OAuth2 redirect not captured after 300s. Check credentials: MOBILE=7980024542 PIN=*** TOTP_SECRET=***. Also verify REDIRECT_URI=http://localhost:8080/callback is registered in Upstox Developer Console.
+2026-05-10 21:54:50,292 | main           | ERROR    | [Dashboard] Check that UPSTOX_MOBILE / UPSTOX_PIN / UPSTOX_TOTP_SECRET are set, and that http://localhost:8080/callback is registered as the redirect URI in your Upstox Developer Console.

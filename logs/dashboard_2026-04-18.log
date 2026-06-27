@@ -1,0 +1,744 @@
+2026-04-18 11:03:16,752 | main           | INFO     | ==============================================================
+2026-04-18 11:03:16,753 | main           | INFO     |          NIFTY EMA ALGO — Upstox  v2.0                        
+2026-04-18 11:03:16,753 | main           | INFO     | ==============================================================
+2026-04-18 11:03:16,765 | main           | INFO     | -----------------------------------------------------------------
+2026-04-18 11:03:16,765 | main           | INFO     |   MODE: DASHBOARD SERVER  (port 8080)
+2026-04-18 11:03:16,766 | main           | INFO     | -----------------------------------------------------------------
+2026-04-18 11:03:16,830 | orderbook      | INFO     | Order book DB initialised at D:\software\ALGO_SETUP\data\trades.db
+2026-04-18 11:03:19,536 | auth           | WARNING  | [TokenManager] Token invalid — waiting for re-login (timeout=120s)
+2026-04-18 11:03:24,265 | numexpr.utils  | INFO     | NumExpr defaulting to 12 threads.
+2026-04-18 11:04:17,739 | auth           | INFO     | Upstox OAuth2 login OK. Token expires ~23:45
+2026-04-18 11:04:32,194 | dashboard      | INFO     | Sample timestamps: first=2026-04-17T15:29:00+05:30  last=2026-04-13T09:15:00+05:30
+2026-04-18 11:04:32,196 | dashboard      | INFO     | Using chart_date=2026-04-17  candles=375
+2026-04-18 11:04:42,220 | dashboard      | INFO     | Sample timestamps: first=2026-04-17T15:29:00+05:30  last=2026-04-13T09:15:00+05:30
+2026-04-18 11:04:42,221 | dashboard      | INFO     | Using chart_date=2026-04-17  candles=375
+2026-04-18 11:04:43,175 | dashboard      | INFO     | NIFTY expiries — this-month weeklies: ['2026-04-21'] | nearest monthly: 2026-04-28
+2026-04-18 11:04:43,176 | dashboard      | INFO     | NIFTY expiries fetched from API: ['2026-04-21', '2026-04-28']
+2026-04-18 11:04:43,623 | dashboard      | INFO     | [WS-OC] WebSocket option chain thread started
+2026-04-18 11:04:43,623 | dashboard      | INFO     | [WS-OC] Thread started for expiry=2026-04-21
+2026-04-18 11:04:43,991 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Sat, 18 Apr 2026 05:34:43 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: b225886c-17a7-4083-89e3-b17173d49ae2
+Vary: Origin
+V — reconnecting in 2s
+2026-04-18 11:04:47,002 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Sat, 18 Apr 2026 05:34:46 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: 033336da-8b1d-4a54-a7b5-09457627de7f
+Vary: Origin
+V — reconnecting in 4s
+2026-04-18 11:04:52,814 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Sat, 18 Apr 2026 05:34:52 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: aadf8db2-53c5-49ad-afa7-80e60638d181
+Vary: Origin
+V — reconnecting in 8s
+2026-04-18 11:05:01,238 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Sat, 18 Apr 2026 05:35:01 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: 40514bd2-4329-44b8-9e31-07bbc5ac5797
+Vary: Origin
+V — reconnecting in 16s
+2026-04-18 11:05:17,499 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Sat, 18 Apr 2026 05:35:17 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: b891b274-c62b-453a-af98-897733b8d655
+Vary: Origin
+V — reconnecting in 32s
+2026-04-18 11:05:38,279 | paper          | INFO     | Auto-detected monthly expiry from Upstox API: 28APR2026
+2026-04-18 11:05:38,296 | paper          | INFO     | [PAPER] DB initialised at D:\software\ALGO_SETUP\data\paper_trades.db
+2026-04-18 11:05:38,299 | paper          | INFO     | [PAPER] Expiry: 28APR2026
+2026-04-18 11:05:38,299 | paper          | INFO     | [PAPER] Starting paper trading loop
+2026-04-18 11:05:38,300 | auth           | INFO     | [Scheduler] Automated re-login in 78262s (08:50)
+2026-04-18 11:05:38,300 | auth           | INFO     | [Scheduler] Daily automated re-login scheduled at 08:50
+2026-04-18 11:05:38,811 | paper          | WARNING  | [PAPER] Candle fetch error: 400 Client Error: Bad Request for url: https://api.upstox.com/v2/historical-candle/intraday/NSE_INDEX%7CNifty%2050/5minute
+2026-04-18 11:05:38,814 | paper          | INFO     | [PAPER] Warmup: 0 / 29 bars
+2026-04-18 11:05:50,645 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Sat, 18 Apr 2026 05:35:50 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: d128ad02-7f5b-4cd7-b8ab-cc6af1b30079
+Vary: Origin
+V — reconnecting in 60s
+2026-04-18 11:06:05,741 | dashboard      | INFO     | Backtest: strategy=ema_straddle  2026-01-01 -> 2026-04-18
+2026-04-18 11:06:05,741 | backtester     | INFO     | BS Backtest | strategy=ema_straddle | 2026-01-01 to 2026-04-18
+2026-04-18 11:06:06,291 | backtester     | INFO     | BS Backtest complete: 167 trades | strategy=ema_straddle
+2026-04-18 11:06:06,308 | backtester     | INFO     | Backtest results -> D:\software\ALGO_SETUP\outputs\backtest_ema_straddle_2026-01-01_2026-04-18.csv  (167 rows)
+2026-04-18 11:06:51,339 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Sat, 18 Apr 2026 05:36:51 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: af249ac8-323e-40c8-8f8c-baee2f0cf4d5
+Vary: Origin
+V — reconnecting in 60s
+2026-04-18 11:07:51,692 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Sat, 18 Apr 2026 05:37:51 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: 830ac011-6bab-4125-b1ca-dbb393dd94ee
+Vary: Origin
+V — reconnecting in 60s
+2026-04-18 11:08:30,585 | main           | INFO     | ==============================================================
+2026-04-18 11:08:30,585 | main           | INFO     |          NIFTY EMA ALGO — Upstox  v2.0                        
+2026-04-18 11:08:30,585 | main           | INFO     | ==============================================================
+2026-04-18 11:08:30,592 | main           | INFO     | -----------------------------------------------------------------
+2026-04-18 11:08:30,592 | main           | INFO     |   MODE: DASHBOARD SERVER  (port 8080)
+2026-04-18 11:08:30,593 | main           | INFO     | -----------------------------------------------------------------
+2026-04-18 11:08:30,609 | orderbook      | INFO     | Order book DB initialised at D:\software\ALGO_SETUP\data\trades.db
+2026-04-18 11:08:39,830 | numexpr.utils  | INFO     | NumExpr defaulting to 12 threads.
+2026-04-18 11:08:58,161 | dashboard      | INFO     | Backtest: strategy=ema_straddle  2026-01-01 -> 2026-04-18
+2026-04-18 11:08:58,161 | backtester     | INFO     | BS Backtest | strategy=ema_straddle | 2026-01-01 to 2026-04-18
+2026-04-18 11:08:58,664 | backtester     | INFO     | BS Backtest complete: 48 trades | strategy=ema_straddle
+2026-04-18 11:08:58,666 | backtester     | INFO     | Backtest results -> D:\software\ALGO_SETUP\outputs\backtest_ema_straddle_2026-01-01_2026-04-18.csv  (48 rows)
+2026-04-18 11:11:58,269 | dashboard      | INFO     | Backtest: strategy=ema_straddle  2025-01-01 -> 2026-04-18
+2026-04-18 11:11:58,269 | backtester     | INFO     | BS Backtest | strategy=ema_straddle | 2025-01-01 to 2026-04-18
+2026-04-18 11:12:00,353 | backtester     | INFO     | BS Backtest complete: 199 trades | strategy=ema_straddle
+2026-04-18 11:12:00,372 | backtester     | INFO     | Backtest results -> D:\software\ALGO_SETUP\outputs\backtest_ema_straddle_2025-01-01_2026-04-18.csv  (199 rows)
+2026-04-18 11:12:23,869 | dashboard      | INFO     | Backtest: strategy=ema_straddle  2025-01-01 -> 2025-12-31
+2026-04-18 11:12:23,869 | backtester     | INFO     | BS Backtest | strategy=ema_straddle | 2025-01-01 to 2025-12-31
+2026-04-18 11:12:25,495 | backtester     | INFO     | BS Backtest complete: 158 trades | strategy=ema_straddle
+2026-04-18 11:12:25,501 | backtester     | INFO     | Backtest results -> D:\software\ALGO_SETUP\outputs\backtest_ema_straddle_2025-01-01_2025-12-31.csv  (158 rows)
+2026-04-18 11:14:42,074 | dashboard      | INFO     | Sample timestamps: first=2026-04-17T15:29:00+05:30  last=2026-04-13T09:15:00+05:30
+2026-04-18 11:14:42,075 | dashboard      | INFO     | Using chart_date=2026-04-17  candles=375
+2026-04-18 11:14:50,608 | dashboard      | INFO     | NIFTY expiries — this-month weeklies: ['2026-04-21'] | nearest monthly: 2026-04-28
+2026-04-18 11:14:50,608 | dashboard      | INFO     | NIFTY expiries fetched from API: ['2026-04-21', '2026-04-28']
+2026-04-18 11:14:51,159 | dashboard      | INFO     | [WS-OC] WebSocket option chain thread started
+2026-04-18 11:14:51,159 | dashboard      | INFO     | [WS-OC] Thread started for expiry=2026-04-21
+2026-04-18 11:14:51,539 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Sat, 18 Apr 2026 05:44:51 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: 2f53d05a-167e-446c-bfdb-92e0be401d81
+Vary: Origin
+V — reconnecting in 2s
+2026-04-18 11:14:53,984 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Sat, 18 Apr 2026 05:44:53 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: 96991527-e92c-434b-a6cf-7638d76b5ddf
+Vary: Origin
+V — reconnecting in 4s
+2026-04-18 11:14:58,811 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Sat, 18 Apr 2026 05:44:58 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: 6ce982e1-25db-40a0-ad3f-d715b0a08d9c
+Vary: Origin
+V — reconnecting in 8s
+2026-04-18 11:15:00,457 | dashboard      | INFO     | Backtest: strategy=rsi_mean_reversion  2026-01-18 -> 2026-04-18
+2026-04-18 11:15:00,457 | backtester     | INFO     | BS Backtest | strategy=rsi_mean_reversion | 2026-01-18 to 2026-04-18
+2026-04-18 11:15:01,081 | backtester     | INFO     | BS Backtest complete: 155 trades | strategy=rsi_mean_reversion
+2026-04-18 11:15:01,087 | backtester     | INFO     | Backtest results -> D:\software\ALGO_SETUP\outputs\backtest_rsi_mean_reversion_2026-01-18_2026-04-18.csv  (155 rows)
+2026-04-18 11:15:09,443 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Sat, 18 Apr 2026 05:45:08 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: 53d4288b-b70d-40dc-9e0d-a0cadded46c6
+Vary: Origin
+V — reconnecting in 16s
+2026-04-18 11:15:11,362 | dashboard      | INFO     | Backtest: strategy=dual_ema_trend  2026-01-18 -> 2026-04-18
+2026-04-18 11:15:11,363 | backtester     | INFO     | BS Backtest | strategy=dual_ema_trend | 2026-01-18 to 2026-04-18
+2026-04-18 11:15:11,819 | backtester     | INFO     | BS Backtest complete: 44 trades | strategy=dual_ema_trend
+2026-04-18 11:15:11,833 | backtester     | INFO     | Backtest results -> D:\software\ALGO_SETUP\outputs\backtest_dual_ema_trend_2026-01-18_2026-04-18.csv  (44 rows)
+2026-04-18 11:15:25,793 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Sat, 18 Apr 2026 05:45:25 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: 44a7dc6f-1296-48d5-a002-9cb87cd5c1d0
+Vary: Origin
+V — reconnecting in 32s
+2026-04-18 11:15:29,348 | dashboard      | INFO     | Sample timestamps: first=2026-04-17T15:29:00+05:30  last=2026-04-13T09:15:00+05:30
+2026-04-18 11:15:29,350 | dashboard      | INFO     | Using chart_date=2026-04-17  candles=375
+2026-04-18 11:15:40,725 | dashboard      | INFO     | Backtest: strategy=ema_straddle  2026-01-18 -> 2026-04-18
+2026-04-18 11:15:40,726 | backtester     | INFO     | BS Backtest | strategy=ema_straddle | 2026-01-18 to 2026-04-18
+2026-04-18 11:15:41,119 | backtester     | INFO     | BS Backtest complete: 44 trades | strategy=ema_straddle
+2026-04-18 11:15:41,121 | backtester     | INFO     | Backtest results -> D:\software\ALGO_SETUP\outputs\backtest_ema_straddle_2026-01-18_2026-04-18.csv  (44 rows)
+2026-04-18 11:15:59,430 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Sat, 18 Apr 2026 05:45:59 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: 3d8c2fde-f5e4-4a22-91b5-28a1c8b2ac8a
+Vary: Origin
+V — reconnecting in 60s
+2026-04-18 11:16:00,592 | dashboard      | INFO     | Backtest: strategy=ema_straddle  2026-01-01 -> 2026-04-18
+2026-04-18 11:16:00,593 | backtester     | INFO     | BS Backtest | strategy=ema_straddle | 2026-01-01 to 2026-04-18
+2026-04-18 11:16:01,139 | backtester     | INFO     | BS Backtest complete: 48 trades | strategy=ema_straddle
+2026-04-18 11:16:01,142 | backtester     | INFO     | Backtest results -> D:\software\ALGO_SETUP\outputs\backtest_ema_straddle_2026-01-01_2026-04-18.csv  (48 rows)
+2026-04-18 11:16:59,938 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Sat, 18 Apr 2026 05:46:59 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: fc0814e3-139b-4e71-92bc-d47181700242
+Vary: Origin
+V — reconnecting in 60s
+2026-04-18 11:18:00,457 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Sat, 18 Apr 2026 05:48:00 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: 6f48cb1f-fd71-4657-99a0-40ef9fac59f2
+Vary: Origin
+V — reconnecting in 60s
+2026-04-18 11:19:00,842 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Sat, 18 Apr 2026 05:49:00 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: 0e0fc83e-6658-40f2-b923-2200bd24d86b
+Vary: Origin
+V — reconnecting in 60s
+2026-04-18 11:20:01,298 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Sat, 18 Apr 2026 05:50:01 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: a029e15b-5786-4f97-90c2-d0f3b56d9419
+Vary: Origin
+V — reconnecting in 60s
+2026-04-18 11:21:01,718 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Sat, 18 Apr 2026 05:51:01 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: 5a0dae0f-e49e-4604-9060-2c4eb4c14d68
+Vary: Origin
+V — reconnecting in 60s
+2026-04-18 11:22:02,099 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Sat, 18 Apr 2026 05:52:01 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: 83ec8d30-7d70-4230-9aef-671dbcb93cca
+Vary: Origin
+V — reconnecting in 60s
+2026-04-18 11:23:02,429 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Sat, 18 Apr 2026 05:53:02 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: fc838b53-d64a-4115-a000-c1de13eb4188
+Vary: Origin
+V — reconnecting in 60s
+2026-04-18 11:24:03,079 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Sat, 18 Apr 2026 05:54:02 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: 954a8894-516c-4088-9282-8739bf81d83f
+Vary: Origin
+V — reconnecting in 60s
+2026-04-18 11:25:03,673 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Sat, 18 Apr 2026 05:55:03 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: fe9f485c-7548-488a-850e-f6980c821441
+Vary: Origin
+V — reconnecting in 60s
+2026-04-18 11:26:04,389 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Sat, 18 Apr 2026 05:56:04 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: a639b78f-8c43-45d3-9a0a-270e54d7f466
+Vary: Origin
+V — reconnecting in 60s
+2026-04-18 11:27:04,823 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Sat, 18 Apr 2026 05:57:04 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: e248fcfa-d040-49a6-88ea-ea31495bebeb
+Vary: Origin
+V — reconnecting in 60s
+2026-04-18 11:28:05,189 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Sat, 18 Apr 2026 05:58:04 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: e5cd2fbf-4064-4d47-a306-3d7b9f660333
+Vary: Origin
+V — reconnecting in 60s
+2026-04-18 11:29:05,730 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Sat, 18 Apr 2026 05:59:05 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: 44223809-1334-4f76-880d-5d2257b5aae9
+Vary: Origin
+V — reconnecting in 60s
+2026-04-18 11:30:06,094 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Sat, 18 Apr 2026 06:00:05 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: 5c6eb3d6-7694-4d93-a0cb-32d94e5c4968
+Vary: Origin
+V — reconnecting in 60s
+2026-04-18 11:31:06,638 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Sat, 18 Apr 2026 06:01:06 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: 2d105521-ba9e-4265-98df-330b674a7208
+Vary: Origin
+V — reconnecting in 60s
+2026-04-18 11:32:07,043 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Sat, 18 Apr 2026 06:02:06 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: bf424db0-2876-410e-94f6-de19fd5c0e80
+Vary: Origin
+V — reconnecting in 60s
+2026-04-18 11:33:08,689 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Sat, 18 Apr 2026 06:03:07 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: 478fc833-23a4-4b9a-a0b1-b61cc8f10a09
+Vary: Origin
+V — reconnecting in 60s
+2026-04-18 11:34:09,060 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Sat, 18 Apr 2026 06:04:08 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: efa7caab-4b6e-4210-a947-4e16c5e21866
+Vary: Origin
+V — reconnecting in 60s
+2026-04-18 11:35:09,985 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Sat, 18 Apr 2026 06:05:09 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: ca53a004-23b6-4fe3-b436-e22971b59d9a
+Vary: Origin
+V — reconnecting in 60s
+2026-04-18 11:36:10,575 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Sat, 18 Apr 2026 06:06:10 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: 5a16e5be-ecae-45ce-8d76-c81907117389
+Vary: Origin
+V — reconnecting in 60s
+2026-04-18 11:37:11,325 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Sat, 18 Apr 2026 06:07:11 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: a99613fb-3ccf-430e-9e8c-aa2520d31344
+Vary: Origin
+V — reconnecting in 60s
+2026-04-18 11:38:28,513 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Sat, 18 Apr 2026 06:08:26 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: 9b197fff-c96c-45d7-a2bb-4bf0e2a4d8f6
+Vary: Origin
+V — reconnecting in 60s
+2026-04-18 11:39:29,152 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Sat, 18 Apr 2026 06:09:28 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: 8358c393-d59e-4bf3-bd29-d83a6407adba
+Vary: Origin
+V — reconnecting in 60s
+2026-04-18 11:40:29,631 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Sat, 18 Apr 2026 06:10:29 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: 800891d3-dc5e-4045-80b3-efc1c1403c9e
+Vary: Origin
+V — reconnecting in 60s
+2026-04-18 11:41:30,024 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Sat, 18 Apr 2026 06:11:29 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: 14c3eb4d-1414-4184-9aa3-3eda31eb0f3b
+Vary: Origin
+V — reconnecting in 60s
+2026-04-18 11:42:30,448 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Sat, 18 Apr 2026 06:12:30 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: 4ed5a259-43f7-481d-b972-0a0f71176b93
+Vary: Origin
+V — reconnecting in 60s
+2026-04-18 11:43:31,012 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Sat, 18 Apr 2026 06:13:30 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: 7a306fea-7efa-4ade-ad66-6e54150515a0
+Vary: Origin
+V — reconnecting in 60s
+2026-04-18 11:44:34,740 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Sat, 18 Apr 2026 06:14:34 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: b1d3242c-b68b-4f45-a503-d79274af1ed1
+Vary: Origin
+V — reconnecting in 60s
+2026-04-18 11:45:40,206 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Sat, 18 Apr 2026 06:15:39 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: 32d1e57f-fb5a-4fe0-91da-aff5f9da14f4
+Vary: Origin
+V — reconnecting in 60s
+2026-04-18 11:46:50,462 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Sat, 18 Apr 2026 06:16:50 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: 71cb8940-bc08-4fab-adde-22971289a3bb
+Vary: Origin
+V — reconnecting in 60s
+2026-04-18 11:47:51,972 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Sat, 18 Apr 2026 06:17:51 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: b264f9aa-fc22-48af-8199-e29a5221de54
+Vary: Origin
+V — reconnecting in 60s
+2026-04-18 11:48:56,233 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Sat, 18 Apr 2026 06:18:55 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: 28923ffe-b14b-40fc-b426-2ec7c96e9961
+Vary: Origin
+V — reconnecting in 60s
+2026-04-18 11:49:56,565 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Sat, 18 Apr 2026 06:19:56 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: c0c909c4-263f-489f-87a6-fa96f5f07905
+Vary: Origin
+V — reconnecting in 60s
+2026-04-18 11:50:57,113 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Sat, 18 Apr 2026 06:20:56 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: 568bb2af-43cb-418b-ad35-3fadf5b3ea97
+Vary: Origin
+V — reconnecting in 60s
+2026-04-18 11:51:57,469 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Sat, 18 Apr 2026 06:21:57 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: 5d58909d-1f7b-4acd-a775-61089b6b277a
+Vary: Origin
+V — reconnecting in 60s
+2026-04-18 11:52:58,198 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Sat, 18 Apr 2026 06:22:57 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: 60141f9d-00bd-4509-984e-2537ca09b856
+Vary: Origin
+V — reconnecting in 60s
+2026-04-18 11:53:58,706 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Sat, 18 Apr 2026 06:23:58 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: 38f2f5da-0c45-45f5-8998-80f6b504c879
+Vary: Origin
+V — reconnecting in 60s
+2026-04-18 11:55:00,297 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Sat, 18 Apr 2026 06:24:59 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: 8232cb5b-e278-496c-8f99-9f7b4a315179
+Vary: Origin
+V — reconnecting in 60s
+2026-04-18 11:56:00,704 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Sat, 18 Apr 2026 06:26:00 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: 4697c5a4-87d9-4be9-8240-044a1b4a7c31
+Vary: Origin
+V — reconnecting in 60s
+2026-04-18 11:57:01,269 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Sat, 18 Apr 2026 06:27:00 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: 27232605-88d2-47c3-80d6-e760c320c7ce
+Vary: Origin
+V — reconnecting in 60s
+2026-04-18 11:58:01,661 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Sat, 18 Apr 2026 06:28:01 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: adf0dd25-c1ec-4ef3-8336-f45cc9076e47
+Vary: Origin
+V — reconnecting in 60s
+2026-04-18 11:59:03,116 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Sat, 18 Apr 2026 06:29:02 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: e8a0fad1-bb27-4971-8c18-217c781564bf
+Vary: Origin
+V — reconnecting in 60s
+2026-04-18 12:00:03,630 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Sat, 18 Apr 2026 06:30:03 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: 5f3683cf-67d5-4e32-9b8c-8de1afc07511
+Vary: Origin
+V — reconnecting in 60s
+2026-04-18 12:01:04,040 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Sat, 18 Apr 2026 06:31:03 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: c6643319-9369-4192-91c3-a699a982ca43
+Vary: Origin
+V — reconnecting in 60s
+2026-04-18 12:02:16,120 | main           | INFO     | ==============================================================
+2026-04-18 12:02:16,120 | main           | INFO     |          NIFTY EMA ALGO — Upstox  v2.0                        
+2026-04-18 12:02:16,121 | main           | INFO     | ==============================================================
+2026-04-18 12:02:16,134 | main           | INFO     | -----------------------------------------------------------------
+2026-04-18 12:02:16,134 | main           | INFO     |   MODE: DASHBOARD SERVER  (port 8080)
+2026-04-18 12:02:16,135 | main           | INFO     | -----------------------------------------------------------------
+2026-04-18 12:02:16,243 | orderbook      | INFO     | Order book DB initialised at D:\software\ALGO_SETUP\data\trades.db
+2026-04-18 12:02:28,071 | dashboard      | INFO     | NIFTY expiries — this-month weeklies: ['2026-04-21'] | nearest monthly: 2026-04-28
+2026-04-18 12:02:28,072 | dashboard      | INFO     | NIFTY expiries fetched from API: ['2026-04-21', '2026-04-28']
+2026-04-18 12:02:28,799 | dashboard      | INFO     | [WS-OC] WebSocket option chain thread started
+2026-04-18 12:02:28,799 | dashboard      | INFO     | [WS-OC] Thread started for expiry=2026-04-21
+2026-04-18 12:02:29,301 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Sat, 18 Apr 2026 06:32:28 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: 2a040c69-1434-437f-8c8d-57ce7c59ae16
+Vary: Origin
+V — reconnecting in 2s
+2026-04-18 12:02:31,722 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Sat, 18 Apr 2026 06:32:31 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: 6385d967-9515-487d-934e-56388494c055
+Vary: Origin
+V — reconnecting in 4s
+2026-04-18 12:02:32,992 | dashboard      | INFO     | Sample timestamps: first=2026-04-17T15:29:00+05:30  last=2026-04-13T09:15:00+05:30
+2026-04-18 12:02:32,996 | dashboard      | INFO     | Using chart_date=2026-04-17  candles=375
+2026-04-18 12:02:34,440 | dashboard      | INFO     | Sample timestamps: first=2026-04-17T15:29:00+05:30  last=2026-04-13T09:15:00+05:30
+2026-04-18 12:02:34,442 | dashboard      | INFO     | Using chart_date=2026-04-17  candles=375
+2026-04-18 12:02:36,048 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Sat, 18 Apr 2026 06:32:35 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: c27f1ee9-2570-463a-9b75-09cf4aed7e6c
+Vary: Origin
+V — reconnecting in 8s
+2026-04-18 12:02:44,492 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Sat, 18 Apr 2026 06:32:44 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: 4c3835f3-48ec-4005-9249-e37e2ed82576
+Vary: Origin
+V — reconnecting in 16s
+2026-04-18 12:02:47,149 | numexpr.utils  | INFO     | NumExpr defaulting to 12 threads.
+2026-04-18 12:02:49,210 | paper          | INFO     | Auto-detected monthly expiry from Upstox API: 28APR2026
+2026-04-18 12:02:49,219 | paper          | INFO     | [PAPER] DB initialised at D:\software\ALGO_SETUP\data\paper_trades.db
+2026-04-18 12:02:49,241 | paper          | INFO     | [PAPER] Expiry: 28APR2026
+2026-04-18 12:02:49,242 | paper          | INFO     | [PAPER] Starting paper trading loop
+2026-04-18 12:02:49,242 | auth           | INFO     | [Scheduler] Automated re-login in 74831s (08:50)
+2026-04-18 12:02:49,242 | auth           | INFO     | [Scheduler] Daily automated re-login scheduled at 08:50
+2026-04-18 12:02:49,609 | live           | INFO     | Auto-detected monthly expiry from Upstox API: 28APR2026
+2026-04-18 12:02:49,615 | live           | INFO     | =================================================================
+2026-04-18 12:02:49,615 | live           | INFO     |   UPSTOX EMA ALGO — LIVE TRADING  v3.0  (WebSocket Edition)
+2026-04-18 12:02:49,636 | live           | INFO     | =================================================================
+2026-04-18 12:02:49,637 | orderbook      | INFO     | Order book DB initialised at D:\software\ALGO_SETUP\data\trades.db
+2026-04-18 12:02:49,638 | auth           | INFO     | [PreMarket] Pre-market refresh thread started
+2026-04-18 12:02:49,638 | auth           | INFO     | [PreMarket] Pre-market automated refresh thread started
+2026-04-18 12:02:49,639 | auth           | INFO     | [PreMarket] Next automated login at 2026-04-20 08:30 (in 160030s)
+2026-04-18 12:02:49,639 | auth           | INFO     | [Scheduler] Automated re-login in 74831s (08:50)
+2026-04-18 12:02:49,640 | auth           | INFO     | [Scheduler] Daily automated re-login scheduled at 08:50
+2026-04-18 12:02:49,640 | reminders      | INFO     | [REMINDER] Scheduled 'relogin' daily at 08:50
+2026-04-18 12:02:49,641 | reminders      | INFO     | [REMINDER] Scheduled 'market_open' daily at 09:10
+2026-04-18 12:02:49,642 | reminders      | INFO     | [REMINDER] Scheduled 'eod_summary' daily at 15:20
+2026-04-18 12:02:49,642 | reminders      | INFO     | [REMINDER] Scheduled 'expiry_check' daily at 09:10
+2026-04-18 12:02:49,643 | reminders      | INFO     | [REMINDER] Scheduled weekly 'weekly_summary' on weekday=6 at 20:00
+2026-04-18 12:02:49,667 | live           | INFO     | [WS-Tick] Tick feed thread started
+2026-04-18 12:02:49,668 | live           | INFO     | [BarBuilder] Starting — warming up from historical candles
+2026-04-18 12:02:49,669 | live           | INFO     | [Signal] Signal detection thread started
+2026-04-18 12:02:49,694 | live           | INFO     | All threads started. Engine running.
+2026-04-18 12:02:49,715 | live           | INFO     |   WS tick:   ws-tick
+2026-04-18 12:02:49,716 | live           | INFO     |   Bar build: bar-builder
+2026-04-18 12:02:49,717 | live           | INFO     |   Signal:    signal
+2026-04-18 12:02:49,974 | paper          | WARNING  | [PAPER] Candle fetch error: 400 Client Error: Bad Request for url: https://api.upstox.com/v2/historical-candle/intraday/NSE_INDEX%7CNifty%2050/5minute
+2026-04-18 12:02:49,977 | paper          | INFO     | [PAPER] Warmup: 0 / 83 bars
+2026-04-18 12:02:50,048 | live           | WARNING  | [WS-Tick] Error: WS handshake failed: b'HTTP/1.1 410 Gone\r\nDate: Sat, 18 Apr 2026 06:32:49 GMT\r\nContent-Type: application/json\r\nTransfer-Encoding: chunked\r\nConnection: keep-alive\r\nreqId: 02a973ae-3c5e-47b4-868d-13fdd2b06d48\r\nVary: Origin\r\nV' — reconnect in 2s
+2026-04-18 12:02:50,563 | live           | WARNING  | [BarBuilder] HTTP warmup failed: 400 Client Error: Bad Request for url: https://api.upstox.com/v2/historical-candle/intraday/NSE_INDEX%7CNifty%2050/5minute — will build from ticks
+2026-04-18 12:02:50,565 | live           | INFO     | [BarBuilder] Warm-up done: 0 closes in buffer
+2026-04-18 12:02:52,541 | live           | WARNING  | [WS-Tick] Error: WS handshake failed: b'HTTP/1.1 410 Gone\r\nDate: Sat, 18 Apr 2026 06:32:52 GMT\r\nContent-Type: application/json\r\nTransfer-Encoding: chunked\r\nConnection: keep-alive\r\nreqId: d4342338-fe69-4a08-86af-8f7fbaf01d36\r\nVary: Origin\r\nV' — reconnect in 4s
+2026-04-18 12:02:54,153 | paper          | INFO     | Auto-detected monthly expiry from Upstox API: 28APR2026
+2026-04-18 12:02:54,158 | paper          | INFO     | [PAPER] DB initialised at D:\software\ALGO_SETUP\data\paper_trades.db
+2026-04-18 12:02:54,162 | paper          | INFO     | [PAPER] Expiry: 28APR2026
+2026-04-18 12:02:54,163 | paper          | INFO     | [PAPER] Starting paper trading loop
+2026-04-18 12:02:54,164 | auth           | INFO     | [Scheduler] Automated re-login in 74826s (08:50)
+2026-04-18 12:02:54,164 | auth           | INFO     | [Scheduler] Daily automated re-login scheduled at 08:50
+2026-04-18 12:02:54,880 | paper          | WARNING  | [PAPER] Candle fetch error: 400 Client Error: Bad Request for url: https://api.upstox.com/v2/historical-candle/intraday/NSE_INDEX%7CNifty%2050/5minute
+2026-04-18 12:02:54,883 | paper          | INFO     | [PAPER] Warmup: 0 / 83 bars
+2026-04-18 12:02:57,582 | live           | WARNING  | [WS-Tick] Error: WS handshake failed: b'HTTP/1.1 410 Gone\r\nDate: Sat, 18 Apr 2026 06:32:57 GMT\r\nContent-Type: application/json\r\nTransfer-Encoding: chunked\r\nConnection: keep-alive\r\nreqId: aaf06384-2099-447b-8850-490e5a63783d\r\nVary: Origin\r\nV' — reconnect in 8s
+2026-04-18 12:03:01,189 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Sat, 18 Apr 2026 06:33:00 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: 4e701a3a-4edf-4892-9351-b26aa9893503
+Vary: Origin
+V — reconnecting in 32s
+2026-04-18 12:03:06,072 | live           | WARNING  | [WS-Tick] Error: WS handshake failed: b'HTTP/1.1 410 Gone\r\nDate: Sat, 18 Apr 2026 06:33:05 GMT\r\nContent-Type: application/json\r\nTransfer-Encoding: chunked\r\nConnection: keep-alive\r\nreqId: fcf109f7-ca9b-44f3-8fd5-fb52cac3042f\r\nVary: Origin\r\nV' — reconnect in 16s
+2026-04-18 12:03:22,467 | live           | WARNING  | [WS-Tick] Error: WS handshake failed: b'HTTP/1.1 410 Gone\r\nDate: Sat, 18 Apr 2026 06:33:22 GMT\r\nContent-Type: application/json\r\nTransfer-Encoding: chunked\r\nConnection: keep-alive\r\nreqId: 828a64a0-c0c9-4b81-bae2-04b6bfdd8961\r\nVary: Origin\r\nV' — reconnect in 32s
+2026-04-18 12:03:33,664 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Sat, 18 Apr 2026 06:33:33 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: b33f9951-309d-45da-9668-b6bb263ba983
+Vary: Origin
+V — reconnecting in 60s
+2026-04-18 12:03:55,174 | live           | WARNING  | [WS-Tick] Error: WS handshake failed: b'HTTP/1.1 410 Gone\r\nDate: Sat, 18 Apr 2026 06:33:54 GMT\r\nContent-Type: application/json\r\nTransfer-Encoding: chunked\r\nConnection: keep-alive\r\nreqId: 91fe790b-9238-4aa4-96c9-11c2acb8dfb7\r\nVary: Origin\r\nV' — reconnect in 60s
+2026-04-18 12:04:11,914 | dashboard      | INFO     | Backtest: strategy=ema_straddle  2024-01-01 -> 2024-12-31
+2026-04-18 12:04:11,915 | backtester     | INFO     | GARCH+VIX Backtest v4.0 | strategy=ema_straddle | 2024-01-01 to 2024-12-31
+2026-04-18 12:04:15,530 | backtester     | INFO     | GARCH Backtest done: 101 trades | strategy=ema_straddle
+2026-04-18 12:04:34,039 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Sat, 18 Apr 2026 06:34:33 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: ca092d43-ca19-43c2-8ab1-c0b3d7cccbb8
+Vary: Origin
+V — reconnecting in 60s
+2026-04-18 12:04:55,516 | live           | WARNING  | [WS-Tick] Error: WS handshake failed: b'HTTP/1.1 410 Gone\r\nDate: Sat, 18 Apr 2026 06:34:55 GMT\r\nContent-Type: application/json\r\nTransfer-Encoding: chunked\r\nConnection: keep-alive\r\nreqId: 30728b99-2e00-41bd-84e3-e0f94b65b26b\r\nVary: Origin\r\nV' — reconnect in 60s
+2026-04-18 12:05:27,103 | dashboard      | INFO     | Backtest: strategy=ema_straddle  2025-01-01 -> 2025-12-31
+2026-04-18 12:05:27,104 | backtester     | INFO     | GARCH+VIX Backtest v4.0 | strategy=ema_straddle | 2025-01-01 to 2025-12-31
+2026-04-18 12:05:30,727 | backtester     | INFO     | GARCH Backtest done: 101 trades | strategy=ema_straddle
+2026-04-18 12:05:34,481 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Sat, 18 Apr 2026 06:35:34 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: 30d75af7-fcb2-4014-ab17-2a57e98db9b2
+Vary: Origin
+V — reconnecting in 60s
+2026-04-18 12:05:55,837 | live           | WARNING  | [WS-Tick] Error: WS handshake failed: b'HTTP/1.1 410 Gone\r\nDate: Sat, 18 Apr 2026 06:35:55 GMT\r\nContent-Type: application/json\r\nTransfer-Encoding: chunked\r\nConnection: keep-alive\r\nreqId: 8ad1493f-e33e-4f75-9594-9cc6e0e45f92\r\nVary: Origin\r\nV' — reconnect in 60s
+2026-04-18 12:06:34,914 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Sat, 18 Apr 2026 06:36:34 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: f34081c9-0cb7-46cc-aa42-f8f7045366a5
+Vary: Origin
+V — reconnecting in 60s
+2026-04-18 12:06:56,255 | live           | WARNING  | [WS-Tick] Error: WS handshake failed: b'HTTP/1.1 410 Gone\r\nDate: Sat, 18 Apr 2026 06:36:55 GMT\r\nContent-Type: application/json\r\nTransfer-Encoding: chunked\r\nConnection: keep-alive\r\nreqId: 0516cc04-dae3-4b0d-a6da-04fa9f4d56bf\r\nVary: Origin\r\nV' — reconnect in 60s
+2026-04-18 12:07:35,378 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Sat, 18 Apr 2026 06:37:34 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: 84d043bb-7bb5-4cf1-87bc-14c72e5e92f3
+Vary: Origin
+V — reconnecting in 60s
+2026-04-18 12:07:57,010 | live           | WARNING  | [WS-Tick] Error: WS handshake failed: b'HTTP/1.1 410 Gone\r\nDate: Sat, 18 Apr 2026 06:37:56 GMT\r\nContent-Type: application/json\r\nTransfer-Encoding: chunked\r\nConnection: keep-alive\r\nreqId: 6b155753-dc09-4a44-b149-fa118f1f9e03\r\nVary: Origin\r\nV' — reconnect in 60s
+2026-04-18 12:08:35,937 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Sat, 18 Apr 2026 06:38:35 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: e92da41a-b726-4887-8d58-6e9c1cfe0443
+Vary: Origin
+V — reconnecting in 60s
+2026-04-18 12:08:58,054 | live           | WARNING  | [WS-Tick] Error: WS handshake failed: b'HTTP/1.1 410 Gone\r\nDate: Sat, 18 Apr 2026 06:38:57 GMT\r\nContent-Type: application/json\r\nTransfer-Encoding: chunked\r\nConnection: keep-alive\r\nreqId: ebbaf596-ce20-43f2-9c69-16f62784ba5e\r\nVary: Origin\r\nV' — reconnect in 60s
+2026-04-18 12:09:36,357 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Sat, 18 Apr 2026 06:39:36 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: df5ef94f-857f-440e-8607-07dd9c74dd47
+Vary: Origin
+V — reconnecting in 60s
+2026-04-18 12:09:58,610 | live           | WARNING  | [WS-Tick] Error: WS handshake failed: b'HTTP/1.1 410 Gone\r\nDate: Sat, 18 Apr 2026 06:39:58 GMT\r\nContent-Type: application/json\r\nTransfer-Encoding: chunked\r\nConnection: keep-alive\r\nreqId: e20acdcb-749d-481c-9f09-1afb02908f61\r\nVary: Origin\r\nV' — reconnect in 60s
+2026-04-18 12:10:36,716 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Sat, 18 Apr 2026 06:40:36 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: 4547e085-2a0b-4a30-b10f-08f28586213c
+Vary: Origin
+V — reconnecting in 60s
+2026-04-18 12:10:59,087 | live           | WARNING  | [WS-Tick] Error: WS handshake failed: b'HTTP/1.1 410 Gone\r\nDate: Sat, 18 Apr 2026 06:40:58 GMT\r\nContent-Type: application/json\r\nTransfer-Encoding: chunked\r\nConnection: keep-alive\r\nreqId: dc658080-3bde-4853-85d8-6e1417affe90\r\nVary: Origin\r\nV' — reconnect in 60s
+2026-04-18 12:11:37,183 | dashboard      | WARNING  | [WS-OC] Error: WS handshake failed: HTTP/1.1 410 Gone
+Date: Sat, 18 Apr 2026 06:41:36 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+reqId: 423b1f06-50b4-43fc-a23b-3aa3c0e5846c
+Vary: Origin
+V — reconnecting in 60s
+2026-04-18 12:11:59,401 | live           | WARNING  | [WS-Tick] Error: WS handshake failed: b'HTTP/1.1 410 Gone\r\nDate: Sat, 18 Apr 2026 06:41:59 GMT\r\nContent-Type: application/json\r\nTransfer-Encoding: chunked\r\nConnection: keep-alive\r\nreqId: 7ffe20df-971c-4f18-8764-cce43c7955b8\r\nVary: Origin\r\nV' — reconnect in 60s
+2026-04-18 12:12:50,156 | main           | INFO     | ==============================================================
+2026-04-18 12:12:50,157 | main           | INFO     |          NIFTY EMA ALGO — Upstox  v2.0                        
+2026-04-18 12:12:50,157 | main           | INFO     | ==============================================================
+2026-04-18 12:12:50,170 | main           | INFO     | -----------------------------------------------------------------
+2026-04-18 12:12:50,171 | main           | INFO     |   MODE: DASHBOARD SERVER  (port 8080)
+2026-04-18 12:12:50,171 | main           | INFO     | -----------------------------------------------------------------
+2026-04-18 12:12:50,200 | orderbook      | INFO     | Order book DB initialised at D:\software\ALGO_SETUP\data\trades.db
+2026-04-18 12:12:55,979 | numexpr.utils  | INFO     | NumExpr defaulting to 12 threads.
+2026-04-18 12:13:22,609 | dashboard      | INFO     | Backtest: strategy=ema_straddle  2025-01-01 -> 2025-12-31
+2026-04-18 12:13:22,611 | backtester     | INFO     | GARCH+VIX Backtest v4.0 | strategy=ema_straddle | 2025-01-01 to 2025-12-31
+2026-04-18 12:13:26,335 | backtester     | INFO     | GARCH Backtest done: 101 trades | strategy=ema_straddle
+2026-04-18 12:16:59,511 | risk           | ERROR    | Could not fetch used margin: HTTPSConnectionPool(host='api.upstox.com', port=443): Max retries exceeded with url: /v2/user/get-funds-and-margin?segment=SEC (Caused by NameResolutionError("HTTPSConnection(host='api.upstox.com', port=443): Failed to resolve 'api.upstox.com' ([Errno 11001] getaddrinfo failed)"))
+2026-04-18 12:17:08,623 | risk           | ERROR    | Could not fetch used margin: HTTPSConnectionPool(host='api.upstox.com', port=443): Max retries exceeded with url: /v2/user/get-funds-and-margin?segment=SEC (Caused by NameResolutionError("HTTPSConnection(host='api.upstox.com', port=443): Failed to resolve 'api.upstox.com' ([Errno 11001] getaddrinfo failed)"))
+2026-04-18 12:51:34,725 | risk           | ERROR    | Could not fetch used margin: HTTPSConnectionPool(host='api.upstox.com', port=443): Read timed out. (read timeout=8)
+2026-04-18 12:52:58,744 | risk           | ERROR    | Could not fetch used margin: ('Connection aborted.', ConnectionResetError(10054, 'An existing connection was forcibly closed by the remote host', None, 10054, None))
+2026-04-18 12:58:00,225 | risk           | ERROR    | Could not fetch used margin: ('Connection aborted.', ConnectionResetError(10054, 'An existing connection was forcibly closed by the remote host', None, 10054, None))
+2026-04-18 12:58:18,848 | risk           | ERROR    | Could not fetch used margin: HTTPSConnectionPool(host='api.upstox.com', port=443): Read timed out. (read timeout=8)
+2026-04-18 14:14:20,650 | risk           | ERROR    | Could not fetch used margin: HTTPSConnectionPool(host='api.upstox.com', port=443): Read timed out. (read timeout=8)

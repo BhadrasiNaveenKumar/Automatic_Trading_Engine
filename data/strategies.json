@@ -1,0 +1,16 @@
+[
+  {
+    "id": "ema_straddle",
+    "name": "EMA Straddle",
+    "description": "EMA crossover straddle on NIFTY options (5-min)",
+    "instrument": "NIFTY Options (CE+PE)",
+    "active": true
+  },
+  {
+    "id": "st_ema",
+    "name": "SuperTrend + EMA",
+    "description": "SuperTrend(10,3) on 5-min + 100 EMA on 15-min | NIFTY Futures",
+    "instrument": "NIFTY Futures (auto-rollover)",
+    "active": true
+  }
+]

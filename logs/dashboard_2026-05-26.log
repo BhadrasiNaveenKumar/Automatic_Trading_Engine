@@ -1,0 +1,139 @@
+2026-05-26 21:04:07,443 | main           | INFO     | ==============================================================
+2026-05-26 21:04:07,444 | main           | INFO     |          NIFTY EMA ALGO � Upstox  v3.0                        
+2026-05-26 21:04:07,444 | main           | INFO     | ==============================================================
+2026-05-26 21:04:07,444 | main           | INFO     | -----------------------------------------------------------------
+2026-05-26 21:04:07,445 | main           | INFO     |   MODE: DASHBOARD SERVER  (port 8080)
+2026-05-26 21:04:07,446 | main           | INFO     | -----------------------------------------------------------------
+2026-05-26 21:04:07,545 | orderbook      | INFO     | Order book DB initialised at D:\software\ALGO_SETUP\data\trades.db
+2026-05-26 21:04:07,780 | main           | INFO     | [Dashboard] No valid token — running automated login ...
+2026-05-26 21:04:07,793 | main           | INFO     | [Dashboard] Flask starting on port 8080 ...
+2026-05-26 21:04:08,583 | auth           | INFO     | [Auth] Secondary callback server listening on port 5001
+2026-05-26 21:04:08,583 | auth           | INFO     | [AutoLogin] Starting headless Selenium login
+2026-05-26 21:04:08,584 | auth           | INFO     | [AutoLogin] Auth URL: https://api.upstox.com/v2/login/authorization/dialog?response_type=code&client_id=df32cd53-b7bb-4537-96e5-bda6ac322aba&redirect_uri=http://localhost:8080/callback
+2026-05-26 21:04:08,584 | auth           | INFO     | [AutoLogin] Expecting redirect to: http://localhost:8080/callback
+2026-05-26 21:04:08,934 | WDM            | INFO     | ====== WebDriver manager ======
+2026-05-26 21:04:10,987 | auth           | CRITICAL | [TokenManager] [ALERT] AUTH FAILURE: [TokenManager] No valid token — cannot build auth headers
+2026-05-26 21:04:10,994 | auth           | CRITICAL | [FailSafe] TRIGGERED: [TokenManager] No valid token — cannot build auth headers
+2026-05-26 21:04:11,776 | WDM            | INFO     | Get LATEST chromedriver version for google-chrome
+2026-05-26 21:04:12,612 | WDM            | INFO     | Get LATEST chromedriver version for google-chrome
+2026-05-26 21:04:13,067 | risk           | WARNING  | [Funds] Fetch error from /v3/user/get-funds-and-margin: [TokenManager] No valid token — cannot build auth headers
+2026-05-26 21:04:13,068 | auth           | CRITICAL | [TokenManager] [ALERT] AUTH FAILURE: [TokenManager] No valid token — cannot build auth headers
+2026-05-26 21:04:13,068 | risk           | WARNING  | [Funds] Fetch error from /user/get-funds-and-margin: [TokenManager] No valid token — cannot build auth headers
+2026-05-26 21:04:13,342 | WDM            | INFO     | There is no [win64] chromedriver "148.0.7778.178" for browser google-chrome "148.0.7778" in cache
+2026-05-26 21:04:13,343 | WDM            | INFO     | Get LATEST chromedriver version for google-chrome
+2026-05-26 21:04:14,829 | WDM            | INFO     | WebDriver version 148.0.7778.178 selected
+2026-05-26 21:04:14,849 | WDM            | INFO     | Modern chrome version https://storage.googleapis.com/chrome-for-testing-public/148.0.7778.178/win32/chromedriver-win32.zip
+2026-05-26 21:04:14,850 | WDM            | INFO     | About to download new driver from https://storage.googleapis.com/chrome-for-testing-public/148.0.7778.178/win32/chromedriver-win32.zip
+2026-05-26 21:04:15,573 | WDM            | INFO     | Driver downloading response is 200
+2026-05-26 21:04:24,966 | WDM            | INFO     | Get LATEST chromedriver version for google-chrome
+2026-05-26 21:04:25,881 | WDM            | INFO     | Driver has been saved in cache [C:\Users\bhadr\.wdm\drivers\chromedriver\win64\148.0.7778.178]
+2026-05-26 21:04:28,725 | auth           | INFO     | [AutoLogin] Browser opened — navigating to Upstox login…
+2026-05-26 21:04:32,632 | auth           | INFO     | [AutoLogin] Step 1 — entering mobile number
+2026-05-26 21:04:33,205 | auth           | INFO     | [AutoLogin] Mobile entered
+2026-05-26 21:04:33,583 | auth           | INFO     | [AutoLogin] Clicked Get OTP button
+2026-05-26 21:04:34,449 | auth           | INFO     | [TokenManager] OK Token stored. Expires 23:45:00
+2026-05-26 21:04:34,450 | auth           | INFO     | [FailSafe] Reset OK
+2026-05-26 21:04:34,450 | auth           | INFO     | [Auth] RISK.halted cleared after successful re-login
+2026-05-26 21:04:34,450 | auth           | INFO     | Upstox OAuth2 login OK. Token expires ~23:45
+2026-05-26 21:04:35,085 | auth           | INFO     | [AutoLogin] Step 2 — waiting for TOTP field
+2026-05-26 21:04:35,152 | auth           | INFO     | [AutoLogin] TOTP generated (25s remaining in window)
+2026-05-26 21:04:35,613 | auth           | INFO     | [AutoLogin] TOTP entered: 651617
+2026-05-26 21:04:36,379 | auth           | INFO     | [AutoLogin] TOTP submitted
+2026-05-26 21:04:37,881 | auth           | INFO     | [AutoLogin] Step 3 — entering PIN
+2026-05-26 21:04:38,373 | auth           | INFO     | [AutoLogin] PIN entered
+2026-05-26 21:05:44,344 | auth           | INFO     | [AutoLogin] PIN submitted — waiting for OAuth2 redirect…
+2026-05-26 21:05:44,345 | auth           | INFO     | [AutoLogin] Token already stored by dashboard /callback — login complete
+2026-05-26 21:05:47,425 | auth           | INFO     | [AutoLogin] OK Token was stored by /callback route — skipping exchange_code()
+2026-05-26 21:05:47,425 | auth           | INFO     | [AutoLogin] OK Automated login complete. Token expires ~23:45
+2026-05-26 21:05:49,107 | main           | INFO     | [Dashboard] Automated login OK
+2026-05-26 21:05:49,109 | auth           | INFO     | [Scheduler] Automated re-login in 42251s (08:50)
+2026-05-26 21:05:49,109 | auth           | INFO     | [Scheduler] Daily automated re-login scheduled at 08:50
+2026-05-26 21:05:49,110 | auth           | INFO     | [ProactiveRefresh] Started — refreshes at -15min before expiry
+2026-05-26 21:05:49,111 | auth           | INFO     | [ProactiveRefresh] Thread started
+2026-05-26 21:05:49,256 | risk           | INFO     | [Funds] Initial fetch: available_margin=Rs-708
+2026-05-26 21:05:49,258 | risk           | INFO     | [Funds] Background refresh thread started (every 30s)
+2026-05-26 21:05:49,258 | risk           | INFO     | [Funds] Background margin refresh thread started
+2026-05-26 21:05:50,354 | numexpr.utils  | INFO     | NumExpr defaulting to 12 threads.
+2026-05-26 21:05:51,146 | candle_engine  | INFO     | [CandleEngine] [Warmup] Historical seed: 375 prior-day 5-min bars
+2026-05-26 21:05:51,306 | candle_engine  | INFO     | [CandleEngine] [Warmup] Fetched 375 intraday 1-min bars (up to 15:29)
+2026-05-26 21:05:51,365 | candle_engine  | INFO     | [CandleEngine] [Warmup] Today completed 5-min bars: 75 | current window starts: N/A
+2026-05-26 21:05:51,366 | candle_engine  | INFO     | [CandleEngine] [Warmup] EMA buffer loaded: 200 5-min closes total
+2026-05-26 21:05:51,367 | candle_engine  | INFO     | [CandleEngine] [Warmup] Complete: 200 5-min closes | market=False | partial_bars=0
+2026-05-26 21:05:51,368 | main           | INFO     | CandleEngine warmup complete: 200 5-min closes loaded
+2026-05-26 21:05:51,370 | candle_engine  | INFO     | [CandleEngine] Boundary thread started
+2026-05-26 21:05:51,370 | candle_engine  | INFO     | [CandleEngine] Started (boundary thread running)
+2026-05-26 21:05:51,463 | live           | INFO     | [WS-Tick] Thread started (SDK mode)
+2026-05-26 21:05:51,463 | main           | INFO     | [Dashboard] WS tick thread started (SDK - MarketDataStreamerV3)
+2026-05-26 21:05:51,465 | main           | INFO     | [Dashboard] Full initialisation complete — algo is live
+2026-05-26 21:05:52,697 | websocket      | INFO     | Websocket connected
+2026-05-26 21:05:52,698 | websocket      | ERROR    | error from callback <bound method MarketDataStreamerV3.handle_open of <upstox_client.feeder.market_data_streamer_v3.MarketDataStreamerV3 object at 0x000001DD46388440>>: WebSocket is not open.
+2026-05-26 21:05:52,699 | websocket      | ERROR    | 'NoneType' object has no attribute 'sock' - goodbye
+2026-05-26 21:05:52,699 | live           | WARNING  | [WS-Tick] SDK connection closed (code=None)
+2026-05-26 21:05:57,726 | websocket      | INFO     | Websocket connected
+2026-05-26 21:05:57,727 | websocket      | ERROR    | error from callback <bound method MarketDataStreamerV3.handle_open of <upstox_client.feeder.market_data_streamer_v3.MarketDataStreamerV3 object at 0x000001DD4634AE90>>: WebSocket is not open.
+2026-05-26 21:05:57,727 | websocket      | ERROR    | 'NoneType' object has no attribute 'sock' - goodbye
+2026-05-26 21:05:57,728 | live           | WARNING  | [WS-Tick] SDK connection closed (code=None)
+2026-05-26 21:06:02,583 | websocket      | INFO     | Websocket connected
+2026-05-26 21:06:02,583 | websocket      | ERROR    | error from callback <bound method MarketDataStreamerV3.handle_open of <upstox_client.feeder.market_data_streamer_v3.MarketDataStreamerV3 object at 0x000001DD463AC050>>: WebSocket is not open.
+2026-05-26 21:06:02,584 | websocket      | ERROR    | 'NoneType' object has no attribute 'sock' - goodbye
+2026-05-26 21:06:02,584 | live           | WARNING  | [WS-Tick] SDK connection closed (code=None)
+2026-05-26 21:06:07,574 | websocket      | INFO     | Websocket connected
+2026-05-26 21:06:07,575 | websocket      | ERROR    | error from callback <bound method MarketDataStreamerV3.handle_open of <upstox_client.feeder.market_data_streamer_v3.MarketDataStreamerV3 object at 0x000001DD46307BB0>>: WebSocket is not open.
+2026-05-26 21:06:07,580 | websocket      | ERROR    | 'NoneType' object has no attribute 'sock' - goodbye
+2026-05-26 21:06:07,581 | live           | WARNING  | [WS-Tick] SDK connection closed (code=None)
+2026-05-26 21:06:12,812 | websocket      | INFO     | Websocket connected
+2026-05-26 21:06:12,813 | websocket      | ERROR    | error from callback <bound method MarketDataStreamerV3.handle_open of <upstox_client.feeder.market_data_streamer_v3.MarketDataStreamerV3 object at 0x000001DD46388D60>>: WebSocket is not open.
+2026-05-26 21:06:12,813 | websocket      | ERROR    | 'NoneType' object has no attribute 'sock' - goodbye
+2026-05-26 21:06:12,813 | live           | WARNING  | [WS-Tick] SDK connection closed (code=None)
+2026-05-26 21:06:17,731 | websocket      | INFO     | Websocket connected
+2026-05-26 21:06:17,731 | websocket      | ERROR    | error from callback <bound method MarketDataStreamerV3.handle_open of <upstox_client.feeder.market_data_streamer_v3.MarketDataStreamerV3 object at 0x000001DD46398CB0>>: WebSocket is not open.
+2026-05-26 21:06:17,732 | websocket      | ERROR    | 'NoneType' object has no attribute 'sock' - goodbye
+2026-05-26 21:06:17,732 | live           | WARNING  | [WS-Tick] SDK connection closed (code=None)
+2026-05-26 21:06:23,097 | websocket      | INFO     | Websocket connected
+2026-05-26 21:06:23,098 | websocket      | ERROR    | error from callback <bound method MarketDataStreamerV3.handle_open of <upstox_client.feeder.market_data_streamer_v3.MarketDataStreamerV3 object at 0x000001DD46594160>>: WebSocket is not open.
+2026-05-26 21:06:23,098 | websocket      | ERROR    | 'NoneType' object has no attribute 'sock' - goodbye
+2026-05-26 21:06:23,099 | live           | WARNING  | [WS-Tick] SDK connection closed (code=None)
+2026-05-26 21:06:27,715 | websocket      | INFO     | Websocket connected
+2026-05-26 21:06:27,715 | websocket      | ERROR    | error from callback <bound method MarketDataStreamerV3.handle_open of <upstox_client.feeder.market_data_streamer_v3.MarketDataStreamerV3 object at 0x000001DD46595260>>: WebSocket is not open.
+2026-05-26 21:06:27,716 | websocket      | ERROR    | 'NoneType' object has no attribute 'sock' - goodbye
+2026-05-26 21:06:27,716 | live           | WARNING  | [WS-Tick] SDK connection closed (code=None)
+2026-05-26 21:06:33,105 | websocket      | INFO     | Websocket connected
+2026-05-26 21:06:33,106 | websocket      | ERROR    | error from callback <bound method MarketDataStreamerV3.handle_open of <upstox_client.feeder.market_data_streamer_v3.MarketDataStreamerV3 object at 0x000001DD4634DF50>>: WebSocket is not open.
+2026-05-26 21:06:33,106 | websocket      | ERROR    | 'NoneType' object has no attribute 'sock' - goodbye
+2026-05-26 21:06:33,107 | live           | WARNING  | [WS-Tick] SDK connection closed (code=None)
+2026-05-26 21:06:37,834 | websocket      | INFO     | Websocket connected
+2026-05-26 21:06:37,835 | websocket      | ERROR    | error from callback <bound method MarketDataStreamerV3.handle_open of <upstox_client.feeder.market_data_streamer_v3.MarketDataStreamerV3 object at 0x000001DD4634EC50>>: WebSocket is not open.
+2026-05-26 21:06:37,835 | websocket      | ERROR    | 'NoneType' object has no attribute 'sock' - goodbye
+2026-05-26 21:06:37,836 | live           | WARNING  | [WS-Tick] SDK connection closed (code=None)
+2026-05-26 21:06:42,982 | websocket      | INFO     | Websocket connected
+2026-05-26 21:06:42,983 | websocket      | ERROR    | error from callback <bound method MarketDataStreamerV3.handle_open of <upstox_client.feeder.market_data_streamer_v3.MarketDataStreamerV3 object at 0x000001DD46381040>>: WebSocket is not open.
+2026-05-26 21:06:42,983 | websocket      | ERROR    | 'NoneType' object has no attribute 'sock' - goodbye
+2026-05-26 21:06:42,983 | live           | WARNING  | [WS-Tick] SDK connection closed (code=None)
+2026-05-26 21:06:47,854 | live           | WARNING  | [WS-Tick] SDK error: Handshake status 403 Forbidden -+-+- {'date': 'Tue, 26 May 2026 15:36:47 GMT', 'transfer-encoding': 'chunked', 'connecti
+2026-05-26 21:06:47,854 | websocket      | ERROR    | Handshake status 403 Forbidden -+-+- {'date': 'Tue, 26 May 2026 15:36:47 GMT', 'transfer-encoding': 'chunked', 'connection': 'keep-alive'} -+-+- None - goodbye
+2026-05-26 21:06:47,855 | live           | WARNING  | [WS-Tick] SDK connection closed (code=None)
+2026-05-26 21:06:52,464 | live           | WARNING  | [WS-Tick] 403 received (1 time(s)) — switching to REST LTP poll. Register a static IP in Upstox My Apps to restore WebSocket.
+2026-05-26 21:06:52,465 | live           | INFO     | [WS-Tick] Switching to REST LTP poll (1s interval) — WS blocked by 403. Register static IP in Upstox My Apps to enable WebSocket for live trading.
+2026-05-26 21:06:53,129 | live           | WARNING  | [WS-Tick] SDK error: Handshake status 403 Forbidden -+-+- {'date': 'Tue, 26 May 2026 15:36:52 GMT', 'transfer-encoding': 'chunked', 'connecti
+2026-05-26 21:06:53,130 | websocket      | ERROR    | Handshake status 403 Forbidden -+-+- {'date': 'Tue, 26 May 2026 15:36:52 GMT', 'transfer-encoding': 'chunked', 'connection': 'keep-alive'} -+-+- None - goodbye
+2026-05-26 21:06:53,130 | live           | WARNING  | [WS-Tick] SDK connection closed (code=None)
+2026-05-26 21:09:59,979 | candle_engine  | INFO     | [5min] CLOSE 21:05 | O=23913.70 H=23913.70 L=23913.70 C=23913.70 | buf=200
+2026-05-26 21:14:59,957 | candle_engine  | INFO     | [5min] CLOSE 21:10 | O=23913.70 H=23913.70 L=23913.70 C=23913.70 | buf=200
+2026-05-26 21:15:08,754 | paper          | INFO     | [PAPER] DB ready: D:\software\ALGO_SETUP\data\paper_trades.db
+2026-05-26 21:15:08,761 | paper          | INFO     | [PAPER] Starting paper trading engine v4.0
+2026-05-26 21:15:08,762 | paper          | INFO     | [PAPER] Auth/margin services already running — skipping re-init
+2026-05-26 21:15:09,856 | paper          | INFO     | [PAPER] Auto-detected expiry: 2026-05-26
+2026-05-26 21:15:09,862 | paper          | INFO     | [PAPER] Expiry=2026-05-26 | Capital=Rs5000000
+2026-05-26 21:15:09,863 | paper          | INFO     | [PAPER] CandleEngine already running — skipping re-start
+2026-05-26 21:15:09,864 | paper          | INFO     | [PAPER] Running (event-driven). Waiting for 5-min candle closes…
+2026-05-26 21:15:20,736 | dashboard      | INFO     | NIFTY expiries — this-month weeklies: [] | nearest monthly: 2026-05-26
+2026-05-26 21:15:20,737 | dashboard      | INFO     | NIFTY expiries fetched from API: ['2026-05-26']
+2026-05-26 21:15:21,623 | dashboard      | INFO     | [WS-OC] WebSocket option chain thread started (SDK mode)
+2026-05-26 21:15:21,623 | dashboard      | INFO     | [WS-OC] Thread started for expiry=2026-05-26
+2026-05-26 21:15:54,185 | all_charts     | INFO     | [charts] historical: 1875 raw 1-min candles
+2026-05-26 21:15:54,199 | all_charts     | INFO     | [charts] using 2026-05-25 — 375 candles
+2026-05-26 21:15:59,871 | candle_engine  | INFO     | [CandleEngine] Stopped
+2026-05-26 21:15:59,871 | paper          | INFO     | [PAPER] Engine stopped
+2026-05-26 21:15:59,872 | candle_engine  | INFO     | [CandleEngine] Boundary thread stopped
+2026-05-26 21:16:04,111 | all_charts     | INFO     | [charts] historical: 1875 raw 1-min candles
+2026-05-26 21:16:04,134 | all_charts     | INFO     | [charts] using 2026-05-25 — 375 candles

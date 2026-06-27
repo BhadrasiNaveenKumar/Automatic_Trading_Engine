@@ -1,0 +1,513 @@
+2026-05-11 19:23:35,952 | main           | INFO     | ==============================================================
+2026-05-11 19:23:35,953 | main           | INFO     |          NIFTY EMA ALGO � Upstox  v3.0                        
+2026-05-11 19:23:35,955 | main           | INFO     | ==============================================================
+2026-05-11 19:23:35,955 | main           | INFO     | -----------------------------------------------------------------
+2026-05-11 19:23:35,955 | main           | INFO     |   MODE: DASHBOARD SERVER  (port 8080)
+2026-05-11 19:23:35,956 | main           | INFO     | -----------------------------------------------------------------
+2026-05-11 19:23:36,030 | orderbook      | INFO     | Order book DB initialised at D:\software\ALGO_SETUP\data\trades.db
+2026-05-11 19:23:36,170 | main           | INFO     | [Dashboard] No valid token — running automated login ...
+2026-05-11 19:23:36,175 | main           | INFO     | [Dashboard] Flask starting on port 8080 ...
+2026-05-11 19:23:36,972 | auth           | INFO     | [Auth] Secondary callback server listening on port 5001
+2026-05-11 19:23:36,973 | auth           | INFO     | [AutoLogin] Starting headless Selenium login
+2026-05-11 19:23:36,973 | auth           | INFO     | [AutoLogin] Auth URL: https://api.upstox.com/v2/login/authorization/dialog?response_type=code&client_id=df32cd53-b7bb-4537-96e5-bda6ac322aba&redirect_uri=http://localhost:8080/callback
+2026-05-11 19:23:36,974 | auth           | INFO     | [AutoLogin] Expecting redirect to: http://localhost:8080/callback
+2026-05-11 19:23:37,170 | WDM            | INFO     | ====== WebDriver manager ======
+2026-05-11 19:23:38,832 | WDM            | INFO     | Get LATEST chromedriver version for google-chrome
+2026-05-11 19:23:38,970 | auth           | CRITICAL | [TokenManager] [ALERT] AUTH FAILURE: [TokenManager] No valid token — cannot build auth headers
+2026-05-11 19:23:38,971 | auth           | CRITICAL | [FailSafe] TRIGGERED: [TokenManager] No valid token — cannot build auth headers
+2026-05-11 19:23:39,597 | WDM            | INFO     | Get LATEST chromedriver version for google-chrome
+2026-05-11 19:23:40,172 | WDM            | INFO     | Get LATEST chromedriver version for google-chrome
+2026-05-11 19:23:40,291 | risk           | WARNING  | [Funds] Fetch error from /v3/user/get-funds-and-margin: [TokenManager] No valid token — cannot build auth headers
+2026-05-11 19:23:40,291 | auth           | CRITICAL | [TokenManager] [ALERT] AUTH FAILURE: [TokenManager] No valid token — cannot build auth headers
+2026-05-11 19:23:40,292 | risk           | WARNING  | [Funds] Fetch error from /user/get-funds-and-margin: [TokenManager] No valid token — cannot build auth headers
+2026-05-11 19:23:41,473 | WDM            | INFO     | WebDriver version 148.0.7778.97 selected
+2026-05-11 19:23:41,487 | WDM            | INFO     | Modern chrome version https://storage.googleapis.com/chrome-for-testing-public/148.0.7778.97/win32/chromedriver-win32.zip
+2026-05-11 19:23:41,487 | WDM            | INFO     | About to download new driver from https://storage.googleapis.com/chrome-for-testing-public/148.0.7778.97/win32/chromedriver-win32.zip
+2026-05-11 19:23:42,232 | WDM            | INFO     | Driver downloading response is 200
+2026-05-11 19:23:48,161 | auth           | INFO     | [TokenManager] OK Token stored. Expires 23:45:00
+2026-05-11 19:23:48,162 | auth           | INFO     | [FailSafe] Reset OK
+2026-05-11 19:23:48,162 | auth           | INFO     | [Auth] RISK.halted cleared after successful re-login
+2026-05-11 19:23:48,162 | auth           | INFO     | Upstox OAuth2 login OK. Token expires ~23:45
+2026-05-11 19:23:54,770 | WDM            | INFO     | Get LATEST chromedriver version for google-chrome
+2026-05-11 19:23:55,336 | WDM            | INFO     | Driver has been saved in cache [C:\Users\bhadr\.wdm\drivers\chromedriver\win64\148.0.7778.97]
+2026-05-11 19:23:57,144 | auth           | INFO     | [AutoLogin] Browser opened — navigating to Upstox login…
+2026-05-11 19:24:00,523 | auth           | INFO     | [AutoLogin] Step 1 — entering mobile number
+2026-05-11 19:24:00,941 | auth           | INFO     | [AutoLogin] Mobile entered
+2026-05-11 19:24:01,044 | auth           | INFO     | [AutoLogin] Clicked Get OTP button
+2026-05-11 19:24:02,545 | auth           | INFO     | [AutoLogin] Step 2 — waiting for TOTP field
+2026-05-11 19:24:02,569 | auth           | INFO     | [AutoLogin] TOTP generated (28s remaining in window)
+2026-05-11 19:24:02,945 | auth           | INFO     | [AutoLogin] TOTP entered: 701002
+2026-05-11 19:24:03,542 | auth           | INFO     | [AutoLogin] TOTP submitted
+2026-05-11 19:24:05,043 | auth           | INFO     | [AutoLogin] Step 3 — entering PIN
+2026-05-11 19:24:05,432 | auth           | INFO     | [AutoLogin] PIN entered
+2026-05-11 19:25:08,434 | numexpr.utils  | INFO     | NumExpr defaulting to 12 threads.
+2026-05-11 19:25:09,960 | dashboard      | INFO     | NIFTY expiries — this-month weeklies: ['2026-05-12', '2026-05-19'] | nearest monthly: 2026-05-26
+2026-05-11 19:25:09,960 | dashboard      | INFO     | NIFTY expiries fetched from API: ['2026-05-12', '2026-05-19', '2026-05-26']
+2026-05-11 19:25:10,383 | dashboard      | INFO     | [WS-OC] WebSocket option chain thread started (SDK mode)
+2026-05-11 19:25:10,383 | dashboard      | INFO     | [WS-OC] Thread started for expiry=2026-05-12
+2026-05-11 19:25:11,331 | auth           | INFO     | [AutoLogin] PIN submitted — waiting for OAuth2 redirect…
+2026-05-11 19:25:11,331 | auth           | INFO     | [AutoLogin] Token already stored by dashboard /callback — login complete
+2026-05-11 19:25:13,997 | auth           | INFO     | [AutoLogin] OK Token was stored by /callback route — skipping exchange_code()
+2026-05-11 19:25:13,998 | auth           | INFO     | [AutoLogin] OK Automated login complete. Token expires ~23:45
+2026-05-11 19:25:14,956 | main           | INFO     | [Dashboard] Automated login OK
+2026-05-11 19:25:14,957 | auth           | INFO     | [Scheduler] Automated re-login in 48286s (08:50)
+2026-05-11 19:25:14,957 | auth           | INFO     | [Scheduler] Daily automated re-login scheduled at 08:50
+2026-05-11 19:25:14,958 | auth           | INFO     | [ProactiveRefresh] Started — refreshes at -15min before expiry
+2026-05-11 19:25:14,958 | auth           | INFO     | [ProactiveRefresh] Thread started
+2026-05-11 19:25:15,040 | risk           | INFO     | [Funds] Initial fetch: available_margin=Rs-708
+2026-05-11 19:25:15,041 | risk           | INFO     | [Funds] Background refresh thread started (every 30s)
+2026-05-11 19:25:15,042 | risk           | INFO     | [Funds] Background margin refresh thread started
+2026-05-11 19:25:15,164 | candle_engine  | INFO     | [CandleEngine] [Warmup] Historical seed: 375 prior-day 5-min bars
+2026-05-11 19:25:15,248 | candle_engine  | INFO     | [CandleEngine] [Warmup] Fetched 375 intraday 1-min bars (up to 15:29)
+2026-05-11 19:25:15,274 | candle_engine  | INFO     | [CandleEngine] [Warmup] Today completed 5-min bars: 75 | current window starts: N/A
+2026-05-11 19:25:15,275 | candle_engine  | INFO     | [CandleEngine] [Warmup] EMA buffer loaded: 200 5-min closes total
+2026-05-11 19:25:15,275 | candle_engine  | INFO     | [CandleEngine] [Warmup] Complete: 200 5-min closes | market=False | partial_bars=0
+2026-05-11 19:25:15,276 | main           | INFO     | CandleEngine warmup complete: 200 5-min closes loaded
+2026-05-11 19:25:15,277 | candle_engine  | INFO     | [CandleEngine] Boundary thread started
+2026-05-11 19:25:15,277 | candle_engine  | INFO     | [CandleEngine] Started (boundary thread running)
+2026-05-11 19:25:15,278 | live           | INFO     | [WS-Tick] Thread started (SDK mode)
+2026-05-11 19:25:15,278 | main           | INFO     | [Dashboard] WS tick thread started (SDK - MarketDataStreamerV3)
+2026-05-11 19:25:15,279 | main           | INFO     | [Dashboard] Full initialisation complete — algo is live
+2026-05-11 19:25:16,149 | websocket      | INFO     | Websocket connected
+2026-05-11 19:25:16,149 | websocket      | ERROR    | error from callback <bound method MarketDataStreamerV3.handle_open of <upstox_client.feeder.market_data_streamer_v3.MarketDataStreamerV3 object at 0x00000299F69B1400>>: WebSocket is not open.
+2026-05-11 19:25:16,150 | websocket      | ERROR    | 'NoneType' object has no attribute 'sock' - goodbye
+2026-05-11 19:25:16,150 | live           | WARNING  | [WS-Tick] SDK connection closed (code=None)
+2026-05-11 19:25:21,088 | websocket      | INFO     | Websocket connected
+2026-05-11 19:25:21,101 | live           | INFO     | [WS-Tick] SDK connected — subscribed NSE_INDEX|Nifty 50 ltpc
+2026-05-11 19:25:26,077 | websocket      | INFO     | Websocket connected
+2026-05-11 19:25:26,077 | websocket      | ERROR    | error from callback <bound method MarketDataStreamerV3.handle_open of <upstox_client.feeder.market_data_streamer_v3.MarketDataStreamerV3 object at 0x00000299F698B9D0>>: WebSocket is not open.
+2026-05-11 19:25:26,078 | websocket      | ERROR    | 'NoneType' object has no attribute 'sock' - goodbye
+2026-05-11 19:25:26,078 | live           | WARNING  | [WS-Tick] SDK connection closed (code=None)
+2026-05-11 19:25:31,062 | live           | WARNING  | [WS-Tick] SDK error: Handshake status 403 Forbidden -+-+- {'date': 'Mon, 11 May 2026 13:55:30 GMT', 'transfer-encoding': 'chunked', 'connecti
+2026-05-11 19:25:31,063 | websocket      | ERROR    | Handshake status 403 Forbidden -+-+- {'date': 'Mon, 11 May 2026 13:55:30 GMT', 'transfer-encoding': 'chunked', 'connection': 'keep-alive'} -+-+- None - goodbye
+2026-05-11 19:25:31,063 | live           | WARNING  | [WS-Tick] SDK connection closed (code=None)
+2026-05-11 19:25:35,812 | live           | WARNING  | [WS-Tick] 403 received (1 time(s)) — switching to REST LTP poll. Register a static IP in Upstox My Apps to restore WebSocket.
+2026-05-11 19:25:35,813 | live           | INFO     | [WS-Tick] Switching to REST LTP poll (1s interval) — WS blocked by 403. Register static IP in Upstox My Apps to enable WebSocket for live trading.
+2026-05-11 19:25:36,070 | live           | WARNING  | [WS-Tick] SDK error: Handshake status 403 Forbidden -+-+- {'date': 'Mon, 11 May 2026 13:55:35 GMT', 'transfer-encoding': 'chunked', 'connecti
+2026-05-11 19:25:36,071 | websocket      | ERROR    | Handshake status 403 Forbidden -+-+- {'date': 'Mon, 11 May 2026 13:55:35 GMT', 'transfer-encoding': 'chunked', 'connection': 'keep-alive'} -+-+- None - goodbye
+2026-05-11 19:25:36,071 | live           | WARNING  | [WS-Tick] SDK connection closed (code=None)
+2026-05-11 19:27:53,722 | paper          | INFO     | [PAPER] DB ready: D:\software\ALGO_SETUP\data\paper_trades.db
+2026-05-11 19:27:53,724 | paper          | INFO     | [PAPER] Starting paper trading engine v4.0
+2026-05-11 19:27:53,725 | paper          | INFO     | [PAPER] Auth/margin services already running — skipping re-init
+2026-05-11 19:27:54,242 | paper          | INFO     | [PAPER] Auto-detected expiry: 2026-05-26
+2026-05-11 19:27:54,246 | paper          | INFO     | [PAPER] Expiry=2026-05-26 | Capital=Rs5000000
+2026-05-11 19:27:54,247 | paper          | INFO     | [PAPER] CandleEngine already running — skipping re-start
+2026-05-11 19:27:54,248 | paper          | INFO     | [PAPER] Running (event-driven). Waiting for 5-min candle closes…
+2026-05-11 19:29:59,972 | candle_engine  | INFO     | [5min] CLOSE 19:25 | O=23815.85 H=23815.85 L=23815.85 C=23815.85 | buf=200
+2026-05-11 19:29:59,973 | paper          | INFO     | [PAPER] [19:25] Price=23815.85 | EMA25=24155.65 EMA33=24162.35 | EMA21=24150.73 EMA39=24165.93
+2026-05-11 19:29:59,973 | paper          | INFO     | [PAPER] [19:25] Outside trading hours (19:29:59.973130) — no entry
+2026-05-11 19:34:59,982 | candle_engine  | INFO     | [5min] CLOSE 19:30 | O=23815.85 H=23815.85 L=23815.85 C=23815.85 | buf=200
+2026-05-11 19:34:59,983 | paper          | INFO     | [PAPER] [19:30] Price=23815.85 | EMA25=24129.52 EMA33=24141.97 | EMA21=24120.28 EMA39=24148.43
+2026-05-11 19:34:59,983 | paper          | INFO     | [PAPER] [19:30] Outside trading hours (19:34:59.983329) — no entry
+2026-05-11 19:37:57,189 | risk           | WARNING  | [Funds] Fetch error from /v3/user/get-funds-and-margin: HTTPSConnectionPool(host='api.upstox.com', port=443): Read timed out. (read timeout=10)
+2026-05-11 19:39:59,970 | candle_engine  | INFO     | [5min] CLOSE 19:35 | O=23815.85 H=23815.85 L=23815.85 C=23815.85 | buf=200
+2026-05-11 19:39:59,970 | paper          | INFO     | [PAPER] [19:35] Price=23815.85 | EMA25=24105.39 EMA33=24122.79 | EMA21=24092.61 EMA39=24131.80
+2026-05-11 19:39:59,971 | paper          | INFO     | [PAPER] [19:35] Outside trading hours (19:39:59.970549) — no entry
+2026-05-11 19:41:56,612 | main           | INFO     | ==============================================================
+2026-05-11 19:41:56,612 | main           | INFO     |          NIFTY EMA ALGO � Upstox  v3.0                        
+2026-05-11 19:41:56,613 | main           | INFO     | ==============================================================
+2026-05-11 19:41:56,613 | main           | INFO     | -----------------------------------------------------------------
+2026-05-11 19:41:56,613 | main           | INFO     |   MODE: DASHBOARD SERVER  (port 8080)
+2026-05-11 19:41:56,613 | main           | INFO     | -----------------------------------------------------------------
+2026-05-11 19:41:56,639 | auth           | INFO     | [TokenManager] Loaded valid token from disk (expires 23:45:00)
+2026-05-11 19:41:56,717 | orderbook      | INFO     | Order book DB initialised at D:\software\ALGO_SETUP\data\trades.db
+2026-05-11 19:41:56,880 | auth           | INFO     | [Scheduler] Automated re-login in 47284s (08:50)
+2026-05-11 19:41:56,881 | auth           | INFO     | [Scheduler] Daily automated re-login scheduled at 08:50
+2026-05-11 19:41:56,881 | auth           | INFO     | [ProactiveRefresh] Started — refreshes at -15min before expiry
+2026-05-11 19:41:56,882 | auth           | INFO     | [ProactiveRefresh] Thread started
+2026-05-11 19:41:56,888 | main           | INFO     | [Dashboard] Flask starting on port 8080 ...
+2026-05-11 19:41:57,351 | risk           | INFO     | [Funds] Initial fetch: available_margin=Rs-708
+2026-05-11 19:41:57,352 | risk           | INFO     | [Funds] Background refresh thread started (every 30s)
+2026-05-11 19:41:57,353 | risk           | INFO     | [Funds] Background margin refresh thread started
+2026-05-11 19:42:00,128 | numexpr.utils  | INFO     | NumExpr defaulting to 12 threads.
+2026-05-11 19:42:01,020 | candle_engine  | INFO     | [CandleEngine] [Warmup] Historical seed: 375 prior-day 5-min bars
+2026-05-11 19:42:01,114 | candle_engine  | INFO     | [CandleEngine] [Warmup] Fetched 375 intraday 1-min bars (up to 15:29)
+2026-05-11 19:42:01,132 | candle_engine  | INFO     | [CandleEngine] [Warmup] Today completed 5-min bars: 75 | current window starts: N/A
+2026-05-11 19:42:01,132 | candle_engine  | INFO     | [CandleEngine] [Warmup] EMA buffer loaded: 200 5-min closes total
+2026-05-11 19:42:01,133 | candle_engine  | INFO     | [CandleEngine] [Warmup] Complete: 200 5-min closes | market=False | partial_bars=0
+2026-05-11 19:42:01,134 | main           | INFO     | CandleEngine warmup complete: 200 5-min closes loaded
+2026-05-11 19:42:01,135 | candle_engine  | INFO     | [CandleEngine] Boundary thread started
+2026-05-11 19:42:01,136 | candle_engine  | INFO     | [CandleEngine] Started (boundary thread running)
+2026-05-11 19:42:01,176 | live           | INFO     | [WS-Tick] Thread started (SDK mode)
+2026-05-11 19:42:01,177 | main           | INFO     | [Dashboard] WS tick thread started (SDK - MarketDataStreamerV3)
+2026-05-11 19:42:01,178 | main           | INFO     | [Dashboard] Full initialisation complete — algo is live
+2026-05-11 19:42:01,912 | websocket      | INFO     | Websocket connected
+2026-05-11 19:42:01,912 | websocket      | ERROR    | error from callback <bound method MarketDataStreamerV3.handle_open of <upstox_client.feeder.market_data_streamer_v3.MarketDataStreamerV3 object at 0x000002343D23DD30>>: WebSocket is not open.
+2026-05-11 19:42:01,913 | websocket      | ERROR    | 'NoneType' object has no attribute 'sock' - goodbye
+2026-05-11 19:42:01,913 | live           | WARNING  | [WS-Tick] SDK connection closed (code=None)
+2026-05-11 19:42:06,845 | websocket      | INFO     | Websocket connected
+2026-05-11 19:42:06,845 | websocket      | ERROR    | error from callback <bound method MarketDataStreamerV3.handle_open of <upstox_client.feeder.market_data_streamer_v3.MarketDataStreamerV3 object at 0x000002343D268550>>: WebSocket is not open.
+2026-05-11 19:42:06,845 | websocket      | ERROR    | 'NoneType' object has no attribute 'sock' - goodbye
+2026-05-11 19:42:06,846 | live           | WARNING  | [WS-Tick] SDK connection closed (code=None)
+2026-05-11 19:42:11,805 | websocket      | INFO     | Websocket connected
+2026-05-11 19:42:11,805 | websocket      | ERROR    | error from callback <bound method MarketDataStreamerV3.handle_open of <upstox_client.feeder.market_data_streamer_v3.MarketDataStreamerV3 object at 0x000002343D269BD0>>: WebSocket is not open.
+2026-05-11 19:42:11,806 | websocket      | ERROR    | 'NoneType' object has no attribute 'sock' - goodbye
+2026-05-11 19:42:11,806 | live           | WARNING  | [WS-Tick] SDK connection closed (code=None)
+2026-05-11 19:42:16,834 | live           | WARNING  | [WS-Tick] SDK error: Handshake status 403 Forbidden -+-+- {'date': 'Mon, 11 May 2026 14:12:15 GMT', 'transfer-encoding': 'chunked', 'connecti
+2026-05-11 19:42:16,835 | websocket      | ERROR    | Handshake status 403 Forbidden -+-+- {'date': 'Mon, 11 May 2026 14:12:15 GMT', 'transfer-encoding': 'chunked', 'connection': 'keep-alive'} -+-+- None - goodbye
+2026-05-11 19:42:16,835 | live           | WARNING  | [WS-Tick] SDK connection closed (code=None)
+2026-05-11 19:42:21,565 | live           | WARNING  | [WS-Tick] 403 received (1 time(s)) — switching to REST LTP poll. Register a static IP in Upstox My Apps to restore WebSocket.
+2026-05-11 19:42:21,566 | live           | INFO     | [WS-Tick] Switching to REST LTP poll (1s interval) — WS blocked by 403. Register static IP in Upstox My Apps to enable WebSocket for live trading.
+2026-05-11 19:42:21,833 | websocket      | INFO     | Websocket connected
+2026-05-11 19:42:21,834 | live           | INFO     | [WS-Tick] SDK connected — subscribed NSE_INDEX|Nifty 50 ltpc
+2026-05-11 19:42:47,300 | dashboard      | INFO     | NIFTY expiries — this-month weeklies: ['2026-05-12', '2026-05-19'] | nearest monthly: 2026-05-26
+2026-05-11 19:42:47,300 | dashboard      | INFO     | NIFTY expiries fetched from API: ['2026-05-12', '2026-05-19', '2026-05-26']
+2026-05-11 19:42:47,703 | dashboard      | INFO     | [WS-OC] WebSocket option chain thread started (SDK mode)
+2026-05-11 19:42:47,703 | dashboard      | INFO     | [WS-OC] Thread started for expiry=2026-05-12
+2026-05-11 19:43:08,766 | paper          | INFO     | [PAPER] DB ready: D:\software\ALGO_SETUP\data\paper_trades.db
+2026-05-11 19:43:08,769 | paper          | INFO     | [PAPER] Starting paper trading engine v4.0
+2026-05-11 19:43:08,770 | paper          | INFO     | [PAPER] Auth/margin services already running — skipping re-init
+2026-05-11 19:43:09,262 | paper          | INFO     | [PAPER] Auto-detected expiry: 2026-05-26
+2026-05-11 19:43:09,265 | paper          | INFO     | [PAPER] Expiry=2026-05-26 | Capital=Rs5000000
+2026-05-11 19:43:09,265 | paper          | INFO     | [PAPER] CandleEngine already running — skipping re-start
+2026-05-11 19:43:09,266 | paper          | INFO     | [PAPER] Running (event-driven). Waiting for 5-min candle closes…
+2026-05-11 19:44:59,963 | candle_engine  | INFO     | [5min] CLOSE 19:40 | O=23815.85 H=23815.85 L=23815.85 C=23815.85 | buf=200
+2026-05-11 19:44:59,963 | paper          | INFO     | [PAPER] [19:40] Price=23815.85 | EMA25=24155.65 EMA33=24162.35 | EMA21=24150.73 EMA39=24165.93
+2026-05-11 19:44:59,963 | paper          | INFO     | [PAPER] [19:40] Outside trading hours (19:44:59.963641) — no entry
+2026-05-11 19:48:03,776 | all_charts     | INFO     | [charts] historical: 1875 raw 1-min candles
+2026-05-11 19:48:03,780 | all_charts     | INFO     | [charts] using 2026-05-08 — 375 candles
+2026-05-11 19:49:59,957 | candle_engine  | INFO     | [5min] CLOSE 19:45 | O=23815.85 H=23815.85 L=23815.85 C=23815.85 | buf=200
+2026-05-11 19:49:59,958 | paper          | INFO     | [PAPER] [19:45] Price=23815.85 | EMA25=24129.52 EMA33=24141.97 | EMA21=24120.28 EMA39=24148.43
+2026-05-11 19:49:59,958 | paper          | INFO     | [PAPER] [19:45] Outside trading hours (19:49:59.957753) — no entry
+2026-05-11 19:55:51,197 | main           | INFO     | ==============================================================
+2026-05-11 19:55:51,197 | main           | INFO     |          NIFTY EMA ALGO � Upstox  v3.0                        
+2026-05-11 19:55:51,197 | main           | INFO     | ==============================================================
+2026-05-11 19:55:51,197 | main           | INFO     | -----------------------------------------------------------------
+2026-05-11 19:55:51,198 | main           | INFO     |   MODE: DASHBOARD SERVER  (port 8080)
+2026-05-11 19:55:51,198 | main           | INFO     | -----------------------------------------------------------------
+2026-05-11 19:55:51,217 | auth           | INFO     | [TokenManager] Loaded valid token from disk (expires 23:45:00)
+2026-05-11 19:55:51,232 | orderbook      | INFO     | Order book DB initialised at D:\software\ALGO_SETUP\data\trades.db
+2026-05-11 19:55:51,336 | auth           | INFO     | [Scheduler] Automated re-login in 46449s (08:50)
+2026-05-11 19:55:51,337 | auth           | INFO     | [Scheduler] Daily automated re-login scheduled at 08:50
+2026-05-11 19:55:51,338 | auth           | INFO     | [ProactiveRefresh] Started — refreshes at -15min before expiry
+2026-05-11 19:55:51,338 | auth           | INFO     | [ProactiveRefresh] Thread started
+2026-05-11 19:55:51,342 | main           | INFO     | [Dashboard] Flask starting on port 8080 ...
+2026-05-11 19:55:52,301 | risk           | INFO     | [Funds] Initial fetch: available_margin=Rs-708
+2026-05-11 19:55:52,303 | risk           | INFO     | [Funds] Background margin refresh thread started
+2026-05-11 19:55:52,303 | risk           | INFO     | [Funds] Background refresh thread started (every 30s)
+2026-05-11 19:55:52,853 | numexpr.utils  | INFO     | NumExpr defaulting to 12 threads.
+2026-05-11 19:55:53,183 | candle_engine  | INFO     | [CandleEngine] [Warmup] Historical seed: 375 prior-day 5-min bars
+2026-05-11 19:55:53,498 | candle_engine  | INFO     | [CandleEngine] [Warmup] Fetched 375 intraday 1-min bars (up to 15:29)
+2026-05-11 19:55:53,511 | candle_engine  | INFO     | [CandleEngine] [Warmup] Today completed 5-min bars: 75 | current window starts: N/A
+2026-05-11 19:55:53,511 | candle_engine  | INFO     | [CandleEngine] [Warmup] EMA buffer loaded: 200 5-min closes total
+2026-05-11 19:55:53,512 | candle_engine  | INFO     | [CandleEngine] [Warmup] Complete: 200 5-min closes | market=False | partial_bars=0
+2026-05-11 19:55:53,513 | main           | INFO     | CandleEngine warmup complete: 200 5-min closes loaded
+2026-05-11 19:55:53,514 | candle_engine  | INFO     | [CandleEngine] Boundary thread started
+2026-05-11 19:55:53,514 | candle_engine  | INFO     | [CandleEngine] Started (boundary thread running)
+2026-05-11 19:55:53,534 | live           | INFO     | [WS-Tick] Thread started (SDK mode)
+2026-05-11 19:55:53,534 | main           | INFO     | [Dashboard] WS tick thread started (SDK - MarketDataStreamerV3)
+2026-05-11 19:55:53,535 | main           | INFO     | [Dashboard] Full initialisation complete — algo is live
+2026-05-11 19:55:54,313 | websocket      | INFO     | Websocket connected
+2026-05-11 19:55:54,314 | websocket      | ERROR    | error from callback <bound method MarketDataStreamerV3.handle_open of <upstox_client.feeder.market_data_streamer_v3.MarketDataStreamerV3 object at 0x000001C85E1916A0>>: WebSocket is not open.
+2026-05-11 19:55:54,314 | websocket      | ERROR    | 'NoneType' object has no attribute 'sock' - goodbye
+2026-05-11 19:55:54,314 | live           | WARNING  | [WS-Tick] SDK connection closed (code=None)
+2026-05-11 19:55:59,616 | websocket      | INFO     | Websocket connected
+2026-05-11 19:55:59,617 | websocket      | ERROR    | error from callback <bound method MarketDataStreamerV3.handle_open of <upstox_client.feeder.market_data_streamer_v3.MarketDataStreamerV3 object at 0x000001C85E1B5450>>: WebSocket is not open.
+2026-05-11 19:55:59,617 | websocket      | ERROR    | 'NoneType' object has no attribute 'sock' - goodbye
+2026-05-11 19:55:59,617 | live           | WARNING  | [WS-Tick] SDK connection closed (code=None)
+2026-05-11 19:56:04,311 | live           | WARNING  | [WS-Tick] SDK error: Handshake status 403 Forbidden -+-+- {'date': 'Mon, 11 May 2026 14:26:03 GMT', 'transfer-encoding': 'chunked', 'connecti
+2026-05-11 19:56:04,311 | websocket      | ERROR    | Handshake status 403 Forbidden -+-+- {'date': 'Mon, 11 May 2026 14:26:03 GMT', 'transfer-encoding': 'chunked', 'connection': 'keep-alive'} -+-+- None - goodbye
+2026-05-11 19:56:04,311 | live           | WARNING  | [WS-Tick] SDK connection closed (code=None)
+2026-05-11 19:56:08,877 | live           | WARNING  | [WS-Tick] 403 received (1 time(s)) — switching to REST LTP poll. Register a static IP in Upstox My Apps to restore WebSocket.
+2026-05-11 19:56:08,878 | live           | INFO     | [WS-Tick] Switching to REST LTP poll (1s interval) — WS blocked by 403. Register static IP in Upstox My Apps to enable WebSocket for live trading.
+2026-05-11 19:56:09,154 | websocket      | INFO     | Websocket connected
+2026-05-11 19:56:09,155 | websocket      | ERROR    | error from callback <bound method MarketDataStreamerV3.handle_open of <upstox_client.feeder.market_data_streamer_v3.MarketDataStreamerV3 object at 0x000001C85E1F0E90>>: WebSocket is not open.
+2026-05-11 19:56:09,155 | websocket      | ERROR    | 'NoneType' object has no attribute 'sock' - goodbye
+2026-05-11 19:56:09,156 | live           | WARNING  | [WS-Tick] SDK connection closed (code=None)
+2026-05-11 19:56:15,391 | dashboard      | INFO     | NIFTY expiries — this-month weeklies: ['2026-05-12', '2026-05-19'] | nearest monthly: 2026-05-26
+2026-05-11 19:56:15,392 | dashboard      | INFO     | NIFTY expiries fetched from API: ['2026-05-12', '2026-05-19', '2026-05-26']
+2026-05-11 19:56:15,904 | dashboard      | INFO     | [WS-OC] WebSocket option chain thread started (SDK mode)
+2026-05-11 19:56:15,904 | dashboard      | INFO     | [WS-OC] Thread started for expiry=2026-05-12
+2026-05-11 19:56:23,006 | paper          | INFO     | [PAPER] DB ready: D:\software\ALGO_SETUP\data\paper_trades.db
+2026-05-11 19:56:23,009 | paper          | INFO     | [PAPER] Starting paper trading engine v4.0
+2026-05-11 19:56:23,009 | paper          | INFO     | [PAPER] Auth/margin services already running — skipping re-init
+2026-05-11 19:56:24,254 | paper          | INFO     | [PAPER] Auto-detected expiry: 2026-05-26
+2026-05-11 19:56:24,258 | paper          | INFO     | [PAPER] Expiry=2026-05-26 | Capital=Rs5000000
+2026-05-11 19:56:24,259 | paper          | INFO     | [PAPER] CandleEngine already running — skipping re-start
+2026-05-11 19:56:24,260 | paper          | INFO     | [PAPER] Running (event-driven). Waiting for 5-min candle closes…
+2026-05-11 19:57:18,889 | all_charts     | INFO     | [charts] historical: 1875 raw 1-min candles
+2026-05-11 19:57:18,894 | all_charts     | INFO     | [charts] using 2026-05-08 — 375 candles
+2026-05-11 19:57:29,851 | all_charts     | INFO     | [charts] historical: 1875 raw 1-min candles
+2026-05-11 19:57:29,854 | all_charts     | INFO     | [charts] using 2026-05-08 — 375 candles
+2026-05-11 19:57:59,805 | all_charts     | INFO     | [charts] historical: 1875 raw 1-min candles
+2026-05-11 19:57:59,809 | all_charts     | INFO     | [charts] using 2026-05-08 — 375 candles
+2026-05-11 19:58:32,706 | all_charts     | INFO     | [charts] historical: 1875 raw 1-min candles
+2026-05-11 19:58:32,711 | all_charts     | INFO     | [charts] using 2026-05-08 — 375 candles
+2026-05-11 19:59:00,861 | all_charts     | INFO     | [charts] historical: 1875 raw 1-min candles
+2026-05-11 19:59:00,864 | all_charts     | INFO     | [charts] using 2026-05-08 — 375 candles
+2026-05-11 19:59:34,779 | all_charts     | INFO     | [charts] historical: 1875 raw 1-min candles
+2026-05-11 19:59:34,782 | all_charts     | INFO     | [charts] using 2026-05-08 — 375 candles
+2026-05-11 19:59:59,979 | candle_engine  | INFO     | [5min] CLOSE 19:55 | O=23815.85 H=23815.85 L=23815.85 C=23815.85 | buf=200
+2026-05-11 19:59:59,979 | paper          | INFO     | [PAPER] [19:55] Price=23815.85 | EMA25=24155.65 EMA33=24162.35 | EMA21=24150.73 EMA39=24165.93
+2026-05-11 19:59:59,980 | paper          | INFO     | [PAPER] [19:55] Outside trading hours (19:59:59.979690) — no entry
+2026-05-11 20:00:34,795 | all_charts     | INFO     | [charts] historical: 1875 raw 1-min candles
+2026-05-11 20:00:34,799 | all_charts     | INFO     | [charts] using 2026-05-08 — 375 candles
+2026-05-11 20:01:14,165 | all_charts     | INFO     | [charts] historical: 1875 raw 1-min candles
+2026-05-11 20:01:14,169 | all_charts     | INFO     | [charts] using 2026-05-08 — 375 candles
+2026-05-11 20:02:07,665 | main           | INFO     | ==============================================================
+2026-05-11 20:02:07,665 | main           | INFO     |          NIFTY EMA ALGO � Upstox  v3.0                        
+2026-05-11 20:02:07,665 | main           | INFO     | ==============================================================
+2026-05-11 20:02:07,666 | main           | INFO     | -----------------------------------------------------------------
+2026-05-11 20:02:07,666 | main           | INFO     |   MODE: DASHBOARD SERVER  (port 8080)
+2026-05-11 20:02:07,666 | main           | INFO     | -----------------------------------------------------------------
+2026-05-11 20:02:07,684 | auth           | INFO     | [TokenManager] Loaded valid token from disk (expires 23:45:00)
+2026-05-11 20:02:07,698 | orderbook      | INFO     | Order book DB initialised at D:\software\ALGO_SETUP\data\trades.db
+2026-05-11 20:02:07,806 | auth           | INFO     | [Scheduler] Automated re-login in 46073s (08:50)
+2026-05-11 20:02:07,806 | auth           | INFO     | [Scheduler] Daily automated re-login scheduled at 08:50
+2026-05-11 20:02:07,807 | auth           | INFO     | [ProactiveRefresh] Started — refreshes at -15min before expiry
+2026-05-11 20:02:07,808 | auth           | INFO     | [ProactiveRefresh] Thread started
+2026-05-11 20:02:07,812 | main           | INFO     | [Dashboard] Flask starting on port 8080 ...
+2026-05-11 20:02:11,960 | risk           | INFO     | [Funds] Initial fetch: available_margin=Rs-708
+2026-05-11 20:02:11,961 | risk           | INFO     | [Funds] Background refresh thread started (every 30s)
+2026-05-11 20:02:11,961 | risk           | INFO     | [Funds] Background margin refresh thread started
+2026-05-11 20:02:15,675 | numexpr.utils  | INFO     | NumExpr defaulting to 12 threads.
+2026-05-11 20:02:16,048 | candle_engine  | INFO     | [CandleEngine] [Warmup] Historical seed: 375 prior-day 5-min bars
+2026-05-11 20:02:16,490 | candle_engine  | INFO     | [CandleEngine] [Warmup] Fetched 375 intraday 1-min bars (up to 15:29)
+2026-05-11 20:02:16,505 | candle_engine  | INFO     | [CandleEngine] [Warmup] Today completed 5-min bars: 75 | current window starts: N/A
+2026-05-11 20:02:16,505 | candle_engine  | INFO     | [CandleEngine] [Warmup] EMA buffer loaded: 200 5-min closes total
+2026-05-11 20:02:16,505 | candle_engine  | INFO     | [CandleEngine] [Warmup] Complete: 200 5-min closes | market=False | partial_bars=0
+2026-05-11 20:02:16,506 | main           | INFO     | CandleEngine warmup complete: 200 5-min closes loaded
+2026-05-11 20:02:16,507 | candle_engine  | INFO     | [CandleEngine] Boundary thread started
+2026-05-11 20:02:16,507 | candle_engine  | INFO     | [CandleEngine] Started (boundary thread running)
+2026-05-11 20:02:16,524 | live           | INFO     | [WS-Tick] Thread started (SDK mode)
+2026-05-11 20:02:16,524 | main           | INFO     | [Dashboard] WS tick thread started (SDK - MarketDataStreamerV3)
+2026-05-11 20:02:16,525 | main           | INFO     | [Dashboard] Full initialisation complete — algo is live
+2026-05-11 20:02:17,978 | websocket      | INFO     | Websocket connected
+2026-05-11 20:02:17,978 | websocket      | ERROR    | error from callback <bound method MarketDataStreamerV3.handle_open of <upstox_client.feeder.market_data_streamer_v3.MarketDataStreamerV3 object at 0x000002430B111D30>>: WebSocket is not open.
+2026-05-11 20:02:17,979 | websocket      | ERROR    | 'NoneType' object has no attribute 'sock' - goodbye
+2026-05-11 20:02:17,979 | live           | WARNING  | [WS-Tick] SDK connection closed (code=None)
+2026-05-11 20:02:22,991 | websocket      | INFO     | Websocket connected
+2026-05-11 20:02:22,991 | websocket      | ERROR    | error from callback <bound method MarketDataStreamerV3.handle_open of <upstox_client.feeder.market_data_streamer_v3.MarketDataStreamerV3 object at 0x000002430C110690>>: WebSocket is not open.
+2026-05-11 20:02:22,992 | websocket      | ERROR    | 'NoneType' object has no attribute 'sock' - goodbye
+2026-05-11 20:02:22,992 | live           | WARNING  | [WS-Tick] SDK connection closed (code=None)
+2026-05-11 20:02:27,291 | websocket      | INFO     | Websocket connected
+2026-05-11 20:02:27,291 | websocket      | ERROR    | error from callback <bound method MarketDataStreamerV3.handle_open of <upstox_client.feeder.market_data_streamer_v3.MarketDataStreamerV3 object at 0x000002430C111D10>>: WebSocket is not open.
+2026-05-11 20:02:27,292 | websocket      | ERROR    | 'NoneType' object has no attribute 'sock' - goodbye
+2026-05-11 20:02:27,292 | live           | WARNING  | [WS-Tick] SDK connection closed (code=None)
+2026-05-11 20:02:34,665 | live           | WARNING  | [WS-Tick] SDK error: Handshake status 403 Forbidden -+-+- {'date': 'Mon, 11 May 2026 14:32:33 GMT', 'transfer-encoding': 'chunked', 'connecti
+2026-05-11 20:02:34,665 | websocket      | ERROR    | Handshake status 403 Forbidden -+-+- {'date': 'Mon, 11 May 2026 14:32:33 GMT', 'transfer-encoding': 'chunked', 'connection': 'keep-alive'} -+-+- None - goodbye
+2026-05-11 20:02:34,665 | live           | WARNING  | [WS-Tick] SDK connection closed (code=None)
+2026-05-11 20:02:36,774 | live           | WARNING  | [WS-Tick] 403 received (1 time(s)) — switching to REST LTP poll. Register a static IP in Upstox My Apps to restore WebSocket.
+2026-05-11 20:02:36,775 | live           | INFO     | [WS-Tick] Switching to REST LTP poll (1s interval) — WS blocked by 403. Register static IP in Upstox My Apps to enable WebSocket for live trading.
+2026-05-11 20:02:38,309 | websocket      | INFO     | Websocket connected
+2026-05-11 20:02:38,310 | websocket      | ERROR    | error from callback <bound method MarketDataStreamerV3.handle_open of <upstox_client.feeder.market_data_streamer_v3.MarketDataStreamerV3 object at 0x000002430C12D940>>: WebSocket is not open.
+2026-05-11 20:02:38,310 | websocket      | ERROR    | 'NoneType' object has no attribute 'sock' - goodbye
+2026-05-11 20:02:38,310 | live           | WARNING  | [WS-Tick] SDK connection closed (code=None)
+2026-05-11 20:04:59,993 | candle_engine  | INFO     | [5min] CLOSE 20:00 | O=23815.85 H=23815.85 L=23815.85 C=23815.85 | buf=200
+2026-05-11 20:10:00,000 | candle_engine  | INFO     | [5min] CLOSE 20:05 | O=23815.85 H=23815.85 L=23815.85 C=23815.85 | buf=200
+2026-05-11 20:14:47,033 | main           | INFO     | ==============================================================
+2026-05-11 20:14:47,033 | main           | INFO     |          NIFTY EMA ALGO � Upstox  v3.0                        
+2026-05-11 20:14:47,033 | main           | INFO     | ==============================================================
+2026-05-11 20:14:47,033 | main           | INFO     | -----------------------------------------------------------------
+2026-05-11 20:14:47,034 | main           | INFO     |   MODE: DASHBOARD SERVER  (port 8080)
+2026-05-11 20:14:47,034 | main           | INFO     | -----------------------------------------------------------------
+2026-05-11 20:14:47,052 | auth           | INFO     | [TokenManager] Loaded valid token from disk (expires 23:45:00)
+2026-05-11 20:14:47,065 | orderbook      | INFO     | Order book DB initialised at D:\software\ALGO_SETUP\data\trades.db
+2026-05-11 20:14:47,169 | auth           | INFO     | [Scheduler] Automated re-login in 45313s (08:50)
+2026-05-11 20:14:47,169 | auth           | INFO     | [Scheduler] Daily automated re-login scheduled at 08:50
+2026-05-11 20:14:47,171 | auth           | INFO     | [ProactiveRefresh] Started — refreshes at -15min before expiry
+2026-05-11 20:14:47,171 | auth           | INFO     | [ProactiveRefresh] Thread started
+2026-05-11 20:14:47,176 | main           | INFO     | [Dashboard] Flask starting on port 8080 ...
+2026-05-11 20:14:47,759 | risk           | INFO     | [Funds] Initial fetch: available_margin=Rs-708
+2026-05-11 20:14:47,760 | risk           | INFO     | [Funds] Background refresh thread started (every 30s)
+2026-05-11 20:14:47,761 | risk           | INFO     | [Funds] Background margin refresh thread started
+2026-05-11 20:14:48,184 | numexpr.utils  | INFO     | NumExpr defaulting to 12 threads.
+2026-05-11 20:14:48,512 | candle_engine  | INFO     | [CandleEngine] [Warmup] Historical seed: 375 prior-day 5-min bars
+2026-05-11 20:14:50,069 | candle_engine  | INFO     | [CandleEngine] [Warmup] Fetched 375 intraday 1-min bars (up to 15:29)
+2026-05-11 20:14:50,084 | candle_engine  | INFO     | [CandleEngine] [Warmup] Today completed 5-min bars: 75 | current window starts: N/A
+2026-05-11 20:14:50,084 | candle_engine  | INFO     | [CandleEngine] [Warmup] EMA buffer loaded: 200 5-min closes total
+2026-05-11 20:14:50,085 | candle_engine  | INFO     | [CandleEngine] [Warmup] Complete: 200 5-min closes | market=False | partial_bars=0
+2026-05-11 20:14:50,085 | main           | INFO     | CandleEngine warmup complete: 200 5-min closes loaded
+2026-05-11 20:14:50,086 | candle_engine  | INFO     | [CandleEngine] Boundary thread started
+2026-05-11 20:14:50,086 | candle_engine  | INFO     | [CandleEngine] Started (boundary thread running)
+2026-05-11 20:14:50,101 | live           | INFO     | [WS-Tick] Thread started (SDK mode)
+2026-05-11 20:14:50,102 | main           | INFO     | [Dashboard] WS tick thread started (SDK - MarketDataStreamerV3)
+2026-05-11 20:14:50,103 | main           | INFO     | [Dashboard] Full initialisation complete — algo is live
+2026-05-11 20:14:50,734 | websocket      | INFO     | Websocket connected
+2026-05-11 20:14:50,735 | websocket      | ERROR    | error from callback <bound method MarketDataStreamerV3.handle_open of <upstox_client.feeder.market_data_streamer_v3.MarketDataStreamerV3 object at 0x00000187B0605D30>>: WebSocket is not open.
+2026-05-11 20:14:50,735 | websocket      | ERROR    | 'NoneType' object has no attribute 'sock' - goodbye
+2026-05-11 20:14:50,735 | live           | WARNING  | [WS-Tick] SDK connection closed (code=None)
+2026-05-11 20:14:55,618 | websocket      | INFO     | Websocket connected
+2026-05-11 20:14:55,618 | websocket      | ERROR    | error from callback <bound method MarketDataStreamerV3.handle_open of <upstox_client.feeder.market_data_streamer_v3.MarketDataStreamerV3 object at 0x00000187B059B610>>: WebSocket is not open.
+2026-05-11 20:14:55,618 | websocket      | ERROR    | 'NoneType' object has no attribute 'sock' - goodbye
+2026-05-11 20:14:55,619 | live           | WARNING  | [WS-Tick] SDK connection closed (code=None)
+2026-05-11 20:15:00,713 | websocket      | INFO     | Websocket connected
+2026-05-11 20:15:00,713 | websocket      | ERROR    | error from callback <bound method MarketDataStreamerV3.handle_open of <upstox_client.feeder.market_data_streamer_v3.MarketDataStreamerV3 object at 0x00000187B06347D0>>: WebSocket is not open.
+2026-05-11 20:15:00,714 | websocket      | ERROR    | 'NoneType' object has no attribute 'sock' - goodbye
+2026-05-11 20:15:00,714 | live           | WARNING  | [WS-Tick] SDK connection closed (code=None)
+2026-05-11 20:15:05,640 | live           | WARNING  | [WS-Tick] SDK error: Handshake status 403 Forbidden -+-+- {'date': 'Mon, 11 May 2026 14:45:04 GMT', 'transfer-encoding': 'chunked', 'connecti
+2026-05-11 20:15:05,641 | websocket      | ERROR    | Handshake status 403 Forbidden -+-+- {'date': 'Mon, 11 May 2026 14:45:04 GMT', 'transfer-encoding': 'chunked', 'connection': 'keep-alive'} -+-+- None - goodbye
+2026-05-11 20:15:05,641 | live           | WARNING  | [WS-Tick] SDK connection closed (code=None)
+2026-05-11 20:15:10,377 | live           | WARNING  | [WS-Tick] 403 received (1 time(s)) — switching to REST LTP poll. Register a static IP in Upstox My Apps to restore WebSocket.
+2026-05-11 20:15:10,378 | live           | INFO     | [WS-Tick] Switching to REST LTP poll (1s interval) — WS blocked by 403. Register static IP in Upstox My Apps to enable WebSocket for live trading.
+2026-05-11 20:15:10,706 | live           | WARNING  | [WS-Tick] SDK error: Handshake status 403 Forbidden -+-+- {'date': 'Mon, 11 May 2026 14:45:10 GMT', 'transfer-encoding': 'chunked', 'connecti
+2026-05-11 20:15:10,706 | websocket      | ERROR    | Handshake status 403 Forbidden -+-+- {'date': 'Mon, 11 May 2026 14:45:10 GMT', 'transfer-encoding': 'chunked', 'connection': 'keep-alive'} -+-+- None - goodbye
+2026-05-11 20:15:10,706 | live           | WARNING  | [WS-Tick] SDK connection closed (code=None)
+2026-05-11 20:17:35,498 | main           | INFO     | ==============================================================
+2026-05-11 20:17:35,498 | main           | INFO     |          NIFTY EMA ALGO � Upstox  v3.0                        
+2026-05-11 20:17:35,498 | main           | INFO     | ==============================================================
+2026-05-11 20:17:35,499 | main           | INFO     | -----------------------------------------------------------------
+2026-05-11 20:17:35,499 | main           | INFO     |   MODE: DASHBOARD SERVER  (port 8080)
+2026-05-11 20:17:35,499 | main           | INFO     | -----------------------------------------------------------------
+2026-05-11 20:17:35,516 | auth           | INFO     | [TokenManager] Loaded valid token from disk (expires 23:45:00)
+2026-05-11 20:17:35,529 | orderbook      | INFO     | Order book DB initialised at D:\software\ALGO_SETUP\data\trades.db
+2026-05-11 20:17:35,636 | auth           | INFO     | [Scheduler] Automated re-login in 45145s (08:50)
+2026-05-11 20:17:35,636 | auth           | INFO     | [Scheduler] Daily automated re-login scheduled at 08:50
+2026-05-11 20:17:35,637 | auth           | INFO     | [ProactiveRefresh] Started — refreshes at -15min before expiry
+2026-05-11 20:17:35,637 | auth           | INFO     | [ProactiveRefresh] Thread started
+2026-05-11 20:17:35,641 | main           | INFO     | [Dashboard] Flask starting on port 8080 ...
+2026-05-11 20:17:37,678 | risk           | INFO     | [Funds] Initial fetch: available_margin=Rs-708
+2026-05-11 20:17:37,678 | risk           | INFO     | [Funds] Background refresh thread started (every 30s)
+2026-05-11 20:17:37,679 | risk           | INFO     | [Funds] Background margin refresh thread started
+2026-05-11 20:17:38,236 | numexpr.utils  | INFO     | NumExpr defaulting to 12 threads.
+2026-05-11 20:17:38,631 | candle_engine  | INFO     | [CandleEngine] [Warmup] Historical seed: 375 prior-day 5-min bars
+2026-05-11 20:17:38,698 | candle_engine  | INFO     | [CandleEngine] [Warmup] Fetched 375 intraday 1-min bars (up to 15:29)
+2026-05-11 20:17:38,712 | candle_engine  | INFO     | [CandleEngine] [Warmup] Today completed 5-min bars: 75 | current window starts: N/A
+2026-05-11 20:17:38,712 | candle_engine  | INFO     | [CandleEngine] [Warmup] EMA buffer loaded: 200 5-min closes total
+2026-05-11 20:17:38,713 | candle_engine  | INFO     | [CandleEngine] [Warmup] Complete: 200 5-min closes | market=False | partial_bars=0
+2026-05-11 20:17:38,713 | main           | INFO     | CandleEngine warmup complete: 200 5-min closes loaded
+2026-05-11 20:17:38,714 | candle_engine  | INFO     | [CandleEngine] Boundary thread started
+2026-05-11 20:17:38,714 | candle_engine  | INFO     | [CandleEngine] Started (boundary thread running)
+2026-05-11 20:17:38,730 | live           | INFO     | [WS-Tick] Thread started (SDK mode)
+2026-05-11 20:17:38,730 | main           | INFO     | [Dashboard] WS tick thread started (SDK - MarketDataStreamerV3)
+2026-05-11 20:17:38,731 | main           | INFO     | [Dashboard] Full initialisation complete — algo is live
+2026-05-11 20:17:39,344 | websocket      | INFO     | Websocket connected
+2026-05-11 20:17:39,345 | websocket      | ERROR    | error from callback <bound method MarketDataStreamerV3.handle_open of <upstox_client.feeder.market_data_streamer_v3.MarketDataStreamerV3 object at 0x0000026952B5DD30>>: WebSocket is not open.
+2026-05-11 20:17:39,345 | websocket      | ERROR    | 'NoneType' object has no attribute 'sock' - goodbye
+2026-05-11 20:17:39,345 | live           | WARNING  | [WS-Tick] SDK connection closed (code=None)
+2026-05-11 20:17:44,283 | websocket      | INFO     | Websocket connected
+2026-05-11 20:17:44,283 | websocket      | ERROR    | error from callback <bound method MarketDataStreamerV3.handle_open of <upstox_client.feeder.market_data_streamer_v3.MarketDataStreamerV3 object at 0x0000026952B8C050>>: WebSocket is not open.
+2026-05-11 20:17:44,284 | websocket      | ERROR    | 'NoneType' object has no attribute 'sock' - goodbye
+2026-05-11 20:17:44,284 | live           | WARNING  | [WS-Tick] SDK connection closed (code=None)
+2026-05-11 20:17:49,297 | live           | WARNING  | [WS-Tick] SDK error: Handshake status 403 Forbidden -+-+- {'date': 'Mon, 11 May 2026 14:47:48 GMT', 'transfer-encoding': 'chunked', 'connecti
+2026-05-11 20:17:49,297 | websocket      | ERROR    | Handshake status 403 Forbidden -+-+- {'date': 'Mon, 11 May 2026 14:47:48 GMT', 'transfer-encoding': 'chunked', 'connection': 'keep-alive'} -+-+- None - goodbye
+2026-05-11 20:17:49,298 | live           | WARNING  | [WS-Tick] SDK connection closed (code=None)
+2026-05-11 20:17:53,997 | live           | WARNING  | [WS-Tick] 403 received (1 time(s)) — switching to REST LTP poll. Register a static IP in Upstox My Apps to restore WebSocket.
+2026-05-11 20:17:53,997 | live           | INFO     | [WS-Tick] Switching to REST LTP poll (1s interval) — WS blocked by 403. Register static IP in Upstox My Apps to enable WebSocket for live trading.
+2026-05-11 20:17:54,283 | live           | WARNING  | [WS-Tick] SDK error: Handshake status 403 Forbidden -+-+- {'date': 'Mon, 11 May 2026 14:47:53 GMT', 'transfer-encoding': 'chunked', 'connecti
+2026-05-11 20:17:54,283 | websocket      | ERROR    | Handshake status 403 Forbidden -+-+- {'date': 'Mon, 11 May 2026 14:47:53 GMT', 'transfer-encoding': 'chunked', 'connection': 'keep-alive'} -+-+- None - goodbye
+2026-05-11 20:17:54,284 | live           | WARNING  | [WS-Tick] SDK connection closed (code=None)
+2026-05-11 20:18:04,050 | all_charts     | INFO     | [charts] historical: 1875 raw 1-min candles
+2026-05-11 20:18:04,054 | all_charts     | INFO     | [charts] using 2026-05-08 — 375 candles
+2026-05-11 20:18:13,796 | all_charts     | INFO     | [charts] historical: 1875 raw 1-min candles
+2026-05-11 20:18:13,800 | all_charts     | INFO     | [charts] using 2026-05-08 — 375 candles
+2026-05-11 20:18:22,325 | dashboard      | INFO     | NIFTY expiries — this-month weeklies: ['2026-05-12', '2026-05-19'] | nearest monthly: 2026-05-26
+2026-05-11 20:18:22,326 | dashboard      | INFO     | NIFTY expiries fetched from API: ['2026-05-12', '2026-05-19', '2026-05-26']
+2026-05-11 20:18:22,831 | dashboard      | INFO     | [WS-OC] WebSocket option chain thread started (SDK mode)
+2026-05-11 20:18:22,831 | dashboard      | INFO     | [WS-OC] Thread started for expiry=2026-05-12
+2026-05-11 20:18:37,921 | paper          | INFO     | [PAPER] DB ready: D:\software\ALGO_SETUP\data\paper_trades.db
+2026-05-11 20:18:37,924 | paper          | INFO     | [PAPER] Starting paper trading engine v4.0
+2026-05-11 20:18:37,924 | paper          | INFO     | [PAPER] Auth/margin services already running — skipping re-init
+2026-05-11 20:18:38,547 | paper          | INFO     | [PAPER] Auto-detected expiry: 2026-05-26
+2026-05-11 20:18:38,550 | paper          | INFO     | [PAPER] Expiry=2026-05-26 | Capital=Rs5000000
+2026-05-11 20:18:38,551 | paper          | INFO     | [PAPER] CandleEngine already running — skipping re-start
+2026-05-11 20:18:38,552 | paper          | INFO     | [PAPER] Running (event-driven). Waiting for 5-min candle closes…
+2026-05-11 20:18:44,176 | all_charts     | INFO     | [charts] historical: 1875 raw 1-min candles
+2026-05-11 20:18:44,180 | all_charts     | INFO     | [charts] using 2026-05-08 — 375 candles
+2026-05-11 20:19:14,366 | all_charts     | INFO     | [charts] historical: 1875 raw 1-min candles
+2026-05-11 20:19:14,371 | all_charts     | INFO     | [charts] using 2026-05-08 — 375 candles
+2026-05-11 20:19:44,650 | all_charts     | INFO     | [charts] historical: 1875 raw 1-min candles
+2026-05-11 20:19:44,653 | all_charts     | INFO     | [charts] using 2026-05-08 — 375 candles
+2026-05-11 20:19:59,971 | candle_engine  | INFO     | [5min] CLOSE 20:15 | O=23815.85 H=23815.85 L=23815.85 C=23815.85 | buf=200
+2026-05-11 20:19:59,972 | paper          | INFO     | [PAPER] [20:15] Price=23815.85 | EMA25=24155.65 EMA33=24162.35 | EMA21=24150.73 EMA39=24165.93
+2026-05-11 20:19:59,972 | paper          | INFO     | [PAPER] [20:15] Outside trading hours (20:19:59.972428) — no entry
+2026-05-11 20:20:36,119 | all_charts     | INFO     | [charts] historical: 1875 raw 1-min candles
+2026-05-11 20:20:36,124 | all_charts     | INFO     | [charts] using 2026-05-08 — 375 candles
+2026-05-11 20:21:34,643 | all_charts     | INFO     | [charts] historical: 1875 raw 1-min candles
+2026-05-11 20:21:34,648 | all_charts     | INFO     | [charts] using 2026-05-08 — 375 candles
+2026-05-11 20:22:34,897 | all_charts     | INFO     | [charts] historical: 1875 raw 1-min candles
+2026-05-11 20:22:34,900 | all_charts     | INFO     | [charts] using 2026-05-08 — 375 candles
+2026-05-11 20:23:38,781 | all_charts     | INFO     | [charts] historical: 1875 raw 1-min candles
+2026-05-11 20:23:38,784 | all_charts     | INFO     | [charts] using 2026-05-08 — 375 candles
+2026-05-11 20:24:34,881 | all_charts     | INFO     | [charts] historical: 1875 raw 1-min candles
+2026-05-11 20:24:34,886 | all_charts     | INFO     | [charts] using 2026-05-08 — 375 candles
+2026-05-11 20:24:59,952 | candle_engine  | INFO     | [5min] CLOSE 20:20 | O=23815.85 H=23815.85 L=23815.85 C=23815.85 | buf=200
+2026-05-11 20:24:59,953 | paper          | INFO     | [PAPER] [20:20] Price=23815.85 | EMA25=24129.52 EMA33=24141.97 | EMA21=24120.28 EMA39=24148.43
+2026-05-11 20:24:59,953 | paper          | INFO     | [PAPER] [20:20] Outside trading hours (20:24:59.953218) — no entry
+2026-05-11 20:25:34,613 | all_charts     | INFO     | [charts] historical: 1875 raw 1-min candles
+2026-05-11 20:25:34,617 | all_charts     | INFO     | [charts] using 2026-05-08 — 375 candles
+2026-05-11 20:26:34,671 | all_charts     | INFO     | [charts] historical: 1875 raw 1-min candles
+2026-05-11 20:26:34,676 | all_charts     | INFO     | [charts] using 2026-05-08 — 375 candles
+2026-05-11 20:27:35,244 | all_charts     | INFO     | [charts] historical: 1875 raw 1-min candles
+2026-05-11 20:27:35,249 | all_charts     | INFO     | [charts] using 2026-05-08 — 375 candles
+2026-05-11 20:28:34,680 | all_charts     | INFO     | [charts] historical: 1875 raw 1-min candles
+2026-05-11 20:28:34,684 | all_charts     | INFO     | [charts] using 2026-05-08 — 375 candles
+2026-05-11 20:29:34,715 | all_charts     | INFO     | [charts] historical: 1875 raw 1-min candles
+2026-05-11 20:29:34,720 | all_charts     | INFO     | [charts] using 2026-05-08 — 375 candles
+2026-05-11 20:29:59,970 | candle_engine  | INFO     | [5min] CLOSE 20:25 | O=23815.85 H=23815.85 L=23815.85 C=23815.85 | buf=200
+2026-05-11 20:29:59,970 | paper          | INFO     | [PAPER] [20:25] Price=23815.85 | EMA25=24105.39 EMA33=24122.79 | EMA21=24092.61 EMA39=24131.80
+2026-05-11 20:29:59,971 | paper          | INFO     | [PAPER] [20:25] Outside trading hours (20:29:59.970756) — no entry
+2026-05-11 20:30:34,986 | all_charts     | INFO     | [charts] historical: 1875 raw 1-min candles
+2026-05-11 20:30:34,992 | all_charts     | INFO     | [charts] using 2026-05-08 — 375 candles
+2026-05-11 20:31:34,689 | all_charts     | INFO     | [charts] historical: 1875 raw 1-min candles
+2026-05-11 20:31:34,694 | all_charts     | INFO     | [charts] using 2026-05-08 — 375 candles
+2026-05-11 20:32:34,842 | all_charts     | INFO     | [charts] historical: 1875 raw 1-min candles
+2026-05-11 20:32:34,848 | all_charts     | INFO     | [charts] using 2026-05-08 — 375 candles
+2026-05-11 20:33:34,594 | all_charts     | INFO     | [charts] historical: 1875 raw 1-min candles
+2026-05-11 20:33:34,598 | all_charts     | INFO     | [charts] using 2026-05-08 — 375 candles
+2026-05-11 20:34:34,819 | all_charts     | INFO     | [charts] historical: 1875 raw 1-min candles
+2026-05-11 20:34:34,823 | all_charts     | INFO     | [charts] using 2026-05-08 — 375 candles
+2026-05-11 20:34:59,996 | candle_engine  | INFO     | [5min] CLOSE 20:30 | O=23815.85 H=23815.85 L=23815.85 C=23815.85 | buf=200
+2026-05-11 20:34:59,997 | paper          | INFO     | [PAPER] [20:30] Price=23815.85 | EMA25=24083.12 EMA33=24104.73 | EMA21=24067.45 EMA39=24116.00
+2026-05-11 20:34:59,997 | paper          | INFO     | [PAPER] [20:30] Outside trading hours (20:34:59.996952) — no entry
+2026-05-11 20:35:34,906 | all_charts     | INFO     | [charts] historical: 1875 raw 1-min candles
+2026-05-11 20:35:34,909 | all_charts     | INFO     | [charts] using 2026-05-08 — 375 candles
+2026-05-11 20:36:34,501 | all_charts     | INFO     | [charts] historical: 1875 raw 1-min candles
+2026-05-11 20:36:34,506 | all_charts     | INFO     | [charts] using 2026-05-08 — 375 candles
+2026-05-11 20:37:34,588 | all_charts     | INFO     | [charts] historical: 1875 raw 1-min candles
+2026-05-11 20:37:34,593 | all_charts     | INFO     | [charts] using 2026-05-08 — 375 candles
+2026-05-11 20:38:34,463 | all_charts     | INFO     | [charts] historical: 1875 raw 1-min candles
+2026-05-11 20:38:34,468 | all_charts     | INFO     | [charts] using 2026-05-08 — 375 candles
+2026-05-11 20:39:34,622 | all_charts     | INFO     | [charts] historical: 1875 raw 1-min candles
+2026-05-11 20:39:34,626 | all_charts     | INFO     | [charts] using 2026-05-08 — 375 candles
+2026-05-11 20:39:59,999 | candle_engine  | INFO     | [5min] CLOSE 20:35 | O=23815.85 H=23815.85 L=23815.85 C=23815.85 | buf=200
+2026-05-11 20:40:00,000 | paper          | INFO     | [PAPER] [20:35] Price=23815.85 | EMA25=24062.56 EMA33=24087.74 | EMA21=24044.57 EMA39=24100.99
+2026-05-11 20:40:00,000 | paper          | INFO     | [PAPER] [20:35] Outside trading hours (20:40:00.000433) — no entry
+2026-05-11 20:40:34,658 | all_charts     | INFO     | [charts] historical: 1875 raw 1-min candles
+2026-05-11 20:40:34,662 | all_charts     | INFO     | [charts] using 2026-05-08 — 375 candles
+2026-05-11 20:40:50,806 | all_charts     | INFO     | [charts] historical: 1875 raw 1-min candles
+2026-05-11 20:40:50,812 | all_charts     | INFO     | [charts] using 2026-05-08 — 375 candles
+2026-05-11 22:45:34,794 | main           | INFO     | ==============================================================
+2026-05-11 22:45:34,795 | main           | INFO     |          NIFTY EMA ALGO � Upstox  v3.0                        
+2026-05-11 22:45:34,795 | main           | INFO     | ==============================================================
+2026-05-11 22:45:34,795 | main           | INFO     | -----------------------------------------------------------------
+2026-05-11 22:45:34,795 | main           | INFO     |   MODE: DASHBOARD SERVER  (port 8080)
+2026-05-11 22:45:34,796 | main           | INFO     | -----------------------------------------------------------------
+2026-05-11 22:45:34,814 | auth           | INFO     | [TokenManager] Loaded valid token from disk (expires 23:45:00)
+2026-05-11 22:45:34,837 | orderbook      | INFO     | Order book DB initialised at D:\software\ALGO_SETUP\data\trades.db
+2026-05-11 22:45:34,955 | auth           | INFO     | [Scheduler] Automated re-login in 36266s (08:50)
+2026-05-11 22:45:34,956 | auth           | INFO     | [Scheduler] Daily automated re-login scheduled at 08:50
+2026-05-11 22:45:34,957 | auth           | INFO     | [ProactiveRefresh] Started — refreshes at -15min before expiry
+2026-05-11 22:45:34,957 | auth           | INFO     | [ProactiveRefresh] Thread started
+2026-05-11 22:45:34,961 | main           | INFO     | [Dashboard] Flask starting on port 8080 ...
+2026-05-11 22:45:36,489 | risk           | INFO     | [Funds] Initial fetch: available_margin=Rs-708
+2026-05-11 22:45:36,491 | risk           | INFO     | [Funds] Background refresh thread started (every 30s)
+2026-05-11 22:45:36,491 | risk           | INFO     | [Funds] Background margin refresh thread started
+2026-05-11 22:45:37,234 | numexpr.utils  | INFO     | NumExpr defaulting to 12 threads.
+2026-05-11 22:45:38,025 | candle_engine  | INFO     | [CandleEngine] [Warmup] Historical seed: 375 prior-day 5-min bars
+2026-05-11 22:45:38,643 | candle_engine  | INFO     | [CandleEngine] [Warmup] Fetched 375 intraday 1-min bars (up to 15:29)
+2026-05-11 22:45:38,663 | candle_engine  | INFO     | [CandleEngine] [Warmup] Today completed 5-min bars: 75 | current window starts: N/A
+2026-05-11 22:45:38,664 | candle_engine  | INFO     | [CandleEngine] [Warmup] EMA buffer loaded: 200 5-min closes total
+2026-05-11 22:45:38,664 | candle_engine  | INFO     | [CandleEngine] [Warmup] Complete: 200 5-min closes | market=False | partial_bars=0
+2026-05-11 22:45:38,665 | main           | INFO     | CandleEngine warmup complete: 200 5-min closes loaded
+2026-05-11 22:45:38,666 | candle_engine  | INFO     | [CandleEngine] Boundary thread started
+2026-05-11 22:45:38,666 | candle_engine  | INFO     | [CandleEngine] Started (boundary thread running)
+2026-05-11 22:45:38,712 | live           | INFO     | [WS-Tick] Thread started (SDK mode)
+2026-05-11 22:45:38,712 | main           | INFO     | [Dashboard] WS tick thread started (SDK - MarketDataStreamerV3)
+2026-05-11 22:45:38,716 | main           | INFO     | [Dashboard] Full initialisation complete — algo is live
+2026-05-11 22:45:40,302 | websocket      | INFO     | Websocket connected
+2026-05-11 22:45:40,303 | websocket      | ERROR    | error from callback <bound method MarketDataStreamerV3.handle_open of <upstox_client.feeder.market_data_streamer_v3.MarketDataStreamerV3 object at 0x0000022B3A7097F0>>: WebSocket is not open.
+2026-05-11 22:45:40,304 | websocket      | ERROR    | 'NoneType' object has no attribute 'sock' - goodbye
+2026-05-11 22:45:40,304 | live           | WARNING  | [WS-Tick] SDK connection closed (code=None)
+2026-05-11 22:45:44,905 | websocket      | INFO     | Websocket connected
+2026-05-11 22:45:44,905 | websocket      | ERROR    | error from callback <bound method MarketDataStreamerV3.handle_open of <upstox_client.feeder.market_data_streamer_v3.MarketDataStreamerV3 object at 0x0000022B3A721090>>: WebSocket is not open.
+2026-05-11 22:45:44,905 | websocket      | ERROR    | 'NoneType' object has no attribute 'sock' - goodbye
+2026-05-11 22:45:44,906 | live           | WARNING  | [WS-Tick] SDK connection closed (code=None)
+2026-05-11 22:45:49,827 | live           | WARNING  | [WS-Tick] SDK error: Handshake status 403 Forbidden -+-+- {'date': 'Mon, 11 May 2026 17:15:48 GMT', 'transfer-encoding': 'chunked', 'connecti
+2026-05-11 22:45:49,827 | websocket      | ERROR    | Handshake status 403 Forbidden -+-+- {'date': 'Mon, 11 May 2026 17:15:48 GMT', 'transfer-encoding': 'chunked', 'connection': 'keep-alive'} -+-+- None - goodbye
+2026-05-11 22:45:49,828 | live           | WARNING  | [WS-Tick] SDK connection closed (code=None)
+2026-05-11 22:45:54,093 | live           | WARNING  | [WS-Tick] 403 received (1 time(s)) — switching to REST LTP poll. Register a static IP in Upstox My Apps to restore WebSocket.
+2026-05-11 22:45:54,094 | live           | INFO     | [WS-Tick] Switching to REST LTP poll (1s interval) — WS blocked by 403. Register static IP in Upstox My Apps to enable WebSocket for live trading.
+2026-05-11 22:45:54,434 | live           | WARNING  | [WS-Tick] SDK error: Handshake status 403 Forbidden -+-+- {'date': 'Mon, 11 May 2026 17:15:53 GMT', 'transfer-encoding': 'chunked', 'connecti
+2026-05-11 22:45:54,434 | websocket      | ERROR    | Handshake status 403 Forbidden -+-+- {'date': 'Mon, 11 May 2026 17:15:53 GMT', 'transfer-encoding': 'chunked', 'connection': 'keep-alive'} -+-+- None - goodbye
+2026-05-11 22:45:54,434 | live           | WARNING  | [WS-Tick] SDK connection closed (code=None)

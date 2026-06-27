@@ -1,0 +1,40 @@
+2026-04-28 07:00:07,328 | main           | INFO     | ==============================================================
+2026-04-28 07:00:07,329 | main           | INFO     |          NIFTY EMA ALGO — Upstox  v3.0                        
+2026-04-28 07:00:07,330 | main           | INFO     | ==============================================================
+2026-04-28 07:00:07,330 | main           | INFO     | -----------------------------------------------------------------
+2026-04-28 07:00:07,331 | main           | INFO     |   MODE: DASHBOARD SERVER  (port 8080)
+2026-04-28 07:00:07,331 | main           | INFO     | -----------------------------------------------------------------
+2026-04-28 07:00:07,388 | orderbook      | INFO     | Order book DB initialised at D:\software\ALGO_SETUP\data\trades.db
+2026-04-28 07:01:48,211 | auth           | INFO     | [TokenManager] OK Token stored. Expires 23:45:00
+2026-04-28 07:01:48,212 | auth           | INFO     | Upstox OAuth2 login OK. Token expires ~23:45
+2026-04-28 07:02:40,884 | dashboard      | INFO     | NIFTY expiries — this-month weeklies: [] | nearest monthly: 2026-04-28
+2026-04-28 07:02:40,884 | dashboard      | INFO     | NIFTY expiries fetched from API: ['2026-04-28']
+2026-04-28 07:02:41,320 | dashboard      | INFO     | [WS-OC] WebSocket option chain thread started
+2026-04-28 07:02:41,321 | dashboard      | INFO     | [WS-OC] Thread started for expiry=2026-04-28
+2026-04-28 07:04:04,236 | numexpr.utils  | INFO     | NumExpr defaulting to 12 threads.
+2026-04-28 07:04:05,270 | paper          | INFO     | Auto-detected monthly expiry from Upstox API: 2026-04-28  (display: 28APR2026)
+2026-04-28 07:04:05,275 | paper          | INFO     | [PAPER] DB initialised at D:\software\ALGO_SETUP\data\paper_trades.db
+2026-04-28 07:04:05,276 | paper          | INFO     | [PAPER] Starting capital: Rs 500,000
+2026-04-28 07:04:05,276 | paper          | INFO     | [PAPER] Expiry: 2026-04-28
+2026-04-28 07:04:05,276 | paper          | INFO     | [PAPER] Starting paper trading loop
+2026-04-28 07:04:05,277 | auth           | INFO     | [Scheduler] Automated re-login in 6355s (08:50)
+2026-04-28 07:04:05,277 | auth           | INFO     | [Scheduler] Daily automated re-login scheduled at 08:50
+2026-04-28 23:52:34,682 | main           | INFO     | ==============================================================
+2026-04-28 23:52:34,683 | main           | INFO     |          NIFTY EMA ALGO — Upstox  v3.0                        
+2026-04-28 23:52:34,684 | main           | INFO     | ==============================================================
+2026-04-28 23:52:34,685 | main           | INFO     | -----------------------------------------------------------------
+2026-04-28 23:52:34,685 | main           | INFO     |   MODE: DASHBOARD SERVER  (port 8080)
+2026-04-28 23:52:34,686 | main           | INFO     | -----------------------------------------------------------------
+2026-04-28 23:52:34,900 | orderbook      | INFO     | Order book DB initialised at D:\software\ALGO_SETUP\data\trades.db
+2026-04-28 23:52:38,466 | risk           | WARNING  | Using DEPLOYED_CAPITAL as fallback for available margin
+2026-04-28 23:53:25,981 | auth           | INFO     | [TokenManager] OK Token stored. Expires 23:45:00
+2026-04-28 23:53:25,981 | auth           | INFO     | Upstox OAuth2 login OK. Token expires ~23:45
+2026-04-28 23:55:27,805 | numexpr.utils  | INFO     | NumExpr defaulting to 12 threads.
+2026-04-28 23:55:29,862 | paper          | INFO     | Auto-detected monthly expiry from Upstox API: 2026-05-26  (display: 26MAY2026)
+2026-04-28 23:55:29,868 | paper          | INFO     | [PAPER] DB initialised at D:\software\ALGO_SETUP\data\paper_trades.db
+2026-04-28 23:55:29,869 | paper          | INFO     | [PAPER] Starting capital: Rs 500,000
+2026-04-28 23:55:29,869 | paper          | INFO     | [PAPER] Expiry: 2026-05-26
+2026-04-28 23:55:29,870 | paper          | INFO     | [PAPER] Starting paper trading loop
+2026-04-28 23:55:29,871 | auth           | INFO     | [Scheduler] Automated re-login in 32071s (08:50)
+2026-04-28 23:55:29,871 | auth           | INFO     | [Scheduler] Daily automated re-login scheduled at 08:50
+2026-04-28 23:57:31,717 | paper          | INFO     | [PAPER] Stop: Engine stopped by dashboard

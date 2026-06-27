@@ -1,0 +1,32 @@
+2026-04-09 21:52:01,832 | main           | INFO     | ==============================================================
+2026-04-09 21:52:01,832 | main           | INFO     |          NIFTY EMA ALGO — Upstox  v2.0                        
+2026-04-09 21:52:01,833 | main           | INFO     | ==============================================================
+2026-04-09 21:52:01,872 | main           | INFO     |   MODE: DASHBOARD SERVER  (port 8080)
+2026-04-09 21:52:02,451 | orderbook      | INFO     | Order book DB initialised at D:\software\ALGO_SETUP\data\trades.db
+2026-04-09 23:11:19,817 | main           | INFO     | ==============================================================
+2026-04-09 23:11:19,818 | main           | INFO     |          NIFTY EMA ALGO — Upstox  v2.0                        
+2026-04-09 23:11:19,818 | main           | INFO     | ==============================================================
+2026-04-09 23:11:19,856 | main           | INFO     |   MODE: DASHBOARD SERVER  (port 8080)
+2026-04-09 23:11:20,845 | orderbook      | INFO     | Order book DB initialised at D:\software\ALGO_SETUP\data\trades.db
+2026-04-09 23:12:41,515 | dashboard      | ERROR    | send_otp error: 404 Client Error: Not Found for url: https://api.upstox.com/v2/login/authorization/otp
+2026-04-09 23:15:03,568 | dashboard      | ERROR    | send_otp error: 404 Client Error: Not Found for url: https://api.upstox.com/v2/login/authorization/otp
+2026-04-09 23:37:12,564 | main           | INFO     | ==============================================================
+2026-04-09 23:37:12,565 | main           | INFO     |          NIFTY EMA ALGO — Upstox  v2.0                        
+2026-04-09 23:37:12,565 | main           | INFO     | ==============================================================
+2026-04-09 23:37:12,592 | main           | INFO     |   MODE: DASHBOARD SERVER  (port 8080)
+2026-04-09 23:37:13,286 | orderbook      | INFO     | Order book DB initialised at D:\software\ALGO_SETUP\data\trades.db
+2026-04-09 23:37:48,460 | dashboard      | ERROR    | send_otp error: 404 Client Error: Not Found for url: https://api.upstox.com/v2/login/authorization/otp
+2026-04-09 23:38:53,545 | main           | INFO     | ==============================================================
+2026-04-09 23:38:53,546 | main           | INFO     |          NIFTY EMA ALGO — Upstox  v2.0                        
+2026-04-09 23:38:53,546 | main           | INFO     | ==============================================================
+2026-04-09 23:38:53,574 | main           | INFO     |   MODE: DASHBOARD SERVER  (port 8080)
+2026-04-09 23:38:54,223 | orderbook      | INFO     | Order book DB initialised at D:\software\ALGO_SETUP\data\trades.db
+2026-04-09 23:39:18,418 | dashboard      | ERROR    | send_otp error: 404 Client Error: Not Found for url: https://api.upstox.com/v2/login/authorization/otp
+2026-04-09 23:44:56,729 | dashboard      | ERROR    | send_otp error: 404 Client Error: Not Found for url: https://api.upstox.com/v2/login/authorization/otp
+2026-04-09 23:46:38,675 | main           | INFO     | ==============================================================
+2026-04-09 23:46:38,675 | main           | INFO     |          NIFTY EMA ALGO — Upstox  v2.0                        
+2026-04-09 23:46:38,676 | main           | INFO     | ==============================================================
+2026-04-09 23:46:38,700 | main           | INFO     |   MODE: DASHBOARD SERVER  (port 8080)
+2026-04-09 23:46:39,317 | orderbook      | INFO     | Order book DB initialised at D:\software\ALGO_SETUP\data\trades.db
+2026-04-09 23:47:00,683 | dashboard      | ERROR    | send_otp error: 404 Client Error: Not Found for url: https://api.upstox.com/v2/login/authorization/otp
+2026-04-09 23:48:04,478 | dashboard      | ERROR    | OTP verify error: 404 Client Error: Not Found for url: https://api.upstox.com/v2/login/authorization/verify-totp

@@ -1,0 +1,88 @@
+2026-04-26 00:31:16,248 | main           | INFO     | ==============================================================
+2026-04-26 00:31:16,248 | main           | INFO     |          NIFTY EMA ALGO — Upstox  v3.0                        
+2026-04-26 00:31:16,249 | main           | INFO     | ==============================================================
+2026-04-26 00:31:16,249 | main           | INFO     | -----------------------------------------------------------------
+2026-04-26 00:31:16,250 | main           | INFO     |   MODE: DASHBOARD SERVER  (port 8080)
+2026-04-26 00:31:16,250 | main           | INFO     | -----------------------------------------------------------------
+2026-04-26 00:31:16,376 | orderbook      | INFO     | Order book DB initialised at D:\software\ALGO_SETUP\data\trades.db
+2026-04-26 00:31:20,581 | risk           | ERROR    | Could not fetch funds/margin: 423 Client Error: Locked for url: https://api.upstox.com/v3/user/get-funds-and-margin
+2026-04-26 00:31:36,738 | numexpr.utils  | INFO     | NumExpr defaulting to 12 threads.
+2026-04-26 00:31:38,071 | paper          | INFO     | Auto-detected monthly expiry from Upstox API: 28APR2026
+2026-04-26 00:31:38,079 | paper          | INFO     | [PAPER] DB initialised at D:\software\ALGO_SETUP\data\paper_trades.db
+2026-04-26 00:31:38,079 | paper          | INFO     | [PAPER] Starting capital: Rs 500,000
+2026-04-26 00:31:38,080 | paper          | INFO     | [PAPER] Expiry: 28APR2026
+2026-04-26 00:31:38,080 | paper          | INFO     | [PAPER] Starting paper trading loop
+2026-04-26 00:31:38,081 | auth           | INFO     | [Scheduler] Automated re-login in 29902s (08:50)
+2026-04-26 00:31:38,081 | auth           | INFO     | [Scheduler] Daily automated re-login scheduled at 08:50
+2026-04-26 00:31:39,754 | paper          | INFO     | [PAPER] Stop: Engine stopped by dashboard
+2026-04-26 00:31:42,408 | dashboard      | INFO     | NIFTY expiries — this-month weeklies: [] | nearest monthly: 2026-04-28
+2026-04-26 00:31:42,409 | dashboard      | INFO     | NIFTY expiries fetched from API: ['2026-04-28']
+2026-04-26 00:31:43,130 | dashboard      | INFO     | [WS-OC] WebSocket option chain thread started
+2026-04-26 00:31:43,131 | dashboard      | INFO     | [WS-OC] Thread started for expiry=2026-04-28
+2026-04-26 00:31:50,527 | risk           | ERROR    | Could not fetch funds/margin: 423 Client Error: Locked for url: https://api.upstox.com/v3/user/get-funds-and-margin
+2026-04-26 00:32:35,581 | risk           | ERROR    | Could not fetch funds/margin: 423 Client Error: Locked for url: https://api.upstox.com/v3/user/get-funds-and-margin
+2026-04-26 00:33:20,628 | risk           | ERROR    | Could not fetch funds/margin: 423 Client Error: Locked for url: https://api.upstox.com/v3/user/get-funds-and-margin
+2026-04-26 00:33:58,184 | paper          | INFO     | Auto-detected monthly expiry from Upstox API: 28APR2026
+2026-04-26 00:33:58,193 | paper          | INFO     | [PAPER] DB initialised at D:\software\ALGO_SETUP\data\paper_trades.db
+2026-04-26 00:33:58,193 | paper          | INFO     | [PAPER] Starting capital: Rs 500,000
+2026-04-26 00:33:58,194 | paper          | INFO     | [PAPER] Expiry: 28APR2026
+2026-04-26 00:33:58,194 | paper          | INFO     | [PAPER] Starting paper trading loop
+2026-04-26 00:33:58,195 | auth           | INFO     | [Scheduler] Automated re-login in 29762s (08:50)
+2026-04-26 00:33:58,196 | auth           | INFO     | [Scheduler] Daily automated re-login scheduled at 08:50
+2026-04-26 00:33:58,453 | risk           | ERROR    | Could not fetch funds/margin: 423 Client Error: Locked for url: https://api.upstox.com/v3/user/get-funds-and-margin
+2026-04-26 00:34:35,595 | risk           | ERROR    | Could not fetch funds/margin: 423 Client Error: Locked for url: https://api.upstox.com/v3/user/get-funds-and-margin
+2026-04-26 00:35:06,104 | risk           | ERROR    | Could not fetch funds/margin: 423 Client Error: Locked for url: https://api.upstox.com/v3/user/get-funds-and-margin
+2026-04-26 00:35:50,600 | risk           | ERROR    | Could not fetch funds/margin: 423 Client Error: Locked for url: https://api.upstox.com/v3/user/get-funds-and-margin
+2026-04-26 00:36:36,048 | risk           | ERROR    | Could not fetch funds/margin: 423 Client Error: Locked for url: https://api.upstox.com/v3/user/get-funds-and-margin
+2026-04-26 00:37:21,107 | risk           | ERROR    | Could not fetch funds/margin: 423 Client Error: Locked for url: https://api.upstox.com/v3/user/get-funds-and-margin
+2026-04-26 00:37:51,182 | risk           | ERROR    | Could not fetch funds/margin: 423 Client Error: Locked for url: https://api.upstox.com/v3/user/get-funds-and-margin
+2026-04-26 00:38:39,740 | risk           | ERROR    | Could not fetch funds/margin: 423 Client Error: Locked for url: https://api.upstox.com/v3/user/get-funds-and-margin
+2026-04-26 00:39:16,888 | risk           | ERROR    | Could not fetch funds/margin: 423 Client Error: Locked for url: https://api.upstox.com/v3/user/get-funds-and-margin
+2026-04-26 00:40:30,238 | risk           | ERROR    | Could not fetch funds/margin: 423 Client Error: Locked for url: https://api.upstox.com/v3/user/get-funds-and-margin
+2026-04-26 00:41:30,156 | risk           | ERROR    | Could not fetch funds/margin: 423 Client Error: Locked for url: https://api.upstox.com/v3/user/get-funds-and-margin
+2026-04-26 00:42:30,260 | risk           | ERROR    | Could not fetch funds/margin: 423 Client Error: Locked for url: https://api.upstox.com/v3/user/get-funds-and-margin
+2026-04-26 00:43:30,565 | risk           | ERROR    | Could not fetch funds/margin: 423 Client Error: Locked for url: https://api.upstox.com/v3/user/get-funds-and-margin
+2026-04-26 00:44:30,301 | risk           | ERROR    | Could not fetch funds/margin: 423 Client Error: Locked for url: https://api.upstox.com/v3/user/get-funds-and-margin
+2026-04-26 00:45:30,130 | risk           | ERROR    | Could not fetch funds/margin: 423 Client Error: Locked for url: https://api.upstox.com/v3/user/get-funds-and-margin
+2026-04-26 22:26:37,532 | main           | INFO     | ==============================================================
+2026-04-26 22:26:37,534 | main           | INFO     |          NIFTY EMA ALGO — Upstox  v3.0                        
+2026-04-26 22:26:37,534 | main           | INFO     | ==============================================================
+2026-04-26 22:26:37,534 | main           | INFO     | -----------------------------------------------------------------
+2026-04-26 22:26:37,535 | main           | INFO     |   MODE: DASHBOARD SERVER  (port 8080)
+2026-04-26 22:26:37,535 | main           | INFO     | -----------------------------------------------------------------
+2026-04-26 22:26:37,747 | orderbook      | INFO     | Order book DB initialised at D:\software\ALGO_SETUP\data\trades.db
+2026-04-26 22:28:03,994 | auth           | WARNING  | [APIWrapper] 401 received — attempting token refresh
+2026-04-26 22:28:05,023 | auth           | WARNING  | [APIWrapper] 401 received — attempting token refresh
+2026-04-26 22:28:06,033 | dashboard      | ERROR    | get_nifty_expiries: Upstox API returned HTTP 401 — {"status":"error","errors":[{"errorCode":"UDAPI100050","message":"Invalid token used to access API","propertyPath":null,"invalidValue":null,"error_code":"UDAPI100050","property_path":null,"invalid_val
+2026-04-26 22:28:09,244 | auth           | WARNING  | [APIWrapper] 401 received — attempting token refresh
+2026-04-26 22:28:10,594 | auth           | WARNING  | [APIWrapper] 401 received — attempting token refresh
+2026-04-26 22:28:12,004 | dashboard      | ERROR    | get_nifty_expiries: Upstox API returned HTTP 401 — {"status":"error","errors":[{"errorCode":"UDAPI100050","message":"Invalid token used to access API","propertyPath":null,"invalidValue":null,"error_code":"UDAPI100050","property_path":null,"invalid_val
+2026-04-26 22:28:49,947 | auth           | WARNING  | [APIWrapper] 401 received — attempting token refresh
+2026-04-26 22:28:51,267 | auth           | WARNING  | [APIWrapper] 401 received — attempting token refresh
+2026-04-26 22:28:52,678 | dashboard      | ERROR    | get_nifty_expiries: Upstox API returned HTTP 401 — {"status":"error","errors":[{"errorCode":"UDAPI100050","message":"Invalid token used to access API","propertyPath":null,"invalidValue":null,"error_code":"UDAPI100050","property_path":null,"invalid_val
+2026-04-26 22:29:25,080 | auth           | INFO     | [TokenManager] Token cleared
+2026-04-26 22:30:14,237 | auth           | INFO     | [TokenManager] OK Token stored. Expires 23:45:00
+2026-04-26 22:30:14,237 | auth           | INFO     | Upstox OAuth2 login OK. Token expires ~23:45
+2026-04-26 22:30:29,893 | dashboard      | INFO     | NIFTY expiries — this-month weeklies: [] | nearest monthly: 2026-04-28
+2026-04-26 22:30:29,894 | dashboard      | INFO     | NIFTY expiries fetched from API: ['2026-04-28']
+2026-04-26 22:30:30,541 | dashboard      | INFO     | [WS-OC] WebSocket option chain thread started
+2026-04-26 22:30:30,541 | dashboard      | INFO     | [WS-OC] Thread started for expiry=2026-04-28
+2026-04-26 22:57:37,348 | main           | INFO     | ==============================================================
+2026-04-26 22:57:37,350 | main           | INFO     |          NIFTY EMA ALGO — Upstox  v3.0                        
+2026-04-26 22:57:37,351 | main           | INFO     | ==============================================================
+2026-04-26 22:57:37,352 | main           | INFO     | -----------------------------------------------------------------
+2026-04-26 22:57:37,352 | main           | INFO     |   MODE: DASHBOARD SERVER  (port 8080)
+2026-04-26 22:57:37,353 | main           | INFO     | -----------------------------------------------------------------
+2026-04-26 22:57:37,388 | orderbook      | INFO     | Order book DB initialised at D:\software\ALGO_SETUP\data\trades.db
+2026-04-26 22:57:51,461 | dashboard      | INFO     | NIFTY expiries — this-month weeklies: [] | nearest monthly: 2026-04-28
+2026-04-26 22:57:51,462 | dashboard      | INFO     | NIFTY expiries fetched from API: ['2026-04-28']
+2026-04-26 22:57:52,750 | dashboard      | INFO     | [WS-OC] WebSocket option chain thread started
+2026-04-26 22:57:52,750 | dashboard      | INFO     | [WS-OC] Thread started for expiry=2026-04-28
+2026-04-26 22:58:29,304 | numexpr.utils  | INFO     | NumExpr defaulting to 12 threads.
+2026-04-26 22:58:31,553 | paper          | INFO     | Auto-detected monthly expiry from Upstox API: 28APR2026
+2026-04-26 22:58:31,563 | paper          | INFO     | [PAPER] DB initialised at D:\software\ALGO_SETUP\data\paper_trades.db
+2026-04-26 22:58:31,564 | paper          | INFO     | [PAPER] Starting capital: Rs 500,000
+2026-04-26 22:58:31,564 | paper          | INFO     | [PAPER] Expiry: 28APR2026
+2026-04-26 22:58:31,565 | paper          | INFO     | [PAPER] Starting paper trading loop
+2026-04-26 22:58:31,566 | auth           | INFO     | [Scheduler] Automated re-login in 35489s (08:50)
+2026-04-26 22:58:31,567 | auth           | INFO     | [Scheduler] Daily automated re-login scheduled at 08:50

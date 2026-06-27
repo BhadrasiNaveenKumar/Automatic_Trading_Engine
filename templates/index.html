@@ -1,0 +1,2962 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+<title>FortiQuant Dashboard</title>
+<style>
+  :root {
+    --bg:       #0d1117;
+    --card:     #161b22;
+    --border:   #30363d;
+    --accent:   #238636;
+    --accent2:  #1f6feb;
+    --red:      #da3633;
+    --yellow:   #d29922;
+    --text:     #e6edf3;
+    --muted:    #8b949e;
+    --green:    #3fb950;
+    --upstox:   #7209b7;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { background: var(--bg); color: var(--text); font-family: 'Segoe UI', system-ui, sans-serif; font-size: 14px; }
+
+  /* ── Top bar ── */
+  .topbar {
+    background: var(--card);
+    border-bottom: 1px solid var(--border);
+    padding: 12px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: sticky; top: 0; z-index: 100;
+  }
+  .topbar-left { display: flex; align-items: center; gap: 14px; }
+  .logo { font-size: 18px; font-weight: 700; letter-spacing: -0.5px; }
+  .logo span { color: var(--accent2); }
+  .mode-badge {
+    padding: 3px 10px; border-radius: 20px; font-size: 11px; font-weight: 600;
+    text-transform: uppercase; letter-spacing: .5px;
+  }
+  .mode-live   { background: rgba(218,54,51,.15); color: var(--red); border: 1px solid var(--red); }
+  .mode-paper  { background: rgba(210,153,34,.15); color: var(--yellow); border: 1px solid var(--yellow); }
+  .topbar-right { display: flex; align-items: center; gap: 10px; }
+  #clock { font-size: 13px; color: var(--muted); font-variant-numeric: tabular-nums; }
+  #auth-badge {
+    display: flex; align-items: center; gap: 6px;
+    padding: 5px 12px; border-radius: 6px; font-size: 12px; font-weight: 600;
+    cursor: pointer; border: 1px solid var(--border);
+    background: var(--card); transition: all .2s;
+  }
+  #auth-badge.authenticated { border-color: var(--green); color: var(--green); cursor: default; }
+  #auth-badge.unauthenticated { border-color: var(--upstox); color: var(--upstox); }
+  #auth-badge.unauthenticated:hover { background: rgba(114,9,183,.12); }
+  .dot { width: 7px; height: 7px; border-radius: 50%; background: currentColor; }
+
+  /* ── Ping / Signal Indicator ── */
+  #ping-indicator {
+    display: flex; align-items: flex-end; gap: 2px;
+    padding: 5px 10px; border-radius: 6px; cursor: default;
+    border: 1px solid var(--border); background: var(--card);
+    position: relative; height: 32px;
+  }
+  #ping-indicator:hover #ping-tooltip { display: block; }
+  .ping-bar {
+    width: 5px; border-radius: 2px 2px 0 0;
+    transition: background 0.4s ease, height 0.4s ease;
+    background: var(--border);
+  }
+  .ping-bar:nth-child(1) { height: 5px; }
+  .ping-bar:nth-child(2) { height: 9px; }
+  .ping-bar:nth-child(3) { height: 13px; }
+  .ping-bar:nth-child(4) { height: 17px; }
+  /* Green = good signal */
+  .ping-bar.active-green { background: #3fb950; box-shadow: 0 0 6px rgba(63,185,80,0.6); }
+  /* Red = weak signal */
+  .ping-bar.active-red   { background: #da3633; box-shadow: 0 0 6px rgba(218,54,51,0.6); }
+  /* Yellow = medium signal */
+  .ping-bar.active-yellow { background: #d29922; box-shadow: 0 0 6px rgba(210,153,34,0.5); }
+  #ping-label {
+    font-size: 10px; font-weight: 700; letter-spacing: .4px;
+    margin-left: 5px; align-self: center; min-width: 44px;
+    font-variant-numeric: tabular-nums;
+  }
+  #ping-label.green  { color: #3fb950; }
+  #ping-label.red    { color: #da3633; }
+  #ping-label.yellow { color: #d29922; }
+  #ping-label.grey   { color: var(--muted); }
+  #ping-tooltip {
+    display: none; position: absolute; top: calc(100% + 8px); right: 0;
+    background: #1c2128; border: 1px solid var(--border);
+    border-radius: 8px; padding: 10px 14px; min-width: 220px; z-index: 9999;
+    box-shadow: 0 8px 24px rgba(0,0,0,.5); font-size: 11px; color: var(--text);
+    white-space: nowrap;
+  }
+  #ping-tooltip .pt-title {
+    font-size: 10px; font-weight: 700; text-transform: uppercase;
+    letter-spacing: .8px; color: var(--muted); margin-bottom: 8px;
+  }
+  #ping-tooltip .pt-row {
+    display: flex; justify-content: space-between; align-items: center;
+    margin-bottom: 5px; gap: 20px;
+  }
+  #ping-tooltip .pt-key { color: var(--muted); }
+  #ping-tooltip .pt-val { font-weight: 600; font-variant-numeric: tabular-nums; }
+  #ping-tooltip .pt-val.green  { color: #3fb950; }
+  #ping-tooltip .pt-val.red    { color: #da3633; }
+  #ping-tooltip .pt-val.yellow { color: #d29922; }
+  #ping-tooltip .pt-divider {
+    border: none; border-top: 1px solid var(--border); margin: 7px 0;
+  }
+  #ping-tooltip .pt-req {
+    font-size: 10px; color: var(--muted); line-height: 1.5;
+  }
+
+  /* ── Layout ── */
+  .layout { display: flex; height: calc(100vh - 53px); overflow: hidden; }
+  .sidebar {
+    width: 200px; flex-shrink: 0;
+    background: var(--card); border-right: 1px solid var(--border);
+    display: flex; flex-direction: column; padding: 8px 0;
+    overflow-y: auto;
+  }
+  .nav-item {
+    display: flex; align-items: center; gap: 10px;
+    padding: 9px 16px; cursor: pointer; color: var(--muted);
+    transition: all .15s; font-size: 13px; border: none;
+    background: none; width: 100%; text-align: left; border-left: 3px solid transparent;
+  }
+  .nav-item:hover { background: rgba(255,255,255,.04); color: var(--text); }
+  .nav-item.active { color: var(--accent2); border-left-color: var(--accent2); background: rgba(31,111,235,.08); }
+
+  /* ── Strategy Cards ── */
+  .strategy-card {
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 16px;
+    margin-bottom: 12px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    transition: border-color .2s;
+  }
+  .strategy-card.active-card { border-color: var(--green); background: rgba(35,134,54,.06); }
+  .strategy-card.inactive-card { border-color: var(--border); opacity: .85; }
+  .strategy-info h3 { margin: 0 0 4px; font-size: 15px; font-weight: 700; }
+  .strategy-info p  { margin: 0; font-size: 11px; color: var(--muted); }
+  .strategy-info .strategy-instrument { font-size: 11px; color: var(--accent2); margin-top: 4px; }
+  .strategy-controls { display: flex; flex-direction: column; align-items: flex-end; gap: 8px; }
+  .strategy-toggle-wrap { display: flex; align-items: center; gap: 10px; }
+  .strategy-status-dot {
+    width: 9px; height: 9px; border-radius: 50%;
+    background: var(--muted); display: inline-block; margin-right: 4px;
+  }
+  .strategy-status-dot.active-dot { background: var(--green); box-shadow: 0 0 6px var(--green); }
+  .strategy-sheet-links { display: flex; gap: 6px; }
+  .sheet-btn {
+    font-size: 11px; padding: 3px 10px; border-radius: 4px; cursor: pointer;
+    border: 1px solid var(--border); background: transparent; color: var(--accent2);
+    transition: background .15s;
+  }
+  .sheet-btn:hover { background: rgba(31,111,235,.12); }
+
+  /* ── Trade Sheet Modal ── */
+  .modal-overlay {
+    display: none; position: fixed; top: 0; left: 0; right: 0; bottom: 0;
+    background: rgba(0,0,0,.7); z-index: 9999; align-items: flex-start;
+    justify-content: center; overflow-y: auto; padding: 30px 16px;
+  }
+  .modal-overlay.open { display: flex; }
+  .modal-box {
+    background: var(--surface); border: 1px solid var(--border);
+    border-radius: 10px; width: 100%; max-width: 960px;
+    padding: 24px; position: relative; box-shadow: 0 20px 60px rgba(0,0,0,.5);
+  }
+  .modal-close {
+    position: absolute; top: 14px; right: 16px;
+    background: none; border: none; color: var(--muted); font-size: 22px;
+    cursor: pointer; line-height: 1;
+  }
+  .modal-close:hover { color: var(--text); }
+  .modal-title { font-size: 16px; font-weight: 700; margin-bottom: 18px; }
+  .modal-stats-grid { display: grid; grid-template-columns: repeat(auto-fit,minmax(130px,1fr)); gap: 10px; margin-bottom: 18px; }
+  .modal-stat { background: var(--bg); border-radius: 6px; padding: 10px 12px; }
+  .modal-stat-label { font-size: 10px; color: var(--muted); text-transform: uppercase; letter-spacing: .05em; }
+  .modal-stat-value { font-size: 18px; font-weight: 700; margin-top: 2px; }
+  .nav-icon { font-size: 15px; width: 18px; text-align: center; }
+  .nav-section {
+    font-size: 10px; font-weight: 700; letter-spacing: 1px; text-transform: uppercase;
+    color: var(--muted); padding: 12px 16px 4px;
+  }
+
+  /* ── Main content ── */
+  .main { flex: 1; overflow-y: auto; padding: 20px; display: flex; flex-direction: column; min-height: 0; }
+  .page { display: none; min-height: 0; }
+  .page.active { display: block; overflow-y: auto; }
+  #page-chart { padding: 0; overflow: hidden; }
+  #page-chart.active { display: flex; flex-direction: column; overflow: hidden; }
+
+  /* ── Cards ── */
+  .card {
+    background: var(--card); border: 1px solid var(--border);
+    border-radius: 10px; padding: 16px; margin-bottom: 16px;
+  }
+  .card-title {
+    font-size: 12px; font-weight: 700; letter-spacing: .5px;
+    text-transform: uppercase; color: var(--muted); margin-bottom: 12px;
+  }
+  .grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+  .grid3 { display: grid; grid-template-columns: repeat(3,1fr); gap: 12px; }
+  .grid4 { display: grid; grid-template-columns: repeat(4,1fr); gap: 12px; }
+
+  /* ── Stat tiles ── */
+  .stat { background: var(--card); border: 1px solid var(--border); border-radius: 8px; padding: 14px 16px; }
+  .stat-label { font-size: 11px; color: var(--muted); margin-bottom: 4px; }
+  .stat-value { font-size: 20px; font-weight: 700; font-variant-numeric: tabular-nums; }
+  .stat-sub   { font-size: 11px; color: var(--muted); margin-top: 2px; }
+  .green { color: var(--green); }
+  .red   { color: var(--red); }
+  .yellow { color: var(--yellow); }
+  .blue  { color: var(--accent2); }
+
+  /* ── Buttons ── */
+  .btn {
+    padding: 8px 16px; border-radius: 6px; font-size: 13px; font-weight: 600;
+    border: none; cursor: pointer; transition: all .15s; display: inline-flex;
+    align-items: center; gap: 6px;
+  }
+  .btn-green  { background: var(--accent);  color: #fff; }
+  .btn-green:hover  { filter: brightness(1.15); }
+  .btn-red    { background: var(--red);     color: #fff; }
+  .btn-red:hover    { filter: brightness(1.15); }
+  .btn-blue   { background: var(--accent2); color: #fff; }
+  .btn-blue:hover   { filter: brightness(1.15); }
+  .btn-ghost  { background: transparent; color: var(--text); border: 1px solid var(--border); }
+  .btn-ghost:hover  { background: rgba(255,255,255,.05); }
+  .btn-upstox { background: var(--upstox); color: #fff; }
+  .btn-upstox:hover { filter: brightness(1.2); }
+  .btn:disabled { opacity: .45; cursor: not-allowed; filter: none; }
+
+  /* ── Tables ── */
+  .tbl-wrap { overflow-x: auto; }
+  table { width: 100%; border-collapse: collapse; font-size: 13px; }
+  th { background: rgba(255,255,255,.04); color: var(--muted); font-size: 11px;
+       text-transform: uppercase; letter-spacing: .4px; padding: 8px 12px;
+       text-align: left; border-bottom: 1px solid var(--border); }
+  td { padding: 9px 12px; border-bottom: 1px solid rgba(48,54,61,.6); }
+  tr:last-child td { border-bottom: none; }
+  tr:hover td { background: rgba(255,255,255,.02); }
+
+  /* ── Position panel ── */
+  .pos-panel {
+    background: linear-gradient(135deg,rgba(31,111,235,.12),rgba(35,134,54,.08));
+    border: 1px solid var(--accent2); border-radius: 10px;
+    padding: 16px; margin-bottom: 16px;
+  }
+  .pos-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px; }
+  .pos-tag { padding: 3px 10px; border-radius: 20px; font-size: 11px; font-weight: 700; }
+  .pos-buy  { background: rgba(35,134,54,.2); color: var(--green); }
+  .pos-sell { background: rgba(218,54,51,.2); color: var(--red); }
+
+  /* ── Engine controls ── */
+  .engine-bar {
+    display: flex; gap: 10px; align-items: center; flex-wrap: wrap;
+    padding: 14px 16px; background: var(--card);
+    border: 1px solid var(--border); border-radius: 10px; margin-bottom: 16px;
+  }
+  .engine-status {
+    display: flex; align-items: center; gap: 7px;
+    font-size: 13px; font-weight: 600; margin-left: auto;
+  }
+  .pulse { width: 8px; height: 8px; border-radius: 50%; background: var(--green); animation: pulse 1.4s infinite; }
+  .pulse.off { background: var(--muted); animation: none; }
+  @keyframes pulse { 0%,100%{opacity:1;transform:scale(1)} 50%{opacity:.5;transform:scale(1.3)} }
+
+  /* ── Option chain table ── */
+  .oc-ce { color: var(--green); }
+  .oc-pe { color: var(--red); }
+  .oc-atm td { background: rgba(31,111,235,.07) !important; font-weight: 600; }
+  select, input[type=text], input[type=date], input[type=number] {
+    background: var(--bg); border: 1px solid var(--border); color: var(--text);
+    padding: 7px 10px; border-radius: 6px; font-size: 13px; outline: none;
+  }
+  select:focus, input:focus { border-color: var(--accent2); }
+
+  /* ── Backtest ── */
+  .bt-form { display: flex; gap: 12px; align-items: flex-end; flex-wrap: wrap; margin-bottom: 16px; }
+  .bt-form label { font-size: 12px; color: var(--muted); display: block; margin-bottom: 4px; }
+  .bt-metric {
+    background: rgba(255,255,255,.04); border-radius: 8px; padding: 14px;
+    text-align: center;
+  }
+  .bt-metric-val { font-size: 22px; font-weight: 700; }
+  .bt-metric-lbl { font-size: 11px; color: var(--muted); margin-top: 3px; }
+
+  /* ── Login overlay ── */
+  #login-overlay {
+    display: none; position: fixed; inset: 0; z-index: 999;
+    background: rgba(13,17,23,.92); backdrop-filter: blur(6px);
+    align-items: center; justify-content: center;
+  }
+  #login-overlay.show { display: flex; }
+  .login-card {
+    background: var(--card); border: 1px solid var(--border);
+    border-radius: 14px; padding: 36px 40px; max-width: 420px; width: 90%;
+    text-align: center;
+  }
+  .login-card h2 { font-size: 22px; margin-bottom: 6px; }
+  .login-card p  { color: var(--muted); font-size: 13px; margin-bottom: 24px; line-height: 1.5; }
+  .login-steps {
+    text-align: left; background: rgba(255,255,255,.04);
+    border-radius: 8px; padding: 14px 18px; margin-bottom: 24px;
+    list-style: none;
+  }
+  .login-steps li {
+    padding: 5px 0; font-size: 13px; color: var(--muted);
+    display: flex; align-items: center; gap: 10px;
+  }
+  .login-steps li::before {
+    content: attr(data-step);
+    width: 22px; height: 22px; border-radius: 50%;
+    background: var(--upstox); color: #fff;
+    font-size: 11px; font-weight: 700;
+    display: flex; align-items: center; justify-content: center;
+    flex-shrink: 0;
+  }
+  #auth-error-msg { color: var(--red); font-size: 12px; margin-top: 12px; display: none; }
+  #auth-success-msg { color: var(--green); font-size: 13px; margin-top: 12px; display: none; }
+
+  /* ── Trade toggle switches ── */
+  .trade-toggle-block {
+    display: flex; align-items: center; gap: 10px;
+  }
+  .trade-toggle-label {
+    font-size: 13px; font-weight: 600; color: var(--text); white-space: nowrap;
+  }
+  .toggle-switch {
+    position: relative; display: inline-block; width: 44px; height: 24px; flex-shrink: 0;
+  }
+  .toggle-switch input { opacity: 0; width: 0; height: 0; }
+  .toggle-slider {
+    position: absolute; cursor: pointer; inset: 0;
+    background: rgba(255,255,255,.1); border: 1px solid var(--border);
+    border-radius: 24px; transition: .2s;
+  }
+  .toggle-slider::before {
+    content: ''; position: absolute;
+    width: 16px; height: 16px; border-radius: 50%;
+    background: var(--muted); left: 3px; top: 3px; transition: .2s;
+  }
+  .toggle-switch input:checked + .toggle-slider { background: rgba(35,134,54,.3); border-color: var(--accent); }
+  .toggle-switch input:checked + .toggle-slider::before { background: var(--green); transform: translateX(20px); }
+  .trade-toggle-status {
+    font-size: 12px; font-weight: 600; color: var(--muted);
+    min-width: 52px;
+  }
+  .trade-toggle-status.running { color: var(--green); }
+
+  /* ── Chart placeholder ── */
+  .chart-placeholder {
+    height: 260px; background: rgba(255,255,255,.02);
+    border-radius: 8px; display: flex; align-items: center; justify-content: center;
+    color: var(--muted); font-size: 13px; border: 1px dashed var(--border);
+  }
+
+  /* ── Misc ── */
+  .empty-state { text-align: center; color: var(--muted); padding: 40px 0; font-size: 13px; }
+  .tag {
+    display: inline-block; padding: 2px 8px; border-radius: 4px;
+    font-size: 11px; font-weight: 600;
+  }
+  .tag-buy  { background: rgba(63,185,80,.15); color: var(--green); }
+  .tag-sell { background: rgba(218,54,51,.15);  color: var(--red); }
+  .tag-open { background: rgba(31,111,235,.15); color: var(--accent2); }
+  .tag-closed { background: rgba(139,148,158,.15); color: var(--muted); }
+  .progress-wrap { background: rgba(255,255,255,.06); border-radius: 4px; height: 5px; margin-top: 6px; }
+  .progress-bar  { height: 5px; border-radius: 4px; background: var(--accent2); transition: width .4s; }
+  hr { border: none; border-top: 1px solid var(--border); margin: 14px 0; }
+  .spinner {
+    display: inline-block; width: 14px; height: 14px;
+    border: 2px solid rgba(255,255,255,.2); border-top-color: #fff;
+    border-radius: 50%; animation: spin .6s linear infinite;
+  }
+  @keyframes spin { to { transform: rotate(360deg); } }
+</style>
+<!-- Chart.js — required for trade sheet equity curve & P&L bar charts -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"
+        integrity="sha512-ZwR1/gSZM3ai6vCdI+LVF1zSq/5HznD3oD+sCoJrzXJ+yKiralyDpWSmQ9b/oZbNnLIbD3G0AmOEcPAFataCw=="
+        crossorigin="anonymous"
+        referrerpolicy="no-referrer"></script>
+</head>
+<body>
+
+<!-- ═══════════════════════════════════════════════════════ TOP BAR ═══ -->
+<div class="topbar">
+  <div class="topbar-left">
+    <div class="logo">FortiQuant</div>
+    <div class="mode-badge mode-live" id="mode-label">LIVE</div>
+    <div style="font-size:12px;color:var(--muted)" id="market-status">—</div>
+  </div>
+  <div class="topbar-right">
+    <!-- ── Signal / Ping Indicator ── -->
+    <div id="ping-indicator" title="">
+      <div class="ping-bar" id="pbar1"></div>
+      <div class="ping-bar" id="pbar2"></div>
+      <div class="ping-bar" id="pbar3"></div>
+      <div class="ping-bar" id="pbar4"></div>
+      <span id="ping-label" class="grey">-- ms</span>
+      <div id="ping-tooltip">
+        <div class="pt-title">📶 Signal & Ping Status</div>
+        <div class="pt-row"><span class="pt-key">Last Ping</span><span class="pt-val" id="tt-ping">-- ms</span></div>
+        <div class="pt-row"><span class="pt-key">Avg Ping (5s)</span><span class="pt-val" id="tt-avg">-- ms</span></div>
+        <div class="pt-row"><span class="pt-key">Data Received</span><span class="pt-val" id="tt-data-rx">-- KB</span></div>
+        <div class="pt-row"><span class="pt-key">Data Speed</span><span class="pt-val" id="tt-speed">-- KB/s</span></div>
+        <div class="pt-row"><span class="pt-key">Signal Quality</span><span class="pt-val" id="tt-quality">—</span></div>
+        <hr class="pt-divider"/>
+        <div class="pt-req">
+          <strong style="color:var(--text)">Min Required for Smooth Run:</strong><br/>
+          Ping ≤ 200ms &nbsp;|&nbsp; Speed ≥ 50 KB/s<br/>
+          Optimal: Ping &lt; 80ms &nbsp;|&nbsp; Speed &gt; 200 KB/s
+        </div>
+      </div>
+    </div>
+    <span id="clock">--:--:--</span>
+    <div style="position:relative;display:inline-block">
+      <div id="auth-badge" class="unauthenticated" onclick="handleAuthBadge()">
+        <div class="dot"></div>
+        <span id="auth-label">Login with Upstox</span>
+      </div>
+      <!-- Logout dropdown — only visible when authenticated -->
+      <div id="auth-dropdown" style="display:none;position:absolute;right:0;top:calc(100% + 6px);
+           background:var(--card);border:1px solid var(--border);border-radius:8px;
+           min-width:180px;z-index:9999;box-shadow:0 4px 16px rgba(0,0,0,.4);padding:8px 0">
+        <div style="padding:8px 14px;font-size:11px;color:var(--muted);border-bottom:1px solid var(--border);margin-bottom:4px">
+          Upstox Session
+        </div>
+        <div id="token-expiry-info" style="padding:4px 14px;font-size:11px;color:var(--muted)"></div>
+        <button onclick="handleLogout()" style="width:100%;text-align:left;padding:8px 14px;
+                background:none;border:none;color:#ff6b6b;cursor:pointer;font-size:13px;
+                display:flex;align-items:center;gap:8px;margin-top:4px"
+                onmouseover="this.style.background='rgba(255,107,107,0.1)'"
+                onmouseout="this.style.background='none'">
+          🔓 Logout
+        </button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ═══════════════════════════════════════════════════ LAYOUT ═══ -->
+<div class="layout">
+
+  <!-- Sidebar -->
+  <nav class="sidebar">
+    <div class="nav-section">Trading</div>
+    <button class="nav-item active" onclick="showPage('dashboard',this)">
+      <span class="nav-icon">📊</span> Dashboard
+    </button>
+    <button class="nav-item" onclick="showPage('positions',this)">
+      <span class="nav-icon">📋</span> Positions
+    </button>
+    <button class="nav-item" onclick="showPage('trades',this)">
+      <span class="nav-icon">📝</span> Trade Log
+    </button>
+
+    <div class="nav-section">Market</div>
+    <button class="nav-item" onclick="showPage('chart',this)">
+      <span class="nav-icon">📈</span> Chart
+    </button>
+    <button class="nav-item" onclick="showPage('optionchain',this)">
+      <span class="nav-icon">🔗</span> Option Chain
+    </button>
+    <button class="nav-item" onclick="showPage('backtest',this)">
+      <span class="nav-icon">🧪</span> Backtest
+    </button>
+
+    <div class="nav-section">System</div>
+    <button class="nav-item" onclick="showPage('strategies',this)">
+      <span class="nav-icon">⚙️</span> Strategies
+    </button>
+    <button class="nav-item" onclick="showPage('capital',this)">
+      <span class="nav-icon">💰</span> Capital
+    </button>
+    <button class="nav-item" onclick="showPage('paper',this)">
+      <span class="nav-icon">🧾</span> Paper Trade
+    </button>
+    <button class="nav-item" onclick="showPage('orders',this)">
+      <span class="nav-icon">📜</span> Orders
+    </button>
+  </nav>
+
+  <!-- Main -->
+  <div class="main">
+
+    <!-- ══════════ DASHBOARD PAGE ══════════ -->
+    <div class="page active" id="page-dashboard">
+
+      <!-- Engine controls -->
+      <div class="engine-bar">
+
+        <!-- Real Trade toggle -->
+        <div class="trade-toggle-block">
+          <span class="trade-toggle-label">Real Trade</span>
+          <label class="toggle-switch">
+            <input type="checkbox" id="toggle-live" onchange="handleToggle('live',this.checked)">
+            <span class="toggle-slider"></span>
+          </label>
+          <span class="trade-toggle-status" id="status-live">Stopped</span>
+        </div>
+
+        <div style="width:1px;background:var(--border);align-self:stretch;margin:0 6px"></div>
+
+        <!-- Paper Trade toggle -->
+        <div class="trade-toggle-block">
+          <span class="trade-toggle-label">Paper Trade</span>
+          <label class="toggle-switch">
+            <input type="checkbox" id="toggle-paper" onchange="handleToggle('paper',this.checked)">
+            <span class="toggle-slider"></span>
+          </label>
+          <span class="trade-toggle-status" id="status-paper">Stopped</span>
+        </div>
+
+        <div class="engine-status" style="margin-left:auto">
+          <div class="pulse off" id="engine-dot"></div>
+          <span id="engine-status-txt">Stopped</span>
+        </div>
+      </div>
+
+      <!-- Stats row -->
+      <div class="grid4" style="margin-bottom:16px">
+        <div class="stat">
+          <div class="stat-label">Daily P&amp;L</div>
+          <div class="stat-value" id="stat-pnl">₹0</div>
+          <div class="stat-sub" id="stat-pnl-sub">—</div>
+        </div>
+        <div class="stat">
+          <div class="stat-label">Capital Used</div>
+          <div class="stat-value" id="stat-cap-used">₹0</div>
+          <div class="progress-wrap"><div class="progress-bar" id="cap-bar" style="width:0%"></div></div>
+        </div>
+        <div class="stat">
+          <div class="stat-label">Total Trades</div>
+          <div class="stat-value" id="stat-trades">0</div>
+          <div class="stat-sub" id="stat-winrate">Win rate —</div>
+        </div>
+        <div class="stat">
+          <div class="stat-label">Open Position</div>
+          <div class="stat-value" id="stat-pos">None</div>
+          <div class="stat-sub" id="stat-pos-sub">—</div>
+        </div>
+      </div>
+
+      <!-- Current position -->
+      <div id="pos-panel" style="display:none"></div>
+
+      <!-- Recent trades mini table -->
+      <div class="card">
+        <div class="card-title">Recent Trades</div>
+        <div class="tbl-wrap">
+          <table>
+            <thead><tr>
+              <th>Ref</th><th>Type</th><th>Strike</th>
+              <th>Entry</th><th>Exit</th><th>P&amp;L</th><th>Reason</th>
+            </tr></thead>
+            <tbody id="recent-trades-body">
+              <tr><td colspan="7" class="empty-state">No trades yet</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+
+    <!-- ══════════ POSITIONS PAGE ══════════ -->
+    <div class="page" id="page-positions">
+      <div class="card">
+        <div class="card-title">Open Position</div>
+        <div id="pos-detail-wrap">
+          <div class="empty-state">No open position</div>
+        </div>
+      </div>
+      <div class="card" style="margin-top:0">
+        <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:12px">
+          <div class="card-title" style="margin:0">Live Position</div>
+          <button class="btn btn-red" onclick="manualExit()">⚡ Manual Exit</button>
+        </div>
+        <div id="pos-live-wrap"><div class="empty-state">No open position</div></div>
+      </div>
+    </div>
+
+    <!-- ══════════ TRADE LOG PAGE ══════════ -->
+    <div class="page" id="page-trades">
+      <div class="card">
+        <div class="card-title">All Trades</div>
+        <div class="tbl-wrap">
+          <table>
+            <thead><tr>
+              <th>Ref</th><th>Type</th><th>Strike</th><th>Expiry</th>
+              <th>CE Entry</th><th>PE Entry</th><th>CE Exit</th><th>PE Exit</th>
+              <th>P&amp;L</th><th>ROM%</th><th>Reason</th><th>Date</th>
+            </tr></thead>
+            <tbody id="trades-body">
+              <tr><td colspan="12" class="empty-state">No trades</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+
+    <!-- ══════════ CHART PAGE ══════════ -->
+    <div class="page" id="page-chart" style="display:none;height:100%;padding:0;overflow:hidden;">
+      <iframe
+        id="charts-iframe"
+        src=""
+        data-src="/charts/?embed=1"
+        style="width:100%;height:100%;border:none;display:block;"
+        allow="fullscreen"
+        loading="lazy"
+      ></iframe>
+    </div>
+
+    <!-- ══════════ OPTION CHAIN PAGE ══════════ -->
+    <div class="page" id="page-optionchain">
+      <div class="card">
+        <div style="display:flex;gap:12px;align-items:center;margin-bottom:14px;flex-wrap:wrap">
+          <div class="card-title" style="margin:0">Option Chain — NIFTY</div>
+          <select id="oc-expiry-select" onchange="renderChain()"></select>
+          <div style="margin-left:auto;color:var(--muted);font-size:13px">
+            Spot: <strong id="oc-spot" class="blue">—</strong>
+          </div>
+          <button class="btn btn-ghost" onclick="loadOptionChain()" style="font-size:12px">⟳ Refresh</button>
+        </div>
+        <div class="tbl-wrap">
+          <table>
+            <thead><tr>
+              <th class="oc-ce">CE LTP</th>
+              <th style="text-align:center">Strike</th>
+              <th class="oc-pe">PE LTP</th>
+            </tr></thead>
+            <tbody id="oc-body">
+              <tr><td colspan="3" class="empty-state">Loading…</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+
+    <!-- ══════════ BACKTEST PAGE ══════════ -->
+    <div class="page" id="page-backtest">
+      <div class="card">
+        <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:16px;flex-wrap:wrap;gap:10px">
+          <div class="card-title" style="margin:0">📊 Strategy Backtester</div>
+          <span style="font-size:11px;color:var(--muted);background:rgba(210,153,34,.1);
+            border:1px solid rgba(210,153,34,.3);border-radius:4px;padding:3px 8px">
+            ⚡ Black-Scholes synthetic data — results are approximate
+          </span>
+        </div>
+
+        <!-- Strategy selector -->
+        <div style="margin-bottom:16px">
+          <label style="font-size:11px;font-weight:600;color:var(--muted);letter-spacing:.5px;
+            text-transform:uppercase;display:block;margin-bottom:6px">Strategy</label>
+          <select id="bt-strategy" style="
+            background:var(--bg);color:var(--text);border:1px solid var(--border);
+            border-radius:6px;padding:8px 12px;font-size:13px;width:100%;max-width:420px;cursor:pointer">
+            <option value="">Loading strategies…</option>
+          </select>
+          <div id="bt-strategy-desc" style="font-size:11px;color:var(--muted);margin-top:6px;font-style:italic"></div>
+        </div>
+
+        <!-- Date range + run button -->
+        <div class="bt-form" style="align-items:flex-end">
+          <div>
+            <label>Start Date</label>
+            <input type="date" id="bt-start"/>
+          </div>
+          <div>
+            <label>End Date</label>
+            <input type="date" id="bt-end"/>
+          </div>
+          <button class="btn btn-blue" id="bt-run-btn" onclick="runBacktest()" style="height:36px">
+            ▶ Run Backtest
+          </button>
+        </div>
+
+        <!-- Loading state -->
+        <div id="bt-loading" style="display:none;padding:24px;text-align:center;color:var(--muted)">
+          <div class="spinner" style="width:24px;height:24px;margin:0 auto 10px"></div>
+          <div id="bt-loading-msg">Generating synthetic NIFTY data…</div>
+        </div>
+
+        <!-- Results -->
+        <div id="bt-results" style="display:none">
+          <hr style="border-color:var(--border);margin:18px 0"/>
+
+          <!-- Strategy + data source badge -->
+          <div id="bt-result-banner" style="
+            background:rgba(31,111,235,.08);border:1px solid rgba(31,111,235,.25);
+            border-radius:8px;padding:10px 14px;margin-bottom:16px;
+            display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px">
+            <span style="font-size:13px">
+              🎯 <strong id="bt-result-strategy"></strong>
+              &nbsp;·&nbsp;
+              <span id="bt-result-period" style="color:var(--muted)"></span>
+            </span>
+            <span id="bt-result-source" style="font-size:11px;color:var(--muted)"></span>
+          <span style="font-size:10px;background:rgba(63,185,80,.12);color:#3fb950;
+            border:1px solid rgba(63,185,80,.3);border-radius:4px;padding:2px 7px;white-space:nowrap">
+            v4.0 Engine
+          </span>
+          </div>
+
+          <!-- KPI grid row 1 -->
+          <div class="card-title" style="margin-bottom:10px">Performance Summary</div>
+          <div class="grid4" id="bt-summary-grid" style="margin-bottom:12px"></div>
+          <div class="grid4" id="bt-summary-grid2" style="margin-bottom:16px"></div>
+
+          <!-- Equity curve (mini canvas) -->
+          <div class="card-title" style="margin:16px 0 8px">Equity Curve</div>
+          <div style="position:relative;width:100%;height:180px;background:var(--bg);
+            border:1px solid var(--border);border-radius:8px;overflow:hidden">
+            <canvas id="bt-equity-canvas" style="display:block;width:100%;height:180px"></canvas>
+            <div id="bt-equity-msg" style="position:absolute;inset:0;display:flex;
+              align-items:center;justify-content:center;color:var(--muted);font-size:12px">
+              No data
+            </div>
+          </div>
+
+          <!-- Monthly breakdown -->
+          <div class="card-title" style="margin:16px 0 8px">Monthly P&amp;L</div>
+          <div class="tbl-wrap">
+            <table>
+              <thead><tr>
+                <th>Month</th><th>Trades</th><th>Wins</th><th>Win Rate</th><th>P&amp;L ₹</th>
+              </tr></thead>
+              <tbody id="bt-monthly-body"></tbody>
+            </table>
+          </div>
+
+          <!-- Exit reason breakdown -->
+          <div class="card-title" style="margin:16px 0 8px">Exit Reason Breakdown</div>
+          <div class="tbl-wrap">
+            <table>
+              <thead><tr><th>Reason</th><th>Trades</th><th>Wins</th><th>Total P&amp;L</th></tr></thead>
+              <tbody id="bt-reasons-body"></tbody>
+            </table>
+          </div>
+
+          <!-- Trade-by-trade -->
+          <div style="display:flex;justify-content:space-between;align-items:center;margin:16px 0 8px">
+            <div class="card-title" style="margin:0">Trade-by-Trade Log</div>
+            <span id="bt-trade-count" style="font-size:11px;color:var(--muted)"></span>
+          </div>
+          <div class="tbl-wrap">
+            <table>
+              <thead><tr>
+                <th>Type</th><th>Entry</th><th>Exit</th><th>Strike</th>
+                <th>CE In</th><th>PE In</th><th>CE Out</th><th>PE Out</th>
+                <th>VIX</th><th>Regime</th>
+                <th>Gross ₹</th><th>Cost ₹</th><th>Net ₹</th><th>ROM%</th><th>Reason</th>
+              </tr></thead>
+              <tbody id="bt-trades-body"></tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ══════════ STRATEGIES PAGE ══════════ -->
+    <div class="page" id="page-strategies">
+      <div class="card">
+        <div class="card-title">Strategy Engine Control
+          <span style="font-size:11px;font-weight:400;color:var(--muted);margin-left:10px">Both strategies can be active and run at the same time</span>
+        </div>
+        <div id="strategies-list">Loading…</div>
+      </div>
+    </div>
+
+    <!-- ══════════ CAPITAL PAGE (LIVE TRADING ONLY) ══════════ -->
+    <div class="page" id="page-capital">
+      <div class="card">
+        <div class="card-title">Capital Overview <span style="font-size:11px;font-weight:400;color:var(--muted);margin-left:8px">(Live Trading Only)</span></div>
+        <div class="grid3" id="capital-grid">Loading…</div>
+      </div>
+    </div>
+
+    <!-- ══════════ PAPER TRADE PAGE ══════════ -->
+    <div class="page" id="page-paper">
+      <!-- Paper Capital Summary (Task 1/2: isolated from live capital) -->
+      <div class="card">
+        <div class="card-title" style="display:flex;justify-content:space-between;align-items:center">
+          Paper Trade Amount
+          <button onclick="loadPaperData()" style="font-size:11px;padding:3px 10px;border-radius:4px;background:var(--accent);color:#fff;border:none;cursor:pointer">&#8635; Refresh</button>
+        </div>
+        <div class="grid3" id="paper-capital-grid">Loading…</div>
+      </div>
+      <!-- Paper Stats -->
+      <div class="card">
+        <div class="card-title">Paper Trading Stats</div>
+        <div class="grid4" id="paper-stats-grid">Loading…</div>
+      </div>
+      <!-- Paper P&L Chart (Task 3) -->
+      <div class="card">
+        <div class="card-title">Paper P&amp;L Chart</div>
+        <canvas id="paper-pnl-chart" height="120" style="width:100%;display:block"></canvas>
+        <div id="paper-pnl-empty" style="display:none;text-align:center;padding:24px;color:var(--muted);font-size:13px">No completed trades yet</div>
+      </div>
+      <!-- Open Position -->
+      <div class="card" id="paper-position-card" style="display:none">
+        <div class="card-title">&#128202; Open Paper Position</div>
+        <div id="paper-position-body" style="font-size:13px;line-height:1.9"></div>
+      </div>
+      <!-- Paper Trades Table -->
+      <div class="card">
+        <div class="card-title" style="display:flex;justify-content:space-between;align-items:center">
+          Paper Trades
+          <span id="paper-last-updated" style="font-size:11px;color:var(--muted)"></span>
+        </div>
+        <div class="tbl-wrap">
+          <table>
+            <thead><tr>
+              <th>Ref</th><th>Type</th><th>Strike</th>
+              <th>CE Entry</th><th>PE Entry</th><th>P&amp;L</th><th>Status</th>
+            </tr></thead>
+            <tbody id="paper-trades-body">
+              <tr><td colspan="7" class="empty-state">No paper trades</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+
+    <!-- ══════════ ORDERS PAGE ══════════ -->
+    <div class="page" id="page-orders">
+      <div class="card">
+        <div class="card-title">Order Book</div>
+        <div class="tbl-wrap">
+          <table>
+            <thead><tr>
+              <th>Order ID</th><th>Symbol</th><th>Type</th><th>Qty</th>
+              <th>Price</th><th>Status</th><th>Time</th>
+            </tr></thead>
+            <tbody id="orders-body">
+              <tr><td colspan="7" class="empty-state">No orders</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+
+  </div><!-- /main -->
+</div><!-- /layout -->
+
+<!-- ═══════════════════════════ LOGIN OVERLAY ═══════════════════════════ -->
+<div id="login-overlay">
+  <div class="login-card">
+    <div style="font-size:38px;margin-bottom:10px">🔐</div>
+    <h2>Login with Upstox</h2>
+    <p>You'll be taken to Upstox's official website to complete login securely. No credentials are stored in this app.</p>
+
+    <ul class="login-steps">
+      <li data-step="1">Enter your registered mobile number on Upstox</li>
+      <li data-step="2">Enter the OTP sent to your phone</li>
+      <li data-step="3">Enter your Upstox PIN / password</li>
+      <li data-step="4">You're redirected back here — done! ✅</li>
+    </ul>
+
+    <button class="btn btn-upstox" style="width:100%;justify-content:center;padding:12px" onclick="openUpstoxLogin()">
+      🔗 Open Upstox Login Page
+    </button>
+    <div id="auth-error-msg">❌ Login failed. Please try again.</div>
+    <div id="auth-success-msg">✅ Login successful! Loading dashboard…</div>
+    <button class="btn btn-ghost" style="width:100%;justify-content:center;margin-top:12px;font-size:12px" onclick="closeLoginOverlay()">
+      Cancel
+    </button>
+  </div>
+</div>
+
+<!-- ═══════════════════════════ JAVASCRIPT ═══════════════════════════ -->
+<script>
+// ── State ────────────────────────────────────────────────────────────────
+let _authenticated = false;
+let _ocData = null;
+let _pollTimer = null;
+
+// ── Clock ────────────────────────────────────────────────────────────────
+function updateClock() {
+  const now = new Date();
+  document.getElementById('clock').textContent = now.toLocaleTimeString('en-IN',{hour12:false});
+}
+setInterval(updateClock, 1000);
+updateClock();
+
+// ── Page navigation ──────────────────────────────────────────────────────
+function showPage(id, el) {
+  // Hide all pages
+  document.querySelectorAll('.page').forEach(p => {
+    p.classList.remove('active');
+    p.style.display = 'none';
+  });
+  document.querySelectorAll('.nav-item').forEach(n => n.classList.remove('active'));
+
+  const page = document.getElementById('page-' + id);
+  page.style.display = id === 'chart' ? 'flex' : 'block';
+  page.classList.add('active');
+  if (el) el.classList.add('active');
+
+  // Chart page: lazy-load iframe, zero padding
+  if (id === 'chart') {
+    document.querySelector('.main').style.padding = '0';
+    const iframe = document.getElementById('charts-iframe');
+    if (!iframe.src || iframe.src === window.location.href || iframe.src.endsWith('/')) {
+      iframe.src = iframe.dataset.src;
+    }
+    return;
+  }
+  document.querySelector('.main').style.padding = '20px';
+
+  // Lazy-load page data
+  if (id === 'trades')      loadTrades();
+  if (id === 'optionchain') loadOptionChain();
+  if (id === 'paper')       { loadPaperData(); }
+  if (id === 'orders')      loadOrders();
+  if (id === 'capital')     loadCapital();
+  if (id === 'strategies')  loadStrategies();
+  if (id === 'backtest')    initBacktest();
+}
+
+// ── Auth ─────────────────────────────────────────────────────────────────
+async function checkAuth() {
+  try {
+    const r = await fetch('/api/auth/status');
+    const d = await r.json();
+    _authenticated = d.data.authenticated;
+    updateAuthUI();
+
+    // Check for auth callback result in URL
+    const params = new URLSearchParams(window.location.search);
+    if (params.get('auth') === 'success') {
+      _authenticated = true;
+      document.getElementById('auth-success-msg').style.display = 'block';
+      document.getElementById('auth-error-msg').style.display   = 'none';
+      setTimeout(closeLoginOverlay, 1500);
+      updateAuthUI();
+      window.history.replaceState({}, '', '/');
+    } else if (params.get('auth') === 'error') {
+      document.getElementById('auth-error-msg').style.display   = 'block';
+      document.getElementById('login-overlay').classList.add('show');
+      window.history.replaceState({}, '', '/');
+    }
+  } catch(e) {
+    console.error('Auth check failed', e);
+  }
+}
+
+function updateAuthUI() {
+  const badge = document.getElementById('auth-badge');
+  const label = document.getElementById('auth-label');
+  if (_authenticated) {
+    badge.classList.remove('unauthenticated');
+    badge.classList.add('authenticated');
+    label.textContent = 'Connected ▾';
+  } else {
+    badge.classList.remove('authenticated');
+    badge.classList.add('unauthenticated');
+    label.textContent = 'Login with Upstox';
+    // Hide dropdown if open
+    const dd = document.getElementById('auth-dropdown');
+    if (dd) { dd.style.display = 'none'; _dropdownOpen = false; }
+  }
+}
+
+// ── Auth dropdown ────────────────────────────────────────────────────────
+let _dropdownOpen = false;
+
+function handleAuthBadge() {
+  if (!_authenticated) {
+    showLoginOverlay();
+    return;
+  }
+  // Toggle dropdown when already connected
+  _dropdownOpen = !_dropdownOpen;
+  const dd = document.getElementById('auth-dropdown');
+  dd.style.display = _dropdownOpen ? 'block' : 'none';
+  if (_dropdownOpen) {
+    // Show token expiry info
+    try {
+      fetch('/api/auth/status').then(r => r.json()).then(d => {
+        const secs = d.data && d.data.expires_in_seconds;
+        const info = document.getElementById('token-expiry-info');
+        if (secs > 0) {
+          const h = Math.floor(secs / 3600);
+          const m = Math.floor((secs % 3600) / 60);
+          info.textContent = `Token expires in ${h}h ${m}m`;
+          info.style.color = secs < 1800 ? '#ff6b6b' : 'var(--muted)';
+        } else {
+          info.textContent = 'Token expired';
+          info.style.color = '#ff6b6b';
+        }
+      });
+    } catch(e) {}
+  }
+}
+
+// Close dropdown when clicking outside
+document.addEventListener('click', function(e) {
+  if (_dropdownOpen && !e.target.closest('#auth-dropdown') && !e.target.closest('#auth-badge')) {
+    _dropdownOpen = false;
+    document.getElementById('auth-dropdown').style.display = 'none';
+  }
+});
+
+async function handleLogout() {
+  // Safety check — warn if market is open
+  const now = new Date();
+  const h = now.getHours(), m = now.getMinutes();
+  const isMarketHours = (h > 9 || (h === 9 && m >= 15)) && (h < 15 || (h === 15 && m <= 30));
+  if (isMarketHours) {
+    const ok = confirm(
+      '⚠️ MARKET IS CURRENTLY OPEN\n\n' +
+      'Logging out during market hours will stop all live data and may affect open positions.\n\n' +
+      'Are you sure you want to logout?'
+    );
+    if (!ok) {
+      _dropdownOpen = false;
+      document.getElementById('auth-dropdown').style.display = 'none';
+      return;
+    }
+  }
+  try {
+    await fetch('/api/auth/logout', { method: 'POST' });
+    _authenticated = false;
+    _dropdownOpen = false;
+    document.getElementById('auth-dropdown').style.display = 'none';
+    updateAuthUI();
+    showLoginOverlay();
+  } catch(e) {
+    alert('Logout failed: ' + e.message);
+  }
+}
+
+function showLoginOverlay() {
+  document.getElementById('auth-error-msg').style.display   = 'none';
+  document.getElementById('auth-success-msg').style.display = 'none';
+  document.getElementById('login-overlay').classList.add('show');
+}
+
+function closeLoginOverlay() {
+  document.getElementById('login-overlay').classList.remove('show');
+}
+
+async function openUpstoxLogin() {
+  try {
+    const r = await fetch('/api/auth/login_url');
+    const d = await r.json();
+    if (d.data && d.data.url) {
+      // Redirect the current tab to Upstox — they'll redirect back to /callback
+      window.location.href = d.data.url;
+    }
+  } catch(e) {
+    document.getElementById('auth-error-msg').textContent = 'Could not get login URL. Is the server running?';
+    document.getElementById('auth-error-msg').style.display = 'block';
+  }
+}
+
+// ── Task 5: Market Phase Display ─────────────────────────────────────────
+// _countdownInterval: holds setInterval id for the 30→0 countdown
+let _countdownInterval = null;
+
+function _applyMarketPhase(s) {
+  const el = document.getElementById('market-status');
+  if (!el) return;
+
+  // Clear any previous countdown
+  if (_countdownInterval) { clearInterval(_countdownInterval); _countdownInterval = null; }
+
+  const phase = s.market_phase || '';
+
+  if (!s.is_trading_day) {
+    el.textContent = 'Market Closed';
+    el.style.color = 'var(--red)';
+    return;
+  }
+
+  if (phase === 'closed') {
+    el.textContent = 'Market Closed';
+    el.style.color = 'var(--red)';
+  } else if (phase === 'premarket') {
+    el.textContent = 'Pre-Market Open';
+    el.style.color = 'var(--yellow)';
+  } else if (phase === 'waiting') {
+    el.textContent = 'Waiting for Market Open';
+    el.style.color = 'var(--yellow)';
+  } else if (phase.startsWith('countdown:')) {
+    let secs = parseInt(phase.split(':')[1], 10) || 30;
+    el.style.color = 'var(--yellow)';
+    el.textContent = secs + 's to Market Open';
+    // Run client-side countdown so it updates every second without a poll
+    _countdownInterval = setInterval(() => {
+      secs--;
+      if (secs <= 0) {
+        clearInterval(_countdownInterval);
+        _countdownInterval = null;
+        el.textContent = 'Market Open';
+        el.style.color = 'var(--green)';
+      } else {
+        el.textContent = secs + 's to Market Open';
+      }
+    }, 1000);
+  } else if (phase === 'open' || s.market_open) {
+    el.textContent = 'Market Open';
+    el.style.color = 'var(--green)';
+  } else {
+    // Fallback for older server that doesn't send market_phase
+    el.textContent = s.market_open ? 'Market Open'
+                   : (s.market_closed ? 'Market Closed' : 'Pre-Market');
+    el.style.color = s.market_open ? 'var(--green)'
+                   : (s.market_closed ? 'var(--red)' : 'var(--yellow)');
+  }
+}
+
+// ── Status polling ────────────────────────────────────────────────────────
+async function pollStatus() {
+  try {
+    const r = await fetch('/api/status');
+    const d = await r.json();
+    if (d.status !== 'ok') return;
+    const s = d.data;
+
+    // Mode badge
+    // MULTI-STRATEGY: reflects the mode of whichever engine(s) are running,
+    // falling back to the legacy top-level s.mode if none are running yet.
+    const _engines0 = s.engines || {};
+    const _runningEntry0 = Object.values(_engines0).find(e => e.running);
+    const _badgeMode = (_runningEntry0 && _runningEntry0.mode) || s.mode || 'LIVE';
+    const mb = document.getElementById('mode-label');
+    mb.textContent = _badgeMode.toUpperCase();
+    mb.className = 'mode-badge mode-' + (_badgeMode === 'paper' ? 'paper' : 'live');
+
+    // Market status — Task 5: rich phase display using server-provided market_phase
+    _applyMarketPhase(s);
+
+    // Engine
+    // MULTI-STRATEGY: "running" reflects whether ANY active-strategy engine
+    // is running, not just ema_straddle, so the global switch stays in sync
+    // when only st_ema (or only ema_straddle) happens to be running.
+    const engines = s.engines || {};
+    const engineList = Object.values(engines);
+    const anyRunning = engineList.some(e => e.running);
+    const runningEntry = engineList.find(e => e.running);
+    const running = anyRunning;
+    const mode    = (runningEntry && runningEntry.mode) || s.mode || 'live';
+    document.getElementById('engine-dot').className = 'pulse' + (running ? '' : ' off');
+    document.getElementById('engine-status-txt').textContent = running ? 'Running' : 'Stopped';
+
+    // Sync toggle states
+    const liveChk  = document.getElementById('toggle-live');
+    const paperChk = document.getElementById('toggle-paper');
+    liveChk.checked  = running && mode !== 'paper';
+    paperChk.checked = running && mode === 'paper';
+    const livRun  = running && mode !== 'paper';
+    const papRun  = running && mode === 'paper';
+    const liveStatus  = document.getElementById('status-live');
+    const paperStatus = document.getElementById('status-paper');
+    liveStatus.textContent  = livRun  ? 'Running' : 'Stopped';
+    paperStatus.textContent = papRun  ? 'Running' : 'Stopped';
+    liveStatus.className    = 'trade-toggle-status' + (livRun  ? ' running' : '');
+    paperStatus.className   = 'trade-toggle-status' + (papRun  ? ' running' : '');
+
+    // Stats
+    const rs = s.risk || {};
+    const st = s.stats || {};
+
+    const pnl = rs.daily_pnl || 0;
+    const pnlEl = document.getElementById('stat-pnl');
+    pnlEl.textContent = '₹' + pnl.toLocaleString('en-IN', {maximumFractionDigits:0});
+    pnlEl.className = 'stat-value ' + (pnl >= 0 ? 'green' : 'red');
+
+    const used = rs.capital_used || 0;
+    const dep  = rs.deployed_capital || 1;
+    document.getElementById('stat-cap-used').textContent = '₹' + used.toLocaleString('en-IN',{maximumFractionDigits:0});
+    document.getElementById('cap-bar').style.width = Math.min(100, used/dep*100).toFixed(1) + '%';
+
+    document.getElementById('stat-trades').textContent = st.total_trades || 0;
+    const wr = st.total_trades ? ((st.winning_trades||0)/st.total_trades*100).toFixed(1) : '—';
+    document.getElementById('stat-winrate').textContent = 'Win rate ' + (wr !== '—' ? wr + '%' : wr);
+  } catch(e) {}
+
+  // Position mini
+  loadPositionMini();
+}
+
+async function loadPositionMini() {
+  try {
+    const r = await fetch('/api/position');
+    const d = await r.json();
+    const pos = d.data;
+
+    const statPos = document.getElementById('stat-pos');
+    const statPosSub = document.getElementById('stat-pos-sub');
+    const panel = document.getElementById('pos-panel');
+
+    if (!pos) {
+      statPos.textContent = 'None';
+      statPosSub.textContent = '—';
+      panel.style.display = 'none';
+      return;
+    }
+
+    statPos.textContent = pos.trade_type + ' ' + pos.strike;
+    const lp = pos.live_pnl || 0;
+    statPosSub.textContent = '₹' + lp.toLocaleString('en-IN', {maximumFractionDigits:0});
+    statPosSub.className   = 'stat-sub ' + (lp >= 0 ? 'green' : 'red');
+
+    panel.style.display = 'block';
+    panel.innerHTML = `
+      <div class="pos-panel">
+        <div class="pos-header">
+          <span><strong>NIFTY ${pos.strike} — ${pos.expiry}</strong></span>
+          <span class="pos-tag ${pos.trade_type==='BUY'?'pos-buy':'pos-sell'}">${pos.trade_type}</span>
+        </div>
+        <div class="grid4">
+          <div><div style="font-size:11px;color:var(--muted)">CE Entry</div><div>₹${(pos.ce_entry_price||0).toFixed(2)}</div></div>
+          <div><div style="font-size:11px;color:var(--muted)">PE Entry</div><div>₹${(pos.pe_entry_price||0).toFixed(2)}</div></div>
+          <div><div style="font-size:11px;color:var(--muted)">Live P&L</div><div class="${lp>=0?'green':'red'}">₹${lp.toLocaleString('en-IN',{maximumFractionDigits:0})}</div></div>
+          <div><div style="font-size:11px;color:var(--muted)">Margin</div><div>₹${(pos.margin||0).toLocaleString('en-IN',{maximumFractionDigits:0})}</div></div>
+        </div>
+      </div>`;
+
+    // Also update positions page
+    document.getElementById('pos-detail-wrap').innerHTML = panel.innerHTML;
+    document.getElementById('pos-live-wrap').innerHTML   = panel.innerHTML;
+
+  } catch(e) {}
+}
+
+// Recent trades on dashboard
+async function loadRecentTrades() {
+  try {
+    const r = await fetch('/api/trades?limit=8');
+    const d = await r.json();
+    const body = document.getElementById('recent-trades-body');
+    const rows = d.data || [];
+    if (!rows.length) { body.innerHTML = '<tr><td colspan="7" class="empty-state">No trades yet</td></tr>'; return; }
+    body.innerHTML = rows.map(t => {
+      const pnl = t.pnl_inr || 0;
+      return `<tr>
+        <td><code style="font-size:11px">${t.trade_ref||'—'}</code></td>
+        <td><span class="tag tag-${(t.trade_type||'').toLowerCase()}">${t.trade_type||'—'}</span></td>
+        <td>${t.strike||'—'}</td>
+        <td>${fmt(t.ce_entry_price)} / ${fmt(t.pe_entry_price)}</td>
+        <td>${fmt(t.ce_exit_price)} / ${fmt(t.pe_exit_price)}</td>
+        <td class="${pnl>=0?'green':'red'}">₹${pnl.toLocaleString('en-IN',{maximumFractionDigits:0})}</td>
+        <td style="font-size:11px;color:var(--muted)">${t.exit_reason||'OPEN'}</td>
+      </tr>`;
+    }).join('');
+  } catch(e) {}
+}
+
+// ── Engine control ────────────────────────────────────────────────────────
+// MULTI-STRATEGY: the global Real Trade / Paper Trade switch now starts or
+// stops EVERY strategy currently marked ACTIVE on the Strategies page (in
+// the chosen mode) — not just ema_straddle. Strategies marked INACTIVE are
+// left alone. The per-strategy ACTIVE/INACTIVE switch on the Strategies
+// page (see loadStrategies/toggleStrategy below) only marks eligibility;
+// if the global switch is already ON, flipping a strategy to ACTIVE starts
+// it immediately in the current global mode, and flipping it to INACTIVE
+// stops just that one engine.
+async function _getActiveStrategyIds() {
+  try {
+    const r = await fetch('/api/strategies');
+    const d = await r.json();
+    return (d.data || []).filter(s => s.active).map(s => s.id);
+  } catch(e) {
+    return ['ema_straddle']; // safe fallback
+  }
+}
+
+async function handleToggle(mode, enable) {
+  const liveChk  = document.getElementById('toggle-live');
+  const paperChk = document.getElementById('toggle-paper');
+
+  // ── LIVE MODE ENABLE: capital gate ──────────────────────────────────────
+  if (enable && mode === 'live') {
+    // Revert checkbox immediately — only re-enable after capital confirmed
+    liveChk.checked  = false;
+    paperChk.checked = false;
+    liveChk.disabled  = true;
+    paperChk.disabled = true;
+
+    // Show inline "Checking capital…" status
+    const statusEl = document.getElementById('status-live');
+    const prevText  = statusEl.textContent;
+    const prevClass = statusEl.className;
+    statusEl.textContent = 'Checking…';
+    statusEl.className   = 'trade-toggle-status';
+
+    let cap;
+    try {
+      const r = await fetch('/api/capital/check', {signal: AbortSignal.timeout(6000)});
+      cap = (await r.json()).data;
+    } catch(e) {
+      cap = {ok: false, error: 'Capital check timed out — check connection'};
+    }
+
+    // Restore status label
+    statusEl.textContent = prevText;
+    statusEl.className   = prevClass;
+    liveChk.disabled  = false;
+    paperChk.disabled = false;
+
+    const avail      = cap?.available   || 0;
+    const required   = cap?.required    || 0;
+    const used       = cap?.used        || 0;
+    const sufficient = cap?.sufficient;
+    const mktClosed  = cap?.market_closed || false;
+
+    // Auth failure — hard block (not just network/market-closed)
+    if (!cap || (!cap.ok && !mktClosed)) {
+      const errTxt = cap?.error || 'Unknown error fetching account balance.';
+      const isAuth = errTxt.toLowerCase().includes('auth') ||
+                     errTxt.toLowerCase().includes('login') ||
+                     errTxt.toLowerCase().includes('token');
+      _showCapitalModal({
+        title:   isAuth ? '🔒 Not Authenticated' : '⚠️ Cannot Verify Capital',
+        body:    errTxt,
+        sub:     isAuth ? 'Please login to Upstox first.' : 'Check your connection.',
+        verdict: 'blocked'
+      });
+      return;   // toggle stays OFF
+    }
+
+    // Zero balance confirmed — hard block with "add fund" message
+    if (!sufficient && !mktClosed) {
+      _showCapitalModal({
+        title:   '🚫 Please Add Funds',
+        body:    'Please add fund then process will be continue',
+        sub:     avail > 0
+          ? `Available: ₹${_fmtNum(avail)} — add more funds to trade.`
+          : 'Your account shows zero available margin.',
+        verdict: 'blocked'
+      });
+      return;   // toggle stays OFF
+    }
+
+    // Market closed — warn but allow proceeding
+    if (mktClosed) {
+      const confirmed = await _showCapitalModal({
+        title:   '🌙 Market Currently Closed',
+        body:    'Upstox cannot provide balance data outside market hours.<br>Engine will start and wait for market open (09:30 IST).',
+        sub:     'You can start the engine now — it will activate at market open.',
+        verdict: 'ok'
+      });
+      if (!confirmed) return;
+    } else {
+      // Capital OK — confirm and proceed
+      const confirmed = await _showCapitalModal({
+        title:   '✅ Capital Verified',
+        body:    `Available: ₹${_fmtNum(avail)}&nbsp;&nbsp;|&nbsp;&nbsp;Used: ₹${_fmtNum(used)}`,
+        sub:     'Account has sufficient funds. Start live trading?',
+        verdict: 'ok'
+      });
+      if (!confirmed) return;   // user cancelled
+    }
+  }
+  // ── END capital gate ─────────────────────────────────────────────────────
+
+  // Immediately reflect the visual state
+  if (enable) {
+    if (mode === 'live') { liveChk.checked = true;  paperChk.checked = false; }
+    else                 { paperChk.checked = true; liveChk.checked  = false; }
+  } else {
+    if (mode === 'live') liveChk.checked  = false;
+    else                 paperChk.checked = false;
+  }
+
+  // Update status labels immediately so user sees feedback at once
+  _applyEngineUI(enable, mode);
+
+  // Disable both toggles only for the duration of the API call(s)
+  liveChk.disabled = true;
+  paperChk.disabled = true;
+
+  try {
+    // MULTI-STRATEGY: act on every strategy currently marked ACTIVE.
+    const activeIds = await _getActiveStrategyIds();
+    if (enable) {
+      let anyFailed = false;
+      for (const sid of activeIds) {
+        const r = await fetch('/api/start', {
+          method: 'POST',
+          headers: {'Content-Type': 'application/json'},
+          body: JSON.stringify({mode, strategy_id: sid})
+        });
+        const d = await r.json();
+        if (d.status !== 'ok') {
+          anyFailed = true;
+          console.warn('start failed for', sid, d.message);
+        }
+      }
+      if (anyFailed) {
+        if (mode === 'live') liveChk.checked  = false;
+        else                 paperChk.checked = false;
+        _applyEngineUI(false, mode);
+        _showCapitalModal({title: '⚠️ Start Failed', body: 'One or more strategies failed to start — check logs.', verdict: 'blocked'});
+      }
+    } else {
+      for (const sid of activeIds) {
+        await fetch('/api/stop', {
+          method: 'POST',
+          headers: {'Content-Type': 'application/json'},
+          body: JSON.stringify({strategy_id: sid})
+        });
+      }
+    }
+  } catch(e) {
+    console.error('Toggle error:', e);
+  } finally {
+    liveChk.disabled  = false;
+    paperChk.disabled = false;
+    pollStatus();
+  }
+}
+
+/* ── Capital modal helper ───────────────────────────────────────────────────
+   verdict='ok'      → shows Confirm + Cancel buttons, returns Promise<bool>
+   verdict='blocked' → shows only Close button, returns Promise<false>        */
+function _showCapitalModal({title, body, sub='', verdict}) {
+  return new Promise(resolve => {
+    // Remove any existing modal
+    const old = document.getElementById('_cap-modal');
+    if (old) old.remove();
+
+    const isOk = verdict === 'ok';
+    const overlay = document.createElement('div');
+    overlay.id = '_cap-modal';
+    overlay.style.cssText = `
+      position:fixed;inset:0;z-index:9999;
+      display:flex;align-items:center;justify-content:center;
+      background:rgba(0,0,0,.65);backdrop-filter:blur(4px);
+    `;
+
+    overlay.innerHTML = `
+      <div style="
+        background:var(--surface,#1a1f2e);border:1px solid var(--border,#2d3748);
+        border-radius:14px;padding:28px 32px;min-width:320px;max-width:420px;
+        box-shadow:0 8px 40px rgba(0,0,0,.6);text-align:center;
+        animation:_capFadeIn .15s ease;
+      ">
+        <div style="font-size:17px;font-weight:700;margin-bottom:14px;color:var(--text,#e2e8f0)">${title}</div>
+        <div style="font-size:14px;color:var(--text-muted,#94a3b8);line-height:1.7;margin-bottom:${sub?'8px':'18px'}">${body}</div>
+        ${sub ? `<div style="font-size:12px;color:var(--text-muted,#94a3b8);margin-bottom:18px;opacity:.8">${sub}</div>` : ''}
+        <div style="display:flex;gap:10px;justify-content:center">
+          ${isOk ? `<button id="_cap-confirm" style="
+            background:var(--accent,#238636);color:#fff;border:none;
+            padding:9px 24px;border-radius:8px;cursor:pointer;font-size:14px;font-weight:600;
+          ">Start Live</button>` : ''}
+          <button id="_cap-close" style="
+            background:${isOk?'transparent':'var(--accent,#238636)'};
+            color:${isOk?'var(--text-muted,#94a3b8)':'#fff'};
+            border:${isOk?'1px solid var(--border,#2d3748)':'none'};
+            padding:9px 24px;border-radius:8px;cursor:pointer;font-size:14px;font-weight:600;
+          ">${isOk ? 'Cancel' : 'Close'}</button>
+        </div>
+      </div>
+      <style>@keyframes _capFadeIn{from{opacity:0;transform:scale(.95)}to{opacity:1;transform:scale(1)}}</style>
+    `;
+
+    document.body.appendChild(overlay);
+
+    if (isOk) {
+      document.getElementById('_cap-confirm').onclick = () => { overlay.remove(); resolve(true);  };
+    }
+    document.getElementById('_cap-close').onclick   = () => { overlay.remove(); resolve(false); };
+    overlay.addEventListener('click', e => { if (e.target === overlay) { overlay.remove(); resolve(false); } });
+  });
+}
+
+function _fmtNum(n) {
+  return Number(n).toLocaleString('en-IN', {maximumFractionDigits:0});
+}
+
+// Apply engine running/stopped UI immediately without waiting for pollStatus
+function _applyEngineUI(running, mode) {
+  const liveStatus  = document.getElementById('status-live');
+  const paperStatus = document.getElementById('status-paper');
+  const dot         = document.getElementById('engine-dot');
+  const txt         = document.getElementById('engine-status-txt');
+  const livRun = running && mode !== 'paper';
+  const papRun = running && mode === 'paper';
+  liveStatus.textContent  = livRun  ? 'Running' : 'Stopped';
+  paperStatus.textContent = papRun  ? 'Running' : 'Stopped';
+  liveStatus.className    = 'trade-toggle-status' + (livRun  ? ' running' : '');
+  paperStatus.className   = 'trade-toggle-status' + (papRun  ? ' running' : '');
+  dot.className = 'pulse' + (running ? '' : ' off');
+  txt.textContent = running ? 'Running' : 'Stopped';
+}
+
+// Legacy aliases kept so nothing else breaks
+async function startEngine(mode) {
+  await fetch('/api/start', {method:'POST', headers:{'Content-Type':'application/json'}, body: JSON.stringify({mode: mode||'live'})});
+  await pollStatus();
+}
+async function stopEngine() {
+  if (!confirm('Stop the trading engine?')) return;
+  await fetch('/api/stop', {method:'POST'});
+  await pollStatus();
+}
+
+async function manualExit() {
+  if (!confirm('Exit the current open position now?')) return;
+  try {
+    const r = await fetch('/api/exit', {method:'POST'});
+    const d = await r.json();
+    alert(d.data?.message || d.message || JSON.stringify(d));
+  } catch(e) { alert('Error: ' + e); }
+}
+
+// ── Trades page ───────────────────────────────────────────────────────────
+async function loadTrades() {
+  try {
+    const r = await fetch('/api/trades?limit=200');
+    const d = await r.json();
+    const body = document.getElementById('trades-body');
+    const rows = d.data || [];
+    if (!rows.length) { body.innerHTML = '<tr><td colspan="12" class="empty-state">No trades</td></tr>'; return; }
+    body.innerHTML = rows.map(t => {
+      const pnl = t.pnl_inr || 0;
+      return `<tr>
+        <td><code style="font-size:11px">${t.trade_ref||'—'}</code></td>
+        <td><span class="tag tag-${(t.trade_type||'').toLowerCase()}">${t.trade_type||'—'}</span></td>
+        <td>${t.strike||'—'}</td>
+        <td>${t.expiry||'—'}</td>
+        <td>${fmt(t.ce_entry_price)}</td>
+        <td>${fmt(t.pe_entry_price)}</td>
+        <td>${fmt(t.ce_exit_price)}</td>
+        <td>${fmt(t.pe_exit_price)}</td>
+        <td class="${pnl>=0?'green':'red'}">₹${pnl.toLocaleString('en-IN',{maximumFractionDigits:0})}</td>
+        <td>${(t.rom_pct||0).toFixed(2)}%</td>
+        <td style="font-size:11px;color:var(--muted)">${t.exit_reason||'OPEN'}</td>
+        <td style="font-size:11px;color:var(--muted)">${(t.entry_time||'').slice(0,10)}</td>
+      </tr>`;
+    }).join('');
+  } catch(e) {}
+}
+
+// ── Chart page is served as iframe from /charts/ (all_charts.py) ──────────
+// ── Option chain ──────────────────────────────────────────────────────────
+async function loadOptionChain() {
+  document.getElementById('oc-body').innerHTML = '<tr><td colspan="3" class="empty-state">Loading…</td></tr>';
+  // clear any previous market-hours notice
+  const noticeEl = document.getElementById('oc-market-notice');
+  if (noticeEl) noticeEl.remove();
+
+  try {
+    const r = await fetch('/api/optionchain');
+    const d = await r.json();
+
+    // Guard: API may return {status:'error'} with no data field
+    if (!d || !d.data) {
+      document.getElementById('oc-body').innerHTML =
+        `<tr><td colspan="3" class="empty-state">API error: ${(d && d.message) || 'No data returned'}</td></tr>`;
+      return;
+    }
+
+    _ocData = d.data;
+    const spot        = d.data.spot || 0;
+    const ltpAvail    = d.data.ltp_available;
+    const spotIsClose = d.data.spot_is_close;   // true = showing last session close
+    const marketOpen  = d.data.market_open;
+
+    // Update spot label with appropriate indicator
+    const spotEl = document.getElementById('oc-spot');
+    if (spot > 0) {
+      spotEl.textContent = spot.toFixed(2) + (spotIsClose ? ' (Close)' : '');
+      spotEl.title = spotIsClose ? 'Last session closing price' : 'Live spot price';
+    } else {
+      spotEl.textContent = '—';
+    }
+
+    // Notice banner
+    if (!ltpAvail) {
+      const notice = document.createElement('div');
+      notice.id = 'oc-market-notice';
+      notice.style.cssText = 'background:rgba(210,153,34,.12);border:1px solid rgba(210,153,34,.4);border-radius:6px;padding:8px 14px;margin-bottom:12px;font-size:12px;color:#d29922';
+      if (marketOpen) {
+        notice.textContent = '⚠️ Live prices unavailable — ensure you are authenticated with Upstox.';
+      } else if (spotIsClose) {
+        notice.textContent = '🕐 Market closed. Showing last session close price (' + spot.toFixed(2) + ') for ATM reference. LTPs shown during market hours (09:15–15:30 IST).';
+      } else {
+        notice.textContent = '🕐 Market is closed. Strike structure shown — LTPs available during market hours (09:15–15:30 IST).';
+      }
+      const tblWrap = document.querySelector('#page-optionchain .tbl-wrap');
+      tblWrap.parentNode.insertBefore(notice, tblWrap);
+    }
+
+    const sel = document.getElementById('oc-expiry-select');
+    sel.innerHTML = '';
+    const chains = d.data.chains || [];
+    if (!chains.length) {
+      document.getElementById('oc-body').innerHTML =
+        '<tr><td colspan="3" class="empty-state">No option data — ensure you are authenticated with Upstox.</td></tr>';
+      return;
+    }
+    chains.forEach(c => {
+      const o = document.createElement('option');
+      o.value = c.expiry; o.textContent = c.expiry;
+      sel.appendChild(o);
+    });
+    renderChain();
+  } catch(e) {
+    document.getElementById('oc-body').innerHTML =
+      `<tr><td colspan="3" class="empty-state">Error loading option chain: ${e.message}</td></tr>`;
+  }
+}
+
+function renderChain() {
+  if (!_ocData) return;
+  const expiry = document.getElementById('oc-expiry-select').value;
+  const chain  = (_ocData.chains||[]).find(c => c.expiry === expiry);
+  const body   = document.getElementById('oc-body');
+  if (!chain) { body.innerHTML = '<tr><td colspan="3" class="empty-state">No data</td></tr>'; return; }
+  const spot = _ocData.spot || 0;
+  body.innerHTML = (chain.data||[]).map(row => {
+    const isAtm = Math.abs(row.strike - spot) <= 50;
+    return `<tr class="${isAtm?'oc-atm':''}">
+      <td class="oc-ce">₹${(row.ce_ltp||0).toFixed(2)}</td>
+      <td style="text-align:center;font-weight:${isAtm?700:400}">${row.strike}</td>
+      <td class="oc-pe">₹${(row.pe_ltp||0).toFixed(2)}</td>
+    </tr>`;
+  }).join('');
+}
+
+// ── Backtest ──────────────────────────────────────────────────────────────
+let _btStrategies = [];
+
+async function initBacktest() {
+  // Default dates: last 3 months
+  const end   = new Date();
+  const start = new Date(); start.setMonth(start.getMonth() - 3);
+  document.getElementById('bt-end').value   = end.toISOString().slice(0,10);
+  document.getElementById('bt-start').value = start.toISOString().slice(0,10);
+
+  // Load available strategies from API
+  try {
+    const r = await fetch('/api/backtest/strategies');
+    const d = await r.json();
+    _btStrategies = d.data || [];
+  } catch(e) {
+    // Fallback if server not reachable yet
+    _btStrategies = [
+      {id:'ema_straddle',        name:'EMA Crossover Straddle',  description:'EMA crossover straddle entry/exit', active:true},
+      {id:'rsi_mean_reversion',  name:'RSI Mean Reversion',      description:'RSI extremes entry/exit',          active:true},
+      {id:'dual_ema_trend',      name:'Dual EMA Trend Follow',   description:'Trend confirmation entry/exit',    active:true},
+    ];
+  }
+
+  const sel  = document.getElementById('bt-strategy');
+  const desc = document.getElementById('bt-strategy-desc');
+  if (sel) {
+    sel.innerHTML = _btStrategies.map(s =>
+      `<option value="${s.id}">${s.name}${s.active ? '' : ' (inactive)'}</option>`
+    ).join('');
+
+    sel.onchange = () => {
+      const chosen = _btStrategies.find(s => s.id === sel.value);
+      if (desc) desc.textContent = chosen ? chosen.description : '';
+    };
+    sel.dispatchEvent(new Event('change'));
+  }
+}
+
+// Alias used by nav click handler
+const loadBacktest = initBacktest;
+
+async function runBacktest() {
+  const start      = document.getElementById('bt-start').value;
+  const end        = document.getElementById('bt-end').value;
+  const selEl      = document.getElementById('bt-strategy');
+  const strategyId = selEl ? selEl.value : 'ema_straddle';
+
+  if (!start || !end)  { alert('Please select start and end dates.'); return; }
+  if (!strategyId)     { alert('Please select a strategy.'); return; }
+  if (start > end)     { alert('Start date must be before end date.'); return; }
+
+  document.getElementById('bt-results').style.display  = 'none';
+  document.getElementById('bt-loading').style.display  = 'block';
+  document.getElementById('bt-run-btn').disabled       = true;
+
+  // Animated loading messages
+  const msgs = [
+    'Generating synthetic NIFTY price data…',
+    'Pricing options via Black-Scholes model…',
+    'Running strategy signals on each bar…',
+    'Computing P&L and performance metrics…',
+  ];
+  let mi = 0;
+  const msgEl = document.getElementById('bt-loading-msg');
+  const msgTimer = setInterval(() => {
+    if (msgEl) msgEl.textContent = msgs[mi++ % msgs.length];
+  }, 1200);
+
+  try {
+    const r = await fetch('/api/backtest/run', {
+      method:  'POST',
+      headers: {'Content-Type': 'application/json'},
+      body:    JSON.stringify({start_date: start, end_date: end, strategy_id: strategyId}),
+    });
+    const d = await r.json();
+    clearInterval(msgTimer);
+    document.getElementById('bt-loading').style.display = 'none';
+    document.getElementById('bt-run-btn').disabled      = false;
+
+    if (d.status !== 'ok') { alert('Backtest error: ' + d.message); return; }
+    renderBtResults(d.data);
+  } catch(e) {
+    clearInterval(msgTimer);
+    document.getElementById('bt-loading').style.display = 'none';
+    document.getElementById('bt-run-btn').disabled      = false;
+    alert('Request failed: ' + e);
+  }
+}
+
+function renderBtResults(data) {
+  const s      = data.summary      || {};
+  const trades = data.trades       || [];
+  const curve  = data.equity_curve || [];
+
+  document.getElementById('bt-results').style.display = 'block';
+
+  // Result banner
+  const stratName = document.getElementById('bt-result-strategy');
+  const stratPer  = document.getElementById('bt-result-period');
+  const stratSrc  = document.getElementById('bt-result-source');
+  if (stratName) stratName.textContent = s.strategy_name || s.strategy || '—';
+  if (stratPer)  stratPer.textContent  = s.period || '';
+  if (stratSrc)  stratSrc.textContent  = s.data_source || 'Black-Scholes synthetic (approximate)';
+
+  // Summary KPIs row 1
+  document.getElementById('bt-summary-grid').innerHTML = [
+    tile('Total Trades',  s.total_trades||0, ''),
+    tile('Win Rate',      (s.win_rate||0).toFixed(1)+'%',
+         (s.wins||0)+' W / '+(s.losses||0)+' L',
+         (s.win_rate||0)>=50?'green':'red'),
+    tile('Total P&L',     '₹'+num(s.total_pnl||0), '', (s.total_pnl||0)>=0?'green':'red'),
+    tile('Avg P&L/Trade', '₹'+num(s.avg_pnl||0),   '', (s.avg_pnl||0)>=0?'green':'red'),
+  ].join('');
+
+  // Summary KPIs row 2
+  const totalCosts = trades.reduce((s,t)=>s+parseFloat(t['Transaction Cost']||0),0);
+  document.getElementById('bt-summary-grid2').innerHTML = [
+    tile('Profit Factor', s.profit_factor != null ? (+s.profit_factor).toFixed(2) : '∞', ''),
+    tile('Max Drawdown',  '₹'+num(Math.abs(s.max_drawdown||0)), '', 'red'),
+    tile('Sharpe Ratio',  (s.sharpe||0).toFixed(2), ''),
+    tile('Total Costs',   '₹'+num(totalCosts), 'spread+STT+brok', 'red'),
+  ].join('');
+
+  // Equity curve
+  _drawBtEquityCurve(curve);
+
+  // Monthly P&L table
+  const mb      = document.getElementById('bt-monthly-body');
+  const monthly = s.monthly || [];
+  if (mb) {
+    mb.innerHTML = monthly.map(m => `<tr>
+      <td style="font-variant-numeric:tabular-nums">${m.month}</td>
+      <td>${m.trades}</td><td>${m.wins}</td>
+      <td>${m.win_rate}%</td>
+      <td class="${m.pnl>=0?'green':'red'}">₹${num(m.pnl)}</td>
+    </tr>`).join('') || '<tr><td colspan="5" class="empty-state">—</td></tr>';
+  }
+
+  // Exit reasons
+  const rb      = document.getElementById('bt-reasons-body');
+  const reasons = s.exit_reasons || {};
+  rb.innerHTML  = Object.entries(reasons).map(([k,v]) =>
+    `<tr>
+      <td>${k}</td><td>${v.trades}</td><td>${v.wins}</td>
+      <td class="${v.pnl>=0?'green':'red'}">₹${num(v.pnl)}</td>
+    </tr>`
+  ).join('') || '<tr><td colspan="4" class="empty-state">—</td></tr>';
+
+  // Trade count badge
+  const tcEl = document.getElementById('bt-trade-count');
+  if (tcEl) tcEl.textContent = trades.length + ' trade' + (trades.length!==1?'s':'');
+
+  // Trades table
+  const tb = document.getElementById('bt-trades-body');
+  tb.innerHTML = trades.map(t => {
+    const pnl      = parseFloat(t['PnL INR']||t['PnL']||0);
+    const gross    = parseFloat(t['PnL Gross INR']||pnl);
+    const tc       = parseFloat(t['Transaction Cost']||0);
+    const vixEntry = t['Entry VIX'] ? parseFloat(t['Entry VIX']).toFixed(1) : '—';
+    const regime   = t['Regime'] || '—';
+    const regColor = regime==='HIGH'?'color:var(--red)':regime==='LOW'?'color:var(--yellow)':'color:var(--muted)';
+    return `<tr>
+      <td><span class="tag tag-${(t.Type||'').toLowerCase()}">${t.Type||'—'}</span></td>
+      <td style="font-size:11px">${(t.Entry||'').slice(0,16)}</td>
+      <td style="font-size:11px">${(t.Exit||'').slice(0,16)}</td>
+      <td>${t.Strike||'—'}</td>
+      <td>${fmt2(t['CE Entry'])}</td><td>${fmt2(t['PE Entry'])}</td>
+      <td>${fmt2(t['CE Exit'])}</td><td>${fmt2(t['PE Exit'])}</td>
+      <td style="font-size:11px">${vixEntry}</td>
+      <td style="font-size:11px;${regColor}">${regime}</td>
+      <td class="${gross>=0?'green':'red'}" style="font-size:11px">₹${num(gross)}</td>
+      <td style="font-size:11px;color:var(--red)">₹${num(tc)}</td>
+      <td class="${pnl>=0?'green':'red'}"><strong>₹${num(pnl)}</strong></td>
+      <td>${parseFloat(t['Return on Margin%']||0).toFixed(2)}%</td>
+      <td style="font-size:11px;color:var(--muted)">${t['Exit Reason']||'—'}</td>
+    </tr>`;
+  }).join('') || '<tr><td colspan="15" class="empty-state">No trades</td></tr>';
+}
+
+function _drawBtEquityCurve(curve) {
+  const canvas = document.getElementById('bt-equity-canvas');
+  const msgEl  = document.getElementById('bt-equity-msg');
+  if (!canvas) return;
+  if (!curve || curve.length < 2) {
+    if (msgEl) msgEl.style.display = 'flex';
+    return;
+  }
+  if (msgEl) msgEl.style.display = 'none';
+
+  const dpr = window.devicePixelRatio || 1;
+  const rect = canvas.getBoundingClientRect();
+  canvas.width  = rect.width  * dpr;
+  canvas.height = rect.height * dpr;
+  const ctx = canvas.getContext('2d');
+  ctx.scale(dpr, dpr);
+
+  const W = rect.width, H = rect.height;
+  const PAD = {top:12, right:12, bottom:24, left:68};
+  const plotW = W - PAD.left - PAD.right;
+  const plotH = H - PAD.top  - PAD.bottom;
+
+  const pnls  = curve.map(c => c.pnl);
+  const pMax  = Math.max(0, ...pnls);
+  const pMin  = Math.min(0, ...pnls);
+  const range = (pMax - pMin) || 1;
+  const vHigh = pMax + range*0.1;
+  const vLow  = pMin - range*0.1;
+  const vRange = vHigh - vLow;
+
+  const py = v => PAD.top  + plotH * (1 - (v - vLow)  / vRange);
+  const px = i => PAD.left + (i / (curve.length - 1)) * plotW;
+
+  // Background
+  ctx.fillStyle = '#0d1117';
+  ctx.fillRect(0, 0, W, H);
+
+  // Grid + Y labels
+  ctx.strokeStyle = 'rgba(48,54,61,0.5)';
+  ctx.fillStyle   = '#8b949e';
+  ctx.font        = '10px "Segoe UI",system-ui,sans-serif';
+  ctx.lineWidth   = 1;
+  [0.25, 0.5, 0.75].forEach(frac => {
+    const v = vLow + vRange * frac;
+    const y = py(v);
+    ctx.beginPath(); ctx.moveTo(PAD.left, y); ctx.lineTo(W-PAD.right, y); ctx.stroke();
+    ctx.textAlign = 'right';
+    const label = Math.abs(v) >= 100000
+      ? (v/100000).toFixed(1)+'L'
+      : Math.abs(v) >= 1000 ? (v/1000).toFixed(0)+'k' : v.toFixed(0);
+    ctx.fillText((v>=0?'+':'')+label, PAD.left-4, y+3);
+  });
+
+  // Zero line
+  const zeroY = py(0);
+  ctx.strokeStyle = 'rgba(139,148,158,0.4)';
+  ctx.setLineDash([4,4]);
+  ctx.beginPath(); ctx.moveTo(PAD.left, zeroY); ctx.lineTo(W-PAD.right, zeroY); ctx.stroke();
+  ctx.setLineDash([]);
+  ctx.fillStyle = '#8b949e';
+  ctx.textAlign = 'right';
+  ctx.fillText('0', PAD.left-4, zeroY+3);
+
+  // Gradient fill
+  const lastPnl = pnls[pnls.length-1];
+  const grad = ctx.createLinearGradient(0, PAD.top, 0, H-PAD.bottom);
+  if (lastPnl >= 0) {
+    grad.addColorStop(0, 'rgba(63,185,80,0.28)');
+    grad.addColorStop(1, 'rgba(63,185,80,0)');
+  } else {
+    grad.addColorStop(0, 'rgba(218,54,51,0)');
+    grad.addColorStop(1, 'rgba(218,54,51,0.28)');
+  }
+  ctx.beginPath();
+  ctx.moveTo(px(0), zeroY);
+  curve.forEach((c,i) => ctx.lineTo(px(i), py(c.pnl)));
+  ctx.lineTo(px(curve.length-1), zeroY);
+  ctx.closePath();
+  ctx.fillStyle = grad;
+  ctx.fill();
+
+  // Line
+  ctx.beginPath();
+  curve.forEach((c,i) => i===0 ? ctx.moveTo(px(i), py(c.pnl)) : ctx.lineTo(px(i), py(c.pnl)));
+  ctx.strokeStyle = lastPnl >= 0 ? '#3fb950' : '#da3633';
+  ctx.lineWidth   = 1.8;
+  ctx.stroke();
+}
+
+// ── Strategies ────────────────────────────────────────────────────────────
+async function loadStrategies() {
+  try {
+    const [r, statusR] = await Promise.all([
+      fetch('/api/strategies'),
+      fetch('/api/status').catch(() => null),
+    ]);
+    const d = await r.json();
+    const list = document.getElementById('strategies-list');
+    const strategies = d.data || [];
+    if (!strategies.length) { list.innerHTML = '<div class="empty-state">No strategies</div>'; return; }
+
+    // MULTI-STRATEGY: per-strategy engine running state, shown as a small
+    // read-only status line. Starting/stopping is driven entirely by the
+    // global Real Trade / Paper Trade switch on the Dashboard page — each
+    // strategy here just has a single ACTIVE/INACTIVE switch.
+    let engineStates = {};
+    if (statusR && statusR.ok) {
+      const sd = await statusR.json().catch(() => ({}));
+      engineStates = (sd.data && sd.data.engines) || {};
+    }
+
+    list.innerHTML = strategies.map(s => {
+      const isActive = !!s.active;
+      const eng = engineStates[s.id] || {running: false, mode: null};
+      const isRunning = !!eng.running;
+      return `
+      <div class="strategy-card ${isActive ? 'active-card' : 'inactive-card'}">
+        <div class="strategy-info">
+          <h3>
+            <span class="strategy-status-dot ${isActive ? 'active-dot' : ''}"></span>
+            ${s.name}
+          </h3>
+          <p>${s.description || s.id}</p>
+          <div class="strategy-instrument">📌 ${s.instrument || 'NIFTY'}</div>
+          <div style="font-size:11px;margin-top:4px;color:${isRunning?'var(--green)':'var(--muted)'};font-weight:600">
+            ${isRunning ? `▶ RUNNING (${(eng.mode||'').toUpperCase()})` : '■ STOPPED'}
+          </div>
+        </div>
+        <div class="strategy-controls">
+          <div class="strategy-toggle-wrap">
+            <span style="font-size:12px;color:${isActive?'var(--green)':'var(--muted)'};font-weight:600">
+              ${isActive ? '● ACTIVE' : '○ INACTIVE'}
+            </span>
+            <label class="toggle-switch" title="${isActive ? 'Click to deactivate' : 'Click to activate'}">
+              <input type="checkbox" ${isActive ? 'checked' : ''} onchange="toggleStrategy('${s.id}', this.checked)">
+              <span class="toggle-slider"></span>
+            </label>
+          </div>
+          <div class="strategy-sheet-links">
+            <button class="sheet-btn" onclick="openTradeSheet('paper','${s.id}','${s.name}')">📄 Paper Sheet</button>
+            <button class="sheet-btn" onclick="openTradeSheet('live','${s.id}','${s.name}')">📊 Live Sheet</button>
+          </div>
+        </div>
+      </div>`;
+    }).join('');
+  } catch(e) { console.warn('loadStrategies:', e); }
+}
+
+// MULTI-STRATEGY: toggling a strategy ACTIVE/INACTIVE here only flips its
+// eligibility flag in the registry. If the global Real Trade / Paper Trade
+// switch (Dashboard page) is currently ON, flipping a strategy to ACTIVE
+// also starts its engine immediately in that same mode, and flipping to
+// INACTIVE stops it. If the global switch is OFF, this just updates the
+// flag — nothing starts until the global switch is turned on.
+async function toggleStrategy(sid, newState) {
+  try {
+    const r = await fetch('/api/strategies/'+sid+'/toggle', {method:'POST'});
+    if (!r.ok) throw new Error('toggle failed');
+
+    // Is the global engine switch currently ON? Check live status, not just
+    // the checkbox, so this stays correct even if the page was just loaded.
+    let globalMode = null;
+    try {
+      const sr = await fetch('/api/status');
+      const sd = await sr.json();
+      const engines = (sd.data && sd.data.engines) || {};
+      const anyRunning = Object.values(engines).some(e => e.running);
+      if (anyRunning) {
+        const runningEntry = Object.values(engines).find(e => e.running);
+        globalMode = runningEntry ? runningEntry.mode : null;
+      }
+    } catch(e) { /* ignore — fall through to flag-only update */ }
+
+    if (globalMode) {
+      if (newState) {
+        await fetch('/api/start', {
+          method: 'POST',
+          headers: {'Content-Type': 'application/json'},
+          body: JSON.stringify({mode: globalMode, strategy_id: sid}),
+        });
+      } else {
+        await fetch('/api/stop', {
+          method: 'POST',
+          headers: {'Content-Type': 'application/json'},
+          body: JSON.stringify({strategy_id: sid}),
+        });
+      }
+    }
+
+    await loadStrategies();
+  } catch(e) {
+    console.warn('toggleStrategy error:', e);
+    await loadStrategies(); // revert UI
+  }
+}
+
+// ══════════════════════════════════════════════════════════════════════════════
+// ── TRADE SHEET MODAL ─────────────────────────────────────────────────────────
+// ══════════════════════════════════════════════════════════════════════════════
+let _tsEquityChart = null;
+let _tsPnlChart    = null;
+let _tsLivePnlTimer = null;
+
+async function openTradeSheet(mode, strategyId, strategyName) {
+  const modal = document.getElementById('tradesheet-modal');
+  document.getElementById('ts-modal-title').textContent =
+    `${strategyName} — ${mode === 'paper' ? '🧾 Paper' : '📊 Live'} Trade Sheet`;
+
+  // Clear previous charts
+  if (_tsEquityChart) { _tsEquityChart.destroy(); _tsEquityChart = null; }
+  if (_tsPnlChart)    { _tsPnlChart.destroy();    _tsPnlChart    = null; }
+
+  document.getElementById('ts-stats-grid').innerHTML   = '<div style="color:var(--muted);font-size:12px">Loading…</div>';
+  document.getElementById('ts-trades-body').innerHTML  = '<tr><td colspan="11" class="empty-state">Loading…</td></tr>';
+
+  modal.classList.add('open');
+  document.body.style.overflow = 'hidden';
+
+  try {
+    const [sheetR, statsR] = await Promise.all([
+      fetch(`/api/tradesheet/${mode}/${strategyId}?limit=200`),
+      fetch(`/api/${mode}/${strategyId === 'st_ema' ? 'st' : (mode === 'paper' ? 'paper' : 'live')}/stats`).catch(() => null),
+    ]);
+
+    const sheetD = await sheetR.json();
+    const sheet  = sheetD.data || {};
+    const trades = sheet.trades || [];
+    const equity = sheet.equity || [];
+
+    // ── Stats ─────────────────────────────────────────────────────────────
+    let statsData = {};
+    if (statsR && statsR.ok) {
+      const sd = await statsR.json();
+      statsData = sd.data || {};
+    }
+    const totalTrades = (statsData.total || 0) + (statsData.open_positions || 0) || trades.length;
+    const wins        = statsData.wins     || trades.filter(t => (t.pnl_inr||0) > 0).length;
+    const totalPnl    = statsData.total_pnl != null ? statsData.total_pnl : trades.reduce((a,t) => a + (t.pnl_inr||0), 0);
+    const avgPnl      = statsData.avg_pnl  != null ? statsData.avg_pnl   : (totalTrades ? totalPnl / totalTrades : 0);
+    const best        = statsData.best_trade  != null ? statsData.best_trade  : Math.max(...trades.map(t => t.pnl_inr||0), 0);
+    const worst       = statsData.worst_trade != null ? statsData.worst_trade : Math.min(...trades.map(t => t.pnl_inr||0), 0);
+    const winRate     = totalTrades ? ((wins / totalTrades) * 100).toFixed(1) : 0;
+    const curEq       = statsData.current_equity != null ? statsData.current_equity : null;
+
+    const statItems = [
+      {label:'Total Trades',   value: totalTrades || 0,                 color:''},
+      {label:'Win Rate',       value: winRate + '%',                    color: parseFloat(winRate) >= 50 ? 'green' : 'red'},
+      {label:'Total P&L',      value: '₹' + num(totalPnl),             color: totalPnl >= 0 ? 'green' : 'red'},
+      {label:'Avg P&L',        value: '₹' + num(avgPnl),               color: avgPnl  >= 0 ? 'green' : 'red'},
+      {label:'Best Trade',     value: '₹' + num(best),                  color:'green'},
+      {label:'Worst Trade',    value: '₹' + num(worst),                 color:'red'},
+    ];
+    if (curEq != null) statItems.push({label:'Current Equity', value: '₹' + num(curEq), color:''});
+
+    const mktOpen = sheet.market_open === true;
+    const hasOpenPos = trades.some(t => t.status === 'OPEN');
+    const cfNotice = (hasOpenPos && !mktOpen)
+      ? `<div style="grid-column:1/-1;background:rgba(255,170,0,.1);border:1px solid rgba(255,170,0,.35);border-radius:6px;padding:8px 12px;font-size:12px;color:#ffaa00;display:flex;align-items:center;gap:8px">
+           <span style="font-size:16px">⏳</span>
+           <span><strong>Position carries forward to next session.</strong> Live P&amp;L will resume when the market opens.</span>
+         </div>`
+      : '';
+
+    document.getElementById('ts-stats-grid').innerHTML = cfNotice + statItems.map(st => `
+      <div class="modal-stat">
+        <div class="modal-stat-label">${st.label}</div>
+        <div class="modal-stat-value" style="color:${st.color ? 'var(--'+st.color+')' : 'var(--text)'}">${st.value}</div>
+      </div>`).join('');
+
+    // ── Equity Curve ─────────────────────────────────────────────────────
+    const eqCanvas = document.getElementById('ts-equity-canvas');
+    const eqEmpty  = document.getElementById('ts-equity-empty');
+
+    // Always sort equity ASC by timestamp so the curve goes left→right (oldest→newest).
+    const eqSorted = [...equity].sort((a, b) => {
+      const ta = a.timestamp || a.note || '';
+      const tb = b.timestamp || b.note || '';
+      return ta < tb ? -1 : ta > tb ? 1 : (a.id || 0) - (b.id || 0);
+    });
+
+    // Build equity series: prefer equity table; fall back to cumulative PnL from closed trades.
+    let eqVals   = eqSorted.map(e => parseFloat(e.equity || 0));
+    let eqLabels = eqSorted.map(e => e.timestamp ? e.timestamp.slice(0, 16) : '');
+
+    if (eqVals.length < 2) {
+      // Not enough equity snapshots — build from closed trades (oldest→newest)
+      const closedSorted = [...trades]
+        .filter(t => t.status === 'CLOSED' && t.pnl_inr != null)
+        .sort((a, b) => {
+          const da = (a.trade_date || '') + (a.trade_time || '');
+          const db = (b.trade_date || '') + (b.trade_time || '');
+          return da < db ? -1 : da > db ? 1 : (a.id || 0) - (b.id || 0);
+        });
+      if (closedSorted.length >= 1) {
+        let cum = eqVals.length === 1 ? eqVals[0] - parseFloat(closedSorted[closedSorted.length-1].pnl_inr || 0) : 0;
+        eqVals   = [];
+        eqLabels = [];
+        // Baseline point
+        if (cum > 0) { eqVals.push(cum); eqLabels.push('Start'); }
+        for (const t of closedSorted) {
+          cum += parseFloat(t.pnl_inr || 0);
+          eqVals.push(cum);
+          eqLabels.push((t.trade_date || '') + ' ' + (t.trade_time || '').slice(0,5));
+        }
+      }
+    }
+
+    if (eqVals.length > 1) {
+      eqEmpty.style.display  = 'none';
+      eqCanvas.style.display = 'block';
+      if (typeof Chart !== 'undefined') {
+        _tsEquityChart = new Chart(eqCanvas, {
+          type: 'line',
+          data: {
+            labels: eqLabels,
+            datasets: [{
+              data: eqVals, fill: true,
+              borderColor: '#1f6feb', backgroundColor: 'rgba(31,111,235,.10)',
+              borderWidth: 1.5, pointRadius: 2, tension: 0.3,
+            }]
+          },
+          options: {
+            plugins: { legend: { display: false } },
+            scales: {
+              x: { display: false },
+              y: { ticks: { color: '#848d97', font: { size: 10 } }, grid: { color: 'rgba(255,255,255,.04)' } }
+            },
+            animation: false, responsive: true, maintainAspectRatio: false,
+          }
+        });
+      } else {
+        _tsDrawNativeLine(eqCanvas, eqVals, '#1f6feb', 'rgba(31,111,235,.10)');
+      }
+    } else {
+      eqEmpty.style.display  = 'block';
+      eqCanvas.style.display = 'none';
+    }
+
+    // ── P&L per trade bar chart ───────────────────────────────────────────
+    const pnlCanvas = document.getElementById('ts-pnl-canvas');
+    const pnlEmpty  = document.getElementById('ts-pnl-empty');
+    // Sort closed trades oldest→newest so T1 is leftmost bar (chronological order)
+    const closedTrades = [...trades]
+      .filter(t => t.status === 'CLOSED' && t.pnl_inr != null)
+      .sort((a, b) => {
+        const da = (a.trade_date || '') + (a.trade_time || '');
+        const db = (b.trade_date || '') + (b.trade_time || '');
+        return da < db ? -1 : da > db ? 1 : (a.id || 0) - (b.id || 0);
+      });
+    if (closedTrades.length) {
+      pnlEmpty.style.display  = 'none';
+      pnlCanvas.style.display = 'block';
+      const pnlLabels = closedTrades.map((t, i) => `T${i+1}`);
+      const pnlVals   = closedTrades.map(t => parseFloat(t.pnl_inr || 0));
+      if (typeof Chart !== 'undefined') {
+        _tsPnlChart = new Chart(pnlCanvas, {
+          type: 'bar',
+          data: {
+            labels: pnlLabels,
+            datasets: [{
+              data: pnlVals,
+              backgroundColor: pnlVals.map(v => v >= 0 ? 'rgba(35,134,54,.7)' : 'rgba(218,54,51,.7)'),
+              borderWidth: 0,
+            }]
+          },
+          options: {
+            plugins: { legend: { display: false } },
+            scales: {
+              x: { ticks: { display: pnlVals.length <= 40, color: '#848d97', font: { size: 9 } }, grid: { display: false } },
+              y: { ticks: { color: '#848d97', font: { size: 10 } }, grid: { color: 'rgba(255,255,255,.04)' } }
+            },
+            animation: false, responsive: true, maintainAspectRatio: false,
+          }
+        });
+      } else {
+        // Chart.js not loaded — draw bars natively
+        _tsDrawNativeBars(pnlCanvas, pnlVals);
+      }
+    } else {
+      pnlEmpty.style.display  = 'block';
+      pnlCanvas.style.display = 'none';
+    }
+
+    // ── Trades table ──────────────────────────────────────────────────────
+    if (!trades.length) {
+      document.getElementById('ts-trades-body').innerHTML =
+        '<tr><td colspan="11" class="empty-state">No trades recorded yet</td></tr>';
+      _stopTsLivePnlPolling();
+    } else {
+      document.getElementById('ts-trades-body').innerHTML = trades.map(t => {
+        const pnl    = parseFloat(t.pnl_inr || 0);
+        const isOpen = t.status === 'OPEN';
+        const livePnl = t.live_pnl != null ? parseFloat(t.live_pnl) : null;
+        // For OPEN rows, prefer the live mark-to-market P&L (fluctuates with LTP).
+        // For CLOSED rows, use the realised pnl_inr from the trade record.
+        const displayPnl = isOpen && livePnl != null ? livePnl : pnl;
+        const pnlCol = displayPnl >= 0 ? 'var(--green)' : 'var(--red)';
+        // Normalise field names between ema_straddle and st_ema schemas
+        const tDate     = t.trade_date  || (t.entry_time ? t.entry_time.slice(0,10) : '—');
+        const tTime     = t.trade_time  || (t.entry_time ? t.entry_time.slice(11,16) : '—');
+        const tType     = t.trade_type  || '—';
+        const posSize   = t.position_size || t.lots || '—';
+        const entryPx   = t.entry_price  != null ? t.entry_price  : (t.ce_entry_price != null ? `CE:${t.ce_entry_price} PE:${t.pe_entry_price}` : '—');
+        const exitPx    = t.exit_price   != null ? t.exit_price   : (t.ce_exit_price  != null ? `CE:${t.ce_exit_price}  PE:${t.pe_exit_price}`  : '—');
+        const slPx      = t.sl_price     != null ? t.sl_price     : (t.ce_sl != null ? `CE:${t.ce_sl} PE:${t.pe_sl}` : '—');
+        const charges   = t.charges      != null ? '₹' + num(t.charges)      : '—';
+        const usedCap   = t.used_capital != null ? '₹' + num(t.used_capital) : (t.margin != null ? '₹' + num(t.margin) : '—');
+        const status    = t.status || '—';
+        // OPEN rows get a stable id so the periodic live-P&L refresh can
+        // update just this cell without re-rendering the whole table.
+        const pnlCellId  = isOpen ? `id="ts-live-pnl-${t.trade_ref || tDate + tTime}"` : '';
+        const isCarryFwd = isOpen && (t.carry_forward === true);
+        let statusDisplay;
+        if (isCarryFwd) {
+          statusDisplay = '<span style="background:rgba(255,170,0,.18);color:#ffaa00;border:1px solid #ffaa0066;border-radius:3px;padding:1px 6px;font-size:10px;font-weight:700;letter-spacing:.5px">CARRY FWD</span>';
+        } else if (isOpen) {
+          statusDisplay = '<span style="background:rgba(35,134,54,.18);color:var(--green);border:1px solid rgba(35,134,54,.4);border-radius:3px;padding:1px 6px;font-size:10px;font-weight:700">OPEN</span>';
+        } else {
+          statusDisplay = status;
+        }
+        let pnlInner;
+        if (isCarryFwd) {
+          pnlInner = '<span style="color:#ffaa00;font-size:11px">⏳ Next Session</span>';
+        } else if (isOpen && livePnl != null) {
+          const pnlStr = '₹' + num(livePnl);
+          pnlInner = `<span class="pulse" style="width:6px;height:6px;display:inline-block;margin-right:5px;vertical-align:middle"></span>${pnlStr}`;
+        } else if (isOpen) {
+          pnlInner = '—';
+        } else {
+          pnlInner = pnl !== 0 ? '₹' + num(pnl) : '—';
+        }
+        return `<tr style="${isCarryFwd ? 'background:rgba(255,170,0,.06);' : ''}">
+          <td>${tDate}</td><td>${tTime}</td>
+          <td><span class="tag ${tType==='BUY'?'tag-open':'tag-closed'}">${tType}</span></td>
+          <td>${posSize}</td>
+          <td style="font-size:11px">${entryPx}</td>
+          <td style="font-size:11px">${exitPx}</td>
+          <td style="font-size:11px">${slPx}</td>
+          <td>${charges}</td>
+          <td>${usedCap}</td>
+          <td ${pnlCellId} style="color:${isCarryFwd ? '#ffaa00' : pnlCol};font-weight:600">${pnlInner}</td>
+          <td>${statusDisplay}</td>
+        </tr>`;
+      }).join('');
+
+      // Kick off (or restart) live P&L polling while an OPEN row exists.
+      _startTsLivePnlPolling(mode, strategyId);
+    }
+  } catch (e) {
+    console.error('openTradeSheet error:', e);
+    document.getElementById('ts-stats-grid').innerHTML =
+      '<div style="color:var(--red);font-size:12px">⚠ Could not load latest data: ' +
+      (e.message || 'Network error') + '</div>';
+  }
+}
+
+// ── Native Canvas 2D chart helpers (fallback when Chart.js is unavailable) ──
+function _tsDrawNativeLine(canvas, vals, lineColor, fillColor) {
+  const W = canvas.offsetWidth  || 600;
+  const H = canvas.offsetHeight || 140;
+  canvas.width  = W;
+  canvas.height = H;
+  const ctx = canvas.getContext('2d');
+  ctx.clearRect(0, 0, W, H);
+  if (vals.length < 2) return;
+
+  const PAD = {l:40, r:10, t:10, b:10};
+  const cW = W - PAD.l - PAD.r;
+  const cH = H - PAD.t - PAD.b;
+  const minV = Math.min(...vals);
+  const maxV = Math.max(...vals);
+  const range = maxV - minV || 1;
+
+  const xOf = i => PAD.l + (i / (vals.length - 1)) * cW;
+  const yOf = v => PAD.t + cH - ((v - minV) / range) * cH;
+
+  // Fill gradient
+  const grad = ctx.createLinearGradient(0, PAD.t, 0, PAD.t + cH);
+  grad.addColorStop(0, fillColor);
+  grad.addColorStop(1, 'rgba(0,0,0,0)');
+  ctx.beginPath();
+  ctx.moveTo(xOf(0), yOf(vals[0]));
+  for (let i = 1; i < vals.length; i++) ctx.lineTo(xOf(i), yOf(vals[i]));
+  ctx.lineTo(xOf(vals.length - 1), PAD.t + cH);
+  ctx.lineTo(xOf(0), PAD.t + cH);
+  ctx.closePath();
+  ctx.fillStyle = grad;
+  ctx.fill();
+
+  // Line
+  ctx.beginPath();
+  ctx.moveTo(xOf(0), yOf(vals[0]));
+  for (let i = 1; i < vals.length; i++) ctx.lineTo(xOf(i), yOf(vals[i]));
+  ctx.strokeStyle = lineColor;
+  ctx.lineWidth = 1.5;
+  ctx.stroke();
+
+  // Y axis ticks
+  ctx.fillStyle = '#848d97';
+  ctx.font = '9px sans-serif';
+  ctx.fillText(maxV.toFixed(0), 2, PAD.t + 10);
+  ctx.fillText(minV.toFixed(0), 2, PAD.t + cH);
+}
+
+function _tsDrawNativeBars(canvas, vals) {
+  const W = canvas.offsetWidth  || 600;
+  const H = canvas.offsetHeight || 140;
+  canvas.width  = W;
+  canvas.height = H;
+  const ctx = canvas.getContext('2d');
+  ctx.clearRect(0, 0, W, H);
+  if (!vals.length) return;
+
+  const PAD = {l:40, r:10, t:10, b:10};
+  const cW = W - PAD.l - PAD.r;
+  const cH = H - PAD.t - PAD.b;
+  const minV = Math.min(...vals, 0);
+  const maxV = Math.max(...vals, 0);
+  const range = maxV - minV || 1;
+  const yOf = v => PAD.t + cH - ((v - minV) / range) * cH;
+  const y0   = yOf(0);
+  const barW = Math.max(2, (cW / vals.length) - 2);
+
+  vals.forEach((v, i) => {
+    const x   = PAD.l + (i / vals.length) * cW;
+    const top = yOf(v);
+    ctx.fillStyle = v >= 0 ? 'rgba(35,134,54,.7)' : 'rgba(218,54,51,.7)';
+    ctx.fillRect(x, Math.min(top, y0), barW, Math.abs(top - y0));
+  });
+
+  // Zero line
+  ctx.strokeStyle = '#30363d';
+  ctx.lineWidth = 1;
+  ctx.beginPath(); ctx.moveTo(PAD.l, y0); ctx.lineTo(PAD.l + cW, y0); ctx.stroke();
+
+  ctx.fillStyle = '#848d97';
+  ctx.font = '9px sans-serif';
+  ctx.fillText(maxV.toFixed(0), 2, PAD.t + 10);
+  ctx.fillText(minV.toFixed(0), 2, PAD.t + cH);
+}
+
+function closeTradeSheet() {
+  document.getElementById('tradesheet-modal').classList.remove('open');
+  document.body.style.overflow = '';
+  _stopTsLivePnlPolling();
+}
+
+// ── Live P&L polling for the trade sheet's OPEN row ─────────────────────────
+// Re-fetches /api/tradesheet every few seconds while the modal is open and
+// an OPEN position exists, updating just the P&L cell (no chart/table
+// re-render) so the figure visibly fluctuates with the live LTP.
+function _stopTsLivePnlPolling() {
+  if (_tsLivePnlTimer) {
+    clearInterval(_tsLivePnlTimer);
+    _tsLivePnlTimer = null;
+  }
+}
+
+function _startTsLivePnlPolling(mode, strategyId) {
+  _stopTsLivePnlPolling();
+  _tsLivePnlTimer = setInterval(async () => {
+    const modal = document.getElementById('tradesheet-modal');
+    if (!modal.classList.contains('open')) { _stopTsLivePnlPolling(); return; }
+    try {
+      const r = await fetch(`/api/tradesheet/${mode}/${strategyId}?limit=200`);
+      const d = await r.json();
+      const sheet  = (d.data) || {};
+      const trades = sheet.trades || [];
+      const mktOpen = sheet.market_open === true;
+      if (!mktOpen) {
+        trades.forEach(t => {
+          if (t.status === 'OPEN' && t.carry_forward === true) {
+            const cell = document.getElementById(`ts-live-pnl-${t.trade_ref}`);
+            if (cell && !cell.dataset.cfSet) {
+              cell.style.color = '#ffaa00';
+              cell.innerHTML = '<span style="color:#ffaa00;font-size:11px">⏳ Next Session</span>';
+              cell.dataset.cfSet = '1';
+            }
+          }
+        });
+        _stopTsLivePnlPolling();
+        return;
+      }
+      const openTrade = trades.find(t => t.status === 'OPEN' && t.live_pnl != null && !t.carry_forward);
+      if (!openTrade) { _stopTsLivePnlPolling(); return; }
+      const cell = document.getElementById(`ts-live-pnl-${openTrade.trade_ref}`);
+      if (cell) {
+        const livePnl = parseFloat(openTrade.live_pnl);
+        cell.style.color = livePnl >= 0 ? 'var(--green)' : 'var(--red)';
+        cell.innerHTML = `<span class="pulse" style="width:6px;height:6px;display:inline-block;margin-right:5px;vertical-align:middle"></span>₹${num(livePnl)}`;
+      }
+    } catch (e) { /* network blip — keep polling */ }
+  }, 5000);
+}
+
+
+// Close modal on overlay click
+// NOTE: #tradesheet-modal is defined further down in the HTML (after this
+// <script> block), so document.getElementById() returns null at the time
+// this line executes during initial parsing. Calling .addEventListener on
+// null used to throw and silently abort ALL remaining script execution —
+// which meant init() (auth status / connection badge) and the ping/signal
+// IIFE below never ran. Deferring to DOMContentLoaded fixes both.
+document.addEventListener('DOMContentLoaded', function() {
+  const _tsModal = document.getElementById('tradesheet-modal');
+  if (_tsModal) {
+    _tsModal.addEventListener('click', function(e) {
+      if (e.target === this) closeTradeSheet();
+    });
+  }
+});
+
+// ── Capital (LIVE TRADING ONLY — Task 1) ─────────────────────────────────
+async function loadCapital() {
+  try {
+    const r = await fetch('/api/capital');
+    const d = await r.json();
+    const c = d.data || {};
+
+    // Capital Overview shows ONLY live trading data — never paper values.
+    const availMarginTxt = c.available_margin != null
+      ? '₹' + num(c.available_margin)
+      : (c.funds_error ? '⚠ ' + (c.funds_error.includes('423') ? 'Market Closed' : 'Unavailable') : 'N/A');
+
+    const liveTotal    = '₹' + num(c.total_capital || 0);
+    const liveDeployed = '₹' + num(c.capital_used || 0);
+    const liveFree     = '₹' + num(c.capital_free || 0);
+    const liveUsed     = '₹' + num(c.capital_used || 0);
+    const livePnl      = '₹' + num(c.daily_pnl || 0);
+
+    document.getElementById('capital-grid').innerHTML = [
+      tile('Total Capital (Live)',      liveTotal, ''),
+      tile('Deployed (Margin Used)',    liveDeployed, ''),
+      tile('Capital Free (Live)',       liveFree, '', 'green'),
+      tile('Capital Used (Live)',       liveUsed, ''),
+      tile('Daily P&L (Live)',          livePnl, '', (c.daily_pnl||0)>=0?'green':'red'),
+      tile('Available Margin (Live)',   availMarginTxt, ''),
+    ].join('');
+  } catch(e) {}
+}
+
+// ── Paper (PAPER ONLY — Tasks 2 & 3) ────────────────────────────────────
+// _paperPnlChart: holds Chart.js instance for P&L chart
+let _paperPnlChart = null;
+
+async function loadPaperData() {
+  try {
+    const [sr, tr, pr] = await Promise.all([
+      fetch('/api/paper/stats'),
+      fetch('/api/paper/trades?limit=100'),
+      fetch('/api/paper/position'),
+    ]);
+    const [sd, td, pd] = await Promise.all([sr.json(), tr.json(), pr.json()]);
+    const s = sd.data || {};
+
+    // ── Task 2: Paper Trade Amount section (isolated from live capital) ──
+    const capGrid = document.getElementById('paper-capital-grid');
+    if (capGrid) {
+      const paperTotal    = s.current_equity != null ? s.current_equity : 0;
+      const paperPnl      = s.total_pnl || 0;
+      capGrid.innerHTML = [
+        tile('Paper Capital (Equity)', '₹'+num(paperTotal), ''),
+        tile('Paper P&L (Total)',      '₹'+num(paperPnl), '', paperPnl>=0?'green':'red'),
+        tile('Paper Trades',           s.total||0, ''),
+      ].join('');
+    }
+
+    // ── Paper Stats ──────────────────────────────────────────────────────
+    document.getElementById('paper-stats-grid').innerHTML = [
+      tile('Total Trades',  s.total||0, ''),
+      tile('Wins',          s.wins||0, '', 'green'),
+      tile('Total P&L',     '₹'+num(s.total_pnl||0), '', (s.total_pnl||0)>=0?'green':'red'),
+      tile('Equity',        s.current_equity?'₹'+num(s.current_equity):'—', ''),
+    ].join('');
+
+    // ── Task 3: Paper P&L Chart ──────────────────────────────────────────
+    const rows = td.data || [];
+    const closedTrades = rows.filter(t => t.status === 'CLOSED' && t.pnl_inr != null);
+    const pnlCanvas = document.getElementById('paper-pnl-chart');
+    const pnlEmpty  = document.getElementById('paper-pnl-empty');
+    if (closedTrades.length === 0) {
+      if (pnlCanvas) pnlCanvas.style.display = 'none';
+      if (pnlEmpty)  pnlEmpty.style.display  = '';
+    } else {
+      if (pnlCanvas) pnlCanvas.style.display = '';
+      if (pnlEmpty)  pnlEmpty.style.display  = 'none';
+      _drawPaperPnlChart(closedTrades);
+    }
+
+    // ── Open position card ────────────────────────────────────────────────
+    const pos = pd.data;
+    const posCard = document.getElementById('paper-position-card');
+    const posBody = document.getElementById('paper-position-body');
+    if (pos && pos.status === 'OPEN') {
+      posCard.style.display = '';
+      posBody.innerHTML = `
+        <b>Ref:</b> <code>${pos.trade_ref}</code> &nbsp;
+        <b>Type:</b> <span class="tag tag-${(pos.trade_type||'').toLowerCase()}">${pos.trade_type}</span> &nbsp;
+        <b>Strike:</b> ${pos.strike} &nbsp; <b>Expiry:</b> ${pos.expiry}<br>
+        <b>CE Entry:</b> ${fmt(pos.ce_entry_price)} &nbsp;
+        <b>PE Entry:</b> ${fmt(pos.pe_entry_price)} &nbsp;
+        <b>Margin:</b> ₹${num(pos.margin||0)}<br>
+        <b>Entry Time:</b> ${(pos.entry_time||'').slice(0,16)}
+      `;
+    } else {
+      posCard.style.display = 'none';
+    }
+
+    // ── Paper trades table ────────────────────────────────────────────────
+    document.getElementById('paper-trades-body').innerHTML =
+      rows.length ? rows.map(t => {
+        const pnl = t.pnl_inr||0;
+        return `<tr>
+          <td><code style="font-size:11px">${t.trade_ref||'—'}</code></td>
+          <td><span class="tag tag-${(t.trade_type||'').toLowerCase()}">${t.trade_type||'—'}</span></td>
+          <td>${t.strike||'—'}</td>
+          <td>${fmt(t.ce_entry_price)}</td>
+          <td>${fmt(t.pe_entry_price)}</td>
+          <td class="${pnl>=0?'green':'red'}">₹${num(pnl)}</td>
+          <td><span class="tag ${t.status==='OPEN'?'tag-open':'tag-closed'}">${t.status}</span></td>
+        </tr>`;
+      }).join('')
+      : '<tr><td colspan="7" class="empty-state">No paper trades yet — engine running?</td></tr>';
+
+    const upd = document.getElementById('paper-last-updated');
+    if (upd) upd.textContent = 'Updated ' + new Date().toLocaleTimeString('en-IN');
+  } catch(e) { console.warn('loadPaperData error:', e); }
+}
+
+// ── Task 3: Draw Paper P&L Chart using Canvas 2D (no dependencies) ───────
+function _drawPaperPnlChart(trades) {
+  const canvas = document.getElementById('paper-pnl-chart');
+  if (!canvas) return;
+  // offsetWidth is 0 when canvas is on a hidden tab — use 800 as safe fallback
+  const W = canvas.offsetWidth > 0 ? canvas.offsetWidth : 800;
+  const H = 120;
+  canvas.width  = W;
+  canvas.height = H;
+  const ctx = canvas.getContext('2d');
+  ctx.clearRect(0, 0, W, H);
+
+  // Build cumulative P&L series
+  const labels = [];
+  const values = [];
+  let cum = 0;
+  for (const t of trades) {
+    cum += (t.pnl_inr || 0);
+    const lbl = (t.exit_time || t.entry_time || '').slice(0, 16);
+    labels.push(lbl);
+    values.push(cum);
+  }
+
+  if (values.length < 2) {
+    // Single point — just show a dot
+    ctx.fillStyle = values[0] >= 0 ? '#3fb950' : '#da3633';
+    ctx.beginPath();
+    ctx.arc(W/2, H/2, 5, 0, Math.PI*2);
+    ctx.fill();
+    return;
+  }
+
+  const minV = Math.min(...values, 0);
+  const maxV = Math.max(...values, 0);
+  const range = maxV - minV || 1;
+  const PAD_L = 52, PAD_R = 12, PAD_T = 14, PAD_B = 22;
+  const cW = W - PAD_L - PAD_R;
+  const cH = H - PAD_T - PAD_B;
+
+  const xOf = i  => PAD_L + (i / (values.length - 1)) * cW;
+  const yOf = v  => PAD_T + cH - ((v - minV) / range) * cH;
+
+  // Zero line
+  const y0 = yOf(0);
+  ctx.strokeStyle = '#30363d'; ctx.lineWidth = 1;
+  ctx.setLineDash([3, 3]);
+  ctx.beginPath(); ctx.moveTo(PAD_L, y0); ctx.lineTo(PAD_L + cW, y0); ctx.stroke();
+  ctx.setLineDash([]);
+
+  // Gradient fill under line
+  const lastVal = values[values.length - 1];
+  const lineCol = lastVal >= 0 ? '#3fb950' : '#da3633';
+  const grad = ctx.createLinearGradient(0, PAD_T, 0, PAD_T + cH);
+  grad.addColorStop(0, lastVal >= 0 ? 'rgba(63,185,80,.25)' : 'rgba(218,54,51,.25)');
+  grad.addColorStop(1, 'rgba(0,0,0,0)');
+  ctx.beginPath();
+  ctx.moveTo(xOf(0), yOf(values[0]));
+  for (let i = 1; i < values.length; i++) ctx.lineTo(xOf(i), yOf(values[i]));
+  ctx.lineTo(xOf(values.length - 1), PAD_T + cH);
+  ctx.lineTo(xOf(0), PAD_T + cH);
+  ctx.closePath();
+  ctx.fillStyle = grad;
+  ctx.fill();
+
+  // Main line
+  ctx.beginPath();
+  ctx.strokeStyle = lineCol; ctx.lineWidth = 2;
+  ctx.moveTo(xOf(0), yOf(values[0]));
+  for (let i = 1; i < values.length; i++) ctx.lineTo(xOf(i), yOf(values[i]));
+  ctx.stroke();
+
+  // Dots at each point
+  for (let i = 0; i < values.length; i++) {
+    ctx.beginPath();
+    ctx.arc(xOf(i), yOf(values[i]), 3, 0, Math.PI*2);
+    ctx.fillStyle = values[i] >= 0 ? '#3fb950' : '#da3633';
+    ctx.fill();
+  }
+
+  // Y-axis labels (min, 0, max)
+  ctx.fillStyle = '#8b949e'; ctx.font = '10px monospace'; ctx.textAlign = 'right';
+  const fmtY = v => (v >= 0 ? '+' : '') + (v/1000).toFixed(1) + 'K';
+  ctx.fillText(fmtY(maxV), PAD_L - 4, PAD_T + 4);
+  ctx.fillText(fmtY(0),    PAD_L - 4, y0 + 4);
+  ctx.fillText(fmtY(minV), PAD_L - 4, PAD_T + cH + 4);
+
+  // X-axis: first and last label
+  ctx.textAlign = 'left';
+  ctx.fillText((labels[0] || '').slice(11), PAD_L, H - 4);
+  ctx.textAlign = 'right';
+  ctx.fillText((labels[labels.length-1]||'').slice(11), PAD_L + cW, H - 4);
+}
+
+
+// ── Orders ────────────────────────────────────────────────────────────────
+async function loadOrders() {
+  try {
+    const r = await fetch('/api/orders?limit=100');
+    const d = await r.json();
+    const rows = d.data || [];
+    document.getElementById('orders-body').innerHTML =
+      rows.length ? rows.map(o => `<tr>
+        <td><code style="font-size:11px">${o.order_id||'—'}</code></td>
+        <td>${o.symbol||'—'}</td>
+        <td>${o.order_type||'—'}</td>
+        <td>${o.quantity||'—'}</td>
+        <td>${fmt(o.price)}</td>
+        <td><span class="tag tag-${(o.status||'').toLowerCase()==='complete'?'open':'closed'}">${o.status||'—'}</span></td>
+        <td style="font-size:11px;color:var(--muted)">${(o.order_timestamp||'').slice(0,16)}</td>
+      </tr>`).join('')
+      : '<tr><td colspan="7" class="empty-state">No orders</td></tr>';
+  } catch(e) {}
+}
+
+// ── Helpers ───────────────────────────────────────────────────────────────
+function fmt(v)  { return v!=null&&v!==''? '₹'+(parseFloat(v)||0).toFixed(2) : '—'; }
+function fmt2(v) { return v!=null&&v!==''? (parseFloat(v)||0).toFixed(2) : '—'; }
+function num(v)  { return (parseFloat(v)||0).toLocaleString('en-IN',{maximumFractionDigits:0}); }
+function tile(label, val, sub, cls='') {
+  return `<div class="bt-metric">
+    <div class="bt-metric-val ${cls}">${val}</div>
+    <div class="bt-metric-lbl">${label}</div>
+    ${sub?`<div style="font-size:11px;color:var(--muted);margin-top:2px">${sub}</div>`:''}
+  </div>`;
+}
+
+// ── Init ──────────────────────────────────────────────────────────────────
+// Single unified init — no duplicate window.onload or second <script> block.
+// Flow:
+//   1. Check auth status from backend (always fresh, no cache)
+//   2. If ?auth=success in URL → close overlay + clean URL
+//   3. If ?auth=error in URL → show error in overlay
+//   4. If NOT authenticated → show login overlay immediately (no delay)
+//   5. Start polling loops
+async function init() {
+  // ── Step 1: Check URL params FIRST (OAuth2 redirect) ──────────────────
+  // Must happen before the async fetch so the badge shows green immediately
+  // on redirect — the backend may not have persisted the token yet.
+  const params   = new URLSearchParams(window.location.search);
+  const authParam = params.get('auth');
+
+  if (authParam === 'success') {
+    _authenticated = true;
+    updateAuthUI();                                   // ← badge turns green NOW
+    document.getElementById('auth-success-msg').style.display = 'block';
+    document.getElementById('auth-error-msg').style.display   = 'none';
+    closeLoginOverlay();
+    window.history.replaceState({}, '', '/');
+  } else if (authParam === 'error') {
+    document.getElementById('auth-error-msg').style.display   = 'block';
+    document.getElementById('auth-success-msg').style.display = 'none';
+    document.getElementById('login-overlay').classList.add('show');
+    window.history.replaceState({}, '', '/');
+  }
+
+  // ── Step 2: Confirm with backend (don't override a param-success) ──────
+  try {
+    const r = await fetch('/api/auth/status');
+    const d = await r.json();
+    const backendAuth = !!(d.data && d.data.authenticated);
+    // Only update from backend if URL param didn't already confirm success
+    if (authParam !== 'success') {
+      _authenticated = backendAuth;
+      updateAuthUI();
+    }
+  } catch(e) {
+    if (authParam !== 'success') {
+      _authenticated = false;
+    }
+    console.error('Auth check failed', e);
+  }
+
+  // ── Step 4: Show login overlay if not authenticated ────────────────────
+  // No setTimeout delay — show immediately so user sees it right away
+  if (!_authenticated) {
+    showLoginOverlay();
+  }
+
+  // ── Step 5: Start polling ──────────────────────────────────────────────
+  pollStatus();
+  loadRecentTrades();
+  loadPaperData();  // Issue #4: initial load on startup
+  setInterval(pollStatus, 15000);
+  setInterval(loadRecentTrades, 30000);
+  // Auto-refresh paper data every 30 s so paper trades appear in the
+  // dashboard without requiring the user to manually click the Paper tab.
+  // Issue #4 fix: previously loadPaperData() was ONLY called on tab click;
+  // paper trades executed by the engine were invisible until next tab switch.
+  setInterval(() => {
+    // Always refresh paper data in background (cheap SQLite read)
+    loadPaperData();
+    // If currently viewing the paper page, also force a re-render
+    const paperPage = document.getElementById('page-paper');
+    if (paperPage && paperPage.style.display !== 'none') {
+      loadPaperData();
+    }
+  }, 30000);
+  // Re-check auth every 5 minutes to detect token expiry while dashboard is open
+  setInterval(async () => {
+    try {
+      const r = await fetch('/api/auth/status');
+      const d = await r.json();
+      const wasAuth = _authenticated;
+      _authenticated = !!(d.data && d.data.authenticated);
+      updateAuthUI();
+      // If token just expired, show login overlay automatically
+      if (wasAuth && !_authenticated) {
+        showLoginOverlay();
+      }
+    } catch(e) { /* ignore network blip */ }
+  }, 5 * 60 * 1000);
+}
+
+// ═══════════════════════════════════════════════════════════════════
+// ── PING / SIGNAL INDICATOR ──────────────────────────────────────
+// Measures round-trip latency to /api/status, computes data speed,
+// then colours the 4 network bars: GREEN (good) | YELLOW (ok) | RED (weak)
+// ═══════════════════════════════════════════════════════════════════
+(function() {
+  const HISTORY_LEN   = 5;   // rolling window for avg
+  const INTERVAL_MS   = 3000; // measure every 3 s
+  const PING_GOOD     = 80;   // ms  — all 4 bars green
+  const PING_OK       = 200;  // ms  — 2–3 bars yellow
+  // above 200 ms = red (weak signal)
+
+  const SPEED_GOOD    = 200;  // KB/s — full green
+  const SPEED_OK      = 50;   // KB/s — yellow
+
+  let pingHistory = [];
+  let totalBytesRx = 0;      // cumulative bytes received
+  let lastSpeedBytes = 0;
+  let lastSpeedTime  = performance.now();
+
+  function formatBytes(b) {
+    if (b < 1024)       return b.toFixed(0) + ' B';
+    if (b < 1024*1024)  return (b/1024).toFixed(1) + ' KB';
+    return (b/1024/1024).toFixed(2) + ' MB';
+  }
+  function formatSpeed(kbs) {
+    if (kbs < 1024) return kbs.toFixed(1) + ' KB/s';
+    return (kbs/1024).toFixed(2) + ' MB/s';
+  }
+  function pingClass(ms) {
+    if (ms <= PING_GOOD)  return 'green';
+    if (ms <= PING_OK)    return 'yellow';
+    return 'red';
+  }
+  function speedClass(kbs) {
+    if (kbs >= SPEED_GOOD) return 'green';
+    if (kbs >= SPEED_OK)   return 'yellow';
+    return 'red';
+  }
+  function overallClass(pClass, sClass) {
+    if (pClass === 'red'    || sClass === 'red')    return 'red';
+    if (pClass === 'yellow' || sClass === 'yellow') return 'yellow';
+    return 'green';
+  }
+
+  // How many bars to light up based on ping
+  function barsForPing(ms) {
+    if (ms <= 50)  return 4;
+    if (ms <= 100) return 3;
+    if (ms <= 200) return 2;
+    if (ms <= 400) return 1;
+    return 0;
+  }
+
+  function updateBars(litBars, colorClass) {
+    for (let i = 1; i <= 4; i++) {
+      const el = document.getElementById('pbar' + i);
+      if (!el) continue;
+      el.className = 'ping-bar';
+      if (i <= litBars) el.classList.add('active-' + colorClass);
+    }
+  }
+
+  async function measurePing() {
+    const t0   = performance.now();
+    let bytes  = 0;
+    let ok     = false;
+    let pingMs = 999;
+
+    try {
+      const resp = await fetch('/api/ping?_p=' + t0, { cache: 'no-store' });
+      pingMs = Math.round(performance.now() - t0);
+
+      // Estimate response size
+      const text = await resp.text();
+      bytes = new TextEncoder().encode(text).length;
+      ok    = true;
+    } catch(e) {
+      pingMs = 999;
+    }
+
+    // Rolling history
+    pingHistory.push(pingMs);
+    if (pingHistory.length > HISTORY_LEN) pingHistory.shift();
+    const avgPing = Math.round(pingHistory.reduce((a,b) => a+b, 0) / pingHistory.length);
+
+    // Data throughput
+    totalBytesRx += bytes;
+    const now      = performance.now();
+    const dtSec    = (now - lastSpeedTime) / 1000;
+    const deltaB   = totalBytesRx - lastSpeedBytes;
+    const speedKBs = dtSec > 0 ? (deltaB / 1024) / dtSec : 0;
+    lastSpeedBytes = totalBytesRx;
+    lastSpeedTime  = now;
+
+    // Compute classes
+    const pClass = ok ? pingClass(pingMs) : 'red';
+    const sClass = ok ? speedClass(speedKBs) : 'red';
+    const overall = ok ? overallClass(pClass, sClass) : 'red';
+    const litBars = ok ? barsForPing(pingMs) : 0;
+
+    // Update bars
+    updateBars(litBars, overall);
+
+    // Update label
+    const lbl = document.getElementById('ping-label');
+    if (lbl) {
+      lbl.textContent = ok ? pingMs + ' ms' : 'NO SIG';
+      lbl.className   = ok ? overall : 'red';
+    }
+
+    // Quality text
+    const qualityMap = {
+      green:  '✅ Excellent',
+      yellow: '⚠️ Moderate',
+      red:    '🔴 Weak / Slow'
+    };
+
+    // Update tooltip
+    const ttPing    = document.getElementById('tt-ping');
+    const ttAvg     = document.getElementById('tt-avg');
+    const ttDataRx  = document.getElementById('tt-data-rx');
+    const ttSpeed   = document.getElementById('tt-speed');
+    const ttQuality = document.getElementById('tt-quality');
+
+    if (ttPing) {
+      ttPing.textContent   = ok ? pingMs + ' ms' : 'Timeout';
+      ttPing.className     = 'pt-val ' + pClass;
+    }
+    if (ttAvg) {
+      ttAvg.textContent    = avgPing + ' ms';
+      ttAvg.className      = 'pt-val ' + pingClass(avgPing);
+    }
+    if (ttDataRx) {
+      ttDataRx.textContent = formatBytes(totalBytesRx);
+      ttDataRx.className   = 'pt-val';
+    }
+    if (ttSpeed) {
+      ttSpeed.textContent  = formatSpeed(speedKBs);
+      ttSpeed.className    = 'pt-val ' + sClass;
+    }
+    if (ttQuality) {
+      ttQuality.textContent = qualityMap[overall] || '—';
+      ttQuality.className   = 'pt-val ' + overall;
+    }
+  }
+
+  // Initial measurement + periodic polling
+  // Defer until DOM is fully parsed so getElementById calls are safe.
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', function() {
+      measurePing();
+      setInterval(measurePing, INTERVAL_MS);
+    });
+  } else {
+    // DOM already ready (script executed after DOMContentLoaded)
+    measurePing();
+    setInterval(measurePing, INTERVAL_MS);
+  }
+})();
+
+init();
+</script>
+
+
+<!-- ══════════ TRADE SHEET MODAL ══════════ -->
+<div class="modal-overlay" id="tradesheet-modal">
+  <div class="modal-box">
+    <button class="modal-close" onclick="closeTradeSheet()">&#x2715;</button>
+    <div class="modal-title" id="ts-modal-title">Trade Sheet</div>
+
+    <!-- Stats row -->
+    <div class="modal-stats-grid" id="ts-stats-grid"></div>
+
+    <!-- Equity Curve Chart -->
+    <div class="card" style="margin-bottom:16px;padding:12px">
+      <div style="font-size:12px;font-weight:600;margin-bottom:8px;color:var(--muted)">EQUITY CURVE</div>
+      <canvas id="ts-equity-canvas" height="110" style="width:100%;display:block"></canvas>
+      <div id="ts-equity-empty" style="display:none;text-align:center;padding:16px;color:var(--muted);font-size:12px">No equity data yet</div>
+    </div>
+
+    <!-- P&L Bar Chart -->
+    <div class="card" style="margin-bottom:16px;padding:12px">
+      <div style="font-size:12px;font-weight:600;margin-bottom:8px;color:var(--muted)">P&amp;L PER TRADE</div>
+      <canvas id="ts-pnl-canvas" height="90" style="width:100%;display:block"></canvas>
+      <div id="ts-pnl-empty" style="display:none;text-align:center;padding:16px;color:var(--muted);font-size:12px">No completed trades yet</div>
+    </div>
+
+    <!-- Trade Log Table -->
+    <div style="font-size:12px;font-weight:600;margin-bottom:8px;color:var(--muted)">TRADE LOG</div>
+    <div class="tbl-wrap" style="max-height:340px;overflow-y:auto">
+      <table>
+        <thead>
+          <tr>
+            <th>Date</th><th>Time</th><th>Type</th>
+            <th>Pos Size</th><th>Entry</th><th>Exit</th>
+            <th>SL</th><th>Charges</th><th>Capital Used</th><th>P&amp;L</th><th>Status</th>
+          </tr>
+        </thead>
+        <tbody id="ts-trades-body">
+          <tr><td colspan="11" class="empty-state">No trades</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</div>
+
+</body>
+</html>
